@@ -5704,7 +5704,21 @@
             }
           },
           "ordem": 7,
-          "aoVivo": null,
+          "aoVivo": {
+            "notas": {
+              "C2": 1,
+              "C3": 1,
+              "C4": 2,
+              "C5": 1,
+              "C6": 0.5,
+              "C7": 2,
+              "C8": 1
+            },
+            "anotacoes": "",
+            "perguntasFeitas": [],
+            "concluida": false,
+            "em": "2026-12-08T23:49:11.524Z"
+          },
           "analise": {
             "em": "2026-12-08T20:13:15.469Z",
             "modelo": "Anthropic · claude-sonnet-5-5",
