@@ -2033,452 +2033,461 @@
           },
           "ordem": 3,
           "aoVivo": null,
-          "status": {
-            "desde": "2026-12-09T00:22:38.324Z",
-            "etapa": "analisando o portfólio"
-          },
+          "status": null,
           "analise": {
+            "em": "2026-12-09T00:26:42.790Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
-              "estudante": {
-                "nome": "Denise Carlos de Oliveira",
-                "titulo_tcc": "Transformação do curso de pregadores voluntários da Igreja Evangélica Casa de Oração Boanerges em modalidade online",
-                "orientador_citado": "Rogério Gonçalves Bittencourt"
-              },
-              "desafio": {
-                "pergunta": "Como podemos transformar um curso presencial para Pregadores Voluntários de uma Igreja Evangélica de São Paulo chamada Casa de Oração Boanerges em um curso online utilizando recursos digitais e um ambiente virtual de aprendizagem?",
-                "publico": "Pregadores e futuros pregadores da Igreja Casa de Oração Boanerges. Na P1 e na P6 o público se amplia para pessoas de fora, de outras igrejas da região do Jardim Princesa (Brasilândia) e para o público em geral, sem formação teológica formal.",
-                "contexto": "Educação não formal, em igreja pentecostal da periferia de São Paulo, com voluntários de rotinas diversas. O curso presencial já existe e a autora o ministra, no âmbito do Ministério Quase Teóloga.",
-                "transformacao": "Passar o curso presencial de pregadores, preso a dia e horário fixos, para um formato on demand com mentoria interativa. O objetivo é formar expositores bíblicos mais seguros (começo, meio e fim) e iniciar uma escola virtual, com possibilidade futura de comercialização.",
-                "solucoes": "Curso online de 17 aulas e 34h, com sala de aula invertida (vídeos e podcasts na Kiwify), encontros quinzenais por Meet/Zoom com mentoria, atividades no Miro e no Padlet, gamificação no Kahoot! e avaliação presencial por exposição de sermão em culto. Complementos: podcast devocional e o agente de IA 'Quase Teólogo' (Gem), que faz mentoria nas etapas LER, INTERPRETAR, COMPREENDER, ORGANIZAR, EXPOR e PREGAR."
-              },
-              "sintese": "O portfólio mostra uma profissional que já ensina teologia e usa o TEDPRO para levar seu curso presencial de pregadores ao formato online. A pergunta-desafio se mantém idêntica de P1 a P6, o que dá unidade ao percurso. A proposta formativa (P3) é completa e o Gem (P5) é a peça mais bem elaborada, com instruções detalhadas e coerentes com a pedagogia de mentoria. As fragilidades estão em três pontos. Os roteiros de P2 e P4 não estão legíveis no Padlet. O público oscila entre voluntários da igreja e mercado aberto. A P6 contém um trecho de modelo não preenchido e usa adjetivos como 'altamente positivos' sem evidência de uso. Vídeo e áudio não puderam ser verificados.",
-              "veredito": {
-                "situacao": "adequado",
-                "frase": "Percurso coerente e com produtos úteis ao desafio, com destaque para o Gem, mas com roteiros ausentes, público ambíguo e uma P6 que precisa de revisão antes do depósito."
-              },
               "fio": [
                 {
                   "p": "P1",
                   "entregou": "Documento com dois desejos (preparo de pregadores; curso presencial em online/mentoria), justificativas, público, contexto não formal, pergunta-desafio, motivo da escolha e visão de futuro ('escola virtual').",
-                  "relacao_desafio": "Define o desafio, o público (pregadores da Boanerges) e a relação com tecnologia. Já traz a ideia de comercializar e de ampliar o público, o que depois gera ambiguidade.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Define o desafio, o público (pregadores da Boanerges) e a relação com tecnologia. Já traz a ideia de comercializar e de ampliar o público, o que depois gera ambiguidade."
                 },
                 {
                   "p": "P2",
                   "entregou": "Vídeo P2.mp4 (não lido). O post diz apenas 'embasamento e explicações do motivo do meu desafio'. O roteiro não está legível. A P6 descreve 5 cenas (Introdução/Desafio, Como descobri, Contexto, Público, Duas ideias de solução), Loom, Google Slides, Canva e imagens geradas por ChatGPT.",
-                  "relacao_desafio": "Segundo a P6, comunica o desafio com apoio na tese de Vagner Marques (PUC-SP) sobre igrejas de periferia. Não é possível confirmar isso no Padlet.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Segundo a P6, comunica o desafio com apoio na tese de Vagner Marques (PUC-SP) sobre igrejas de periferia. Não é possível confirmar isso no Padlet."
                 },
                 {
                   "p": "P3",
                   "entregou": "Plano de 17 aulas, 34h, encontros quinzenais de 2h, 20 alunos. Sala invertida, estudo de caso, gamificação, Kiwify, Meet/Zoom, Miro, Padlet e Kahoot!. Avaliação por atividades, presença, produção de sermões e exposição em culto. Tabela de dinâmica com espaços, duração e papéis.",
-                  "relacao_desafio": "Responde diretamente ao desafio e é a espinha dorsal do curso online. A tabela de dinâmica tem lacunas: papel do professor no ambiente virtual confuso, duração 'on demand', e avaliação presencial que pressupõe aluno local.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Responde diretamente ao desafio e é a espinha dorsal do curso online. A tabela de dinâmica tem lacunas: papel do professor no ambiente virtual confuso, duração 'on demand', e avaliação presencial que pressupõe aluno local."
                 },
                 {
                   "p": "P4",
                   "entregou": "Áudio P4_TEDPRO.mp3 (não lido). O post diz 'Podcast apresentando o curso de Pregadores'. A P6 descreve o episódio devocional 'Quase Pod 139, Neemias 7, 8 e 9, Exemplo para pregadores', com vinheta e trilha, gravado no Adobe Podcast e publicado no Spotify. Roteiro ilegível.",
-                  "relacao_desafio": "Segundo a P6, é amostra do que o aluno poderá produzir e recurso de engajamento. A descrição do post (apresenta o curso) diverge da P6 (devocional). Não se sabe se o episódio foi feito para a disciplina.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Segundo a P6, é amostra do que o aluno poderá produzir e recurso de engajamento. A descrição do post (apresenta o curso) diverge da P6 (devocional). Não se sabe se o episódio foi feito para a disciplina."
                 },
                 {
                   "p": "P5",
                   "entregou": "PDF de 27 páginas com o Gem 'Quase Teólogo': demanda, público, instruções completas copiadas, uma fonte na base (material do curso, em desenvolvimento), citações ativadas, link público e um teste sobre Filipenses 2:1-11 com ajustes de saudação, tom e elogios. Modelo parcialmente não preenchido (fontes 2 e 3 com 'ESCREVA AQUI').",
-                  "relacao_desafio": "É a mediação individualizada on demand do curso e aplica o método de seis etapas. É a peça mais sólida. Os testes foram feitos só pela própria autora, que é especialista.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "É a mediação individualizada on demand do curso e aplica o método de seis etapas. É a peça mais sólida. Os testes foram feitos só pela própria autora, que é especialista."
                 },
                 {
                   "p": "P6",
                   "entregou": "Relato de 7 páginas com resumo (211 palavras), três palavras-chave, trajetória por P, aprendizados e dificuldades, tabela de competências, ferramentas, limites, próximos passos e declaração de IA. Referência à tese de Marques sem lista de referências.",
-                  "relacao_desafio": "Integra as Ps e reconhece limites (poucas videoaulas, falta de teste de usabilidade com leigos). Superestima resultados e deixa um trecho de modelo sem preencher na dificuldade da P6.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Integra as Ps e reconhece limites (poucas videoaulas, falta de teste de usabilidade com leigos). Superestima resultados e deixa um trecho de modelo sem preencher na dificuldade da P6."
                 }
               ],
-              "verificacoes": [
-                {
-                  "id": "V1",
-                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "resultado": "sim",
-                  "evidencia": "Pergunta-desafio de P1, P3, P5 e P6 é idêntica. A P6 afirma que não houve mudança de desafio."
-                },
-                {
-                  "id": "V2",
-                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "resultado": "parcial",
-                  "evidencia": "P3: membros da Boanerges, 20 alunos. P1: também público geral e de fora. P6: membros e não membros e igrejas da região. A avaliação em culto só faz sentido para quem é da igreja."
-                },
-                {
-                  "id": "V3",
-                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "resultado": "nao",
-                  "evidencia": "A checagem automática indica roteiro ilegível em P2 e P4. Só há vídeo e áudio anexados. A P6 descreve a estrutura em 5 cenas, mas o roteiro em si não aparece."
-                },
-                {
-                  "id": "V4",
-                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "resultado": "nao_verificavel",
-                  "evidencia": "P2.mp4 e P4_TEDPRO.mp3 não foram lidos. É preciso assistir e ouvir antes da banca."
-                },
-                {
-                  "id": "V5",
-                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "resultado": "sim",
-                  "evidencia": "P3 articula público, objetivo, 17 conteúdos, metodologias, tipo, carga horária, recursos, avaliação e tabela de espaços, atividades, duração e papéis de aluno e professor. Há lacunas: o 'on demand' não tem duração e o papel do professor no ambiente virtual está mal descrito."
-                },
-                {
-                  "id": "V6",
-                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "resultado": "parcial",
-                  "evidencia": "O Gem segue as 6 etapas LER a PREGAR. Os 17 conteúdos da P3 se organizam por gêneros bíblicos (epístolas, narrativas, parábolas etc.) e não pelas 6 etapas. Não está claro como as duas estruturas se encontram."
-                },
-                {
-                  "id": "V7",
-                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "resultado": "parcial",
-                  "evidencia": "Link do Gem consta no PDF da P5, embora a checagem automática não o tenha achado no post. Instruções completas e coerentes. Só uma fonte na base de conhecimento e linhas 2 e 3 não removidas. Falta abrir o link e conferir o acesso."
-                },
-                {
-                  "id": "V8",
-                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "resultado": "parcial",
-                  "evidencia": "Foi declarado um teste (Filipenses 2:1-11) feito pela própria autora, com objetivo, resultado esperado e ajustes. A parte lida não permite conferir a síntese dos resultados dos prints. Limites: citações da base não garantem precisão."
-                },
-                {
-                  "id": "V9",
-                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "resultado": "parcial",
-                  "evidencia": "Resumo e três palavras-chave presentes. O título correto está no PDF (a leitura automática capturou a linha do nome). Problemas: 'A principal dificuldade foi completar - descrever dificuldade específica...' sem preencher, 'cinco entregas' que listam seis, 'diagnóstico de público' que não existe na P1 e ausência de referências completas."
-                },
-                {
-                  "id": "V10",
-                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "resultado": "parcial",
-                  "evidencia": "P1 e P3 declaram 'Não' ao uso de IA. A P6 declara ChatGPT/Gemini Notebook na redação e cita ChatGPT para imagens da P2. A declaração da P6 afirma validação rigorosa, mas o trecho não preenchido sugere revisão incompleta. Declarações de P2, P4 e do final da P5 não puderam ser verificadas."
-                }
-              ],
+              "fala": {
+                "texto": "Denise, parabéns pelo percurso. Gostei de ver que o seu desafio nasce da sua prática como diaconisa e professora e que ele se manteve o mesmo do começo ao fim, o que dá unidade ao portfólio. Destaco o Gem Quase Teólogo: as instruções são cuidadosas, ele faz uma pergunta por vez, não entrega sermão pronto e você ajustou o tom depois dos testes. A proposta formativa também está bem articulada, com metodologias, ferramentas e uma dinâmica por espaços. Meu ponto principal é o público. Em alguns momentos ele é o voluntário da Boanerges, em outros um público aberto, com venda pela Kiwify. Isso afeta a avaliação, que prevê sermão em culto, e a forma como o Gem entra nas 17 aulas. Também sugiro rever com cuidado o PDF da P6 antes do depósito, para ajustar o trecho da dificuldade que ficou sem preencher. Minha pergunta é esta: no início, para quem o curso online seria oferecido e como um aluno de fora da sua igreja seria avaliado e acompanhado?",
+                "pergunta": "Para quem é o curso online no começo e como um aluno de fora da Boanerges seria avaliado e acompanhado?",
+                "reconhecimento": "O trabalho nasce de uma necessidade real da sua igreja e de uma experiência concreta como professora de teologia, e o Gem 'Quase Teólogo' é muito bem pensado como mentor que não entrega sermão pronto.",
+                "ponto_essencial": "Falta definir com mais clareza o público e como o curso online se conecta à avaliação e ao Gem."
+              },
+              "desafio": {
+                "publico": "Pregadores e futuros pregadores da Igreja Casa de Oração Boanerges. Na P1 e na P6 o público se amplia para pessoas de fora, de outras igrejas da região do Jardim Princesa (Brasilândia) e para o público em geral, sem formação teológica formal.",
+                "contexto": "Educação não formal, em igreja pentecostal da periferia de São Paulo, com voluntários de rotinas diversas. O curso presencial já existe e a autora o ministra, no âmbito do Ministério Quase Teóloga.",
+                "pergunta": "Como podemos transformar um curso presencial para Pregadores Voluntários de uma Igreja Evangélica de São Paulo chamada Casa de Oração Boanerges em um curso online utilizando recursos digitais e um ambiente virtual de aprendizagem?",
+                "solucoes": "Curso online de 17 aulas e 34h, com sala de aula invertida (vídeos e podcasts na Kiwify), encontros quinzenais por Meet/Zoom com mentoria, atividades no Miro e no Padlet, gamificação no Kahoot! e avaliação presencial por exposição de sermão em culto. Complementos: podcast devocional e o agente de IA 'Quase Teólogo' (Gem), que faz mentoria nas etapas LER, INTERPRETAR, COMPREENDER, ORGANIZAR, EXPOR e PREGAR.",
+                "transformacao": "Passar o curso presencial de pregadores, preso a dia e horário fixos, para um formato on demand com mentoria interativa. O objetivo é formar expositores bíblicos mais seguros (começo, meio e fim) e iniciar uma escola virtual, com possibilidade futura de comercialização."
+              },
               "rubrica": [
                 {
                   "id": "C1",
+                  "observar": "Se cumpre os 10 minutos, se usa o Padlet para situar cada etapa, se equilibra as Ps ou gasta tempo demais na P3 e no Gem, e se mostra trechos em vez de reproduzir vídeo ou áudio inteiros.",
                   "sugestao": null,
-                  "justificativa": "Avaliação só ao vivo.",
                   "evidencias": [
                     "Portfólio com seis seções P1 a P6 e 'Sobre mim' no Padlet, sem texto de finalização."
                   ],
-                  "observar": "Se cumpre os 10 minutos, se usa o Padlet para situar cada etapa, se equilibra as Ps ou gasta tempo demais na P3 e no Gem, e se mostra trechos em vez de reproduzir vídeo ou áudio inteiros."
+                  "justificativa": "Avaliação só ao vivo."
                 },
                 {
                   "id": "C2",
+                  "observar": "Se ela esclarece o público (voluntários da Boanerges, ou mercado aberto?) e a ideia de comercializar.",
                   "sugestao": 1,
-                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, motivos da escolha, relação com tecnologias e o que pretende alcançar. A P6 acrescenta dados do bairro e a tese de Marques.",
                   "evidencias": [
                     "'Como podemos transformar um curso presencial para Pregadores Voluntários...'",
                     "'Visualizo esse como o começo de uma escola virtual'",
                     "Contexto não formal, voluntários, igreja da Brasilândia"
                   ],
-                  "observar": "Se ela esclarece o público (voluntários da Boanerges, ou mercado aberto?) e a ideia de comercializar."
+                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, motivos da escolha, relação com tecnologias e o que pretende alcançar. A P6 acrescenta dados do bairro e a tese de Marques."
                 },
                 {
                   "id": "C3",
+                  "observar": "Assistir ao vídeo antes. Pedir que explique as duas ideias de solução e a escolha de mostrá-las como 'On Demand' e 'Mentoria', e onde está o roteiro.",
                   "sugestao": 0.5,
-                  "justificativa": "O vídeo existe, mas não foi lido e o roteiro não está legível. A P6 explica as 5 cenas e aprendizados (síntese, áudio em OFF com Canva), mas não há como confirmar as duas ideias de solução. Pode subir a 1 se ela mostrar o roteiro e explicar as escolhas ao vivo.",
                   "evidencias": [
                     "Alerta: 'P2: falta roteiro legível'",
                     "P6: 'cinco cenas (Introdução/Desafio, Como descobri, Contexto, Público e Duas ideias de solução)'",
                     "Post: 'embasamento e explicações do motivo do meu desafio'"
                   ],
-                  "observar": "Assistir ao vídeo antes. Pedir que explique as duas ideias de solução e a escolha de mostrá-las como 'On Demand' e 'Mentoria', e onde está o roteiro."
+                  "justificativa": "O vídeo existe, mas não foi lido e o roteiro não está legível. A P6 explica as 5 cenas e aprendizados (síntese, áudio em OFF com Canva), mas não há como confirmar as duas ideias de solução. Pode subir a 1 se ela mostrar o roteiro e explicar as escolhas ao vivo."
                 },
                 {
                   "id": "C4",
+                  "observar": "Se sintetiza a dinâmica de uma aula típica (antes, durante e depois do encontro) e explica como alunos de fora da igreja seriam avaliados.",
                   "sugestao": 2,
-                  "justificativa": "A proposta é coerente com o desafio e articula público, objetivo, conteúdos, metodologias, tecnologias, avaliação e dinâmica por espaços, com papéis de aluno e professor. Há fragilidades de detalhe (papel do professor no ambiente virtual, carga horária que só contabiliza encontros, avaliação em culto para alunos remotos). Se ela não esclarecer isso ao vivo, a nota pode ser 1.",
                   "evidencias": [
                     "17 aulas, 34h, encontros quinzenais de 2h, 20 alunos",
                     "Sala invertida, estudo de caso, Kahoot!, Miro, Padlet, Kiwify, Meet/Zoom",
                     "Avaliação por 'exposição em formato de sermão em cultos predeterminados'"
                   ],
-                  "observar": "Se sintetiza a dinâmica de uma aula típica (antes, durante e depois do encontro) e explica como alunos de fora da igreja seriam avaliados."
+                  "justificativa": "A proposta é coerente com o desafio e articula público, objetivo, conteúdos, metodologias, tecnologias, avaliação e dinâmica por espaços, com papéis de aluno e professor. Há fragilidades de detalhe (papel do professor no ambiente virtual, carga horária que só contabiliza encontros, avaliação em culto para alunos remotos). Se ela não esclarecer isso ao vivo, a nota pode ser 1."
                 },
                 {
                   "id": "C5",
+                  "observar": "Ouvir o áudio. Perguntar se o episódio foi gravado para a disciplina, qual foi o roteiro e como ele se liga ao curso e ao aluno leigo.",
                   "sugestao": 0.5,
-                  "justificativa": "O áudio não foi lido e o roteiro não está legível. A P6 descreve o episódio, a vinheta, a trilha, a ferramenta, a dificuldade (tom coloquial com fidelidade ao texto) e a contribuição (demonstração e engajamento). Falta confirmar a adequação ao público e o planejamento por roteiro. Há divergência entre 'apresenta o curso' (post) e 'devocional 139' (P6).",
                   "evidencias": [
                     "Post: 'Podcast apresentando o curso de Pregadores'",
                     "P6: 'Devocional 139 - Neemias 7, 8 e 9 – Exemplo para pregadores'",
                     "P6: 'vinheta com o galinho do Quase Pod', Adobe Podcast, Spotify"
                   ],
-                  "observar": "Ouvir o áudio. Perguntar se o episódio foi gravado para a disciplina, qual foi o roteiro e como ele se liga ao curso e ao aluno leigo."
+                  "justificativa": "O áudio não foi lido e o roteiro não está legível. A P6 descreve o episódio, a vinheta, a trilha, a ferramenta, a dificuldade (tom coloquial com fidelidade ao texto) e a contribuição (demonstração e engajamento). Falta confirmar a adequação ao público e o planejamento por roteiro. Há divergência entre 'apresenta o curso' (post) e 'devocional 139' (P6)."
                 },
                 {
                   "id": "C6",
+                  "observar": "Ver o Gem funcionando. Pedir um exemplo de falha ou ajuste concreto e saber como lida com pedido de sermão pronto e com divergência doutrinária.",
                   "sugestao": 1,
-                  "justificativa": "Demanda, público, instruções integrais, fonte, citações, ajustes realizados (saudação, tom, elogios) e limites declarados (citações não garantem precisão) estão presentes. O teste feito pela própria autora conta. Pode cair para 0,5 se a síntese dos resultados for rasa ou se o teste único for o único limite reconhecido.",
                   "evidencias": [
                     "'conduzir o estudante... LER, INTERPRETAR, COMPREENDER, ORGANIZAR, EXPOR e PREGAR'",
                     "'uma pergunta por vez', 'não... gerador automático de sermões'",
                     "Teste com Filipenses 2:1-11 e ajustes após os primeiros testes",
                     "Fontes 2 e 3 'ESCREVA AQUI'"
                   ],
-                  "observar": "Ver o Gem funcionando. Pedir um exemplo de falha ou ajuste concreto e saber como lida com pedido de sermão pronto e com divergência doutrinária."
+                  "justificativa": "Demanda, público, instruções integrais, fonte, citações, ajustes realizados (saudação, tom, elogios) e limites declarados (citações não garantem precisão) estão presentes. O teste feito pela própria autora conta. Pode cair para 0,5 se a síntese dos resultados for rasa ou se o teste único for o único limite reconhecido."
                 },
                 {
                   "id": "C7",
+                  "observar": "Se ela reconhece limites com mais profundidade do que no texto e sabe dizer o que de fato aprendeu em cada etapa.",
                   "sugestao": 2,
-                  "justificativa": "O relato articula P1 a P6, pesquisa (tese PUC-SP), escolhas de recurso, aprendizagens e dificuldades por produção, competências, limites (poucas videoaulas, falta de teste com leigos) e próximos passos. Pesa contra: dificuldade da P6 não preenchida, autoavaliação inflada ('altamente positivos', 'plenamente viáveis', todas as competências marcadas) e ausência de evidência de uso real. Pode ser 1 se a análise crítica for superficial.",
                   "evidencias": [
                     "'Caso fosse refazer o processo, dedicaria mais tempo à testagem direta de usabilidade'",
                     "'A principal dificuldade foi completar - descrever dificuldade específica...'",
                     "Quatro próximos passos (videoaulas, Kiwify, refinar Gem, divulgar turma)"
                   ],
-                  "observar": "Se ela reconhece limites com mais profundidade do que no texto e sabe dizer o que de fato aprendeu em cada etapa."
+                  "justificativa": "O relato articula P1 a P6, pesquisa (tese PUC-SP), escolhas de recurso, aprendizagens e dificuldades por produção, competências, limites (poucas videoaulas, falta de teste com leigos) e próximos passos. Pesa contra: dificuldade da P6 não preenchida, autoavaliação inflada ('altamente positivos', 'plenamente viáveis', todas as competências marcadas) e ausência de evidência de uso real. Pode ser 1 se a análise crítica for superficial."
                 },
                 {
                   "id": "C8",
+                  "observar": "Se justifica escolhas (por que sala invertida, por que Gem, por que Kiwify), se relaciona P3, P4 e P5 e se responde com segurança sobre público, mercado e avaliação.",
                   "sugestao": null,
-                  "justificativa": "Avaliação só ao vivo.",
                   "evidencias": [
                     "Portfólio tem coerência de fio, mas público e papel das tecnologias oscilam."
                   ],
-                  "observar": "Se justifica escolhas (por que sala invertida, por que Gem, por que Kiwify), se relaciona P3, P4 e P5 e se responde com segurança sobre público, mercado e avaliação."
+                  "justificativa": "Avaliação só ao vivo."
                 }
               ],
-              "pontos_fortes": [
+              "sintese": "O portfólio mostra uma profissional que já ensina teologia e usa o TEDPRO para levar seu curso presencial de pregadores ao formato online. A pergunta-desafio se mantém idêntica de P1 a P6, o que dá unidade ao percurso. A proposta formativa (P3) é completa e o Gem (P5) é a peça mais bem elaborada, com instruções detalhadas e coerentes com a pedagogia de mentoria. As fragilidades estão em três pontos. Os roteiros de P2 e P4 não estão legíveis no Padlet. O público oscila entre voluntários da igreja e mercado aberto. A P6 contém um trecho de modelo não preenchido e usa adjetivos como 'altamente positivos' sem evidência de uso. Vídeo e áudio não puderam ser verificados.",
+              "veredito": {
+                "frase": "Percurso coerente e com produtos úteis ao desafio, com destaque para o Gem, mas com roteiros ausentes, público ambíguo e uma P6 que precisa de revisão antes do depósito.",
+                "situacao": "adequado"
+              },
+              "estudante": {
+                "nome": "Denise Carlos de Oliveira",
+                "titulo_tcc": "Transformação do curso de pregadores voluntários da Igreja Evangélica Casa de Oração Boanerges em modalidade online",
+                "orientador_citado": "Rogério Gonçalves Bittencourt"
+              },
+              "perguntas": [
                 {
-                  "texto": "Desafio real, com origem na prática da autora (diaconisa, professora de EBD) e mantido de P1 a P6, o que dá coerência ao percurso.",
                   "ps": [
                     "P1",
+                    "P3",
                     "P6"
-                  ]
+                  ],
+                  "porque": "A P1 e a P6 ampliam o público e a P1 fala em comercialização, mas a avaliação da P3 pressupõe aluno local. É a tensão central entre desafio, proposta e avaliação.",
+                  "pergunta": "Para quem é, de fato, o curso online: para os voluntários da Boanerges ou para um público aberto, pela Kiwify? Como um aluno de fora da igreja faria a exposição em culto prevista na avaliação, e quem o acompanharia?",
+                  "prioridade": 1,
+                  "boa_resposta": "Define um público primário (voluntários da Boanerges) para o piloto e uma trajetória de expansão. Propõe alternativas de avaliação (vídeo de exposição, mentor local, parceria com igreja) e explica como o modelo de venda se concilia com o objetivo de alcançar quem não tem acesso ao ensino formal."
                 },
                 {
-                  "texto": "Proposta formativa completa e articulada: metodologias ativas, ferramentas nomeadas, 17 conteúdos, avaliação prática e tabela de dinâmica com espaços e papéis.",
                   "ps": [
-                    "P3"
-                  ]
+                    "P3",
+                    "P5"
+                  ],
+                  "porque": "É a integração entre planejamento (P3) e recurso (P5). Sem ela, o Gem pode ser um produto isolado.",
+                  "pergunta": "Como o Gem se encaixa nas 17 aulas da P3, que são organizadas por gêneros bíblicos, enquanto o agente conduz as 6 etapas LER a PREGAR? Em que momento o aluno usaria o agente e o que entregaria a partir dele?",
+                  "prioridade": 2,
+                  "boa_resposta": "Explica que as 6 etapas são o método transversal aplicado em cada gênero. Cita atividades concretas, como preparar o sermão do estudo de caso com o Gem, e como o professor usa o histórico de conversa na mentoria e na avaliação."
                 },
                 {
-                  "texto": "Gem bem pensado pedagogicamente: mentor e não gerador de sermões, uma pergunta por vez, distinção entre texto, interpretação e aplicação, proibição de inventar fontes, citações ativadas e ajustes iterativos nas instruções.",
                   "ps": [
                     "P5"
-                  ]
+                  ],
+                  "porque": "A rubrica valoriza a síntese dos testes e dos limites, e a autora é a única testadora. A base de conhecimento tem uma fonte em construção.",
+                  "pergunta": "O teste do Gem foi feito por você, que domina teologia, com Filipenses 2:1-11. O que aconteceu que você não esperava, o que ajustou e como seria um teste com um aluno leigo? Que riscos teológicos ou doutrinários ainda enxerga?",
+                  "prioridade": 3,
+                  "boa_resposta": "Descreve falhas reais (elogios repetitivos, transição precipitada entre etapas, saudação). Admite o viés de testar como especialista e propõe um roteiro de teste com leigos (pedido de sermão pronto, pergunta fora do material, texto polêmico). Reconhece riscos como erro interpretativo, divergência pentecostal e dependência da IA."
                 },
                 {
-                  "texto": "Relato autoral, com pesquisa (tese de Vagner Marques sobre periferias), dificuldades concretas por produção, limites reconhecidos e próximos passos objetivos.",
-                  "ps": [
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Identidade e propósito claros na seção 'Sobre mim' e experiência prévia com blog, canal e podcast, que sustentam a viabilidade do projeto.",
                   "ps": [
                     "P4",
                     "P6"
-                  ]
-                }
-              ],
-              "fragilidades": [
-                {
-                  "texto": "Roteiros de P2 e P4 não estão legíveis no Padlet (só vídeo e áudio). Não é possível ver o planejamento da comunicação e do podcast. O post da P4 diz 'apresentando o curso', mas a P6 descreve um devocional sobre Neemias, possivelmente anterior à disciplina.",
-                  "ps": [
-                    "P2",
-                    "P4"
                   ],
-                  "peso": "essencial"
+                  "porque": "O post diz que apresenta o curso, a P6 descreve um devocional. O roteiro não está legível. Falta saber se o podcast foi pensado para o desafio.",
+                  "pergunta": "O podcast da P4 é um episódio devocional do Quase Pod (nº 139) sobre Neemias. Foi produzido para esta disciplina? Qual foi o roteiro e como esse episódio contribui para o curso de pregadores e para o aluno que ainda não pratica a exposição?",
+                  "prioridade": 3,
+                  "boa_resposta": "Esclarece se o episódio é novo ou reaproveitado, explica a escolha do estilo devocional para o público, mostra o roteiro e define o papel do podcast no curso (modelo de exposição, preparação para o encontro, captação de alunos) e o que aprendeu ao produzi-lo."
                 },
                 {
-                  "texto": "O público e o modelo do curso são ambíguos: voluntários da Boanerges, pessoas da periferia sem acesso ao ensino formal ou mercado aberto com venda na Kiwify. A avaliação por sermão em culto pressupõe aluno local. A P6 fala em democratização, enquanto a P1 prevê comercialização.",
                   "ps": [
                     "P1",
                     "P3",
                     "P6"
                   ],
-                  "peso": "essencial"
+                  "porque": "A P6 fala em democratização para públicos periféricos, mas a proposta usa várias plataformas e a P1 prevê venda. Falta evidência de que a tecnologia escolhida serve a esse público.",
+                  "pergunta": "Seu público vive na periferia, com rotinas diversas, e a proposta usa Kiwify, Meet/Zoom, Miro e Kahoot!. Que dados ou observações você tem sobre acesso, celular e conectividade desses alunos? Como isso influenciou suas escolhas?",
+                  "prioridade": 3,
+                  "boa_resposta": "Apresenta o que conhece do público (por convivência e pela tese de Marques), explica as escolhas on demand e via celular e admite o que falta verificar (planos de dados, familiaridade com plataformas). Indica prioridades, como o uso de WhatsApp ou o Miro apenas opcional, e a faixa de preço."
                 },
                 {
-                  "texto": "Estrutura do curso (17 aulas por gêneros bíblicos) e método do Gem (6 etapas) não estão explicitamente integrados. Não fica claro em que momento do curso o Gem entra nem o que o aluno produz com ele.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "porque": "A afirmação não se apoia em aplicação (que não é exigida) nem em análise crítica. Há também um trecho da dificuldade da P6 não preenchido.",
+                  "pergunta": "Na P6 você diz que os resultados foram 'altamente positivos' e que os recursos são 'plenamente viáveis'. Em que evidências se baseia e que limites do conjunto você considera mais sérios para uma turma real?",
+                  "prioridade": 3,
+                  "boa_resposta": "Baseia-se na coerência entre as peças e nos testes do Gem, reconhece que são protótipos e identifica limites concretos (videoaulas por gravar, teste de usabilidade com leigos, critério de avaliação, custo e carga de mentoria). Indica prioridades de melhoria e a dificuldade real da montagem final."
+                },
+                {
                   "ps": [
                     "P3",
                     "P5"
                   ],
-                  "peso": "essencial"
+                  "porque": "A P3 descreve mentoria coletiva e individual por Meet/Zoom, mas não detalha a carga do professor. O Gem é apresentado como mentor virtual. Falta delimitar papéis.",
+                  "pergunta": "A mentoria é central na proposta. Quem mentoraria 20 alunos, com qual carga horária, e como o Gem e a mentoria humana se complementam sem que um substitua o outro?",
+                  "prioridade": 3,
+                  "boa_resposta": "Distingue o que cabe ao Gem (prática diária, dúvidas, estrutura do sermão) e ao professor (feedback sobre doutrina, aplicação e confiança do aluno). Estima o tempo do professor e sugere como usar o histórico do Gem para a mentoria e como lidar com a voluntariedade."
                 },
                 {
-                  "texto": "Teste do Gem feito só pela autora, especialista em teologia, com um único texto bíblico. Não simula um aluno leigo, o que limita a avaliação dos resultados. Base de conhecimento com uma fonte em elaboração.",
                   "ps": [
-                    "P5"
+                    "P2",
+                    "P3"
                   ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "P6 com trecho não preenchido ('completar - descrever dificuldade específica...'), 'cinco entregas' listando seis, 'diagnóstico de público' que não existe, referências ausentes e adjetivos como 'altamente positivos' e 'plenamente viáveis' sem evidência de uso. É o PDF que vai para a Biblioteca.",
-                  "ps": [
-                    "P6"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Acessibilidade do curso para o público declarado (celular, conectividade, Miro e Meet/Zoom) não é discutida. Quem faz a mentoria para 20 alunos, e com que carga, também não.",
-                  "ps": [
-                    "P3",
-                    "P6"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Pequenos descuidos: matrícula 'MATRÍCULA' na P3 e P5, fontes 2 e 3 'ESCREVA AQUI' na P5, objetivo da P3 com frase truncada, Audacity listado em P4 apesar da substituição, 'Gemini Notebook' e ChatGPT sem distinção, título do Padlet diferente do da P6.",
-                  "ps": [
-                    "P3",
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "menor"
+                  "porque": "Liga a P2 ao percurso e mostra se a escolha das soluções foi fundamentada. O vídeo e o roteiro não estão verificáveis no Padlet.",
+                  "pergunta": "No vídeo da P2 você apresenta duas ideias de solução (curso on demand e mentoria). Como chegou a elas, o que descobriu na pesquisa com a tese de Marques e na vivência da igreja, e o que decidiu manter ou descartar ao chegar à P3?",
+                  "prioridade": 3,
+                  "boa_resposta": "Explica a descoberta (pregadores com pouca formação, igrejas de periferia com baixa exigência formativa), como cada ideia responde ao problema e por que combinou as duas na proposta híbrida, destacando o que aprendeu ao comunicar o desafio em vídeo."
                 }
               ],
               "contradicoes": [
                 {
-                  "texto": "Podcast: o post da P4 diz 'apresentando o curso de Pregadores', mas a P6 descreve o episódio devocional 139 sobre Neemias 7 a 9, que parece parte de um podcast já existente (Quase Pod).",
                   "ps": [
                     "P4",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Podcast: o post da P4 diz 'apresentando o curso de Pregadores', mas a P6 descreve o episódio devocional 139 sobre Neemias 7 a 9, que parece parte de um podcast já existente (Quase Pod)."
                 },
                 {
-                  "texto": "Público: P3 prevê membros da Boanerges e 20 alunos. P1 amplia para público geral e comercialização (Kiwi/Hotmart). P6 fala em membros, não membros e igrejas da região, com foco em periferia e democratização.",
                   "ps": [
                     "P1",
                     "P3",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Público: P3 prevê membros da Boanerges e 20 alunos. P1 amplia para público geral e comercialização (Kiwi/Hotmart). P6 fala em membros, não membros e igrejas da região, com foco em periferia e democratização."
                 },
                 {
-                  "texto": "Resumo da P6 diz 'cinco entregas estruturantes' e lista seis, e menciona 'diagnóstico de público' que não existe na P1. O corpo da P6 fala em seis atividades.",
                   "ps": [
                     "P1",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Resumo da P6 diz 'cinco entregas estruturantes' e lista seis, e menciona 'diagnóstico de público' que não existe na P1. O corpo da P6 fala em seis atividades."
                 },
                 {
-                  "texto": "Resultados 'altamente positivos' e 'plenamente viáveis' (P6) versus ausência de teste com público e Gem testado só pela autora (P5). A P6 também diz que os recursos 'são suficientes para iniciar o piloto', mas a base de conhecimento do Gem é material 'ainda em desenvolvimento' e as videoaulas ainda precisam ser gravadas.",
                   "ps": [
                     "P5",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Resultados 'altamente positivos' e 'plenamente viáveis' (P6) versus ausência de teste com público e Gem testado só pela autora (P5). A P6 também diz que os recursos 'são suficientes para iniciar o piloto', mas a base de conhecimento do Gem é material 'ainda em desenvolvimento' e as videoaulas ainda precisam ser gravadas."
                 },
                 {
-                  "texto": "Ferramentas de áudio: P6 diz que o Adobe Podcast substituiu o Audacity, mas a tabela de ferramentas lista Audacity na P4. Na P1 a plataforma é 'Kiwi ou Hotmart' e na P3 'Kiwify'.",
                   "ps": [
                     "P1",
                     "P3",
                     "P4",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Ferramentas de áudio: P6 diz que o Adobe Podcast substituiu o Audacity, mas a tabela de ferramentas lista Audacity na P4. Na P1 a plataforma é 'Kiwi ou Hotmart' e na P3 'Kiwify'."
                 },
                 {
-                  "texto": "Declaração de IA: P1 e P3 dizem 'Não'. A P6 informa uso de ChatGPT (imagens da P2) e Gemini Notebook/ChatGPT na redação. A declaração da P6 afirma validação rigorosa, mas o trecho não preenchido sugere revisão incompleta.",
                   "ps": [
                     "P1",
                     "P2",
                     "P3",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Declaração de IA: P1 e P3 dizem 'Não'. A P6 informa uso de ChatGPT (imagens da P2) e Gemini Notebook/ChatGPT na redação. A declaração da P6 afirma validação rigorosa, mas o trecho não preenchido sugere revisão incompleta."
                 }
               ],
-              "perguntas": [
+              "fragilidades": [
                 {
-                  "pergunta": "Para quem é, de fato, o curso online: para os voluntários da Boanerges ou para um público aberto, pela Kiwify? Como um aluno de fora da igreja faria a exposição em culto prevista na avaliação, e quem o acompanharia?",
-                  "porque": "A P1 e a P6 ampliam o público e a P1 fala em comercialização, mas a avaliação da P3 pressupõe aluno local. É a tensão central entre desafio, proposta e avaliação.",
-                  "boa_resposta": "Define um público primário (voluntários da Boanerges) para o piloto e uma trajetória de expansão. Propõe alternativas de avaliação (vídeo de exposição, mentor local, parceria com igreja) e explica como o modelo de venda se concilia com o objetivo de alcançar quem não tem acesso ao ensino formal.",
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P6"
-                  ],
-                  "prioridade": 1
-                },
-                {
-                  "pergunta": "Como o Gem se encaixa nas 17 aulas da P3, que são organizadas por gêneros bíblicos, enquanto o agente conduz as 6 etapas LER a PREGAR? Em que momento o aluno usaria o agente e o que entregaria a partir dele?",
-                  "porque": "É a integração entre planejamento (P3) e recurso (P5). Sem ela, o Gem pode ser um produto isolado.",
-                  "boa_resposta": "Explica que as 6 etapas são o método transversal aplicado em cada gênero. Cita atividades concretas, como preparar o sermão do estudo de caso com o Gem, e como o professor usa o histórico de conversa na mentoria e na avaliação.",
-                  "ps": [
-                    "P3",
-                    "P5"
-                  ],
-                  "prioridade": 2
-                },
-                {
-                  "pergunta": "O teste do Gem foi feito por você, que domina teologia, com Filipenses 2:1-11. O que aconteceu que você não esperava, o que ajustou e como seria um teste com um aluno leigo? Que riscos teológicos ou doutrinários ainda enxerga?",
-                  "porque": "A rubrica valoriza a síntese dos testes e dos limites, e a autora é a única testadora. A base de conhecimento tem uma fonte em construção.",
-                  "boa_resposta": "Descreve falhas reais (elogios repetitivos, transição precipitada entre etapas, saudação). Admite o viés de testar como especialista e propõe um roteiro de teste com leigos (pedido de sermão pronto, pergunta fora do material, texto polêmico). Reconhece riscos como erro interpretativo, divergência pentecostal e dependência da IA.",
-                  "ps": [
-                    "P5"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "O podcast da P4 é um episódio devocional do Quase Pod (nº 139) sobre Neemias. Foi produzido para esta disciplina? Qual foi o roteiro e como esse episódio contribui para o curso de pregadores e para o aluno que ainda não pratica a exposição?",
-                  "porque": "O post diz que apresenta o curso, a P6 descreve um devocional. O roteiro não está legível. Falta saber se o podcast foi pensado para o desafio.",
-                  "boa_resposta": "Esclarece se o episódio é novo ou reaproveitado, explica a escolha do estilo devocional para o público, mostra o roteiro e define o papel do podcast no curso (modelo de exposição, preparação para o encontro, captação de alunos) e o que aprendeu ao produzi-lo.",
-                  "ps": [
-                    "P4",
-                    "P6"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Seu público vive na periferia, com rotinas diversas, e a proposta usa Kiwify, Meet/Zoom, Miro e Kahoot!. Que dados ou observações você tem sobre acesso, celular e conectividade desses alunos? Como isso influenciou suas escolhas?",
-                  "porque": "A P6 fala em democratização para públicos periféricos, mas a proposta usa várias plataformas e a P1 prevê venda. Falta evidência de que a tecnologia escolhida serve a esse público.",
-                  "boa_resposta": "Apresenta o que conhece do público (por convivência e pela tese de Marques), explica as escolhas on demand e via celular e admite o que falta verificar (planos de dados, familiaridade com plataformas). Indica prioridades, como o uso de WhatsApp ou o Miro apenas opcional, e a faixa de preço.",
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P6"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Na P6 você diz que os resultados foram 'altamente positivos' e que os recursos são 'plenamente viáveis'. Em que evidências se baseia e que limites do conjunto você considera mais sérios para uma turma real?",
-                  "porque": "A afirmação não se apoia em aplicação (que não é exigida) nem em análise crítica. Há também um trecho da dificuldade da P6 não preenchido.",
-                  "boa_resposta": "Baseia-se na coerência entre as peças e nos testes do Gem, reconhece que são protótipos e identifica limites concretos (videoaulas por gravar, teste de usabilidade com leigos, critério de avaliação, custo e carga de mentoria). Indica prioridades de melhoria e a dificuldade real da montagem final.",
-                  "ps": [
-                    "P6"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "A mentoria é central na proposta. Quem mentoraria 20 alunos, com qual carga horária, e como o Gem e a mentoria humana se complementam sem que um substitua o outro?",
-                  "porque": "A P3 descreve mentoria coletiva e individual por Meet/Zoom, mas não detalha a carga do professor. O Gem é apresentado como mentor virtual. Falta delimitar papéis.",
-                  "boa_resposta": "Distingue o que cabe ao Gem (prática diária, dúvidas, estrutura do sermão) e ao professor (feedback sobre doutrina, aplicação e confiança do aluno). Estima o tempo do professor e sugere como usar o histórico do Gem para a mentoria e como lidar com a voluntariedade.",
-                  "ps": [
-                    "P3",
-                    "P5"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "No vídeo da P2 você apresenta duas ideias de solução (curso on demand e mentoria). Como chegou a elas, o que descobriu na pesquisa com a tese de Marques e na vivência da igreja, e o que decidiu manter ou descartar ao chegar à P3?",
-                  "porque": "Liga a P2 ao percurso e mostra se a escolha das soluções foi fundamentada. O vídeo e o roteiro não estão verificáveis no Padlet.",
-                  "boa_resposta": "Explica a descoberta (pregadores com pouca formação, igrejas de periferia com baixa exigência formativa), como cada ideia responde ao problema e por que combinou as duas na proposta híbrida, destacando o que aprendeu ao comunicar o desafio em vídeo.",
                   "ps": [
                     "P2",
-                    "P3"
+                    "P4"
                   ],
-                  "prioridade": 3
+                  "peso": "essencial",
+                  "texto": "Roteiros de P2 e P4 não estão legíveis no Padlet (só vídeo e áudio). Não é possível ver o planejamento da comunicação e do podcast. O post da P4 diz 'apresentando o curso', mas a P6 descreve um devocional sobre Neemias, possivelmente anterior à disciplina."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "peso": "essencial",
+                  "texto": "O público e o modelo do curso são ambíguos: voluntários da Boanerges, pessoas da periferia sem acesso ao ensino formal ou mercado aberto com venda na Kiwify. A avaliação por sermão em culto pressupõe aluno local. A P6 fala em democratização, enquanto a P1 prevê comercialização."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Estrutura do curso (17 aulas por gêneros bíblicos) e método do Gem (6 etapas) não estão explicitamente integrados. Não fica claro em que momento do curso o Gem entra nem o que o aluno produz com ele."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Teste do Gem feito só pela autora, especialista em teologia, com um único texto bíblico. Não simula um aluno leigo, o que limita a avaliação dos resultados. Base de conhecimento com uma fonte em elaboração."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "essencial",
+                  "texto": "P6 com trecho não preenchido ('completar - descrever dificuldade específica...'), 'cinco entregas' listando seis, 'diagnóstico de público' que não existe, referências ausentes e adjetivos como 'altamente positivos' e 'plenamente viáveis' sem evidência de uso. É o PDF que vai para a Biblioteca."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "Acessibilidade do curso para o público declarado (celular, conectividade, Miro e Meet/Zoom) não é discutida. Quem faz a mentoria para 20 alunos, e com que carga, também não."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "Pequenos descuidos: matrícula 'MATRÍCULA' na P3 e P5, fontes 2 e 3 'ESCREVA AQUI' na P5, objetivo da P3 com frase truncada, Audacity listado em P4 apesar da substituição, 'Gemini Notebook' e ChatGPT sem distinção, título do Padlet diferente do da P6."
                 }
               ],
-              "fala": {
-                "reconhecimento": "O trabalho nasce de uma necessidade real da sua igreja e de uma experiência concreta como professora de teologia, e o Gem 'Quase Teólogo' é muito bem pensado como mentor que não entrega sermão pronto.",
-                "ponto_essencial": "Falta definir com mais clareza o público e como o curso online se conecta à avaliação e ao Gem.",
-                "pergunta": "Para quem é o curso online no começo e como um aluno de fora da Boanerges seria avaliado e acompanhado?",
-                "texto": "Denise, parabéns pelo percurso. Gostei de ver que o seu desafio nasce da sua prática como diaconisa e professora e que ele se manteve o mesmo do começo ao fim, o que dá unidade ao portfólio. Destaco o Gem Quase Teólogo: as instruções são cuidadosas, ele faz uma pergunta por vez, não entrega sermão pronto e você ajustou o tom depois dos testes. A proposta formativa também está bem articulada, com metodologias, ferramentas e uma dinâmica por espaços. Meu ponto principal é o público. Em alguns momentos ele é o voluntário da Boanerges, em outros um público aberto, com venda pela Kiwify. Isso afeta a avaliação, que prevê sermão em culto, e a forma como o Gem entra nas 17 aulas. Também sugiro rever com cuidado o PDF da P6 antes do depósito, para ajustar o trecho da dificuldade que ficou sem preencher. Minha pergunta é esta: no início, para quem o curso online seria oferecido e como um aluno de fora da sua igreja seria avaliado e acompanhado?"
-              },
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "evidencia": "Pergunta-desafio de P1, P3, P5 e P6 é idêntica. A P6 afirma que não houve mudança de desafio.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "evidencia": "P3: membros da Boanerges, 20 alunos. P1: também público geral e de fora. P6: membros e não membros e igrejas da região. A avaliação em culto só faz sentido para quem é da igreja.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "evidencia": "A checagem automática indica roteiro ilegível em P2 e P4. Só há vídeo e áudio anexados. A P6 descreve a estrutura em 5 cenas, mas o roteiro em si não aparece.",
+                  "resultado": "nao"
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "evidencia": "P2.mp4 e P4_TEDPRO.mp3 não foram lidos. É preciso assistir e ouvir antes da banca.",
+                  "resultado": "nao_verificavel"
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "evidencia": "P3 articula público, objetivo, 17 conteúdos, metodologias, tipo, carga horária, recursos, avaliação e tabela de espaços, atividades, duração e papéis de aluno e professor. Há lacunas: o 'on demand' não tem duração e o papel do professor no ambiente virtual está mal descrito.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "evidencia": "O Gem segue as 6 etapas LER a PREGAR. Os 17 conteúdos da P3 se organizam por gêneros bíblicos (epístolas, narrativas, parábolas etc.) e não pelas 6 etapas. Não está claro como as duas estruturas se encontram.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "evidencia": "Link do Gem consta no PDF da P5, embora a checagem automática não o tenha achado no post. Instruções completas e coerentes. Só uma fonte na base de conhecimento e linhas 2 e 3 não removidas. Falta abrir o link e conferir o acesso.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "evidencia": "Foi declarado um teste (Filipenses 2:1-11) feito pela própria autora, com objetivo, resultado esperado e ajustes. A parte lida não permite conferir a síntese dos resultados dos prints. Limites: citações da base não garantem precisão.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "evidencia": "Resumo e três palavras-chave presentes. O título correto está no PDF (a leitura automática capturou a linha do nome). Problemas: 'A principal dificuldade foi completar - descrever dificuldade específica...' sem preencher, 'cinco entregas' que listam seis, 'diagnóstico de público' que não existe na P1 e ausência de referências completas.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "evidencia": "P1 e P3 declaram 'Não' ao uso de IA. A P6 declara ChatGPT/Gemini Notebook na redação e cita ChatGPT para imagens da P2. A declaração da P6 afirma validação rigorosa, mas o trecho não preenchido sugere revisão incompleta. Declarações de P2, P4 e do final da P5 não puderam ser verificadas.",
+                  "resultado": "parcial"
+                }
+              ],
               "p6_biblioteca": {
                 "titulo": "Transformação do curso de pregadores voluntários da Igreja Evangélica Casa de Oração Boanerges em modalidade online",
-                "titulo_ok": true,
                 "resumo_ok": true,
-                "palavras_chave_ok": true,
-                "comentario": "O título está correto no PDF (a leitura automática capturou a linha do nome), mas é longo e difere do título do Padlet ('Criação de Curso Online para Pregadores'). Resumo de 211 palavras e três palavras-chave adequados, porém o resumo diz 'cinco entregas' e lista seis, cita 'diagnóstico de público' que não existe e usa a expressão 'potencializa a autonomia' sem evidência de uso. Antes do depósito é preciso preencher ou remover o trecho 'completar - descrever dificuldade específica...', incluir referências (a tese de Vagner Aparecido Marques, PUC-SP, está citada sem referência completa), harmonizar o título com o Padlet e considerar acrescentar palavras-chave como Inteligência Artificial e Podcast."
+                "titulo_ok": true,
+                "comentario": "O título está correto no PDF (a leitura automática capturou a linha do nome), mas é longo e difere do título do Padlet ('Criação de Curso Online para Pregadores'). Resumo de 211 palavras e três palavras-chave adequados, porém o resumo diz 'cinco entregas' e lista seis, cita 'diagnóstico de público' que não existe e usa a expressão 'potencializa a autonomia' sem evidência de uso. Antes do depósito é preciso preencher ou remover o trecho 'completar - descrever dificuldade específica...', incluir referências (a tese de Vagner Aparecido Marques, PUC-SP, está citada sem referência completa), harmonizar o título com o Padlet e considerar acrescentar palavras-chave como Inteligência Artificial e Podcast.",
+                "palavras_chave_ok": true
               },
+              "pontos_fortes": [
+                {
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "texto": "Desafio real, com origem na prática da autora (diaconisa, professora de EBD) e mantido de P1 a P6, o que dá coerência ao percurso."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "texto": "Proposta formativa completa e articulada: metodologias ativas, ferramentas nomeadas, 17 conteúdos, avaliação prática e tabela de dinâmica com espaços e papéis."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "texto": "Gem bem pensado pedagogicamente: mentor e não gerador de sermões, uma pergunta por vez, distinção entre texto, interpretação e aplicação, proibição de inventar fontes, citações ativadas e ajustes iterativos nas instruções."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "texto": "Relato autoral, com pesquisa (tese de Vagner Marques sobre periferias), dificuldades concretas por produção, limites reconhecidos e próximos passos objetivos."
+                },
+                {
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ],
+                  "texto": "Identidade e propósito claros na seção 'Sobre mim' e experiência prévia com blog, canal e podcast, que sustentam a viabilidade do projeto."
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (P2.mp4): não foi lido. É preciso assistir e conferir as 5 cenas e as duas ideias de solução.",
+                "Roteiro da P2: ilegível ou ausente no Padlet.",
+                "Áudio da P4 (P4_TEDPRO.mp3): não foi lido. É preciso ouvir e conferir se é devocional ou apresentação do curso e se foi gravado para a disciplina.",
+                "Roteiro da P4: ilegível ou ausente no Padlet.",
+                "Link do Gem (gemini.google.com/gem/1kd0WhnWPlcaBQIKVx6GuE2NH7gBL4OLz): abrir, conferir o compartilhamento e fazer um teste curto de pedido de sermão pronto.",
+                "Prints e resultados do Teste 1 no PDF da P5: o texto lido mostra objetivo e resultado esperado, mas as imagens e a síntese dos resultados não foram verificadas.",
+                "Declaração de uso de IA ao final da P5 e na P2: não verificadas.",
+                "Se a P6 final foi revisada e se o trecho não preenchido foi corrigido."
+              ],
               "alertas_pre_banca": [
                 {
                   "texto": "O PDF da P6, que vai para a Biblioteca, contém um trecho de modelo não preenchido na dificuldade da P6 ('completar - descrever dificuldade específica na montagem final do Padlet/relato'). O resumo diz 'cinco entregas' e lista seis, há 'diagnóstico de público' que não existe e faltam referências. A declaração de IA diz que tudo foi validado, o que não combina com o trecho deixado. Vale pedir revisão antes da banca e do depósito.",
@@ -2492,20 +2501,8 @@
                   "texto": "O título do Padlet ('Criação de Curso Online para Pregadores') difere do título da P6, e a checagem automática não achou o link do Gem no post (ele está no PDF da P5). Conferir se o link do Gem abre e está compartilhado antes da banca.",
                   "contatar": "orientador"
                 }
-              ],
-              "nao_verificado": [
-                "Vídeo da P2 (P2.mp4): não foi lido. É preciso assistir e conferir as 5 cenas e as duas ideias de solução.",
-                "Roteiro da P2: ilegível ou ausente no Padlet.",
-                "Áudio da P4 (P4_TEDPRO.mp3): não foi lido. É preciso ouvir e conferir se é devocional ou apresentação do curso e se foi gravado para a disciplina.",
-                "Roteiro da P4: ilegível ou ausente no Padlet.",
-                "Link do Gem (gemini.google.com/gem/1kd0WhnWPlcaBQIKVx6GuE2NH7gBL4OLz): abrir, conferir o compartilhamento e fazer um teste curto de pedido de sermão pronto.",
-                "Prints e resultados do Teste 1 no PDF da P5: o texto lido mostra objetivo e resultado esperado, mas as imagens e a síntese dos resultados não foram verificadas.",
-                "Declaração de uso de IA ao final da P5 e na P2: não verificadas.",
-                "Se a P6 final foi revisada e se o trecho não preenchido foi corrigido."
               ]
             },
-            "em": "2026-12-09T00:26:42.790Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "hashLeitura": "88c80e8a7cd5aeb8"
           },
           "leitura": {
