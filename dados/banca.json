@@ -6336,84 +6336,109 @@
     },
     "f1811016fb": {
       "id": "f1811016fb",
-      "titulo": "Noite - 14/12 - Bloco Único",
       "data": "2026-12-14",
+      "titulo": "Noite - 14/12 - Bloco Único",
       "criadaEm": "2026-12-09T00:02:57.646Z",
       "estudantes": [
         {
           "id": "f890ae26db",
-          "nome": "",
-          "nomeDigitado": false,
           "url": "https://padlet.com/joaocms26/tcc-pos-tedpro-joao-carlos-miranda-severiano-6ly2gbfg24ssy67g",
-          "orientador": "",
-          "tituloTcc": "",
-          "ordem": 1,
+          "nome": "",
           "bloco": 1,
-          "leitura": null,
           "fatos": null,
-          "analise": null,
+          "ordem": 1,
           "aoVivo": null,
-          "criadoEm": "2026-12-09T00:02:57.646Z"
+          "analise": null,
+          "leitura": null,
+          "criadoEm": "2026-12-09T00:02:57.646Z",
+          "tituloTcc": "",
+          "orientador": "",
+          "nomeDigitado": false,
+          "status": {
+            "etapa": "na fila",
+            "desde": "2026-12-09T00:02:59.725Z"
+          },
+          "erroProc": ""
         },
         {
           "id": "52cc5c8ec8",
-          "nome": "",
-          "nomeDigitado": false,
           "url": "https://padlet.com/deidilenewed/portifolio-educacional-com-padlet-7ohf4g63w52egy6f",
-          "orientador": "",
-          "tituloTcc": "",
-          "ordem": 2,
+          "nome": "",
           "bloco": 1,
-          "leitura": null,
           "fatos": null,
-          "analise": null,
+          "ordem": 2,
           "aoVivo": null,
-          "criadoEm": "2026-12-09T00:02:57.646Z"
+          "analise": null,
+          "leitura": null,
+          "criadoEm": "2026-12-09T00:02:57.646Z",
+          "tituloTcc": "",
+          "orientador": "",
+          "nomeDigitado": false,
+          "status": {
+            "etapa": "na fila",
+            "desde": "2026-12-09T00:02:59.725Z"
+          },
+          "erroProc": ""
         },
         {
           "id": "9ea5e7f039",
-          "nome": "",
-          "nomeDigitado": false,
           "url": "https://padlet.com/karinamsb29/capacitacao-digital-para-manicures-profissionais-sobre-a-imp-19tv636l9h2mq860",
-          "orientador": "",
-          "tituloTcc": "",
-          "ordem": 3,
+          "nome": "",
           "bloco": 1,
-          "leitura": null,
           "fatos": null,
-          "analise": null,
+          "ordem": 3,
           "aoVivo": null,
-          "criadoEm": "2026-12-09T00:02:57.646Z"
+          "analise": null,
+          "leitura": null,
+          "criadoEm": "2026-12-09T00:02:57.646Z",
+          "tituloTcc": "",
+          "orientador": "",
+          "nomeDigitado": false,
+          "status": {
+            "etapa": "na fila",
+            "desde": "2026-12-09T00:02:59.725Z"
+          },
+          "erroProc": ""
         },
         {
           "id": "201d4927d2",
-          "nome": "",
-          "nomeDigitado": false,
           "url": "https://padlet.com/sodeleve/descobrir-meu-desafio-9d78j3chiv0g3121",
-          "orientador": "",
-          "tituloTcc": "",
-          "ordem": 4,
+          "nome": "",
           "bloco": 2,
-          "leitura": null,
           "fatos": null,
-          "analise": null,
+          "ordem": 4,
           "aoVivo": null,
-          "criadoEm": "2026-12-09T00:02:57.646Z"
+          "analise": null,
+          "leitura": null,
+          "criadoEm": "2026-12-09T00:02:57.646Z",
+          "tituloTcc": "",
+          "orientador": "",
+          "nomeDigitado": false,
+          "status": {
+            "etapa": "na fila",
+            "desde": "2026-12-09T00:02:59.725Z"
+          },
+          "erroProc": ""
         },
         {
           "id": "668b52a518",
-          "nome": "",
-          "nomeDigitado": false,
           "url": "https://padlet.com/rhayannes/meu-desafio-hfwfw8qf6yjm1om1",
-          "orientador": "",
-          "tituloTcc": "",
-          "ordem": 5,
+          "nome": "",
           "bloco": 2,
-          "leitura": null,
           "fatos": null,
-          "analise": null,
+          "ordem": 5,
           "aoVivo": null,
-          "criadoEm": "2026-12-09T00:02:57.646Z"
+          "analise": null,
+          "leitura": null,
+          "criadoEm": "2026-12-09T00:02:57.646Z",
+          "tituloTcc": "",
+          "orientador": "",
+          "nomeDigitado": false,
+          "status": {
+            "etapa": "na fila",
+            "desde": "2026-12-09T00:02:59.725Z"
+          },
+          "erroProc": ""
         }
       ]
     }
