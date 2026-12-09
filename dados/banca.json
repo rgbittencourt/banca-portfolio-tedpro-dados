@@ -15,8 +15,8 @@
           "ordem": 1,
           "aoVivo": null,
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-09T00:17:52.625Z"
+            "desde": "2026-12-09T00:17:52.625Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": null,
           "leitura": null,
@@ -35,8 +35,8 @@
           "ordem": 2,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:17:51.721Z",
-            "etapa": "na fila"
+            "etapa": "lendo o Padlet e os documentos",
+            "desde": "2026-12-09T00:17:54.438Z"
           },
           "analise": null,
           "leitura": null,
