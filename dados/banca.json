@@ -644,464 +644,471 @@
           },
           "ordem": 2,
           "aoVivo": null,
-          "status": {
-            "desde": "2026-12-09T00:18:17.032Z",
-            "etapa": "analisando o portfólio"
-          },
+          "status": null,
           "analise": {
+            "em": "2026-12-09T00:22:16.922Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento com 2 desejos detalhados, pergunta-desafio, justificativa pela experiência profissional e transformação pretendida. O post fala de 3 desejos (A, B, C) mas só 2 são aprofundados.",
+                  "coerencia": "forte",
+                  "relacao_desafio": "Define o desafio, o público (alunos de formação e reciclagem), o local (Academia Luger) e a relação com tecnologias (AVA, videoaulas, fóruns, quizzes). A justificativa é toda pessoal, sem dados nem referências, embora o enunciado peça isso."
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro de 5 cenas (desafio, contexto, público, duas ideias de solução) e link do vídeo no YouTube. O vídeo não foi assistido. O roteiro ainda traz observações-modelo ('Ex: Câmera focando...') e pequenos erros de digitação.",
+                  "coerencia": "forte",
+                  "relacao_desafio": "Comunica a pergunta, a origem na experiência profissional, o público e duas soluções. As duas ideias são mais complementares do que alternativas. A cena 'Como descobri?' apresenta pouco da descoberta em si."
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Oficina de capacitação em ensino híbrido de 20 h (12 on-line e 8 presenciais), até 25 alunos. Traz metodologias (sala de aula invertida, Kahoot, Google Forms), recursos, avaliação contínua com atividade integradora e quadro de dinâmica com espaço, duração, papel do aluno e do professor.",
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Operacionaliza bem o desafio. Há ambiguidade no objeto: o objetivo é 'capacitar os participantes para utilizarem um modelo de ensino híbrido' e os conteúdos incluem 'conceitos de ensino híbrido', mas o desafio trata de ministrar a formação do vigilante em formato híbrido. As 6 h de 'área prática' não deixam claro qual conteúdo profissional é trabalhado."
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Roteiro de podcast (monólogo do narrador, cerca de 5 min) com diretrizes de estilo, contribuição para o desafio e relato da produção no Canva (dificuldades de sincronização, música, limite de tempo). O link do Drive não pôde ser aberto.",
+                  "coerencia": "forte",
+                  "relacao_desafio": "Apresenta o problema do plantão noturno seguido de aula diurna, o ensino híbrido, o papel do professor e a gamificação. Dirige-se a 'vigilantes e interessados' e funciona como divulgação, não como parte da formação. O quadro de declaração de IA ficou com o texto-modelo, embora o uso de IA esteja citado na seção de experiência."
+                },
+                {
+                  "p": "P5",
+                  "entregou": "Gem 'VigiaEduca' para apoiar instrutores na criação de planos de aula, questionários com gabarito, estudos de caso, roteiros de videoaula e gamificação. Instruções copiadas, limites (não inventar leis, não afirmar que o híbrido já é adotado na Luger) e 3 fontes descritas por tipo. Há 1 teste planejado, com link e captura de tela (imagens não lidas).",
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Demanda bem escolhida: apoia o instrutor a preparar a parte teórica do modelo híbrido. A contribuição e os limites estão bem explicados. Falta registro legível dos resultados do teste. As seções 'o que ainda precisa melhorar' e 'ajustes realizados' aparecem vazias, e a análise é genérica e condicional ('Caso os testes indiquem...'). Itens como 3.4 (ferramenta padrão) e a justificativa de 3.6 aparecem sem preenchimento ou com texto-modelo. Só o público dos instrutores é privilegiado, enquanto a P3 é para alunos."
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato com título, resumo (183 palavras), palavras-chave, apresentação pessoal, subseção por P com aprendizado e dificuldade, tabela de competências do egresso e declaração de IA. A tabela de ferramentas mantém textos-modelo ('preencher conforme exemplos').",
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Retoma o desafio e o relaciona a cada recurso. A reflexão é coerente, mas segue uma fórmula repetida ('principal aprendizado' e 'principal dificuldade'). Não há referências nem próximos passos concretos. Reconhece que a IA exige verificação e que o domínio das competências é contínuo."
+                }
+              ],
+              "fala": {
+                "texto": "Elicharle, parabéns pelo percurso. Seu desafio nasce de uma realidade que você conhece bem: 15 anos na segurança privada, com a Pedagogia ajudando a olhar para o problema do vigilante que sai do plantão e precisa assistir aula de dia. Gostei muito da P3, com 20 horas bem distribuídas, espaços, tempos e papéis de aluno e professor claros. Gostei também do cuidado de manter presenciais o tiro e a defesa pessoal e de lembrar que a tecnologia não substitui o professor, o que aparece até nos limites do seu Gem. Um ponto essencial para o seu trabalho crescer: fiquei com dúvida sobre o objeto da proposta formativa. A oficina ensina o ensino híbrido ou entrega conteúdo do curso de vigilante em formato híbrido? E vale amarrar o podcast, o Gem e a oficina ao mesmo público e apoiar a proposta em fontes e normas da formação de vigilantes. Então minha pergunta é: se você pudesse converter hoje uma disciplina real da Academia Luger para o formato híbrido, qual escolheria e o que ficaria on-line e presencial?",
+                "pergunta": "Se pudesse converter hoje uma disciplina real da Academia Luger para o formato híbrido, qual escolheria e o que ficaria on-line e presencial?",
+                "reconhecimento": "Elicharle, parabéns pelo percurso completo e pela escolha de um desafio que nasce da sua realidade: 15 anos na segurança privada e a Pedagogia em diálogo. A P3 está muito bem estruturada, com tempos, espaços e papéis de aluno e professor bem definidos, e gostei do cuidado de manter presenciais o tiro e a defesa pessoal.",
+                "ponto_essencial": "O ponto que mais quero entender é o objeto da proposta formativa: a oficina ensina o ensino híbrido ou entrega conteúdo de vigilante em formato híbrido? Também vale amarrar melhor o Gem e o podcast ao mesmo público e sustentar a proposta com fontes e normas da formação de vigilantes."
+              },
+              "desafio": {
+                "publico": "Alunos dos cursos de formação e reciclagem de vigilantes; na P6 e na P5 aparecem também instrutores e profissionais da segurança privada.",
+                "contexto": "Academia Luger de formação de vigilantes (educação formal, curso técnico, prático e de risco). Vigilantes em escala de plantão têm dificuldade de conciliar trabalho, descanso e aulas presenciais.",
+                "pergunta": "Como podemos implementar um modelo de ensino híbrido nas academias de vigilantes (Academia Luger), utilizando tecnologias digitais para tornar a aprendizagem mais flexível, eficiente e alinhada às exigências da formação profissional?",
+                "solucoes": "(1) Plataforma virtual de aprendizagem com videoaulas, materiais digitais, fóruns e avaliações on-line. (2) Recursos interativos (quizzes, aplicativos, simuladores) com encontros presenciais para as práticas. A P3 formaliza uma oficina de 20 h (12 h on-line e 8 h presenciais, até 25 participantes).",
+                "transformacao": "Passar parte dos conteúdos teóricos para o ambiente virtual e manter presenciais as atividades práticas obrigatórias (tiro, defesa pessoal). O objetivo é ganhar flexibilidade, autonomia, participação e familiaridade com tecnologias digitais."
+              },
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "observar": "Se cumpre os 10 minutos, se distribui o tempo entre as 6 etapas (sem se alongar na P1 e na P3) e se usa o Padlet para situar cada produção com trechos ou imagens, sem reproduzir vídeo, áudio ou documento inteiros. Todas as postagens têm data de 7 e 8/12/2026, então vale observar se a apresentação demonstra ritmo e domínio ou pressa.",
+                  "sugestao": null,
+                  "evidencias": [
+                    "Seis seções no Padlet na ordem P1 a P6 facilitam a sequência.",
+                    "Padlet traz seção 'Sobre mim' sem conteúdo."
+                  ],
+                  "justificativa": "Critério avaliado só ao vivo."
+                },
+                {
+                  "id": "C2",
+                  "observar": "Se consegue dizer por que o ensino híbrido é viável nesse tipo de curso (regulado, com práticas obrigatórias) e se tem alguma evidência além da experiência pessoal.",
+                  "sugestao": 1,
+                  "evidencias": [
+                    "'Como podemos implementar um modelo de ensino híbrido nas academias de vigilantes (Luger)...'",
+                    "'Sou formado em Pedagogia e atuo há mais de 15 anos na área da segurança privada'",
+                    "'Espero que essa mudança resulte em maior participação dos estudantes, melhor desempenho acadêmico'"
+                  ],
+                  "justificativa": "A pergunta-desafio tem o quê, para quem, onde e a relação com tecnologia. O público, o contexto (plantão noturno, aula diurna), a justificativa pela experiência de 15 anos e a transformação pretendida (flexibilidade, autonomia, melhor aproveitamento do presencial) estão explícitos. A justificativa não usa dados ou referências, mas a rubrica não exige isso."
+                },
+                {
+                  "id": "C3",
+                  "observar": "Se o vídeo realmente apresenta as duas ideias com imagens distintas, e quais escolhas de comunicação o estudante justifica (tom, imagens, tempo). Ver se explica o que descobriu, e não só o que propõe.",
+                  "sugestao": 1,
+                  "evidencias": [
+                    "Cenas 1 a 5: 'O desafio', 'Como descobri?', 'Contexto', 'Público', 'Duas ideias'",
+                    "P6: 'Minha principal dificuldade foi organizar o conteúdo em uma sequência lógica e selecionar imagens'",
+                    "Roteiro ainda traz 'Ex:' do modelo na coluna de imagens"
+                  ],
+                  "justificativa": "O roteiro tem as 5 cenas esperadas (desafio, contexto, público, duas ideias, conclusão) e o P6 relata aprendizado (organizar a sequência) e dificuldade (escolher imagens). O vídeo não foi visto, então a nota é provisória. Pode cair para 0,5 se a fala ao vivo ficar superficial."
+                },
+                {
+                  "id": "C4",
+                  "observar": "Qual conteúdo do curso de vigilante seria dado em formato híbrido, quem são os 'participantes' (alunos, instrutores?), o que acontece nas 6 h de área prática e se a carga presencial respeita as exigências da formação regulada.",
+                  "sugestao": 2,
+                  "evidencias": [
+                    "'20 horas (12 horas on-line e 8 horas presenciais)'",
+                    "Quadro com 5 espaços: AVA 5 h, casa 5 h, Google Meet 2 h, sala 2 h, área prática 6 h",
+                    "Objetivo: 'Capacitar os participantes para utilizarem um modelo de ensino híbrido'"
+                  ],
+                  "justificativa": "A P3 articula público, objetivo, conteúdos, metodologias (sala de aula invertida, Kahoot, Google Forms), recursos, avaliação contínua com atividade integradora e quadro de dinâmica com espaços, tempos e papéis. Soma 12 h on-line e 8 h presenciais, coerente com o total. A nota 2 vale se a banca aceitar que a oficina é a própria experiência híbrida. Se o estudante não esclarecer o objeto (capacitar em ensino híbrido x ministrar conteúdo do vigilante em formato híbrido), a coerência com o desafio pode reduzir para 1."
+                },
+                {
+                  "id": "C5",
+                  "observar": "Ouvir um trecho (se possível antes). Perguntar a quem o podcast se destina na prática (aluno, instrutor, gestor da academia), se cabe em 5 min e como a IA entrou na produção do roteiro.",
+                  "sugestao": 1,
+                  "evidencias": [
+                    "'estilo informativo, educativo e humanizado, com linguagem clara e acessível'",
+                    "'dificuldades principalmente na organização do áudio, na sincronização da narração com as páginas'",
+                    "'O podcast contribui para o desafio ao apresentar, de forma simples e acessível...'"
+                  ],
+                  "justificativa": "O roteiro está completo: estilo informativo, educativo e humanizado, justificado para vigilantes; narração roteirizada; contribuição ao desafio; relato de produção no Canva com dificuldades e soluções. O áudio não foi ouvido, então a nota é provisória. O roteiro é um monólogo e funciona como divulgação, e isso é aceitável dentro da rubrica."
+                },
+                {
+                  "id": "C6",
+                  "observar": "Pedir que mostre um trecho da conversa com o Gem: o que perguntou, o que o agente respondeu, o que errou ou acertou (especialmente sobre legislação) e que ajuste fez nas instruções. Confirmar se abre o link do Gem e se a base de conhecimento foi realmente carregada.",
+                  "sugestao": 0.5,
+                  "evidencias": [
+                    "'VigiaEduca, Assistente de Ensino Híbrido para Vigilantes'",
+                    "'não invente leis ou normas... Não apresente o ensino híbrido como uma modalidade já adotada pela LUGER'",
+                    "Post P5: 'pretendo testar o agente'; fontes descritas só por tipo (DCNEPT, metodologias ativas, legislação da PF)"
+                  ],
+                  "justificativa": "A demanda (apoiar instrutores na criação de atividades teóricas), o público e as instruções estão claros e os limites bem definidos (não inventar leis, não afirmar que a Luger já adota o híbrido). Faltam, no texto lido, a síntese dos resultados do teste, os ajustes realizados e as fontes concretas. Só 1 teste está registrado, com link e captura de tela que não foram lidos. A análise é genérica e condicional ('Pretendo aprimorar... Caso os testes indiquem...'), e os campos 'o que ainda precisa melhorar' e 'ajustes realizados' aparecem vazios. Pode subir a 1 se as capturas e a conversa mostrarem resultado real."
+                },
+                {
+                  "id": "C7",
+                  "observar": "Que melhorias faria em cada produção, o que pesquisou além da própria experiência, qual seria o primeiro passo concreto para testar a proposta na Academia Luger, e o que mudou na sua visão do desafio ao longo do percurso.",
+                  "sugestao": 1,
+                  "evidencias": [
+                    "'Minha principal dificuldade foi reunir os materiais, organizar as informações e relacionar cada atividade ao desafio'",
+                    "'Não considero que tenha alcançado domínio completo de todas essas competências'",
+                    "'transformar uma ideia em recursos educacionais que possam ser aplicados futuramente'"
+                  ],
+                  "justificativa": "A P6 percorre todas as etapas, relaciona cada uma ao desafio, aponta aprendizados e dificuldades por P, preenche a matriz de competências e reconhece limites (IA exige verificação, domínio das competências é contínuo). A reflexão segue uma fórmula repetida, não há referências nem pesquisa explícita, as melhorias e próximos passos são pouco concretos, e a tabela de ferramentas mantém texto-modelo. É um caso limítrofe: pode alcançar 2 se a fala ao vivo trouxer análise crítica e próximos passos específicos."
+                },
+                {
+                  "id": "C8",
+                  "observar": "Se explica com precisão a relação entre desafio, público, proposta formativa (P3), podcast e agente, justifica por que cada recurso serve ao público escolhido e responde com segurança sobre legislação, práticas presenciais e viabilidade na Luger.",
+                  "sugestao": null,
+                  "evidencias": [
+                    "Desafio e justificativa bem ancorados na vida profissional do estudante.",
+                    "Ambiguidade entre os públicos (alunos, instrutores, vigilantes em geral) e entre o objeto da P3 e do desafio."
+                  ],
+                  "justificativa": "Critério avaliado só ao vivo."
+                }
+              ],
+              "sintese": "O portfólio propõe o ensino híbrido na formação e reciclagem de vigilantes, a partir da experiência de 15 anos do autor na segurança privada e de sua formação em Pedagogia. A pergunta-desafio se mantém idêntica da P1 à P6, e o tema é de relevância real. Todas as seis entregas estão presentes. A P3 é bem estruturada (carga horária, espaços, papéis, avaliação), e o podcast tem roteiro claro. As fragilidades principais são a P5, com evidência de testes pouco legível e campos vazios, a falta de fontes ou dados que sustentem o desafio, e a incerteza sobre o que a proposta formativa (P3) ensina, se o ensino híbrido ou o conteúdo do vigilante. Há ainda uma divergência de orientador entre as Ps. A P6 é honesta, mas formulaica e com poucos próximos passos concretos.",
+              "veredito": {
+                "frase": "Percurso completo e coerente na pergunta-desafio, com boa P3, mas com P5 pouco documentada, ausência de referências e uma ambiguidade de público e objeto formativo que a banca deve esclarecer.",
+                "situacao": "adequado"
+              },
               "estudante": {
                 "nome": "Elicharle Rodrigues de Souza",
                 "titulo_tcc": "Implementação de um modelo de ensino híbrido nas academias de vigilantes, utilizando tecnologias digitais para tornar a aprendizagem mais flexível, eficiente e alinhada às exigências da formação profissional",
                 "orientador_citado": "Douglas Paulesky Juliani"
               },
-              "desafio": {
-                "pergunta": "Como podemos implementar um modelo de ensino híbrido nas academias de vigilantes (Academia Luger), utilizando tecnologias digitais para tornar a aprendizagem mais flexível, eficiente e alinhada às exigências da formação profissional?",
-                "publico": "Alunos dos cursos de formação e reciclagem de vigilantes; na P6 e na P5 aparecem também instrutores e profissionais da segurança privada.",
-                "contexto": "Academia Luger de formação de vigilantes (educação formal, curso técnico, prático e de risco). Vigilantes em escala de plantão têm dificuldade de conciliar trabalho, descanso e aulas presenciais.",
-                "transformacao": "Passar parte dos conteúdos teóricos para o ambiente virtual e manter presenciais as atividades práticas obrigatórias (tiro, defesa pessoal). O objetivo é ganhar flexibilidade, autonomia, participação e familiaridade com tecnologias digitais.",
-                "solucoes": "(1) Plataforma virtual de aprendizagem com videoaulas, materiais digitais, fóruns e avaliações on-line. (2) Recursos interativos (quizzes, aplicativos, simuladores) com encontros presenciais para as práticas. A P3 formaliza uma oficina de 20 h (12 h on-line e 8 h presenciais, até 25 participantes)."
-              },
-              "sintese": "O portfólio propõe o ensino híbrido na formação e reciclagem de vigilantes, a partir da experiência de 15 anos do autor na segurança privada e de sua formação em Pedagogia. A pergunta-desafio se mantém idêntica da P1 à P6, e o tema é de relevância real. Todas as seis entregas estão presentes. A P3 é bem estruturada (carga horária, espaços, papéis, avaliação), e o podcast tem roteiro claro. As fragilidades principais são a P5, com evidência de testes pouco legível e campos vazios, a falta de fontes ou dados que sustentem o desafio, e a incerteza sobre o que a proposta formativa (P3) ensina, se o ensino híbrido ou o conteúdo do vigilante. Há ainda uma divergência de orientador entre as Ps. A P6 é honesta, mas formulaica e com poucos próximos passos concretos.",
-              "veredito": {
-                "situacao": "adequado",
-                "frase": "Percurso completo e coerente na pergunta-desafio, com boa P3, mas com P5 pouco documentada, ausência de referências e uma ambiguidade de público e objeto formativo que a banca deve esclarecer."
-              },
-              "fio": [
+              "perguntas": [
                 {
-                  "p": "P1",
-                  "entregou": "Documento com 2 desejos detalhados, pergunta-desafio, justificativa pela experiência profissional e transformação pretendida. O post fala de 3 desejos (A, B, C) mas só 2 são aprofundados.",
-                  "relacao_desafio": "Define o desafio, o público (alunos de formação e reciclagem), o local (Academia Luger) e a relação com tecnologias (AVA, videoaulas, fóruns, quizzes). A justificativa é toda pessoal, sem dados nem referências, embora o enunciado peça isso.",
-                  "coerencia": "forte"
+                  "ps": [
+                    "P1",
+                    "P3"
+                  ],
+                  "porque": "É a ambiguidade central entre o desafio (P1) e a proposta formativa (P3). A resposta mostra se o estudante domina a relação entre desafio, público e proposta.",
+                  "pergunta": "Na sua proposta da P3, o que exatamente os participantes aprendem: a usar o ensino híbrido ou o conteúdo da formação do vigilante em formato híbrido? Se fosse converter uma disciplina real da Academia Luger, qual escolheria e como ficaria a divisão entre on-line e presencial?",
+                  "prioridade": 1,
+                  "boa_resposta": "Escolhe uma disciplina ou módulo concreto (por exemplo, legislação ou ética) para o on-line, explica o que fica presencial e por quê, e esclarece que a oficina de 20 h é um piloto ou formação de entrada, ligando-a à pergunta-desafio."
                 },
                 {
-                  "p": "P2",
-                  "entregou": "Roteiro de 5 cenas (desafio, contexto, público, duas ideias de solução) e link do vídeo no YouTube. O vídeo não foi assistido. O roteiro ainda traz observações-modelo ('Ex: Câmera focando...') e pequenos erros de digitação.",
-                  "relacao_desafio": "Comunica a pergunta, a origem na experiência profissional, o público e duas soluções. As duas ideias são mais complementares do que alternativas. A cena 'Como descobri?' apresenta pouco da descoberta em si.",
-                  "coerencia": "forte"
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P5"
+                  ],
+                  "porque": "Nenhuma entrega cita fonte, e o curso é regulado. A viabilidade da proposta e a credibilidade do agente dependem disso.",
+                  "pergunta": "Que exigências legais ou normativas da formação de vigilantes (carga horária, presencialidade, modalidade) você verificou, e como elas limitam a sua proposta de 12 h on-line e 8 h presenciais?",
+                  "prioridade": 2,
+                  "boa_resposta": "Cita a norma da Polícia Federal que consultou (ou admite que ainda não consultou), diz o que ela permite sobre ensino a distância e carga presencial, e ajusta ou reconhece o limite da proposta."
                 },
                 {
-                  "p": "P3",
-                  "entregou": "Oficina de capacitação em ensino híbrido de 20 h (12 on-line e 8 presenciais), até 25 alunos. Traz metodologias (sala de aula invertida, Kahoot, Google Forms), recursos, avaliação contínua com atividade integradora e quadro de dinâmica com espaço, duração, papel do aluno e do professor.",
-                  "relacao_desafio": "Operacionaliza bem o desafio. Há ambiguidade no objeto: o objetivo é 'capacitar os participantes para utilizarem um modelo de ensino híbrido' e os conteúdos incluem 'conceitos de ensino híbrido', mas o desafio trata de ministrar a formação do vigilante em formato híbrido. As 6 h de 'área prática' não deixam claro qual conteúdo profissional é trabalhado.",
-                  "coerencia": "parcial"
+                  "ps": [
+                    "P5"
+                  ],
+                  "porque": "O PDF da P5 traz o resultado dos testes de forma pouco legível, e os campos de melhorias e ajustes estão vazios. A rubrica C6 depende dessa síntese.",
+                  "pergunta": "Mostre um trecho da conversa com o VigiaEduca: o que você pediu, o que veio de resposta, o que estava bom ou ruim e que ajuste fez ou faria nas instruções.",
+                  "prioridade": 3,
+                  "boa_resposta": "Descreve um pedido real (por exemplo, quiz sobre abordagem ou plantão), avalia a resposta quanto à precisão e à linguagem, aponta um erro ou limite (como informação normativa sem fonte) e relaciona um ajuste de instrução ou de base de conhecimento."
                 },
                 {
-                  "p": "P4",
-                  "entregou": "Roteiro de podcast (monólogo do narrador, cerca de 5 min) com diretrizes de estilo, contribuição para o desafio e relato da produção no Canva (dificuldades de sincronização, música, limite de tempo). O link do Drive não pôde ser aberto.",
-                  "relacao_desafio": "Apresenta o problema do plantão noturno seguido de aula diurna, o ensino híbrido, o papel do professor e a gamificação. Dirige-se a 'vigilantes e interessados' e funciona como divulgação, não como parte da formação. O quadro de declaração de IA ficou com o texto-modelo, embora o uso de IA esteja citado na seção de experiência.",
-                  "coerencia": "forte"
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "porque": "Os públicos mudam entre as Ps (alunos, instrutores, vigilantes e interessados), e a coerência do conjunto depende de um uso integrado.",
+                  "pergunta": "Quem usaria cada recurso que você criou: o podcast, o Gem e a oficina? Em que momento da formação cada um entra e quais ficam de fora do que o aluno vê?",
+                  "prioridade": 3,
+                  "boa_resposta": "Monta uma sequência clara, por exemplo: o Gem apoia o instrutor a preparar o material, a oficina é a experiência do aluno e o podcast serve para sensibilizar o público e a gestão da academia."
                 },
                 {
-                  "p": "P5",
-                  "entregou": "Gem 'VigiaEduca' para apoiar instrutores na criação de planos de aula, questionários com gabarito, estudos de caso, roteiros de videoaula e gamificação. Instruções copiadas, limites (não inventar leis, não afirmar que o híbrido já é adotado na Luger) e 3 fontes descritas por tipo. Há 1 teste planejado, com link e captura de tela (imagens não lidas).",
-                  "relacao_desafio": "Demanda bem escolhida: apoia o instrutor a preparar a parte teórica do modelo híbrido. A contribuição e os limites estão bem explicados. Falta registro legível dos resultados do teste. As seções 'o que ainda precisa melhorar' e 'ajustes realizados' aparecem vazias, e a análise é genérica e condicional ('Caso os testes indiquem...'). Itens como 3.4 (ferramenta padrão) e a justificativa de 3.6 aparecem sem preenchimento ou com texto-modelo. Só o público dos instrutores é privilegiado, enquanto a P3 é para alunos.",
-                  "coerencia": "parcial"
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "porque": "A P1 pede fatos, dados e referências, e a P6 menciona 'pesquisas' sem citar nenhuma. Ajuda a ver se o estudante amplia o argumento além do relato pessoal.",
+                  "pergunta": "Além da sua experiência de 15 anos, que pesquisa, dado ou referência apoiou a escolha do ensino híbrido para essa formação? Que evidência mostraria se a proposta funciona?",
+                  "prioridade": 3,
+                  "boa_resposta": "Cita ao menos um autor, norma ou dado (por exemplo, sobre ensino híbrido, EaD em educação profissional ou formação de vigilantes) e propõe indicadores plausíveis (participação, desempenho nos quizzes, satisfação, redução de faltas por cansaço) para uma futura aplicação."
                 },
                 {
-                  "p": "P6",
-                  "entregou": "Relato com título, resumo (183 palavras), palavras-chave, apresentação pessoal, subseção por P com aprendizado e dificuldade, tabela de competências do egresso e declaração de IA. A tabela de ferramentas mantém textos-modelo ('preencher conforme exemplos').",
-                  "relacao_desafio": "Retoma o desafio e o relaciona a cada recurso. A reflexão é coerente, mas segue uma fórmula repetida ('principal aprendizado' e 'principal dificuldade'). Não há referências nem próximos passos concretos. Reconhece que a IA exige verificação e que o domínio das competências é contínuo.",
-                  "coerencia": "parcial"
+                  "ps": [
+                    "P3",
+                    "P4"
+                  ],
+                  "porque": "A flexibilidade é a transformação central do desafio, mas as 12 h on-line (5 h no AVA, 5 h em casa, 2 h de Meet síncrono) podem repetir o problema do horário se não houver assincronia suficiente.",
+                  "pergunta": "Você planeja o ensino com plantões e cansaço em mente. Como a oficina e as atividades on-line respeitam o tempo de descanso de quem trabalha à noite, e o que aconteceria com quem não tem internet ou computador?",
+                  "prioridade": 3,
+                  "boa_resposta": "Distingue o que é assíncrono do que é síncrono, propõe horários do Meet compatíveis com escalas, lembra o uso do celular e prevê alternativas ou suporte para quem tem acesso limitado."
+                },
+                {
+                  "ps": [
+                    "P2",
+                    "P4",
+                    "P6"
+                  ],
+                  "porque": "Testa o olhar crítico sobre as produções, que a P6 trata de forma geral, e a integração entre as etapas.",
+                  "pergunta": "O que o podcast e o vídeo da P2 realmente acrescentam ao percurso? O que você mudaria neles hoje, depois de ter feito a proposta formativa e o agente?",
+                  "prioridade": 3,
+                  "boa_resposta": "Aponta uma mudança concreta (por exemplo, incluir depoimento de vigilante, reorganizar as duas ideias de solução, ajustar o tom do podcast) e liga isso ao que aprendeu depois."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "porque": "A P6 só diz 'aplicados futuramente'. A rubrica C7 valoriza próximos passos concretos, e a aplicação não é obrigatória.",
+                  "pergunta": "Qual seria o primeiro passo, em um mês, para testar parte dessa proposta com instrutores ou alunos da Academia Luger? O que você esperaria aprender?",
+                  "prioridade": 3,
+                  "boa_resposta": "Indica um piloto pequeno (um módulo, uma turma, um quiz ou uma sessão no Meet), quem precisa autorizar, o que observaria e qual decisão tomaria com os resultados."
+                }
+              ],
+              "contradicoes": [
+                {
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Orientador: P1 a P5 citam Luís Henrique Lindner, enquanto o cabeçalho da P6 e a identificação oficial citam Douglas Paulesky Juliani."
+                },
+                {
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Na P5 o post diz 'pretendo testar o agente', enquanto na P6 o estudante afirma 'durante a análise dos testes, percebi que o agente apresenta potencial...'. Não está claro se os testes já ocorreram."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "texto": "Público e objeto: a P3 forma alunos para usar o ensino híbrido, enquanto a P5 apoia instrutores a criar conteúdos e a P4 se dirige a 'vigilantes e interessados'."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "texto": "Título e resumo da P6 falam em 'Implementação' do modelo, enquanto o resumo diz 'investigar possibilidades de implementação'. Nada foi implementado ou aplicado (o que é permitido), então o título pode superestimar o trabalho."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "A P1 declara 'Não' ao uso de IA, e todas as demais Ps declaram uso de ChatGPT. Pode ser coerente, mas vale confirmar."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P3"
+                  ],
+                  "texto": "O desejo B da P1 (reduzir carga horária presencial) desaparece nas demais Ps sem explicação, embora a P3 trabalhe com 8 h de 20 h presenciais."
+                }
+              ],
+              "fragilidades": [
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Evidência dos testes do agente fraca no texto lido: apenas 1 teste, sem síntese do resultado; seções 'o que ainda precisa melhorar' e 'ajustes realizados' vazias; análise condicional e genérica; post fala em 'pretendo testar'. Campos 3.4 e justificativa de 3.6 sem resposta clara e texto-modelo remanescente. Fontes da base de conhecimento só por tipo, sem títulos."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P1"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Objeto da proposta formativa ambíguo: a P3 é uma 'oficina de capacitação em ensino híbrido' para alunos, com conteúdos sobre o próprio híbrido, enquanto o desafio trata de implementar o híbrido na formação do vigilante. Não fica claro qual conteúdo profissional passaria ao on-line e o que as 6 h de prática de fato trabalham."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Ausência de referências, dados ou normas que sustentem a viabilidade. A formação de vigilantes é regulada pela Polícia Federal, e nem a P1 nem a P3 discutem se a redução de carga presencial (desejo B da P1) ou a modalidade on-line são permitidas. A legislação só aparece como cuidado no Gem e na P6, sem pesquisa registrada."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Público oscila entre alunos (P1, P3), vigilantes e interessados (P4), instrutores (P5) e os três (P6). Os recursos não parecem pensados para o mesmo usuário."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "P6 com reflexão formulaica (mesmo esquema 'aprendizado e dificuldade' em cada P), próximos passos pouco concretos e sem análise crítica das próprias produções (por exemplo, limites da P3 e do podcast). A tabela de ferramentas mantém textos-modelo ('preencher conforme exemplos') e a coluna da P5 aparece como 'recurso interativo'."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P4",
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "Resíduos de modelo e pequenos descuidos: 'Ex:' no roteiro da P2, 'important e', 'ambient e', 'Luger' entre parênteses na P1, declaração de IA da P4 sem preenchimento, seção 'Sobre mim' do Padlet vazia. As duas ideias de solução da P2 são complementares e pouco contrastadas."
                 }
               ],
               "verificacoes": [
                 {
                   "id": "V1",
                   "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "resultado": "sim",
-                  "evidencia": "Verificação: pergunta-desafio igual em todas as Ps. É idêntica da P1 à P6, variando só '(Luger)' na P1 e '(Academia Luger)' depois."
+                  "evidencia": "Verificação: pergunta-desafio igual em todas as Ps. É idêntica da P1 à P6, variando só '(Luger)' na P1 e '(Academia Luger)' depois.",
+                  "resultado": "sim"
                 },
                 {
                   "id": "V2",
                   "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "resultado": "nao",
-                  "evidencia": "Verificação: orientador consistente. P1 a P5 citam 'Luís Henrique Lindner'. O cabeçalho da P6 e a identificação do estudante citam 'Douglas Paulesky Juliani'."
+                  "evidencia": "Verificação: orientador consistente. P1 a P5 citam 'Luís Henrique Lindner'. O cabeçalho da P6 e a identificação do estudante citam 'Douglas Paulesky Juliani'.",
+                  "resultado": "nao"
                 },
                 {
                   "id": "V3",
                   "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "resultado": "sim",
-                  "evidencia": "Verificação: P6 com título, resumo e palavras-chave. Há título, resumo de 183 palavras e 3 palavras-chave. A conferência automática capturou um trecho do post como título e 'S:' antes da primeira palavra-chave, provável falha de leitura. Convém conferir o PDF original."
+                  "evidencia": "Verificação: P6 com título, resumo e palavras-chave. Há título, resumo de 183 palavras e 3 palavras-chave. A conferência automática capturou um trecho do post como título e 'S:' antes da primeira palavra-chave, provável falha de leitura. Convém conferir o PDF original.",
+                  "resultado": "sim"
                 },
                 {
                   "id": "V4",
                   "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "resultado": "parcial",
-                  "evidencia": "Verificação: público coerente entre as Ps. Alunos na P1 e na P3, 'vigilantes e interessados' na P4, instrutores (e alunos) na P5, alunos, profissionais e instrutores na P6."
+                  "evidencia": "Verificação: público coerente entre as Ps. Alunos na P1 e na P3, 'vigilantes e interessados' na P4, instrutores (e alunos) na P5, alunos, profissionais e instrutores na P6.",
+                  "resultado": "parcial"
                 },
                 {
                   "id": "V5",
                   "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "resultado": "nao_verificavel",
-                  "evidencia": "Verificação: podcast acessível. O link do Drive não abriu (fetch failed) e o áudio não foi ouvido. Há dois links no PDF (áudio animado e só áudio). Não é possível confirmar o limite de 5 minutos."
+                  "evidencia": "Verificação: podcast acessível. O link do Drive não abriu (fetch failed) e o áudio não foi ouvido. Há dois links no PDF (áudio animado e só áudio). Não é possível confirmar o limite de 5 minutos.",
+                  "resultado": "nao_verificavel"
                 },
                 {
                   "id": "V6",
                   "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "resultado": "parcial",
-                  "evidencia": "Verificação: link do Gem. O alerta automático indica falta de link, mas o PDF traz um link gemini.google.com/gem/... com usp=sharing no bloco do teste 1. Não é possível confirmar se abre e se é o Gem ou uma conversa compartilhada."
+                  "evidencia": "Verificação: link do Gem. O alerta automático indica falta de link, mas o PDF traz um link gemini.google.com/gem/... com usp=sharing no bloco do teste 1. Não é possível confirmar se abre e se é o Gem ou uma conversa compartilhada.",
+                  "resultado": "parcial"
                 },
                 {
                   "id": "V7",
                   "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "resultado": "parcial",
-                  "evidencia": "Verificação: declaração de IA em todas as Ps. P1 marca 'Não'. P2, P3, P5 e P6 declaram ChatGPT de forma descritiva. Na P4 a declaração ficou só com 'Sim' e o texto-modelo, embora o uso apareça na seção de experiência."
+                  "evidencia": "Verificação: declaração de IA em todas as Ps. P1 marca 'Não'. P2, P3, P5 e P6 declaram ChatGPT de forma descritiva. Na P4 a declaração ficou só com 'Sim' e o texto-modelo, embora o uso apareça na seção de experiência.",
+                  "resultado": "parcial"
                 },
                 {
                   "id": "V8",
                   "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "resultado": "parcial",
-                  "evidencia": "Verificação: testes do agente documentados. Há um único teste, com objetivo e resultado esperado, link e captura (não lidas). A análise é genérica e condicional, e o post da P5 diz 'pretendo testar'."
+                  "evidencia": "Verificação: testes do agente documentados. Há um único teste, com objetivo e resultado esperado, link e captura (não lidas). A análise é genérica e condicional, e o post da P5 diz 'pretendo testar'.",
+                  "resultado": "parcial"
                 },
                 {
                   "id": "V9",
                   "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "resultado": "nao",
-                  "evidencia": "Verificação: fontes e referências. Nenhuma referência na P1 nem na P6 (referencias: false), embora a P1 peça 'fatos, dados e referências'. As fontes do Gem são descritas só por tipo (DCNEPT, manual de metodologias ativas, legislação da PF)."
+                  "evidencia": "Verificação: fontes e referências. Nenhuma referência na P1 nem na P6 (referencias: false), embora a P1 peça 'fatos, dados e referências'. As fontes do Gem são descritas só por tipo (DCNEPT, manual de metodologias ativas, legislação da PF).",
+                  "resultado": "nao"
                 },
                 {
                   "id": "V10",
                   "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "resultado": "parcial",
-                  "evidencia": "Verificação: P6 reconhece limites e próximos passos. Reconhece o limite da IA e que o domínio das competências é contínuo. Próximos passos limitados a 'aplicados futuramente'. Não há melhorias específicas para P3, P4 ou P5."
+                  "evidencia": "Verificação: P6 reconhece limites e próximos passos. Reconhece o limite da IA e que o domínio das competências é contínuo. Próximos passos limitados a 'aplicados futuramente'. Não há melhorias específicas para P3, P4 ou P5.",
+                  "resultado": "parcial"
                 }
               ],
-              "rubrica": [
-                {
-                  "id": "C1",
-                  "sugestao": null,
-                  "justificativa": "Critério avaliado só ao vivo.",
-                  "evidencias": [
-                    "Seis seções no Padlet na ordem P1 a P6 facilitam a sequência.",
-                    "Padlet traz seção 'Sobre mim' sem conteúdo."
-                  ],
-                  "observar": "Se cumpre os 10 minutos, se distribui o tempo entre as 6 etapas (sem se alongar na P1 e na P3) e se usa o Padlet para situar cada produção com trechos ou imagens, sem reproduzir vídeo, áudio ou documento inteiros. Todas as postagens têm data de 7 e 8/12/2026, então vale observar se a apresentação demonstra ritmo e domínio ou pressa."
-                },
-                {
-                  "id": "C2",
-                  "sugestao": 1,
-                  "justificativa": "A pergunta-desafio tem o quê, para quem, onde e a relação com tecnologia. O público, o contexto (plantão noturno, aula diurna), a justificativa pela experiência de 15 anos e a transformação pretendida (flexibilidade, autonomia, melhor aproveitamento do presencial) estão explícitos. A justificativa não usa dados ou referências, mas a rubrica não exige isso.",
-                  "evidencias": [
-                    "'Como podemos implementar um modelo de ensino híbrido nas academias de vigilantes (Luger)...'",
-                    "'Sou formado em Pedagogia e atuo há mais de 15 anos na área da segurança privada'",
-                    "'Espero que essa mudança resulte em maior participação dos estudantes, melhor desempenho acadêmico'"
-                  ],
-                  "observar": "Se consegue dizer por que o ensino híbrido é viável nesse tipo de curso (regulado, com práticas obrigatórias) e se tem alguma evidência além da experiência pessoal."
-                },
-                {
-                  "id": "C3",
-                  "sugestao": 1,
-                  "justificativa": "O roteiro tem as 5 cenas esperadas (desafio, contexto, público, duas ideias, conclusão) e o P6 relata aprendizado (organizar a sequência) e dificuldade (escolher imagens). O vídeo não foi visto, então a nota é provisória. Pode cair para 0,5 se a fala ao vivo ficar superficial.",
-                  "evidencias": [
-                    "Cenas 1 a 5: 'O desafio', 'Como descobri?', 'Contexto', 'Público', 'Duas ideias'",
-                    "P6: 'Minha principal dificuldade foi organizar o conteúdo em uma sequência lógica e selecionar imagens'",
-                    "Roteiro ainda traz 'Ex:' do modelo na coluna de imagens"
-                  ],
-                  "observar": "Se o vídeo realmente apresenta as duas ideias com imagens distintas, e quais escolhas de comunicação o estudante justifica (tom, imagens, tempo). Ver se explica o que descobriu, e não só o que propõe."
-                },
-                {
-                  "id": "C4",
-                  "sugestao": 2,
-                  "justificativa": "A P3 articula público, objetivo, conteúdos, metodologias (sala de aula invertida, Kahoot, Google Forms), recursos, avaliação contínua com atividade integradora e quadro de dinâmica com espaços, tempos e papéis. Soma 12 h on-line e 8 h presenciais, coerente com o total. A nota 2 vale se a banca aceitar que a oficina é a própria experiência híbrida. Se o estudante não esclarecer o objeto (capacitar em ensino híbrido x ministrar conteúdo do vigilante em formato híbrido), a coerência com o desafio pode reduzir para 1.",
-                  "evidencias": [
-                    "'20 horas (12 horas on-line e 8 horas presenciais)'",
-                    "Quadro com 5 espaços: AVA 5 h, casa 5 h, Google Meet 2 h, sala 2 h, área prática 6 h",
-                    "Objetivo: 'Capacitar os participantes para utilizarem um modelo de ensino híbrido'"
-                  ],
-                  "observar": "Qual conteúdo do curso de vigilante seria dado em formato híbrido, quem são os 'participantes' (alunos, instrutores?), o que acontece nas 6 h de área prática e se a carga presencial respeita as exigências da formação regulada."
-                },
-                {
-                  "id": "C5",
-                  "sugestao": 1,
-                  "justificativa": "O roteiro está completo: estilo informativo, educativo e humanizado, justificado para vigilantes; narração roteirizada; contribuição ao desafio; relato de produção no Canva com dificuldades e soluções. O áudio não foi ouvido, então a nota é provisória. O roteiro é um monólogo e funciona como divulgação, e isso é aceitável dentro da rubrica.",
-                  "evidencias": [
-                    "'estilo informativo, educativo e humanizado, com linguagem clara e acessível'",
-                    "'dificuldades principalmente na organização do áudio, na sincronização da narração com as páginas'",
-                    "'O podcast contribui para o desafio ao apresentar, de forma simples e acessível...'"
-                  ],
-                  "observar": "Ouvir um trecho (se possível antes). Perguntar a quem o podcast se destina na prática (aluno, instrutor, gestor da academia), se cabe em 5 min e como a IA entrou na produção do roteiro."
-                },
-                {
-                  "id": "C6",
-                  "sugestao": 0.5,
-                  "justificativa": "A demanda (apoiar instrutores na criação de atividades teóricas), o público e as instruções estão claros e os limites bem definidos (não inventar leis, não afirmar que a Luger já adota o híbrido). Faltam, no texto lido, a síntese dos resultados do teste, os ajustes realizados e as fontes concretas. Só 1 teste está registrado, com link e captura de tela que não foram lidos. A análise é genérica e condicional ('Pretendo aprimorar... Caso os testes indiquem...'), e os campos 'o que ainda precisa melhorar' e 'ajustes realizados' aparecem vazios. Pode subir a 1 se as capturas e a conversa mostrarem resultado real.",
-                  "evidencias": [
-                    "'VigiaEduca, Assistente de Ensino Híbrido para Vigilantes'",
-                    "'não invente leis ou normas... Não apresente o ensino híbrido como uma modalidade já adotada pela LUGER'",
-                    "Post P5: 'pretendo testar o agente'; fontes descritas só por tipo (DCNEPT, metodologias ativas, legislação da PF)"
-                  ],
-                  "observar": "Pedir que mostre um trecho da conversa com o Gem: o que perguntou, o que o agente respondeu, o que errou ou acertou (especialmente sobre legislação) e que ajuste fez nas instruções. Confirmar se abre o link do Gem e se a base de conhecimento foi realmente carregada."
-                },
-                {
-                  "id": "C7",
-                  "sugestao": 1,
-                  "justificativa": "A P6 percorre todas as etapas, relaciona cada uma ao desafio, aponta aprendizados e dificuldades por P, preenche a matriz de competências e reconhece limites (IA exige verificação, domínio das competências é contínuo). A reflexão segue uma fórmula repetida, não há referências nem pesquisa explícita, as melhorias e próximos passos são pouco concretos, e a tabela de ferramentas mantém texto-modelo. É um caso limítrofe: pode alcançar 2 se a fala ao vivo trouxer análise crítica e próximos passos específicos.",
-                  "evidencias": [
-                    "'Minha principal dificuldade foi reunir os materiais, organizar as informações e relacionar cada atividade ao desafio'",
-                    "'Não considero que tenha alcançado domínio completo de todas essas competências'",
-                    "'transformar uma ideia em recursos educacionais que possam ser aplicados futuramente'"
-                  ],
-                  "observar": "Que melhorias faria em cada produção, o que pesquisou além da própria experiência, qual seria o primeiro passo concreto para testar a proposta na Academia Luger, e o que mudou na sua visão do desafio ao longo do percurso."
-                },
-                {
-                  "id": "C8",
-                  "sugestao": null,
-                  "justificativa": "Critério avaliado só ao vivo.",
-                  "evidencias": [
-                    "Desafio e justificativa bem ancorados na vida profissional do estudante.",
-                    "Ambiguidade entre os públicos (alunos, instrutores, vigilantes em geral) e entre o objeto da P3 e do desafio."
-                  ],
-                  "observar": "Se explica com precisão a relação entre desafio, público, proposta formativa (P3), podcast e agente, justifica por que cada recurso serve ao público escolhido e responde com segurança sobre legislação, práticas presenciais e viabilidade na Luger."
-                }
-              ],
-              "pontos_fortes": [
-                {
-                  "texto": "Desafio autêntico, enraizado na experiência de 15 anos do estudante na segurança privada. A pergunta se mantém idêntica da P1 à P6 e o problema (plantão noturno seguido de aula diurna) é concreto e bem explicado.",
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "P3 muito bem estruturada: carga horária equilibrada e consistente (12 h on-line, 8 h presenciais), quadro de dinâmica com espaço, atividade, duração e papéis de aluno e professor, estratégias variadas e atividade integradora final.",
-                  "ps": [
-                    "P3"
-                  ]
-                },
-                {
-                  "texto": "Preocupação constante em manter presenciais as práticas obrigatórias (tiro, defesa pessoal) e em afirmar que a tecnologia não substitui o professor, tema repetido em P2, P3, P4, P5 e P6.",
-                  "ps": [
-                    "P3",
-                    "P4",
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Instruções do Gem prudentes: não inventar leis, recomendar verificar fontes oficiais, não declarar que a Luger já adota o híbrido, tom e formato definidos. A P5 reconhece que o agente é só uma parte da solução e que depende de infraestrutura e preparação dos instrutores.",
-                  "ps": [
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "Transparência no uso de IA bem descrita na P2, P3, P5 e P6, com indicação do que foi pedido à ferramenta e do que o estudante revisou. A P6 mostra senso crítico ('as respostas geradas por IA precisam ser analisadas, verificadas e adaptadas').",
-                  "ps": [
-                    "P2",
-                    "P3",
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Relato de produção do podcast honesto, com dificuldades específicas (sincronizar narração, música de fundo, limite de 5 minutos) e o modo como as resolveu (testes, linha do tempo, cortes).",
-                  "ps": [
-                    "P4"
-                  ]
-                }
-              ],
-              "fragilidades": [
-                {
-                  "texto": "Evidência dos testes do agente fraca no texto lido: apenas 1 teste, sem síntese do resultado; seções 'o que ainda precisa melhorar' e 'ajustes realizados' vazias; análise condicional e genérica; post fala em 'pretendo testar'. Campos 3.4 e justificativa de 3.6 sem resposta clara e texto-modelo remanescente. Fontes da base de conhecimento só por tipo, sem títulos.",
-                  "ps": [
-                    "P5"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Objeto da proposta formativa ambíguo: a P3 é uma 'oficina de capacitação em ensino híbrido' para alunos, com conteúdos sobre o próprio híbrido, enquanto o desafio trata de implementar o híbrido na formação do vigilante. Não fica claro qual conteúdo profissional passaria ao on-line e o que as 6 h de prática de fato trabalham.",
-                  "ps": [
-                    "P3",
-                    "P1"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Ausência de referências, dados ou normas que sustentem a viabilidade. A formação de vigilantes é regulada pela Polícia Federal, e nem a P1 nem a P3 discutem se a redução de carga presencial (desejo B da P1) ou a modalidade on-line são permitidas. A legislação só aparece como cuidado no Gem e na P6, sem pesquisa registrada.",
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P6"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Público oscila entre alunos (P1, P3), vigilantes e interessados (P4), instrutores (P5) e os três (P6). Os recursos não parecem pensados para o mesmo usuário.",
-                  "ps": [
-                    "P3",
-                    "P4",
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "P6 com reflexão formulaica (mesmo esquema 'aprendizado e dificuldade' em cada P), próximos passos pouco concretos e sem análise crítica das próprias produções (por exemplo, limites da P3 e do podcast). A tabela de ferramentas mantém textos-modelo ('preencher conforme exemplos') e a coluna da P5 aparece como 'recurso interativo'.",
-                  "ps": [
-                    "P6"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Resíduos de modelo e pequenos descuidos: 'Ex:' no roteiro da P2, 'important e', 'ambient e', 'Luger' entre parênteses na P1, declaração de IA da P4 sem preenchimento, seção 'Sobre mim' do Padlet vazia. As duas ideias de solução da P2 são complementares e pouco contrastadas.",
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P4",
-                    "P6"
-                  ],
-                  "peso": "menor"
-                }
-              ],
-              "contradicoes": [
-                {
-                  "texto": "Orientador: P1 a P5 citam Luís Henrique Lindner, enquanto o cabeçalho da P6 e a identificação oficial citam Douglas Paulesky Juliani.",
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P3",
-                    "P4",
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Na P5 o post diz 'pretendo testar o agente', enquanto na P6 o estudante afirma 'durante a análise dos testes, percebi que o agente apresenta potencial...'. Não está claro se os testes já ocorreram.",
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Público e objeto: a P3 forma alunos para usar o ensino híbrido, enquanto a P5 apoia instrutores a criar conteúdos e a P4 se dirige a 'vigilantes e interessados'.",
-                  "ps": [
-                    "P3",
-                    "P4",
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "Título e resumo da P6 falam em 'Implementação' do modelo, enquanto o resumo diz 'investigar possibilidades de implementação'. Nada foi implementado ou aplicado (o que é permitido), então o título pode superestimar o trabalho.",
-                  "ps": [
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "A P1 declara 'Não' ao uso de IA, e todas as demais Ps declaram uso de ChatGPT. Pode ser coerente, mas vale confirmar.",
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P3",
-                    "P4",
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "O desejo B da P1 (reduzir carga horária presencial) desaparece nas demais Ps sem explicação, embora a P3 trabalhe com 8 h de 20 h presenciais.",
-                  "ps": [
-                    "P1",
-                    "P3"
-                  ]
-                }
-              ],
-              "perguntas": [
-                {
-                  "pergunta": "Na sua proposta da P3, o que exatamente os participantes aprendem: a usar o ensino híbrido ou o conteúdo da formação do vigilante em formato híbrido? Se fosse converter uma disciplina real da Academia Luger, qual escolheria e como ficaria a divisão entre on-line e presencial?",
-                  "porque": "É a ambiguidade central entre o desafio (P1) e a proposta formativa (P3). A resposta mostra se o estudante domina a relação entre desafio, público e proposta.",
-                  "boa_resposta": "Escolhe uma disciplina ou módulo concreto (por exemplo, legislação ou ética) para o on-line, explica o que fica presencial e por quê, e esclarece que a oficina de 20 h é um piloto ou formação de entrada, ligando-a à pergunta-desafio.",
-                  "ps": [
-                    "P1",
-                    "P3"
-                  ],
-                  "prioridade": 1
-                },
-                {
-                  "pergunta": "Que exigências legais ou normativas da formação de vigilantes (carga horária, presencialidade, modalidade) você verificou, e como elas limitam a sua proposta de 12 h on-line e 8 h presenciais?",
-                  "porque": "Nenhuma entrega cita fonte, e o curso é regulado. A viabilidade da proposta e a credibilidade do agente dependem disso.",
-                  "boa_resposta": "Cita a norma da Polícia Federal que consultou (ou admite que ainda não consultou), diz o que ela permite sobre ensino a distância e carga presencial, e ajusta ou reconhece o limite da proposta.",
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P5"
-                  ],
-                  "prioridade": 2
-                },
-                {
-                  "pergunta": "Mostre um trecho da conversa com o VigiaEduca: o que você pediu, o que veio de resposta, o que estava bom ou ruim e que ajuste fez ou faria nas instruções.",
-                  "porque": "O PDF da P5 traz o resultado dos testes de forma pouco legível, e os campos de melhorias e ajustes estão vazios. A rubrica C6 depende dessa síntese.",
-                  "boa_resposta": "Descreve um pedido real (por exemplo, quiz sobre abordagem ou plantão), avalia a resposta quanto à precisão e à linguagem, aponta um erro ou limite (como informação normativa sem fonte) e relaciona um ajuste de instrução ou de base de conhecimento.",
-                  "ps": [
-                    "P5"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Quem usaria cada recurso que você criou: o podcast, o Gem e a oficina? Em que momento da formação cada um entra e quais ficam de fora do que o aluno vê?",
-                  "porque": "Os públicos mudam entre as Ps (alunos, instrutores, vigilantes e interessados), e a coerência do conjunto depende de um uso integrado.",
-                  "boa_resposta": "Monta uma sequência clara, por exemplo: o Gem apoia o instrutor a preparar o material, a oficina é a experiência do aluno e o podcast serve para sensibilizar o público e a gestão da academia.",
-                  "ps": [
-                    "P3",
-                    "P4",
-                    "P5"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Além da sua experiência de 15 anos, que pesquisa, dado ou referência apoiou a escolha do ensino híbrido para essa formação? Que evidência mostraria se a proposta funciona?",
-                  "porque": "A P1 pede fatos, dados e referências, e a P6 menciona 'pesquisas' sem citar nenhuma. Ajuda a ver se o estudante amplia o argumento além do relato pessoal.",
-                  "boa_resposta": "Cita ao menos um autor, norma ou dado (por exemplo, sobre ensino híbrido, EaD em educação profissional ou formação de vigilantes) e propõe indicadores plausíveis (participação, desempenho nos quizzes, satisfação, redução de faltas por cansaço) para uma futura aplicação.",
-                  "ps": [
-                    "P1",
-                    "P6"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Você planeja o ensino com plantões e cansaço em mente. Como a oficina e as atividades on-line respeitam o tempo de descanso de quem trabalha à noite, e o que aconteceria com quem não tem internet ou computador?",
-                  "porque": "A flexibilidade é a transformação central do desafio, mas as 12 h on-line (5 h no AVA, 5 h em casa, 2 h de Meet síncrono) podem repetir o problema do horário se não houver assincronia suficiente.",
-                  "boa_resposta": "Distingue o que é assíncrono do que é síncrono, propõe horários do Meet compatíveis com escalas, lembra o uso do celular e prevê alternativas ou suporte para quem tem acesso limitado.",
-                  "ps": [
-                    "P3",
-                    "P4"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "O que o podcast e o vídeo da P2 realmente acrescentam ao percurso? O que você mudaria neles hoje, depois de ter feito a proposta formativa e o agente?",
-                  "porque": "Testa o olhar crítico sobre as produções, que a P6 trata de forma geral, e a integração entre as etapas.",
-                  "boa_resposta": "Aponta uma mudança concreta (por exemplo, incluir depoimento de vigilante, reorganizar as duas ideias de solução, ajustar o tom do podcast) e liga isso ao que aprendeu depois.",
-                  "ps": [
-                    "P2",
-                    "P4",
-                    "P6"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Qual seria o primeiro passo, em um mês, para testar parte dessa proposta com instrutores ou alunos da Academia Luger? O que você esperaria aprender?",
-                  "porque": "A P6 só diz 'aplicados futuramente'. A rubrica C7 valoriza próximos passos concretos, e a aplicação não é obrigatória.",
-                  "boa_resposta": "Indica um piloto pequeno (um módulo, uma turma, um quiz ou uma sessão no Meet), quem precisa autorizar, o que observaria e qual decisão tomaria com os resultados.",
-                  "ps": [
-                    "P6"
-                  ],
-                  "prioridade": 3
-                }
-              ],
-              "fala": {
-                "reconhecimento": "Elicharle, parabéns pelo percurso completo e pela escolha de um desafio que nasce da sua realidade: 15 anos na segurança privada e a Pedagogia em diálogo. A P3 está muito bem estruturada, com tempos, espaços e papéis de aluno e professor bem definidos, e gostei do cuidado de manter presenciais o tiro e a defesa pessoal.",
-                "ponto_essencial": "O ponto que mais quero entender é o objeto da proposta formativa: a oficina ensina o ensino híbrido ou entrega conteúdo de vigilante em formato híbrido? Também vale amarrar melhor o Gem e o podcast ao mesmo público e sustentar a proposta com fontes e normas da formação de vigilantes.",
-                "pergunta": "Se pudesse converter hoje uma disciplina real da Academia Luger para o formato híbrido, qual escolheria e o que ficaria on-line e presencial?",
-                "texto": "Elicharle, parabéns pelo percurso. Seu desafio nasce de uma realidade que você conhece bem: 15 anos na segurança privada, com a Pedagogia ajudando a olhar para o problema do vigilante que sai do plantão e precisa assistir aula de dia. Gostei muito da P3, com 20 horas bem distribuídas, espaços, tempos e papéis de aluno e professor claros. Gostei também do cuidado de manter presenciais o tiro e a defesa pessoal e de lembrar que a tecnologia não substitui o professor, o que aparece até nos limites do seu Gem. Um ponto essencial para o seu trabalho crescer: fiquei com dúvida sobre o objeto da proposta formativa. A oficina ensina o ensino híbrido ou entrega conteúdo do curso de vigilante em formato híbrido? E vale amarrar o podcast, o Gem e a oficina ao mesmo público e apoiar a proposta em fontes e normas da formação de vigilantes. Então minha pergunta é: se você pudesse converter hoje uma disciplina real da Academia Luger para o formato híbrido, qual escolheria e o que ficaria on-line e presencial?"
-              },
               "p6_biblioteca": {
                 "titulo": "Implementação de um modelo de ensino híbrido nas academias de vigilantes, utilizando tecnologias digitais para tornar a aprendizagem mais flexível, eficiente e alinhada às exigências da formação profissional",
-                "titulo_ok": true,
                 "resumo_ok": true,
-                "palavras_chave_ok": true,
-                "comentario": "Título, resumo (183 palavras) e três palavras-chave presentes no PDF. A conferência automática capturou um trecho do post como título e um 'S:' antes da primeira palavra-chave, então vale abrir o PDF e conferir. O título é longo, repete a pergunta-desafio e fala em 'implementação', o que pode superestimar o trabalho, já que não houve aplicação. Considerar algo como 'Ensino híbrido na formação de vigilantes: proposta formativa e recursos digitais', o que não é obrigatório. O resumo descreve bem o percurso, mas não cita os testes do agente nem as limitações. Não há referências nem abstract em inglês no PDF, o que só importa se o repositório exigir. A seção de ferramentas ainda tem texto-modelo ('preencher conforme exemplos') e deve ser limpa antes do depósito."
+                "titulo_ok": true,
+                "comentario": "Título, resumo (183 palavras) e três palavras-chave presentes no PDF. A conferência automática capturou um trecho do post como título e um 'S:' antes da primeira palavra-chave, então vale abrir o PDF e conferir. O título é longo, repete a pergunta-desafio e fala em 'implementação', o que pode superestimar o trabalho, já que não houve aplicação. Considerar algo como 'Ensino híbrido na formação de vigilantes: proposta formativa e recursos digitais', o que não é obrigatório. O resumo descreve bem o percurso, mas não cita os testes do agente nem as limitações. Não há referências nem abstract em inglês no PDF, o que só importa se o repositório exigir. A seção de ferramentas ainda tem texto-modelo ('preencher conforme exemplos') e deve ser limpa antes do depósito.",
+                "palavras_chave_ok": true
               },
+              "pontos_fortes": [
+                {
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P6"
+                  ],
+                  "texto": "Desafio autêntico, enraizado na experiência de 15 anos do estudante na segurança privada. A pergunta se mantém idêntica da P1 à P6 e o problema (plantão noturno seguido de aula diurna) é concreto e bem explicado."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "texto": "P3 muito bem estruturada: carga horária equilibrada e consistente (12 h on-line, 8 h presenciais), quadro de dinâmica com espaço, atividade, duração e papéis de aluno e professor, estratégias variadas e atividade integradora final."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Preocupação constante em manter presenciais as práticas obrigatórias (tiro, defesa pessoal) e em afirmar que a tecnologia não substitui o professor, tema repetido em P2, P3, P4, P5 e P6."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "texto": "Instruções do Gem prudentes: não inventar leis, recomendar verificar fontes oficiais, não declarar que a Luger já adota o híbrido, tom e formato definidos. A P5 reconhece que o agente é só uma parte da solução e que depende de infraestrutura e preparação dos instrutores."
+                },
+                {
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Transparência no uso de IA bem descrita na P2, P3, P5 e P6, com indicação do que foi pedido à ferramenta e do que o estudante revisou. A P6 mostra senso crítico ('as respostas geradas por IA precisam ser analisadas, verificadas e adaptadas')."
+                },
+                {
+                  "ps": [
+                    "P4"
+                  ],
+                  "texto": "Relato de produção do podcast honesto, com dificuldades específicas (sincronizar narração, música de fundo, limite de 5 minutos) e o modo como as resolveu (testes, linha do tempo, cortes)."
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (https://youtu.be/K2_2ZoKXkxw): não assistido; conferir duração, imagens, duas ideias de solução e coerência com o roteiro.",
+                "Podcast da P4 (links do Google Drive, áudio animado e só áudio): não abriu (fetch failed); ouvir um trecho e conferir se respeita os 5 minutos.",
+                "Gem VigiaEduca (P5): o link não foi aberto e não se sabe se é do Gem ou de uma conversa compartilhada; conferir instruções e base de conhecimento.",
+                "Capturas de tela do teste do agente na P5 e demais imagens dos posts (todas as 'imagem' das P1 a P6 não foram lidas), que podem conter evidências dos testes.",
+                "Seção 'Sobre mim' do Padlet vazia e ausência de 'Finalização'.",
+                "PDF original da P6: conferir título e palavras-chave por causa da leitura automática com falha."
+              ],
               "alertas_pre_banca": [
                 {
                   "texto": "Divergência de orientador: P1 a P5 trazem 'Luís Henrique Lindner' no cabeçalho, enquanto a P6 e a identificação oficial trazem 'Douglas Paulesky Juliani'. Confirmar qual é o orientador correto para evitar constrangimento ao vivo e verificar se algum documento precisa de correção.",
@@ -1115,18 +1122,8 @@
                   "texto": "O PDF da P5 tem campos aparentemente vazios (3.4 ferramenta padrão, justificativa de 3.6, 'o que ainda precisa melhorar' e 'ajustes realizados') e trechos de modelo. Verificar com o orientador se são falhas de leitura do PDF ou ausência real de conteúdo, pois isso afeta a avaliação do C6.",
                   "contatar": "orientador"
                 }
-              ],
-              "nao_verificado": [
-                "Vídeo da P2 (https://youtu.be/K2_2ZoKXkxw): não assistido; conferir duração, imagens, duas ideias de solução e coerência com o roteiro.",
-                "Podcast da P4 (links do Google Drive, áudio animado e só áudio): não abriu (fetch failed); ouvir um trecho e conferir se respeita os 5 minutos.",
-                "Gem VigiaEduca (P5): o link não foi aberto e não se sabe se é do Gem ou de uma conversa compartilhada; conferir instruções e base de conhecimento.",
-                "Capturas de tela do teste do agente na P5 e demais imagens dos posts (todas as 'imagem' das P1 a P6 não foram lidas), que podem conter evidências dos testes.",
-                "Seção 'Sobre mim' do Padlet vazia e ausência de 'Finalização'.",
-                "PDF original da P6: conferir título e palavras-chave por causa da leitura automática com falha."
               ]
             },
-            "em": "2026-12-09T00:22:16.922Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "hashLeitura": "2ff61305413950de"
           },
           "leitura": {
