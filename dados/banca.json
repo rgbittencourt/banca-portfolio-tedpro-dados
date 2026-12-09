@@ -4868,214 +4868,192 @@
           "nome": "",
           "bloco": 2,
           "fatos": {
-            "identificacao": {
-              "nome": "Bruno Gomes de Carvalho",
-              "nomeDe": "P6",
-              "matricula": "20261400039",
-              "orientador": "Prof. Rogerio Goncalves Bittencourt",
-              "orientadorDe": "P6",
-              "titulo": "Uso de jogos eletrônicos e não eletrônicos em sala de aula para desenvolver a concentração, a memória, a atenção e o raciocínio lógico dos estudantes",
-              "tituloDe": "P6",
-              "tituloPadlet": "Tecnologias Aplicadas a Educação Profissional"
-            },
-            "ps": [
-              {
-                "p": "P1",
-                "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 2,
-                "lidos": 0,
-                "naoLidos": [
-                  {
-                    "nome": "Bruno_Carvalho__Portf_lio_Educacional.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-29T14:39:47.570Z"
-                  },
-                  {
-                    "nome": "P1_Tecnologias_Aplicadas_a_Educa__o_Profissional.pdf",
-                    "tipo": "PDF sem texto (provavelmente imagem ou escaneado)",
-                    "lido": false
-                  }
-                ],
-                "links": [],
-                "caracteres": 386,
-                "itens": [
-                  {
-                    "item": "Documento do desafio legível",
-                    "ok": false
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-06T19:10:31.915Z"
-              },
-              {
-                "p": "P2",
-                "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "Apresentando_Meu_Desafio_Acad_mico.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-06T19:15:41.521Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 5474,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": false
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-06T19:15:41.521Z"
-              },
-              {
-                "p": "P3",
-                "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "Meu_Desafio__Jogos_e_Aprendizagem.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-29T17:12:08.769Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 4807,
-                "itens": [
-                  {
-                    "item": "Plano de formação legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-11-29T17:12:24.445Z"
-              },
-              {
-                "p": "P4",
-                "nome": "Podcast",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "Podcast_Jogos_que_Ensinam__Aprender_Brincando.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-29T18:04:38.189Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 9254,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": false
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-11-29T18:07:15.362Z"
-              },
-              {
-                "p": "P5",
-                "nome": "Agente de IA",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "LudoMestre_EI__AI_Powered_Learning_Adventures.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-29T18:41:17.470Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 16720,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": false
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-06T19:12:35.739Z"
-              },
-              {
-                "p": "P6",
-                "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "P6___Relato_de_Experi_ncia_Educacional.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-29T19:29:59.539Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 15795,
-                "itens": [
-                  {
-                    "item": "PDF do relato legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-11-29T19:30:41.102Z"
-              }
-            ],
-            "completas": 2,
-            "presentes": 6,
-            "pergunta": "Como implementar esses jogos de forma eficaz e tornar a aprendizagem mais dinâmica e participativa?",
-            "coerenciaLexical": {
-              "P2": 88,
-              "P3": 58,
-              "P4": 73,
-              "P5": 88,
-              "P6": 91
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
             },
             "p6": {
-              "temTexto": true,
-              "titulo": "Nome completo: BRUNO GOMES DE CARVALHO",
               "resumo": true,
-              "palavrasResumo": 200,
+              "titulo": "Nome completo: BRUNO GOMES DE CARVALHO",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": false,
               "palavrasChave": [
                 "Jogos educativos",
                 "Habilidades cognitivas",
                 "Mediação pedagógica"
               ],
-              "abstract": false,
-              "referencias": false
+              "palavrasResumo": 200
             },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": false,
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Documento do desafio legível"
+                  }
+                ],
+                "lidos": 0,
+                "links": [],
+                "posts": 2,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "Bruno_Carvalho__Portf_lio_Educacional.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-29T14:39:47.570Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "P1_Tecnologias_Aplicadas_a_Educa__o_Profissional.pdf",
+                    "tipo": "PDF sem texto (provavelmente imagem ou escaneado)"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 386,
+                "ultimaData": "2026-12-06T19:10:31.915Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": false,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "Apresentando_Meu_Desafio_Acad_mico.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-06T19:15:41.521Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 5474,
+                "ultimaData": "2026-12-06T19:15:41.521Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "Meu_Desafio__Jogos_e_Aprendizagem.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-29T17:12:08.769Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 4807,
+                "ultimaData": "2026-11-29T17:12:24.445Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": false,
+                    "item": "Podcast (link ou áudio)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "Podcast_Jogos_que_Ensinam__Aprender_Brincando.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-29T18:04:38.189Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 9254,
+                "ultimaData": "2026-11-29T18:07:15.362Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "LudoMestre_EI__AI_Powered_Learning_Adventures.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-29T18:41:17.470Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 16720,
+                "ultimaData": "2026-12-06T19:12:35.739Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "PDF do relato legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "P6___Relato_de_Experi_ncia_Educacional.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-29T19:29:59.539Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 15795,
+                "ultimaData": "2026-11-29T19:30:41.102Z"
+              }
+            ],
             "alertas": [
               {
                 "nivel": "medio",
@@ -5098,219 +5076,241 @@
                 "texto": "O título do Padlet (\"Tecnologias Aplicadas a Educação Profissional\") é diferente do título da P6 (\"Uso de jogos eletrônicos e não eletrônicos em sala de aula para desenvolver a co\")."
               }
             ],
-            "versaoIdent": 3
+            "pergunta": "Como implementar esses jogos de forma eficaz e tornar a aprendizagem mais dinâmica e participativa?",
+            "completas": 2,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Bruno Gomes de Carvalho",
+              "nomeDe": "P6",
+              "titulo": "Uso de jogos eletrônicos e não eletrônicos em sala de aula para desenvolver a concentração, a memória, a atenção e o raciocínio lógico dos estudantes",
+              "tituloDe": "P6",
+              "matricula": "20261400039",
+              "orientador": "Prof. Rogerio Goncalves Bittencourt",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Tecnologias Aplicadas a Educação Profissional"
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 88,
+              "P3": 58,
+              "P4": 73,
+              "P5": 88,
+              "P6": 91
+            }
           },
           "ordem": 7,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:29:00.523Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-09T00:29:13.222Z"
           },
           "analise": null,
           "leitura": {
-            "titulo": "Tecnologias Aplicadas a Educação Profissional",
-            "descricao": "TCC do Curso de Especialização em Tecnologias para Educação Profissional.",
+            "extras": {
+              "sobre": "Meu nome é Bruno Carvalho. Sou cabo da Polícia Militar do Estado do Piauí, sou formado em Direito, Administração e Segurança do Trabalho e atualmente estou em busca de novos conhecimentos e experiências que contribuam para o meu crescimento pessoal e profissional.\n Tenho como objetivo me tornar um oficial da PMPI, aprimorando minhas competências de liderança, disciplina, responsabilidade, trabalho em equipe e especialmente a capacidade de ensino para participação em cursos. Acredito que o respeito, a dedicação e o companheirismo são muito importantes para alcançar bons resultados e construir uma carreira sólida.\n Estou sempre disposto a aprender, superar desafios e contribuir para o grupo, meu objetivo é honrar a instituição à qual pertenço e me profissionalizar cada vez mais.",
+              "semLugar": "",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-09T00:29:11.134Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Sobre mim:",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Sobre mim:"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               }
             ],
-            "totalPosts": 13,
+            "titulo": "Tecnologias Aplicadas a Educação Profissional",
             "conteudo": {
               "P1": {
-                "posts": 2,
-                "fontes": [
-                  {
-                    "nome": "Bruno_Carvalho__Portf_lio_Educacional.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-29T14:39:47.570Z"
-                  },
-                  {
-                    "nome": "P1_Tecnologias_Aplicadas_a_Educa__o_Profissional.pdf",
-                    "tipo": "PDF sem texto (provavelmente imagem ou escaneado)",
-                    "lido": false
-                  }
-                ],
-                "links": [],
                 "datas": [
                   "2026-11-29T14:39:47.570Z",
                   "2026-12-06T19:10:31.915Z"
                 ],
-                "caracteres": 386
-              },
-              "P2": {
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
+                    "nome": "Bruno_Carvalho__Portf_lio_Educacional.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-29T14:39:47.570Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "P1_Tecnologias_Aplicadas_a_Educa__o_Profissional.pdf",
+                    "tipo": "PDF sem texto (provavelmente imagem ou escaneado)"
+                  }
+                ],
+                "caracteres": 386
+              },
+              "P2": {
+                "datas": [
+                  "2026-11-29T16:48:14.940Z",
+                  "2026-12-06T19:15:41.521Z"
+                ],
+                "links": [],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": false,
                     "nome": "Apresentando_Meu_Desafio_Acad_mico.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-06T19:15:41.521Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P2___Roteiro_do_video_do_desafio___Bruno_Carvalho.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 2,
                     "caracteres": 4798,
                     "publicadoEm": "2026-11-29T16:48:14.940Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-29T16:48:14.940Z",
-                  "2026-12-06T19:15:41.521Z"
-                ],
                 "caracteres": 5474
               },
               "P3": {
+                "datas": [
+                  "2026-11-29T17:12:08.769Z",
+                  "2026-11-29T17:12:24.445Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "Meu_Desafio__Jogos_e_Aprendizagem.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-11-29T17:12:08.769Z"
                   },
                   {
+                    "lido": true,
                     "nome": "Proposta_formativa_preenchida.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 3,
                     "caracteres": 4392,
                     "publicadoEm": "2026-11-29T17:12:24.445Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-29T17:12:08.769Z",
-                  "2026-11-29T17:12:24.445Z"
-                ],
                 "caracteres": 4807
               },
               "P4": {
+                "datas": [
+                  "2026-11-29T18:04:38.189Z",
+                  "2026-11-29T18:07:15.362Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "Podcast_Jogos_que_Ensinam__Aprender_Brincando.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-11-29T18:04:38.189Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P4_Bruno_Gomes_de_Carvalho_Preenchido.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 6,
                     "caracteres": 8722,
                     "publicadoEm": "2026-11-29T18:07:15.362Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-29T18:04:38.189Z",
-                  "2026-11-29T18:07:15.362Z"
-                ],
                 "caracteres": 9254
               },
               "P5": {
+                "datas": [
+                  "2026-11-29T18:41:17.470Z",
+                  "2026-12-06T19:12:35.739Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "LudoMestre_EI__AI_Powered_Learning_Adventures.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-11-29T18:41:17.470Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P5___Intera__o_com_Agente_de_IA___Bruno_Gomes_de_Carvalho.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 9,
                     "caracteres": 16156,
                     "publicadoEm": "2026-12-06T19:12:35.739Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-29T18:41:17.470Z",
-                  "2026-12-06T19:12:35.739Z"
-                ],
                 "caracteres": 16720
               },
               "P6": {
+                "datas": [
+                  "2026-11-29T19:29:59.539Z",
+                  "2026-11-29T19:30:41.102Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "P6___Relato_de_Experi_ncia_Educacional.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-11-29T19:29:59.539Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P6_Relato_de_experiencia_Bruno_Gomes_de_Carvalho__1_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 6,
                     "caracteres": 15029,
                     "publicadoEm": "2026-11-29T19:30:41.102Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-29T19:29:59.539Z",
-                  "2026-11-29T19:30:41.102Z"
-                ],
                 "caracteres": 15795
               }
             },
-            "extras": {
-              "sobre": "Meu nome é Bruno Carvalho. Sou cabo da Polícia Militar do Estado do Piauí, sou formado em Direito, Administração e Segurança do Trabalho e atualmente estou em busca de novos conhecimentos e experiências que contribuam para o meu crescimento pessoal e profissional.\n Tenho como objetivo me tornar um oficial da PMPI, aprimorando minhas competências de liderança, disciplina, responsabilidade, trabalho em equipe e especialmente a capacidade de ensino para participação em cursos. Acredito que o respeito, a dedicação e o companheirismo são muito importantes para alcançar bons resultados e construir uma carreira sólida.\n Estou sempre disposto a aprender, superar desafios e contribuir para o grupo, meu objetivo é honrar a instituição à qual pertenço e me profissionalizar cada vez mais.",
-              "finalizacao": "",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-09T00:29:11.134Z",
-            "origem": "padlet-publico"
+            "descricao": "TCC do Curso de Especialização em Tecnologias para Educação Profissional.",
+            "totalPosts": 13
           },
           "criadoEm": "2026-12-09T00:17:48.577Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "nomeDigitado": false
         }
       ]
     },
