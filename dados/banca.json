@@ -8447,8 +8447,8 @@
           "ordem": 4,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:02:59.725Z",
-            "etapa": "na fila"
+            "etapa": "lendo o Padlet e os documentos",
+            "desde": "2026-12-09T00:07:33.922Z"
           },
           "analise": null,
           "leitura": null,
