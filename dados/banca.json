@@ -9299,167 +9299,145 @@
           "nome": "",
           "bloco": 2,
           "fatos": {
-            "identificacao": {
-              "nome": "Seu Rhayanne Silva de Lima",
-              "nomeDe": "P6",
-              "matricula": "20261400069",
-              "orientador": "Marcela Kruger Corrêa",
-              "orientadorDe": "P6",
-              "titulo": "Alfabetização digital de adultos e idosos da comunidade de Indiara por meio de tecnologias e recursos educacionais digitais",
-              "tituloDe": "P6",
-              "tituloPadlet": "Meu Desafio"
-            },
-            "ps": [
-              {
-                "p": "P1",
-                "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 8943,
-                "itens": [
-                  {
-                    "item": "Documento do desafio legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-08T19:11:07.360Z"
-              },
-              {
-                "p": "P2",
-                "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 5798,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": false
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-08T19:12:50.405Z"
-              },
-              {
-                "p": "P3",
-                "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 10553,
-                "itens": [
-                  {
-                    "item": "Plano de formação legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-08T19:09:52.144Z"
-              },
-              {
-                "p": "P4",
-                "nome": "Podcast",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 12524,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": false
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-08T19:14:01.466Z"
-              },
-              {
-                "p": "P5",
-                "nome": "Agente de IA",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 11846,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": false
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-08T19:14:44.534Z"
-              },
-              {
-                "p": "P6",
-                "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 29924,
-                "itens": [
-                  {
-                    "item": "PDF do relato legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-08T19:15:26.128Z"
-              }
-            ],
-            "completas": 3,
-            "presentes": 6,
-            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
-            "coerenciaLexical": {
-              "P2": 59,
-              "P3": 56,
-              "P4": 59,
-              "P5": 63,
-              "P6": 71
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
             },
             "p6": {
-              "temTexto": true,
-              "titulo": "P6 · Relato da minha experiência.",
               "resumo": true,
-              "palavrasResumo": 196,
+              "titulo": "P6 · Relato da minha experiência.",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": false,
               "palavrasChave": [
                 "Alfabetização digital",
                 "Inclusão digital",
                 "Tecnologias educacionais"
               ],
-              "abstract": false,
-              "referencias": false
+              "palavrasResumo": 196
             },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": false,
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Documento do desafio legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 8943,
+                "ultimaData": "2026-12-08T19:11:07.360Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": false,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": false,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 5798,
+                "ultimaData": "2026-12-08T19:12:50.405Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 10553,
+                "ultimaData": "2026-12-08T19:09:52.144Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": false,
+                    "item": "Podcast (link ou áudio)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": false,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 12524,
+                "ultimaData": "2026-12-08T19:14:01.466Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": false,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 11846,
+                "ultimaData": "2026-12-08T19:14:44.534Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "PDF do relato legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 29924,
+                "ultimaData": "2026-12-08T19:15:26.128Z"
+              }
+            ],
             "alertas": [
               {
                 "nivel": "medio",
@@ -9474,180 +9452,202 @@
                 "texto": "P5: falta link do agente (gem)."
               }
             ],
-            "versaoIdent": 3
+            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
+            "completas": 3,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Seu Rhayanne Silva de Lima",
+              "nomeDe": "P6",
+              "titulo": "Alfabetização digital de adultos e idosos da comunidade de Indiara por meio de tecnologias e recursos educacionais digitais",
+              "tituloDe": "P6",
+              "matricula": "20261400069",
+              "orientador": "Marcela Kruger Corrêa",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Meu Desafio"
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 59,
+              "P3": 56,
+              "P4": 59,
+              "P5": 63,
+              "P6": 71
+            }
           },
           "ordem": 5,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:09:37.425Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-09T00:09:54.629Z"
           },
           "analise": null,
           "leitura": {
-            "titulo": "Meu Desafio",
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "extras": {
+              "sobre": "Rhayanne · Olá, tenho 24 anos, sou goiana, técnica em administração e engenheira de software. Atualmente sou servidora pública municipal na área da saúde. Após um ano parada, estou buscando retomar minha rotina de estudos para concursos e turbinando meu currículo acadêmico, enquanto tento encontrar minha vocação profissional.",
+              "semLugar": "",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-09T00:09:53.633Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Sobre Mim",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Sobre Mim"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               }
             ],
-            "totalPosts": 7,
+            "titulo": "Meu Desafio",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-12-08T19:11:07.360Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "C_pia_de_P1___Meu_desafio__Rhayanne___1_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 4,
                     "caracteres": 8845,
                     "publicadoEm": "2026-12-08T19:11:07.360Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-08T19:11:07.360Z"
-                ],
                 "caracteres": 8943
               },
               "P2": {
+                "datas": [
+                  "2026-12-08T19:12:50.405Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "C_pia_de_P2___Roteiro_do_video_do_desafio__RHAYANNE___1_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 3,
                     "caracteres": 5653,
                     "publicadoEm": "2026-12-08T19:12:50.405Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-08T19:12:50.405Z"
-                ],
                 "caracteres": 5798
               },
               "P3": {
+                "datas": [
+                  "2026-12-08T19:09:52.144Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P3__1_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 6,
                     "caracteres": 10479,
                     "publicadoEm": "2026-12-08T19:09:52.144Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-08T19:09:52.144Z"
-                ],
                 "caracteres": 10553
               },
               "P4": {
+                "datas": [
+                  "2026-12-08T19:14:01.466Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "C_pia_de_P4_TEMPLATE_PODCAST_TEDPRO__rhayanne__docx__1_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 10,
                     "caracteres": 12400,
                     "publicadoEm": "2026-12-08T19:14:01.466Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-08T19:14:01.466Z"
-                ],
                 "caracteres": 12524
               },
               "P5": {
+                "datas": [
+                  "2026-12-08T19:14:44.534Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "C_pia_de_P5___Intera__o_com_Agente_de_IA___RHAYANNE.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 9,
                     "caracteres": 11744,
                     "publicadoEm": "2026-12-08T19:14:44.534Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-08T19:14:44.534Z"
-                ],
                 "caracteres": 11846
               },
               "P6": {
+                "datas": [
+                  "2026-12-08T19:15:26.128Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "C_pia_de_P6___Modelo_relato_de_experi_ncia_Tedpro.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 12,
                     "caracteres": 29813,
                     "publicadoEm": "2026-12-08T19:15:26.128Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-08T19:15:26.128Z"
-                ],
                 "caracteres": 29924
               }
             },
-            "extras": {
-              "sobre": "Rhayanne · Olá, tenho 24 anos, sou goiana, técnica em administração e engenheira de software. Atualmente sou servidora pública municipal na área da saúde. Após um ano parada, estou buscando retomar minha rotina de estudos para concursos e turbinando meu currículo acadêmico, enquanto tento encontrar minha vocação profissional.",
-              "finalizacao": "",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-09T00:09:53.633Z",
-            "origem": "padlet-publico"
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "totalPosts": 7
           },
           "criadoEm": "2026-12-09T00:02:57.646Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "nomeDigitado": false
         }
       ]
     }
