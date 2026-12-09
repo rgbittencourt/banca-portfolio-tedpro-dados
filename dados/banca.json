@@ -210,8 +210,8 @@
           "ordem": 1,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:17:52.625Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-09T00:18:15.921Z"
           },
           "analise": null,
           "leitura": {
@@ -407,225 +407,203 @@
           "nome": "",
           "bloco": 1,
           "fatos": {
-            "identificacao": {
-              "nome": "Elicharle Rodrigues de Souza",
-              "nomeDe": "P6",
-              "matricula": "20261400086",
-              "orientador": "Douglas Paulesky Juliani",
-              "orientadorDe": "P6",
-              "titulo": "Implementação de um modelo de ensino híbrido nas academias de vigilantes, utilizando tecnologias digitais para tornar a aprendizagem mais flexível, eficiente e alinhada às exigências da formação profissional",
-              "tituloDe": "P6",
-              "tituloPadlet": "\"Ensino Híbrido e Tecnologias Digitais na Formação de Vigilantes: Uma Proposta de Inovação na Educação Profissional e Tecnológica\""
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "p6": {
+              "resumo": true,
+              "titulo": "Essa atividade foi uma oportunidade de revisar minha trajetória ao longo do curso e perceber minha evolução no uso das tecnologias digitais. Também enfrentei o desafio de organizar os materiais e relacioná-los à proposta",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": false,
+              "palavrasChave": [
+                "S: Ensino Híbrido",
+                "Tecnologias Digitais",
+                "Formação de Vigilantes"
+              ],
+              "palavrasResumo": 183
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Documento do desafio legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "image_a09a0ee2.jpg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T15:50:02.134Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 6492,
-                "itens": [
-                  {
-                    "item": "Documento do desafio legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-12-07T15:50:02.134Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 3,
-                "lidos": 1,
-                "naoLidos": [
+                "itens": [
                   {
-                    "nome": "image_db11371f.jpg",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T15:52:38.238Z"
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Vídeo (link ou arquivo)"
                   }
                 ],
+                "lidos": 1,
                 "links": [
                   {
                     "url": "https://youtu.be/K2_2ZoKXkxw",
                     "tipo": "vídeo"
                   }
                 ],
-                "caracteres": 5917,
-                "itens": [
+                "posts": 3,
+                "completo": true,
+                "naoLidos": [
                   {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": true
+                    "lido": false,
+                    "nome": "image_db11371f.jpg",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T15:52:38.238Z"
                   }
                 ],
-                "completo": true,
+                "presente": true,
+                "caracteres": 5917,
                 "ultimaData": "2026-12-08T03:01:25.818Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "image_838acf97.jpg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T15:53:30.073Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 7518,
-                "itens": [
-                  {
-                    "item": "Plano de formação legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-12-08T02:43:11.826Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
+                "itens": [
                   {
-                    "nome": "image_fb708882.jpg",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T15:58:28.194Z"
+                    "ok": true,
+                    "item": "Roteiro legível"
                   },
                   {
-                    "nome": "https://drive.google.com/file/d/1-WaAZ7CXvolCoon3Woha-mWYttsvsNti/view",
-                    "tipo": "Google Drive",
-                    "lido": false,
-                    "erro": "fetch failed"
+                    "ok": false,
+                    "item": "Podcast (link ou áudio)"
                   }
                 ],
+                "lidos": 1,
                 "links": [
                   {
                     "url": "https://drive.google.com/file/d/1-WaAZ7CXvolCoon3Woha-mWYttsvsNti/view",
                     "tipo": "Google Drive"
                   }
                 ],
-                "caracteres": 11939,
-                "itens": [
+                "posts": 2,
+                "completo": false,
+                "naoLidos": [
                   {
-                    "item": "Roteiro legível",
-                    "ok": true
+                    "lido": false,
+                    "nome": "image_fb708882.jpg",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T15:58:28.194Z"
                   },
                   {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": false
+                    "erro": "fetch failed",
+                    "lido": false,
+                    "nome": "https://drive.google.com/file/d/1-WaAZ7CXvolCoon3Woha-mWYttsvsNti/view",
+                    "tipo": "Google Drive"
                   }
                 ],
-                "completo": false,
+                "presente": true,
+                "caracteres": 11939,
                 "ultimaData": "2026-12-07T15:58:28.194Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": false,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "image_b1c7f79.jpg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T15:58:57.974Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 16889,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": false
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
-                "completo": false,
                 "ultimaData": "2026-12-08T03:40:11.793Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "PDF do relato legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "image_194d37a7.jpg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T16:03:04.439Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 17576,
-                "itens": [
-                  {
-                    "item": "PDF do relato legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-12-07T16:03:04.439Z"
               }
             ],
-            "completas": 4,
-            "presentes": 6,
-            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
-            "coerenciaLexical": {
-              "P2": 58,
-              "P3": 46,
-              "P4": 59,
-              "P5": 55,
-              "P6": 70
-            },
-            "p6": {
-              "temTexto": true,
-              "titulo": "Essa atividade foi uma oportunidade de revisar minha trajetória ao longo do curso e perceber minha evolução no uso das tecnologias digitais. Também enfrentei o desafio de organizar os materiais e relacioná-los à proposta",
-              "resumo": true,
-              "palavrasResumo": 183,
-              "palavrasChave": [
-                "S: Ensino Híbrido",
-                "Tecnologias Digitais",
-                "Formação de Vigilantes"
-              ],
-              "abstract": false,
-              "referencias": false
-            },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": false,
-            "temFinalizacao": false,
             "alertas": [
               {
                 "nivel": "medio",
@@ -640,7 +618,29 @@
                 "texto": "Sem seção \"Sobre mim\" no Padlet."
               }
             ],
-            "versaoIdent": 3
+            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
+            "completas": 4,
+            "presentes": 6,
+            "temSobreMim": false,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Elicharle Rodrigues de Souza",
+              "nomeDe": "P6",
+              "titulo": "Implementação de um modelo de ensino híbrido nas academias de vigilantes, utilizando tecnologias digitais para tornar a aprendizagem mais flexível, eficiente e alinhada às exigências da formação profissional",
+              "tituloDe": "P6",
+              "matricula": "20261400086",
+              "orientador": "Douglas Paulesky Juliani",
+              "orientadorDe": "P6",
+              "tituloPadlet": "\"Ensino Híbrido e Tecnologias Digitais na Formação de Vigilantes: Uma Proposta de Inovação na Educação Profissional e Tecnológica\""
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 58,
+              "P3": 46,
+              "P4": 59,
+              "P5": 55,
+              "P6": 70
+            }
           },
           "ordem": 2,
           "aoVivo": null,
@@ -650,89 +650,82 @@
           },
           "analise": null,
           "leitura": {
-            "titulo": "\"Ensino Híbrido e Tecnologias Digitais na Formação de Vigilantes: Uma Proposta de Inovação na Educação Profissional e Tecnológica\".",
-            "descricao": "TCC do curso de Especialização em Técnologias para Educação Profissional - 2026",
+            "extras": {
+              "sobre": "",
+              "semLugar": "",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-09T00:18:14.824Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Sobre mim",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Sobre mim"
               },
               {
-                "titulo": "P1 - Descobrindo meu Desafio.",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1 - Descobrindo meu Desafio."
               },
               {
-                "titulo": "P2 – Apresentando meu Desafio",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2 – Apresentando meu Desafio"
               },
               {
-                "titulo": "P3-  Desafio como proposta formativa",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3-  Desafio como proposta formativa"
               },
               {
-                "titulo": "P4 - Desafio do Podcast",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4 - Desafio do Podcast"
               },
               {
-                "titulo": "P5 - Mediação com o agente de IA.",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5 - Mediação com o agente de IA."
               },
               {
-                "titulo": "P6 - Relato de Experiencia",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6 - Relato de Experiencia"
               }
             ],
-            "totalPosts": 14,
+            "titulo": "\"Ensino Híbrido e Tecnologias Digitais na Formação de Vigilantes: Uma Proposta de Inovação na Educação Profissional e Tecnológica\".",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-12-07T02:29:41.499Z",
+                  "2026-12-07T15:50:02.134Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "image_a09a0ee2.jpg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T15:50:02.134Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P1___PORTF_LIO.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 3,
                     "caracteres": 5683,
                     "publicadoEm": "2026-12-07T02:29:41.499Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-07T02:29:41.499Z",
-                  "2026-12-07T15:50:02.134Z"
-                ],
                 "caracteres": 6492
               },
               "P2": {
-                "posts": 3,
-                "fontes": [
-                  {
-                    "nome": "image_db11371f.jpg",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T15:52:38.238Z"
-                  },
-                  {
-                    "nome": "P2___Roteiro_do_video_do_desafio___corrigido.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 3,
-                    "caracteres": 4909,
-                    "publicadoEm": "2026-12-08T03:01:25.818Z"
-                  }
+                "datas": [
+                  "2026-12-07T02:21:34.874Z",
+                  "2026-12-07T15:52:38.238Z",
+                  "2026-12-08T03:01:25.818Z"
                 ],
                 "links": [
                   {
@@ -740,61 +733,54 @@
                     "tipo": "vídeo"
                   }
                 ],
-                "datas": [
-                  "2026-12-07T02:21:34.874Z",
-                  "2026-12-07T15:52:38.238Z",
-                  "2026-12-08T03:01:25.818Z"
+                "posts": 3,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "image_db11371f.jpg",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T15:52:38.238Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P2___Roteiro_do_video_do_desafio___corrigido.pdf",
+                    "tipo": "PDF",
+                    "paginas": 3,
+                    "caracteres": 4909,
+                    "publicadoEm": "2026-12-08T03:01:25.818Z"
+                  }
                 ],
                 "caracteres": 5917
               },
               "P3": {
+                "datas": [
+                  "2026-12-07T15:53:30.073Z",
+                  "2026-12-08T02:43:11.826Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "image_838acf97.jpg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T15:53:30.073Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P3___Modelo_da_proposta_formativa_para_o_seu_desafio_corrigido.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 4,
                     "caracteres": 6543,
                     "publicadoEm": "2026-12-08T02:43:11.826Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-07T15:53:30.073Z",
-                  "2026-12-08T02:43:11.826Z"
-                ],
                 "caracteres": 7518
               },
               "P4": {
-                "posts": 2,
-                "fontes": [
-                  {
-                    "nome": "image_fb708882.jpg",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T15:58:28.194Z"
-                  },
-                  {
-                    "nome": "P4___Podcast___Roteiro.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 8,
-                    "caracteres": 11039,
-                    "publicadoEm": "2026-12-07T02:27:52.697Z"
-                  },
-                  {
-                    "nome": "https://drive.google.com/file/d/1-WaAZ7CXvolCoon3Woha-mWYttsvsNti/view",
-                    "tipo": "Google Drive",
-                    "lido": false,
-                    "erro": "fetch failed"
-                  }
+                "datas": [
+                  "2026-12-07T02:27:52.697Z",
+                  "2026-12-07T15:58:28.194Z"
                 ],
                 "links": [
                   {
@@ -802,77 +788,91 @@
                     "tipo": "Google Drive"
                   }
                 ],
-                "datas": [
-                  "2026-12-07T02:27:52.697Z",
-                  "2026-12-07T15:58:28.194Z"
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "image_fb708882.jpg",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T15:58:28.194Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P4___Podcast___Roteiro.pdf",
+                    "tipo": "PDF",
+                    "paginas": 8,
+                    "caracteres": 11039,
+                    "publicadoEm": "2026-12-07T02:27:52.697Z"
+                  },
+                  {
+                    "erro": "fetch failed",
+                    "lido": false,
+                    "nome": "https://drive.google.com/file/d/1-WaAZ7CXvolCoon3Woha-mWYttsvsNti/view",
+                    "tipo": "Google Drive"
+                  }
                 ],
                 "caracteres": 11939
               },
               "P5": {
+                "datas": [
+                  "2026-12-07T15:58:57.974Z",
+                  "2026-12-08T03:40:11.793Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "image_b1c7f79.jpg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T15:58:57.974Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P5___Intera__o_com_Agente_de_IA_pronto.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 8,
                     "caracteres": 16094,
                     "publicadoEm": "2026-12-08T03:40:11.793Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-07T15:58:57.974Z",
-                  "2026-12-08T03:40:11.793Z"
-                ],
                 "caracteres": 16889
               },
               "P6": {
+                "datas": [
+                  "2026-12-07T15:27:42.061Z",
+                  "2026-12-07T16:03:04.439Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "image_194d37a7.jpg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T16:03:04.439Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P6___Modelo_relato_de_experi_ncia_Tedpro.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 7,
                     "caracteres": 16759,
                     "publicadoEm": "2026-12-07T15:27:42.061Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-07T15:27:42.061Z",
-                  "2026-12-07T16:03:04.439Z"
-                ],
                 "caracteres": 17576
               }
             },
-            "extras": {
-              "sobre": "",
-              "finalizacao": "",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-09T00:18:14.824Z",
-            "origem": "padlet-publico"
+            "descricao": "TCC do curso de Especialização em Técnologias para Educação Profissional - 2026",
+            "totalPosts": 14
           },
           "criadoEm": "2026-12-09T00:17:48.577Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "nomeDigitado": false
         },
         {
           "id": "9128fbf3ff",
