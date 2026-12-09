@@ -9929,343 +9929,262 @@
           },
           "ordem": 5,
           "aoVivo": null,
-          "status": {
-            "desde": "2026-12-09T00:09:54.629Z",
-            "etapa": "analisando o portfólio"
-          },
+          "status": null,
           "analise": {
+            "em": "2026-12-09T00:14:37.042Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
-              "estudante": {
-                "nome": "Seu Rhayanne Silva de Lima",
-                "titulo_tcc": "Alfabetização digital de adultos e idosos da comunidade de Indiara por meio de tecnologias e recursos educacionais digitais",
-                "orientador_citado": "Marcela Kruger Corrêa"
-              },
-              "desafio": {
-                "pergunta": "Como podemos promover a alfabetização digital para moradores da comunidade com pouca familiaridade com tecnologias em centros comunitários, escolas ou espaços públicos utilizando computadores, smartphones e recursos digitais educativos?",
-                "publico": "Moradores da comunidade com pouca ou nenhuma familiaridade com tecnologias digitais, especialmente adultos e idosos.",
-                "contexto": "Educação não formal em centros comunitários, escolas públicas, bibliotecas e espaços públicos. O município (Indiara, Goiás) só aparece nomeado na P6. A autora atua como Agente de Combate às Endemias (ACE) e observa o problema no trabalho diário.",
-                "transformacao": "Inclusão digital e mais autonomia, confiança e segurança no uso de celular, computador e serviços online (gov.br, banco, WhatsApp), com menos dependência de terceiros e menos exposição a golpes.",
-                "solucoes": "P2 apresenta duas ideias: oficinas presenciais semanais com tutoriais em linguagem simples, e um canal digital (WhatsApp ou rede social) com vídeos curtos e dicas. A P3 detalha as oficinas com apoio de grupo de WhatsApp. O podcast trata de golpes no celular. O Gem ConectaSaberes ajuda voluntários e instrutores a planejar aulas."
-              },
-              "sintese": "O portfólio parte de uma observação real da autora como ACE: adultos e idosos que têm celular, mas não conseguem usar funções básicas, serviços bancários ou o gov.br. A cadeia é bem costurada em torno do uso seguro da tecnologia e da prevenção de golpes, presente no desafio, nos conteúdos da P3, no episódio do podcast, no teste do Gem e no relato. A P3 é bem estruturada e justificada. A P6 é reflexiva, honesta quanto aos limites e aponta próximos passos concretos. As fragilidades estão na consistência interna (carga horária e número de encontros divergem entre P3 e P6), no papel do agente de IA (voluntários na P5, moradores na P6), na pouca evidência dos testes e das fontes do Gem, e em resíduos de modelo e declaração de IA em branco na P6. Vídeo, áudio e Gem não puderam ser conferidos.",
-              "veredito": {
-                "situacao": "adequado",
-                "frase": "Portfólio coerente e sensível ao público, com proposta formativa consistente e relato honesto, mas com divergências internas entre P3 e P6, um agente de IA de papel ambíguo e pendências de acabamento antes do depósito na Biblioteca."
-              },
               "fio": [
                 {
                   "p": "P1",
                   "entregou": "Três desejos (alfabetização digital, ações educativas comunitárias, desinformação em saúde), quadro de aprofundamento de cada um, pergunta-desafio escolhida e justificativa pessoal com exemplos (transação bancária, impressora, ligar computador, medo de golpe).",
-                  "relacao_desafio": "Define desafio, público (adultos e idosos) e contexto não formal. A justificativa vem da experiência como ACE, sem dados ou referências, e o município não é nomeado.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Define desafio, público (adultos e idosos) e contexto não formal. A justificativa vem da experiência como ACE, sem dados ou referências, e o município não é nomeado."
                 },
                 {
                   "p": "P2",
                   "entregou": "Roteiro em 5 cenas (desafio, como descobri, contexto, público, duas ideias), com dado da TIC Domicílios 2023 (cerca de 29 milhões de brasileiros que nunca acessaram a internet). Imagens de fundo geradas com ChatGPT e música com IA do Canva. O vídeo não foi localizado.",
-                  "relacao_desafio": "Comunica o desafio e as duas soluções (oficinas presenciais e canal digital no WhatsApp). A fonte é atribuída ao IBGE, mas o link é do Cetic.br.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Comunica o desafio e as duas soluções (oficinas presenciais e canal digital no WhatsApp). A fonte é atribuída ao IBGE, mas o link é do Cetic.br."
                 },
                 {
                   "p": "P3",
                   "entregou": "Programa de oficinas presenciais para 15 a 20 pessoas, com objetivos, 10 conteúdos (smartphone, WhatsApp, gov.br, e-mail, golpes), metodologias ativas, recursos, avaliação formativa com atividade final e autoavaliação, e tabela de dinâmica com espaços, tempos e papéis.",
-                  "relacao_desafio": "Desdobra a solução 'oficinas' da P2 para o público idoso e adulto. O componente híbrido se resume a um grupo de WhatsApp. A carga horária é inconsistente (9 h declaradas, 12 h na tabela e na P6).",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Desdobra a solução 'oficinas' da P2 para o público idoso e adulto. O componente híbrido se resume a um grupo de WhatsApp. A carga horária é inconsistente (9 h declaradas, 12 h na tabela e na P6)."
                 },
                 {
                   "p": "P4",
                   "entregou": "Roteiro do episódio 'Conectados com Segurança: como identificar golpes no celular', com fala integral, efeitos e recapitulação em cinco orientações. Narração com ElevenLabs. Link do Spotify no PDF, não ouvido.",
-                  "relacao_desafio": "Aprofunda o eixo de segurança digital do desafio e complementa as oficinas. Estilo acolhedor e adequado ao público. Voz sintética e distribuição via Spotify podem destoar da proposta de proximidade e baixa familiaridade.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Aprofunda o eixo de segurança digital do desafio e complementa as oficinas. Estilo acolhedor e adequado ao público. Voz sintética e distribuição via Spotify podem destoar da proposta de proximidade e baixa familiaridade."
                 },
                 {
                   "p": "P5",
                   "entregou": "Gem 'ConectaSaberes - Guias de Alfabetização Digital', assistente de planejamento de aulas para voluntários e educadores. Instruções completas, duas fontes autorais geradas com Gemini (uma linha da base ficou como 'ESCREVA AQUI'), um teste sobre golpes no WhatsApp, ajuste previsto (indicar o ícone exato a tocar) e limites reconhecidos. O link informado tem formato de conversa (gemini.google.com/app/...). As capturas de tela não puderam ser lidas.",
-                  "relacao_desafio": "Atende a uma parte concreta do desafio, o preparo metodológico dos voluntários, e se liga ao eixo de golpes. O público direto é o instrutor, não o morador, o que diverge da descrição na P6.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Atende a uma parte concreta do desafio, o preparo metodológico dos voluntários, e se liga ao eixo de golpes. O público direto é o instrutor, não o morador, o que diverge da descrição na P6."
                 },
                 {
                   "p": "P6",
                   "entregou": "Relato de 12 páginas com título, resumo (196 palavras), 3 palavras-chave, motivação, percurso P1 a P6 (aprendizado, dificuldade e contribuição de cada etapa), quadro de competências e ferramentas, resultados e limites, próximos passos (grupo piloto, parcerias, novos episódios, canal WhatsApp) e fechamento. A declaração de uso de IA ficou com o texto do modelo, sem preenchimento.",
-                  "relacao_desafio": "Articula as etapas e reconhece que os recursos não resolvem sozinhos a exclusão digital. Reinterpreta o agente como apoio a adultos e idosos e traz números diferentes dos da P3.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Articula as etapas e reconhece que os recursos não resolvem sozinhos a exclusão digital. Reinterpreta o agente como apoio a adultos e idosos e traz números diferentes dos da P3."
                 }
               ],
-              "verificacoes": [
-                {
-                  "id": "V1",
-                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "resultado": "sim",
-                  "evidencia": "Pergunta-desafio consistente entre as Ps. Idêntica em P1, P3, P4, P5 e P6. Na P2 a fala foi reformulada ('em espaços comunitários, por meio do uso de tecnologias educacionais digitais'), sem mudar o sentido."
-                },
-                {
-                  "id": "V2",
-                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "resultado": "parcial",
-                  "evidencia": "Público consistente (adultos e idosos com pouca familiaridade) em P1 a P4 e P6. Na P5 o usuário direto do Gem são voluntários e instrutores, e a P6 descreve o agente como recurso para esclarecer dúvidas de adultos e idosos."
-                },
-                {
-                  "id": "V3",
-                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "resultado": "parcial",
-                  "evidencia": "Contexto local identificado só na P6 (Indiara, Goiás). P1, P2 e P3 falam em 'comunidade do meu município' e em espaços genéricos. A P5 fala em 'moradores de periferias'."
-                },
-                {
-                  "id": "V4",
-                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "resultado": "nao_verificavel",
-                  "evidencia": "O vídeo da P2 não foi localizado (link ou arquivo ausente na checagem automática). Só o roteiro foi lido, e ele cobre as cinco informações pedidas."
-                },
-                {
-                  "id": "V5",
-                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "resultado": "nao_verificavel",
-                  "evidencia": "O PDF da P4 traz link do Spotify, mas o áudio não foi ouvido. Não se confirma o limite de 5 minutos nem a aderência do áudio ao roteiro. O roteiro tem cerca de 550 a 600 palavras, compatível com o limite em ritmo calmo."
-                },
-                {
-                  "id": "V6",
-                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "resultado": "nao_verificavel",
-                  "evidencia": "O link do Gem consta no PDF (gemini.google.com/app/...), mas a checagem não o reconheceu. Links de compartilhamento costumam ter outro formato (/gem/...). Não se sabe se é público nem se as instruções publicadas coincidem com as do relatório. As capturas de tela dos testes não foram legíveis."
-                },
-                {
-                  "id": "V7",
-                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "resultado": "nao",
-                  "evidencia": "P3 declara '9 horas semanais (3 encontros de 3 horas)', mas a tabela de dinâmica soma 12 h (2+6+2+2). A P6 fala em 'quatro encontros semanais de três horas, 12 horas' e '15 participantes', enquanto a P3 prevê 15 a 20."
-                },
-                {
-                  "id": "V8",
-                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "resultado": "nao",
-                  "evidencia": "P1 e P3 marcam 'Não' para IA. P2 declara ChatGPT (imagens) e IA do Canva (música). P4 declara ElevenLabs. P5 declara Gemini. A P6 lista Canva, ElevenLabs e Gemini no quadro de ferramentas, mas a seção de declaração de IA do relato está em branco, com o texto do modelo."
-                },
-                {
-                  "id": "V9",
-                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "resultado": "sim",
-                  "evidencia": "A P6 tem título (igual ao do cabeçalho), resumo com 196 palavras e 3 palavras-chave (Alfabetização digital; Inclusão digital; Tecnologias educacionais). Não há abstract nem referências no PDF."
-                },
-                {
-                  "id": "V10",
-                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "resultado": "nao",
-                  "evidencia": "Restam resíduos de modelo: 'SEU' no nome do cabeçalho da P6, linha 3 da base de conhecimento 'ESCREVA AQUI' (P5), 'COLE AQUI A(S) CAPTURA(S)' na P5 e declaração de IA da P6 sem preenchimento. A seção 'Finalização' do Padlet está vazia."
-                }
-              ],
+              "fala": {
+                "texto": "Rhayanne, parabéns pelo trabalho. O que mais me chamou atenção foi que o seu desafio nasce de situações reais que você vê no dia a dia como agente de combate às endemias: a pessoa que tem celular, mas não consegue fazer um Pix ou tem medo de cair em golpe. Isso dá verdade ao portfólio. Também gostei do fio que liga as etapas, porque a segurança digital aparece na motivação, nos conteúdos da proposta formativa, no episódio do podcast e no teste do agente. Seu relato reconhece os limites do que você produziu e aponta próximos passos realistas, como um piloto com grupo pequeno e novos episódios. O ponto que eu mais gostaria de ver fortalecido é o papel do agente de IA. Na P5 o ConectaSaberes serve a voluntários e instrutores que planejam as oficinas, mas no relato ele aparece como recurso para tirar dúvidas de adultos e idosos. Acho que o portfólio ganha muito se ficar claro que o Gem apoia o planejamento das oficinas da P3, com a validação de quem conhece o público. Então a minha pergunta é: em Indiara, quem seriam os voluntários que usariam o Gem e como você conferiria se os planos de aula gerados estão corretos e adequados ao seu público antes de levá-los à oficina? Obrigado.",
+                "pergunta": "Em Indiara, quem seriam os voluntários que usariam o Gem e como você conferiria se os planos de aula que ele gera estão corretos e adequados ao seu público antes de levá-los à oficina?",
+                "reconhecimento": "O portfólio nasce de uma observação real do seu trabalho como agente de combate às endemias, com situações concretas, e mantém um fio coerente em torno da segurança digital, do desafio ao podcast.",
+                "ponto_essencial": "O papel do Gem: na P5 ele serve a voluntários e instrutores, e no relato aparece como apoio a idosos e adultos. Falta mostrar como ele se encaixa nas oficinas da P3."
+              },
+              "desafio": {
+                "publico": "Moradores da comunidade com pouca ou nenhuma familiaridade com tecnologias digitais, especialmente adultos e idosos.",
+                "contexto": "Educação não formal em centros comunitários, escolas públicas, bibliotecas e espaços públicos. O município (Indiara, Goiás) só aparece nomeado na P6. A autora atua como Agente de Combate às Endemias (ACE) e observa o problema no trabalho diário.",
+                "pergunta": "Como podemos promover a alfabetização digital para moradores da comunidade com pouca familiaridade com tecnologias em centros comunitários, escolas ou espaços públicos utilizando computadores, smartphones e recursos digitais educativos?",
+                "solucoes": "P2 apresenta duas ideias: oficinas presenciais semanais com tutoriais em linguagem simples, e um canal digital (WhatsApp ou rede social) com vídeos curtos e dicas. A P3 detalha as oficinas com apoio de grupo de WhatsApp. O podcast trata de golpes no celular. O Gem ConectaSaberes ajuda voluntários e instrutores a planejar aulas.",
+                "transformacao": "Inclusão digital e mais autonomia, confiança e segurança no uso de celular, computador e serviços online (gov.br, banco, WhatsApp), com menos dependência de terceiros e menos exposição a golpes."
+              },
               "rubrica": [
                 {
                   "id": "C1",
+                  "observar": "Se cumpre os 10 minutos, se percorre P1 a P6 de forma equilibrada (sem gastar o tempo todo em P1 e P3) e se usa o Padlet para situar as etapas, mostrando trechos e imagens em vez de ler documentos.",
                   "sugestao": null,
-                  "justificativa": "Critério só ao vivo.",
                   "evidencias": [
                     "Não há como avaliar tempo e organização pelo Padlet."
                   ],
-                  "observar": "Se cumpre os 10 minutos, se percorre P1 a P6 de forma equilibrada (sem gastar o tempo todo em P1 e P3) e se usa o Padlet para situar as etapas, mostrando trechos e imagens em vez de ler documentos."
+                  "justificativa": "Critério só ao vivo."
                 },
                 {
                   "id": "C2",
+                  "observar": "Se ela situa o contexto concreto (Indiara, quem seriam os participantes, que espaços existem) e apresenta o dado que sustenta o problema.",
                   "sugestao": 1,
-                  "justificativa": "A P1 traz pergunta-desafio com o quê, para quem, onde e tecnologia, público definido, contexto não formal justificado, motivação pessoal concreta e transformação desejada. Faltam dados e referências na P1 (o dado da TIC aparece na P2) e o município só é nomeado na P6.",
                   "evidencias": [
                     "'Como podemos promover a alfabetização digital para moradores da comunidade com pouca familiaridade com tecnologias...'",
                     "'não conseguir realizar uma transação bancária, agendar um novo contato... mal conseguir ligar um computador'",
                     "'comunidade mais conectada, informada e confiante no uso das tecnologias digitais'"
                   ],
-                  "observar": "Se ela situa o contexto concreto (Indiara, quem seriam os participantes, que espaços existem) e apresenta o dado que sustenta o problema."
+                  "justificativa": "A P1 traz pergunta-desafio com o quê, para quem, onde e tecnologia, público definido, contexto não formal justificado, motivação pessoal concreta e transformação desejada. Faltam dados e referências na P1 (o dado da TIC aparece na P2) e o município só é nomeado na P6."
                 },
                 {
                   "id": "C3",
+                  "observar": "Se o vídeo existe e segue o roteiro, quais escolhas ela fez (imagens geradas por IA, música, Loom) e o que aprendeu na produção. Se ela distingue as duas ideias de solução.",
                   "sugestao": 1,
-                  "justificativa": "O roteiro cumpre as cinco informações (desafio, descoberta, contexto, público, duas ideias), com direção de imagens e fonte do dado. A P6 reflete sobre aprendizagens (síntese, comunicação clara). O vídeo não foi verificado, por isso a nota é provisória.",
                   "evidencias": [
                     "Cenas 1 a 5: O desafio, Como descobri, Contexto, Público, Duas ideias.",
                     "'Segundo o IBGE (TIC Domicílios 2023)... cerca de 29 milhões de brasileiros que nunca acessaram a internet'",
                     "P6: 'Uma das principais dificuldades foi sintetizar todas as informações...'"
                   ],
-                  "observar": "Se o vídeo existe e segue o roteiro, quais escolhas ela fez (imagens geradas por IA, música, Loom) e o que aprendeu na produção. Se ela distingue as duas ideias de solução."
+                  "justificativa": "O roteiro cumpre as cinco informações (desafio, descoberta, contexto, público, duas ideias), com direção de imagens e fonte do dado. A P6 reflete sobre aprendizagens (síntese, comunicação clara). O vídeo não foi verificado, por isso a nota é provisória."
                 },
                 {
                   "id": "C4",
+                  "observar": "Qual é a versão vigente da proposta e como o encontro presencial se combina com o grupo de WhatsApp (o 'híbrido'). Se ela sintetiza a dinâmica (quem faz o quê em cada espaço) sem ler a tabela e se explica como avaliará o objetivo de 'uso seguro e autônomo'.",
                   "sugestao": 2,
-                  "justificativa": "A P3 articula público, objetivo, conteúdos, metodologias ativas, recursos, avaliação formativa com atividade final e tabela de espaços, atividades, durações e papéis. As escolhas de carga horária e número de participantes são justificadas. Há inconsistência de horas e de número de encontros (P3 versus P6), e o caráter híbrido é raso. Nota 2 se ela esclarecer isso ao vivo, 1 se não souber explicar.",
                   "evidencias": [
                     "'oficinas presenciais, organizado em encontros sequenciais'; 'Entre um encontro e outro... grupo de WhatsApp'",
                     "'9 horas semanais (3 encontros presenciais de 3 horas cada)' versus tabela 2 h + 6 h + 2 h + 2 h",
                     "P6: 'quatro encontros semanais, com duração de três horas cada, totalizando 12 horas'"
                   ],
-                  "observar": "Qual é a versão vigente da proposta e como o encontro presencial se combina com o grupo de WhatsApp (o 'híbrido'). Se ela sintetiza a dinâmica (quem faz o quê em cada espaço) sem ler a tabela e se explica como avaliará o objetivo de 'uso seguro e autônomo'."
+                  "justificativa": "A P3 articula público, objetivo, conteúdos, metodologias ativas, recursos, avaliação formativa com atividade final e tabela de espaços, atividades, durações e papéis. As escolhas de carga horária e número de participantes são justificadas. Há inconsistência de horas e de número de encontros (P3 versus P6), e o caráter híbrido é raso. Nota 2 se ela esclarecer isso ao vivo, 1 se não souber explicar."
                 },
                 {
                   "id": "C5",
+                  "observar": "Duração real do áudio (até 5 min), efeito da voz sintética (ElevenLabs) sobre o tom de proximidade prometido e como o público teria acesso ao episódio (Spotify versus WhatsApp). Também como ela decidiu falar de golpes.",
                   "sugestao": 1,
-                  "justificativa": "O roteiro está completo, com fala integral, efeitos e música, e o estilo (linguagem simples, ritmo calmo, sem infantilizar) é justificado para o público. A experiência de produção e a contribuição para o desafio foram descritas. O áudio não foi verificado.",
                   "evidencias": [
                     "'linguagem simples, acolhedora e informal... ritmo tranquilo, com pequenas pausas'",
                     "'Um: nunca compartilhe suas senhas... Cinco: quando alguém pedir dinheiro por mensagem, confirme a identidade'",
                     "P6: 'Uma das principais dificuldades envolveu a adaptação da linguagem escrita para a linguagem oral.'"
                   ],
-                  "observar": "Duração real do áudio (até 5 min), efeito da voz sintética (ElevenLabs) sobre o tom de proximidade prometido e como o público teria acesso ao episódio (Spotify versus WhatsApp). Também como ela decidiu falar de golpes."
+                  "justificativa": "O roteiro está completo, com fala integral, efeitos e música, e o estilo (linguagem simples, ritmo calmo, sem infantilizar) é justificado para o público. A experiência de produção e a contribuição para o desafio foram descritas. O áudio não foi verificado."
                 },
                 {
                   "id": "C6",
+                  "observar": "Se ela mostra trecho da conversa de teste, descreve o que o Gem acertou e errou, explica como checou a correção dos conteúdos gerados e deixa claro quem usa o agente (instrutor) e em que momento do ciclo da P3.",
                   "sugestao": 0.5,
-                  "justificativa": "Demanda, público, instruções completas e limites estão claros. Pesam contra: base de conhecimento com dois arquivos autorais gerados pelo próprio Gemini e uma linha vazia, um único teste com evidência não verificável, síntese de resultados de uma frase e link possivelmente não público. Pode subir para 1 se ela sintetizar bem testes, resultados e ajustes ao vivo e o Gem funcionar.",
                   "evidencias": [
                     "'Assistente Pedagógico e de Planejamento de Aulas Práticas'",
                     "Fontes: 'guia_andragogia_digital.pdf' e 'glossario_tecnologia_simples.docx', 'Documento Autoral / GEMINI'; terceira linha 'ESCREVA AQUI'",
                     "'A estrutura dividida por blocos de tempo facilitou a aplicação.'; ajuste previsto: indicar 'exatamente qual ícone o aluno deve tocar'",
                     "'O agente não substitui a presença física e o acolhimento humano do voluntário'"
                   ],
-                  "observar": "Se ela mostra trecho da conversa de teste, descreve o que o Gem acertou e errou, explica como checou a correção dos conteúdos gerados e deixa claro quem usa o agente (instrutor) e em que momento do ciclo da P3."
+                  "justificativa": "Demanda, público, instruções completas e limites estão claros. Pesam contra: base de conhecimento com dois arquivos autorais gerados pelo próprio Gemini e uma linha vazia, um único teste com evidência não verificável, síntese de resultados de uma frase e link possivelmente não público. Pode subir para 1 se ela sintetizar bem testes, resultados e ajustes ao vivo e o Gem funcionar."
                 },
                 {
                   "id": "C7",
+                  "observar": "Se ela consegue ligar as etapas em uma narrativa (por que o podcast e o Gem depois das oficinas), nomear as pesquisas e leituras que embasaram suas escolhas e explicar a diferença entre o que planejou e o que o relato diz.",
                   "sugestao": 2,
-                  "justificativa": "A P6 percorre cada etapa com aprendizado e dificuldade, apresenta quadro de competências com autocrítica ('Não considero que todas... estejam plenamente desenvolvidas'), reconhece que os recursos não resolvem o desafio e propõe próximos passos concretos. Fica abaixo do ideal por pouca pesquisa citada e por não reconhecer as divergências entre P3, P5 e P6.",
                   "evidencias": [
                     "'não considero que os recursos desenvolvidos sejam suficientes, por si só, para solucionar completamente o desafio da exclusão digital'",
                     "'desenvolver uma experiência com um grupo reduzido de adultos e idosos... novos episódios do podcast'",
                     "'possuir acesso a um dispositivo tecnológico não significa, necessariamente, estar digitalmente incluído'"
                   ],
-                  "observar": "Se ela consegue ligar as etapas em uma narrativa (por que o podcast e o Gem depois das oficinas), nomear as pesquisas e leituras que embasaram suas escolhas e explicar a diferença entre o que planejou e o que o relato diz."
+                  "justificativa": "A P6 percorre cada etapa com aprendizado e dificuldade, apresenta quadro de competências com autocrítica ('Não considero que todas... estejam plenamente desenvolvidas'), reconhece que os recursos não resolvem o desafio e propõe próximos passos concretos. Fica abaixo do ideal por pouca pesquisa citada e por não reconhecer as divergências entre P3, P5 e P6."
                 },
                 {
                   "id": "C8",
+                  "observar": "Clareza ao justificar escolhas (por que oficinas, por que golpes, por que um Gem para voluntários), domínio da relação desafio, público, proposta, podcast e agente, e capacidade de responder sem recorrer à leitura do texto.",
                   "sugestao": null,
-                  "justificativa": "Critério só ao vivo.",
                   "evidencias": [
                     "Não avaliável pelo Padlet."
                   ],
-                  "observar": "Clareza ao justificar escolhas (por que oficinas, por que golpes, por que um Gem para voluntários), domínio da relação desafio, público, proposta, podcast e agente, e capacidade de responder sem recorrer à leitura do texto."
+                  "justificativa": "Critério só ao vivo."
                 }
               ],
-              "pontos_fortes": [
+              "sintese": "O portfólio parte de uma observação real da autora como ACE: adultos e idosos que têm celular, mas não conseguem usar funções básicas, serviços bancários ou o gov.br. A cadeia é bem costurada em torno do uso seguro da tecnologia e da prevenção de golpes, presente no desafio, nos conteúdos da P3, no episódio do podcast, no teste do Gem e no relato. A P3 é bem estruturada e justificada. A P6 é reflexiva, honesta quanto aos limites e aponta próximos passos concretos. As fragilidades estão na consistência interna (carga horária e número de encontros divergem entre P3 e P6), no papel do agente de IA (voluntários na P5, moradores na P6), na pouca evidência dos testes e das fontes do Gem, e em resíduos de modelo e declaração de IA em branco na P6. Vídeo, áudio e Gem não puderam ser conferidos.",
+              "veredito": {
+                "frase": "Portfólio coerente e sensível ao público, com proposta formativa consistente e relato honesto, mas com divergências internas entre P3 e P6, um agente de IA de papel ambíguo e pendências de acabamento antes do depósito na Biblioteca.",
+                "situacao": "adequado"
+              },
+              "estudante": {
+                "nome": "Seu Rhayanne Silva de Lima",
+                "titulo_tcc": "Alfabetização digital de adultos e idosos da comunidade de Indiara por meio de tecnologias e recursos educacionais digitais",
+                "orientador_citado": "Marcela Kruger Corrêa"
+              },
+              "perguntas": [
                 {
-                  "texto": "Desafio enraizado na vivência real da autora como ACE, com exemplos concretos e sensíveis (receio de 'futricar', de cair em golpe, filas no banco) e distinção madura entre acesso e inclusão digital.",
                   "ps": [
-                    "P1",
+                    "P3",
                     "P6"
-                  ]
+                  ],
+                  "porque": "Toca a fragilidade essencial da P3, que vale 2 pontos, e a coerência entre P3 e P6, que vai para a Biblioteca. Mostra se ela domina o próprio plano.",
+                  "pergunta": "Sua P3 fala em 3 encontros de 3 horas, a tabela de dinâmica soma 12 horas e o relato fala em 4 encontros. Qual é a versão que você defenderia hoje, como distribuiria o tempo entre presencial e grupo de WhatsApp e onde, nessa proposta, está o ensino híbrido?",
+                  "prioridade": 1,
+                  "boa_resposta": "Assume uma versão única e justifica (por exemplo, 4 encontros de 3 h) ou reorganiza. Explica o que acontece entre os encontros no WhatsApp (tarefas curtas, vídeos, dúvidas) e como isso prepara o encontro seguinte, caracterizando a parte híbrida. Admite o descompasso sem se desestabilizar."
                 },
                 {
-                  "texto": "Fio condutor claro em torno do uso seguro da tecnologia e da prevenção de golpes: aparece na motivação, nos conteúdos da P3, no episódio do podcast, no teste do Gem e nos próximos passos.",
+                  "ps": [
+                    "P5",
+                    "P6",
+                    "P3"
+                  ],
+                  "porque": "Resolve a ambiguidade de público do agente e testa a integração entre P3 e P5, ponto central da coerência do portfólio.",
+                  "pergunta": "Quem exatamente usaria o Gem ConectaSaberes em Indiara e em que momento do ciclo das oficinas? Na P5 ele serve a voluntários, mas no relato você o descreve como apoio a adultos e idosos. Qual é a leitura correta?",
+                  "prioridade": 2,
+                  "boa_resposta": "Esclarece que o usuário direto é o instrutor ou voluntário, que gera planos de aula e fichas para as oficinas da P3, e que os moradores se beneficiam indiretamente. Reconhece o trecho da P6 como impreciso, ou propõe uma segunda versão para o aprendiz com cuidados de acessibilidade. Cita quem seriam esses voluntários."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "porque": "Chega ao ponto fraco da P5: base de conhecimento autogerada, teste único, ajuste previsto genérico, e afirmação de 'roteiros testados'.",
+                  "pergunta": "Como você garantiu que o que o Gem produz é correto e adequado para idosos, já que suas fontes foram geradas pelo próprio Gemini? O que você testou além do plano sobre golpes no WhatsApp e o que testaria a seguir?",
+                  "prioridade": 3,
+                  "boa_resposta": "Admite que as fontes são autorais e propõe ancorar em referências externas (materiais de letramento digital, guias oficiais de segurança, orientações do gov.br). Descreve o que verificou na resposta do teste (tempo, metáforas, passos). Prevê novos testes (outros temas como Pix, gov.br; Android e iPhone; avaliação por um instrutor real). Lembra o limite de a IA errar passos de interface."
+                },
+                {
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ],
+                  "porque": "Testa a utilidade do recurso para o público declarado e a reflexão sobre o uso de IA, que o relato não aprofundou.",
+                  "pergunta": "Você planejou um podcast de tom acolhedor, mas a narração é sintética e o episódio está no Spotify. Como uma pessoa idosa de Indiara, com pouca familiaridade com tecnologia, chegaria a esse áudio e o que muda para a confiança dela ao ouvir uma voz gerada por IA?",
+                  "prioridade": 3,
+                  "boa_resposta": "Reconhece o risco, propõe distribuição por WhatsApp (áudio direto, QR code na apostila) e discute a possibilidade de voz humana gravada por ela ou por um voluntário local, ou de avisar que a voz é sintética. Relaciona com o objetivo de proximidade e com o tamanho do episódio."
+                },
+                {
                   "ps": [
                     "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "porque": "Liga as escolhas de P1, P3 e P4 à realidade local sem exigir aplicação, que não é obrigatória. Avalia fundamentação e planejamento do próximo passo.",
+                  "pergunta": "Você diz que seria fundamental ouvir o público. Que evidências ou conversas já embasam as escolhas de conteúdo e formato (golpes, WhatsApp, oficinas), e como você validaria a P3 com um primeiro grupo pequeno em Indiara?",
+                  "prioridade": 3,
+                  "boa_resposta": "Cita observações concretas do trabalho como ACE, dados (como a TIC Domicílios) e leituras. Descreve um piloto realista (parceiro, espaço, 6 a 8 pessoas, o que observar, como ajustar) e indica como avaliaria autonomia e segurança."
+                },
+                {
+                  "ps": [
+                    "P2",
                     "P3",
                     "P4",
                     "P5",
                     "P6"
-                  ]
+                  ],
+                  "porque": "Verifica a integração das etapas, central em C7 e C8, e o uso consciente da escolha entre alternativas.",
+                  "pergunta": "Na P2 você propôs duas soluções, oficinas e canal digital. Como cada recurso do portfólio (oficinas, podcast, Gem) se encaixa nelas e o que ficou de fora?",
+                  "prioridade": 3,
+                  "boa_resposta": "Mostra que as oficinas viraram a P3, que o canal digital está embutido no WhatsApp e no podcast, e que o Gem apoia o planejamento. Reconhece que o canal digital ficou menos desenvolvido e indica como o completaria (vídeos tutoriais, material impresso, mais episódios)."
                 },
                 {
-                  "texto": "Proposta formativa bem adaptada ao público: oficinas práticas com o próprio celular, grupos de 15 a 20, ritmo lento, acompanhamento individual, apostila impressa e digital, aplicativos bancários em modo demonstração, atividade final autêntica e autoavaliação simples.",
                   "ps": [
                     "P3"
-                  ]
-                },
-                {
-                  "texto": "Roteiro de podcast acolhedor e didático, com situações do cotidiano, perguntas ao ouvinte, recapitulação em cinco orientações e a ideia de que pedir ajuda faz parte de aprender.",
-                  "ps": [
-                    "P4"
-                  ]
-                },
-                {
-                  "texto": "Demanda do Gem bem delimitada (planejamento de aulas para voluntários), instruções organizadas com estrutura de plano de aula, tom e limites, e reconhecimento de que o agente não substitui o acolhimento humano nem resolve falta de equipamentos.",
-                  "ps": [
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "Relato reflexivo e honesto, com aprendizado e dificuldade por etapa, quadro de competências com autocrítica, reconhecimento dos limites das produções e próximos passos realistas (piloto com grupo reduzido, parcerias locais, novos episódios).",
-                  "ps": [
-                    "P6"
-                  ]
-                }
-              ],
-              "fragilidades": [
-                {
-                  "texto": "Inconsistência na proposta formativa: a P3 declara 3 encontros de 3 h (9 h), a tabela de dinâmica soma 12 h, e a P6 fala em 4 encontros de 3 h (12 h) para cerca de 15 pessoas (P3 prevê 15 a 20). O trabalho que vai à Biblioteca descreve uma versão diferente da proposta. Além disso, o 'ensino híbrido' se limita a um grupo de WhatsApp, e o papel do professor no primeiro bloco da tabela ficou cortado.",
-                  "ps": [
-                    "P3",
-                    "P6"
                   ],
-                  "peso": "essencial"
+                  "porque": "Avaliação é componente de C4 e a P3 tem critérios pouco explícitos para um público com baixa familiaridade, em que a autoavaliação pode ser limitada.",
+                  "pergunta": "Como você saberia, ao final da oficina, que a pessoa realmente passou a usar o celular de forma segura e autônoma? A autoavaliação por questionário basta para esse público?",
+                  "prioridade": 3,
+                  "boa_resposta": "Define indicadores observáveis (realizar sozinho a tarefa final no gov.br, identificar mensagens suspeitas), relaciona ao diagnóstico inicial, propõe checklist ou rubrica simples e formas de autoavaliação acessíveis (oral, com imagens, com apoio do mediador)."
                 },
                 {
-                  "texto": "Papel ambíguo do agente de IA: na P5 ele serve ao planejamento de voluntários e instrutores, mas na P6 aparece como recurso para esclarecer dúvidas de adultos e idosos. Não fica claro como o Gem se encaixa no ciclo das oficinas da P3 nem quem o usaria em Indiara.",
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Base de evidências frágil no Gem: fontes autorais geradas pelo próprio Gemini, sem referência externa (andragogia, letramento digital), uma linha de fonte vazia, apenas um teste com síntese de uma frase, afirmação de 'roteiros testados' sem teste com instrutores, link com formato de conversa (pode não ser público) e capturas não legíveis. O ajuste previsto (indicar o ícone exato) também pode não valer para todos os aparelhos.",
-                  "ps": [
-                    "P5"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Declaração de uso de IA da P6 em branco, embora o percurso envolva ChatGPT, Canva, ElevenLabs e Gemini. P1 e P3 marcam 'Não', o que merece conferência pelo orientador antes da banca.",
                   "ps": [
                     "P6",
-                    "P1",
-                    "P3"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Podcast com possível descompasso entre meio e público: a promessa de tom de 'proximidade, paciência e incentivo' é cumprida por voz sintética, e o acesso via Spotify pode ser uma barreira para quem tem pouca familiaridade digital. Só um episódio, focado em golpes.",
-                  "ps": [
-                    "P4",
-                    "P6"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Pouca fundamentação citada: a P1 pede fatos e referências e traz poucos, o dado da P2 é atribuído ao IBGE enquanto o link é do Cetic.br, e a P6 não tem referências, embora diga ter estudado alfabetização digital, inclusão e acessibilidade. O contexto local (Indiara) só aparece na P6.",
-                  "ps": [
-                    "P1",
                     "P2",
-                    "P6"
+                    "P4",
+                    "P5"
                   ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Acessibilidade e inclusão são apontadas como aprendizado na P6, mas a P3 não prevê adaptações concretas para idosos (tamanho de fonte, baixa visão, audição, quem não tem smartphone ou internet).",
-                  "ps": [
-                    "P3",
-                    "P6"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Resíduos de modelo: 'SEU' no nome do cabeçalho da P6, 'ESCREVA AQUI' na base de conhecimento, 'COLE AQUI' nas capturas da P5, nome como 'Silva Lima' no corpo da P6, seção 'Finalização' do Padlet vazia.",
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "menor"
+                  "porque": "A P6 deixou a declaração sem preenchimento e as demais Ps têm declarações heterogêneas. A pergunta abre espaço para esclarecer sem acusar. Convém tratar antes com o orientador.",
+                  "pergunta": "Em quais momentos da construção do portfólio você usou IA e como validou o que ela produziu? Como isso se reflete na declaração de transparência do relato?",
+                  "prioridade": 3,
+                  "boa_resposta": "Descreve ferramentas e finalidades (imagens, música, narração, agente, eventualmente apoio à redação), explica como revisou e adaptou o resultado, cita limites encontrados e se compromete a completar a declaração antes do depósito."
                 }
               ],
               "contradicoes": [
                 {
-                  "texto": "Carga horária e estrutura: P3 declara 9 h (3 encontros), sua própria tabela soma 12 h e a P6 descreve 4 encontros e 12 h. Participantes: 15 a 20 na P3 e cerca de 15 na P6.",
                   "ps": [
                     "P3",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Carga horária e estrutura: P3 declara 9 h (3 encontros), sua própria tabela soma 12 h e a P6 descreve 4 encontros e 12 h. Participantes: 15 a 20 na P3 e cerca de 15 na P6."
                 },
                 {
-                  "texto": "Público e função do agente: P5 diz que atende voluntários e educadores no planejamento, enquanto a P6 o descreve como recurso para orientar e esclarecer dúvidas de adultos e idosos com pouca familiaridade.",
                   "ps": [
                     "P5",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Público e função do agente: P5 diz que atende voluntários e educadores no planejamento, enquanto a P6 o descreve como recurso para orientar e esclarecer dúvidas de adultos e idosos com pouca familiaridade."
                 },
                 {
-                  "texto": "Declarações de IA: P1 e P3 dizem não ter usado IA, P2 (ChatGPT e Canva), P4 (ElevenLabs) e P5 (Gemini) declaram, e a P6 lista as ferramentas no quadro, mas deixa a declaração do relato em branco.",
                   "ps": [
                     "P1",
                     "P2",
@@ -10273,130 +10192,217 @@
                     "P4",
                     "P5",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Declarações de IA: P1 e P3 dizem não ter usado IA, P2 (ChatGPT e Canva), P4 (ElevenLabs) e P5 (Gemini) declaram, e a P6 lista as ferramentas no quadro, mas deixa a declaração do relato em branco."
                 },
                 {
-                  "texto": "Afirmação na P5 de que o voluntário ganha 'roteiros testados', quando o único teste foi feito pela própria autora, sem validação com instrutores ou moradores.",
                   "ps": [
                     "P5"
-                  ]
+                  ],
+                  "texto": "Afirmação na P5 de que o voluntário ganha 'roteiros testados', quando o único teste foi feito pela própria autora, sem validação com instrutores ou moradores."
                 },
                 {
-                  "texto": "Contexto: P1 e P2 falam de 'comunidade' e espaços genéricos, a P5 orienta o Gem para 'moradores de periferias', e a P6 localiza em Indiara, Goiás. A P2 também reformula levemente a pergunta-desafio em relação à P1.",
                   "ps": [
                     "P1",
                     "P2",
                     "P5",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Contexto: P1 e P2 falam de 'comunidade' e espaços genéricos, a P5 orienta o Gem para 'moradores de periferias', e a P6 localiza em Indiara, Goiás. A P2 também reformula levemente a pergunta-desafio em relação à P1."
                 },
                 {
-                  "texto": "Identificação: no cabeçalho da P6 o nome vem como 'SEU RHAYANNE SILVA DE LIMA', no corpo como 'Rhayanne Silva Lima' e nas demais Ps como 'Rhayanne Silva de Lima'.",
                   "ps": [
                     "P6"
-                  ]
+                  ],
+                  "texto": "Identificação: no cabeçalho da P6 o nome vem como 'SEU RHAYANNE SILVA DE LIMA', no corpo como 'Rhayanne Silva Lima' e nas demais Ps como 'Rhayanne Silva de Lima'."
                 }
               ],
-              "perguntas": [
+              "fragilidades": [
                 {
-                  "pergunta": "Sua P3 fala em 3 encontros de 3 horas, a tabela de dinâmica soma 12 horas e o relato fala em 4 encontros. Qual é a versão que você defenderia hoje, como distribuiria o tempo entre presencial e grupo de WhatsApp e onde, nessa proposta, está o ensino híbrido?",
-                  "porque": "Toca a fragilidade essencial da P3, que vale 2 pontos, e a coerência entre P3 e P6, que vai para a Biblioteca. Mostra se ela domina o próprio plano.",
-                  "boa_resposta": "Assume uma versão única e justifica (por exemplo, 4 encontros de 3 h) ou reorganiza. Explica o que acontece entre os encontros no WhatsApp (tarefas curtas, vídeos, dúvidas) e como isso prepara o encontro seguinte, caracterizando a parte híbrida. Admite o descompasso sem se desestabilizar.",
                   "ps": [
                     "P3",
                     "P6"
                   ],
-                  "prioridade": 1
+                  "peso": "essencial",
+                  "texto": "Inconsistência na proposta formativa: a P3 declara 3 encontros de 3 h (9 h), a tabela de dinâmica soma 12 h, e a P6 fala em 4 encontros de 3 h (12 h) para cerca de 15 pessoas (P3 prevê 15 a 20). O trabalho que vai à Biblioteca descreve uma versão diferente da proposta. Além disso, o 'ensino híbrido' se limita a um grupo de WhatsApp, e o papel do professor no primeiro bloco da tabela ficou cortado."
                 },
                 {
-                  "pergunta": "Quem exatamente usaria o Gem ConectaSaberes em Indiara e em que momento do ciclo das oficinas? Na P5 ele serve a voluntários, mas no relato você o descreve como apoio a adultos e idosos. Qual é a leitura correta?",
-                  "porque": "Resolve a ambiguidade de público do agente e testa a integração entre P3 e P5, ponto central da coerência do portfólio.",
-                  "boa_resposta": "Esclarece que o usuário direto é o instrutor ou voluntário, que gera planos de aula e fichas para as oficinas da P3, e que os moradores se beneficiam indiretamente. Reconhece o trecho da P6 como impreciso, ou propõe uma segunda versão para o aprendiz com cuidados de acessibilidade. Cita quem seriam esses voluntários.",
                   "ps": [
                     "P5",
-                    "P6",
-                    "P3"
+                    "P6"
                   ],
-                  "prioridade": 2
+                  "peso": "essencial",
+                  "texto": "Papel ambíguo do agente de IA: na P5 ele serve ao planejamento de voluntários e instrutores, mas na P6 aparece como recurso para esclarecer dúvidas de adultos e idosos. Não fica claro como o Gem se encaixa no ciclo das oficinas da P3 nem quem o usaria em Indiara."
                 },
                 {
-                  "pergunta": "Como você garantiu que o que o Gem produz é correto e adequado para idosos, já que suas fontes foram geradas pelo próprio Gemini? O que você testou além do plano sobre golpes no WhatsApp e o que testaria a seguir?",
-                  "porque": "Chega ao ponto fraco da P5: base de conhecimento autogerada, teste único, ajuste previsto genérico, e afirmação de 'roteiros testados'.",
-                  "boa_resposta": "Admite que as fontes são autorais e propõe ancorar em referências externas (materiais de letramento digital, guias oficiais de segurança, orientações do gov.br). Descreve o que verificou na resposta do teste (tempo, metáforas, passos). Prevê novos testes (outros temas como Pix, gov.br; Android e iPhone; avaliação por um instrutor real). Lembra o limite de a IA errar passos de interface.",
                   "ps": [
                     "P5"
                   ],
-                  "prioridade": 3
+                  "peso": "essencial",
+                  "texto": "Base de evidências frágil no Gem: fontes autorais geradas pelo próprio Gemini, sem referência externa (andragogia, letramento digital), uma linha de fonte vazia, apenas um teste com síntese de uma frase, afirmação de 'roteiros testados' sem teste com instrutores, link com formato de conversa (pode não ser público) e capturas não legíveis. O ajuste previsto (indicar o ícone exato) também pode não valer para todos os aparelhos."
                 },
                 {
-                  "pergunta": "Você planejou um podcast de tom acolhedor, mas a narração é sintética e o episódio está no Spotify. Como uma pessoa idosa de Indiara, com pouca familiaridade com tecnologia, chegaria a esse áudio e o que muda para a confiança dela ao ouvir uma voz gerada por IA?",
-                  "porque": "Testa a utilidade do recurso para o público declarado e a reflexão sobre o uso de IA, que o relato não aprofundou.",
-                  "boa_resposta": "Reconhece o risco, propõe distribuição por WhatsApp (áudio direto, QR code na apostila) e discute a possibilidade de voz humana gravada por ela ou por um voluntário local, ou de avisar que a voz é sintética. Relaciona com o objetivo de proximidade e com o tamanho do episódio.",
+                  "ps": [
+                    "P6",
+                    "P1",
+                    "P3"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Declaração de uso de IA da P6 em branco, embora o percurso envolva ChatGPT, Canva, ElevenLabs e Gemini. P1 e P3 marcam 'Não', o que merece conferência pelo orientador antes da banca."
+                },
+                {
                   "ps": [
                     "P4",
                     "P6"
                   ],
-                  "prioridade": 3
+                  "peso": "menor",
+                  "texto": "Podcast com possível descompasso entre meio e público: a promessa de tom de 'proximidade, paciência e incentivo' é cumprida por voz sintética, e o acesso via Spotify pode ser uma barreira para quem tem pouca familiaridade digital. Só um episódio, focado em golpes."
                 },
                 {
-                  "pergunta": "Você diz que seria fundamental ouvir o público. Que evidências ou conversas já embasam as escolhas de conteúdo e formato (golpes, WhatsApp, oficinas), e como você validaria a P3 com um primeiro grupo pequeno em Indiara?",
-                  "porque": "Liga as escolhas de P1, P3 e P4 à realidade local sem exigir aplicação, que não é obrigatória. Avalia fundamentação e planejamento do próximo passo.",
-                  "boa_resposta": "Cita observações concretas do trabalho como ACE, dados (como a TIC Domicílios) e leituras. Descreve um piloto realista (parceiro, espaço, 6 a 8 pessoas, o que observar, como ajustar) e indica como avaliaria autonomia e segurança.",
                   "ps": [
                     "P1",
+                    "P2",
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "Pouca fundamentação citada: a P1 pede fatos e referências e traz poucos, o dado da P2 é atribuído ao IBGE enquanto o link é do Cetic.br, e a P6 não tem referências, embora diga ter estudado alfabetização digital, inclusão e acessibilidade. O contexto local (Indiara) só aparece na P6."
+                },
+                {
+                  "ps": [
                     "P3",
                     "P6"
                   ],
-                  "prioridade": 3
+                  "peso": "menor",
+                  "texto": "Acessibilidade e inclusão são apontadas como aprendizado na P6, mas a P3 não prevê adaptações concretas para idosos (tamanho de fonte, baixa visão, audição, quem não tem smartphone ou internet)."
                 },
                 {
-                  "pergunta": "Na P2 você propôs duas soluções, oficinas e canal digital. Como cada recurso do portfólio (oficinas, podcast, Gem) se encaixa nelas e o que ficou de fora?",
-                  "porque": "Verifica a integração das etapas, central em C7 e C8, e o uso consciente da escolha entre alternativas.",
-                  "boa_resposta": "Mostra que as oficinas viraram a P3, que o canal digital está embutido no WhatsApp e no podcast, e que o Gem apoia o planejamento. Reconhece que o canal digital ficou menos desenvolvido e indica como o completaria (vídeos tutoriais, material impresso, mais episódios).",
                   "ps": [
-                    "P2",
-                    "P3",
-                    "P4",
                     "P5",
                     "P6"
                   ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Como você saberia, ao final da oficina, que a pessoa realmente passou a usar o celular de forma segura e autônoma? A autoavaliação por questionário basta para esse público?",
-                  "porque": "Avaliação é componente de C4 e a P3 tem critérios pouco explícitos para um público com baixa familiaridade, em que a autoavaliação pode ser limitada.",
-                  "boa_resposta": "Define indicadores observáveis (realizar sozinho a tarefa final no gov.br, identificar mensagens suspeitas), relaciona ao diagnóstico inicial, propõe checklist ou rubrica simples e formas de autoavaliação acessíveis (oral, com imagens, com apoio do mediador).",
-                  "ps": [
-                    "P3"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Em quais momentos da construção do portfólio você usou IA e como validou o que ela produziu? Como isso se reflete na declaração de transparência do relato?",
-                  "porque": "A P6 deixou a declaração sem preenchimento e as demais Ps têm declarações heterogêneas. A pergunta abre espaço para esclarecer sem acusar. Convém tratar antes com o orientador.",
-                  "boa_resposta": "Descreve ferramentas e finalidades (imagens, música, narração, agente, eventualmente apoio à redação), explica como revisou e adaptou o resultado, cita limites encontrados e se compromete a completar a declaração antes do depósito.",
-                  "ps": [
-                    "P6",
-                    "P2",
-                    "P4",
-                    "P5"
-                  ],
-                  "prioridade": 3
+                  "peso": "menor",
+                  "texto": "Resíduos de modelo: 'SEU' no nome do cabeçalho da P6, 'ESCREVA AQUI' na base de conhecimento, 'COLE AQUI' nas capturas da P5, nome como 'Silva Lima' no corpo da P6, seção 'Finalização' do Padlet vazia."
                 }
               ],
-              "fala": {
-                "reconhecimento": "O portfólio nasce de uma observação real do seu trabalho como agente de combate às endemias, com situações concretas, e mantém um fio coerente em torno da segurança digital, do desafio ao podcast.",
-                "ponto_essencial": "O papel do Gem: na P5 ele serve a voluntários e instrutores, e no relato aparece como apoio a idosos e adultos. Falta mostrar como ele se encaixa nas oficinas da P3.",
-                "pergunta": "Em Indiara, quem seriam os voluntários que usariam o Gem e como você conferiria se os planos de aula que ele gera estão corretos e adequados ao seu público antes de levá-los à oficina?",
-                "texto": "Rhayanne, parabéns pelo trabalho. O que mais me chamou atenção foi que o seu desafio nasce de situações reais que você vê no dia a dia como agente de combate às endemias: a pessoa que tem celular, mas não consegue fazer um Pix ou tem medo de cair em golpe. Isso dá verdade ao portfólio. Também gostei do fio que liga as etapas, porque a segurança digital aparece na motivação, nos conteúdos da proposta formativa, no episódio do podcast e no teste do agente. Seu relato reconhece os limites do que você produziu e aponta próximos passos realistas, como um piloto com grupo pequeno e novos episódios. O ponto que eu mais gostaria de ver fortalecido é o papel do agente de IA. Na P5 o ConectaSaberes serve a voluntários e instrutores que planejam as oficinas, mas no relato ele aparece como recurso para tirar dúvidas de adultos e idosos. Acho que o portfólio ganha muito se ficar claro que o Gem apoia o planejamento das oficinas da P3, com a validação de quem conhece o público. Então a minha pergunta é: em Indiara, quem seriam os voluntários que usariam o Gem e como você conferiria se os planos de aula gerados estão corretos e adequados ao seu público antes de levá-los à oficina? Obrigado."
-              },
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "evidencia": "Pergunta-desafio consistente entre as Ps. Idêntica em P1, P3, P4, P5 e P6. Na P2 a fala foi reformulada ('em espaços comunitários, por meio do uso de tecnologias educacionais digitais'), sem mudar o sentido.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "evidencia": "Público consistente (adultos e idosos com pouca familiaridade) em P1 a P4 e P6. Na P5 o usuário direto do Gem são voluntários e instrutores, e a P6 descreve o agente como recurso para esclarecer dúvidas de adultos e idosos.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "evidencia": "Contexto local identificado só na P6 (Indiara, Goiás). P1, P2 e P3 falam em 'comunidade do meu município' e em espaços genéricos. A P5 fala em 'moradores de periferias'.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "evidencia": "O vídeo da P2 não foi localizado (link ou arquivo ausente na checagem automática). Só o roteiro foi lido, e ele cobre as cinco informações pedidas.",
+                  "resultado": "nao_verificavel"
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "evidencia": "O PDF da P4 traz link do Spotify, mas o áudio não foi ouvido. Não se confirma o limite de 5 minutos nem a aderência do áudio ao roteiro. O roteiro tem cerca de 550 a 600 palavras, compatível com o limite em ritmo calmo.",
+                  "resultado": "nao_verificavel"
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "evidencia": "O link do Gem consta no PDF (gemini.google.com/app/...), mas a checagem não o reconheceu. Links de compartilhamento costumam ter outro formato (/gem/...). Não se sabe se é público nem se as instruções publicadas coincidem com as do relatório. As capturas de tela dos testes não foram legíveis.",
+                  "resultado": "nao_verificavel"
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "evidencia": "P3 declara '9 horas semanais (3 encontros de 3 horas)', mas a tabela de dinâmica soma 12 h (2+6+2+2). A P6 fala em 'quatro encontros semanais de três horas, 12 horas' e '15 participantes', enquanto a P3 prevê 15 a 20.",
+                  "resultado": "nao"
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "evidencia": "P1 e P3 marcam 'Não' para IA. P2 declara ChatGPT (imagens) e IA do Canva (música). P4 declara ElevenLabs. P5 declara Gemini. A P6 lista Canva, ElevenLabs e Gemini no quadro de ferramentas, mas a seção de declaração de IA do relato está em branco, com o texto do modelo.",
+                  "resultado": "nao"
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "evidencia": "A P6 tem título (igual ao do cabeçalho), resumo com 196 palavras e 3 palavras-chave (Alfabetização digital; Inclusão digital; Tecnologias educacionais). Não há abstract nem referências no PDF.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "evidencia": "Restam resíduos de modelo: 'SEU' no nome do cabeçalho da P6, linha 3 da base de conhecimento 'ESCREVA AQUI' (P5), 'COLE AQUI A(S) CAPTURA(S)' na P5 e declaração de IA da P6 sem preenchimento. A seção 'Finalização' do Padlet está vazia.",
+                  "resultado": "nao"
+                }
+              ],
               "p6_biblioteca": {
                 "titulo": "Alfabetização digital de adultos e idosos da comunidade de Indiara por meio de tecnologias e recursos educacionais digitais",
-                "titulo_ok": true,
                 "resumo_ok": true,
-                "palavras_chave_ok": true,
-                "comentario": "Título, resumo (196 palavras) e três palavras-chave estão definidos e coerentes com o trabalho. Antes do depósito: corrigir 'SEU' no nome do cabeçalho e uniformizar o nome (Silva de Lima), preencher a declaração de uso de IA, alinhar a carga horária e o número de encontros da P6 com a P3 e considerar incluir referências (por exemplo, TIC Domicílios 2023, atribuída ao Cetic.br). O resumo poderia citar explicitamente os produtos (oficinas, podcast Conectados com Segurança, Gem) e as palavras-chave poderiam incluir 'educação não formal' e 'idosos'. Confirmar com a coordenação se o modelo exige abstract."
+                "titulo_ok": true,
+                "comentario": "Título, resumo (196 palavras) e três palavras-chave estão definidos e coerentes com o trabalho. Antes do depósito: corrigir 'SEU' no nome do cabeçalho e uniformizar o nome (Silva de Lima), preencher a declaração de uso de IA, alinhar a carga horária e o número de encontros da P6 com a P3 e considerar incluir referências (por exemplo, TIC Domicílios 2023, atribuída ao Cetic.br). O resumo poderia citar explicitamente os produtos (oficinas, podcast Conectados com Segurança, Gem) e as palavras-chave poderiam incluir 'educação não formal' e 'idosos'. Confirmar com a coordenação se o modelo exige abstract.",
+                "palavras_chave_ok": true
               },
+              "pontos_fortes": [
+                {
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "texto": "Desafio enraizado na vivência real da autora como ACE, com exemplos concretos e sensíveis (receio de 'futricar', de cair em golpe, filas no banco) e distinção madura entre acesso e inclusão digital."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Fio condutor claro em torno do uso seguro da tecnologia e da prevenção de golpes: aparece na motivação, nos conteúdos da P3, no episódio do podcast, no teste do Gem e nos próximos passos."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "texto": "Proposta formativa bem adaptada ao público: oficinas práticas com o próprio celular, grupos de 15 a 20, ritmo lento, acompanhamento individual, apostila impressa e digital, aplicativos bancários em modo demonstração, atividade final autêntica e autoavaliação simples."
+                },
+                {
+                  "ps": [
+                    "P4"
+                  ],
+                  "texto": "Roteiro de podcast acolhedor e didático, com situações do cotidiano, perguntas ao ouvinte, recapitulação em cinco orientações e a ideia de que pedir ajuda faz parte de aprender."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "texto": "Demanda do Gem bem delimitada (planejamento de aulas para voluntários), instruções organizadas com estrutura de plano de aula, tom e limites, e reconhecimento de que o agente não substitui o acolhimento humano nem resolve falta de equipamentos."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "texto": "Relato reflexivo e honesto, com aprendizado e dificuldade por etapa, quadro de competências com autocrítica, reconhecimento dos limites das produções e próximos passos realistas (piloto com grupo reduzido, parcerias locais, novos episódios)."
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (existência, duração, imagens geradas por IA, música, fidelidade ao roteiro)",
+                "Áudio do podcast da P4 no Spotify (duração até 5 min, qualidade da voz sintética, aderência ao roteiro)",
+                "Gem ConectaSaberes (acesso público, instruções efetivas, arquivos da base de conhecimento)",
+                "Capturas de tela dos testes da P5 (as páginas só tinham imagens, não legíveis na extração)",
+                "Organização visual do Padlet e eventual seção de finalização (vazia)"
+              ],
               "alertas_pre_banca": [
                 {
                   "texto": "Declaração de uso de IA da P6 em branco (texto do modelo), embora P2, P4 e P5 declarem IA e o quadro da P6 liste Canva, ElevenLabs e Gemini. P1 e P3 declaram 'Não'. Vale o orientador confirmar com a estudante e orientar o preenchimento antes da banca.",
@@ -10410,17 +10416,8 @@
                   "texto": "Links e acesso: o vídeo da P2 não foi localizado no Padlet. O link do Gem na P5 (gemini.google.com/app/...) parece de conversa e pode não ser público. O link do podcast está só no PDF. Convém confirmar com a estudante ou a orientadora se o material está acessível ao avaliador.",
                   "contatar": "coordenação"
                 }
-              ],
-              "nao_verificado": [
-                "Vídeo da P2 (existência, duração, imagens geradas por IA, música, fidelidade ao roteiro)",
-                "Áudio do podcast da P4 no Spotify (duração até 5 min, qualidade da voz sintética, aderência ao roteiro)",
-                "Gem ConectaSaberes (acesso público, instruções efetivas, arquivos da base de conhecimento)",
-                "Capturas de tela dos testes da P5 (as páginas só tinham imagens, não legíveis na extração)",
-                "Organização visual do Padlet e eventual seção de finalização (vazia)"
               ]
             },
-            "em": "2026-12-09T00:14:37.042Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "hashLeitura": "70935186705c35ca"
           },
           "leitura": {
