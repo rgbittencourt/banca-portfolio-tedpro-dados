@@ -7537,20 +7537,414 @@
           "url": "https://padlet.com/karinamsb29/capacitacao-digital-para-manicures-profissionais-sobre-a-imp-19tv636l9h2mq860",
           "nome": "",
           "bloco": 1,
-          "fatos": null,
+          "fatos": {
+            "identificacao": {
+              "nome": "Karina Mendes dos Santos Biazussi",
+              "nomeDe": "P6",
+              "matricula": "20261400112",
+              "orientador": "Marcela Kruger Corrêa",
+              "orientadorDe": "P6",
+              "titulo": "Capacitação Digital para Manicures Profissionais sobre a Importância da Saúde das Unhas",
+              "tituloDe": "P6",
+              "tituloPadlet": "Capacitação Digital para Manicures Profissionais Sobre a Importância da Saúde das Unhas"
+            },
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 6238,
+                "itens": [
+                  {
+                    "item": "Documento do desafio legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-27T19:41:38.733Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "Capacita__o_digital_para_mani_cures_Profissionais_sobre_a_Importancia_da_Saude_das_Unhas.mp4",
+                    "tipo": "vídeo",
+                    "lido": false,
+                    "publicadoEm": "2026-11-27T19:44:04.069Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 3272,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-27T19:44:04.069Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "curso_hibrido.jfif",
+                    "tipo": "link",
+                    "lido": false,
+                    "publicadoEm": "2026-11-24T23:49:12.997Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 7156,
+                "itens": [
+                  {
+                    "item": "Plano de formação legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-24T23:49:12.997Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "podcas.jfif",
+                    "tipo": "link",
+                    "lido": false,
+                    "publicadoEm": "2026-11-27T19:46:00.047Z"
+                  }
+                ],
+                "links": [
+                  {
+                    "url": "https://open.spotify.com/episode/0jJEHiYlDVipLgDTrGo891",
+                    "tipo": "podcast"
+                  }
+                ],
+                "caracteres": 6569,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Podcast (link ou áudio)",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-27T19:46:00.047Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "2b95e429b99f",
+                    "tipo": "agente (Gem)",
+                    "lido": false,
+                    "publicadoEm": "2026-11-25T00:25:18.173Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 22004,
+                "itens": [
+                  {
+                    "item": "Link do agente (Gem)",
+                    "ok": true
+                  },
+                  {
+                    "item": "Documento do agente legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-25T00:25:18.173Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 18911,
+                "itens": [
+                  {
+                    "item": "PDF do relato legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-12-04T20:46:15.701Z"
+              }
+            ],
+            "completas": 6,
+            "presentes": 6,
+            "pergunta": "Como podemos utilizar tecnologias digitais para capacitar manicures profissio-nais sobre a importância da saúde das unhas?",
+            "coerenciaLexical": {
+              "P2": 41,
+              "P3": 43,
+              "P4": 43,
+              "P5": 69,
+              "P6": 65
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "Relato de Experiência · Relato de Experiência finalizado sobre o meu Desafio, integrando podologia, biossegurança e tecnologias digitais na formação de manicures profissionais.",
+              "resumo": true,
+              "palavrasResumo": 231,
+              "palavrasChave": [
+                "Capacitação Digital",
+                "Saúde das Unhas",
+                "Educação Profissional"
+              ],
+              "abstract": false,
+              "referencias": true
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": true,
+            "alertas": [],
+            "versaoIdent": 3
+          },
           "ordem": 3,
           "aoVivo": null,
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-09T00:05:19.225Z"
+            "desde": "2026-12-09T00:05:19.225Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": null,
-          "leitura": null,
+          "leitura": {
+            "titulo": "Capacitação Digital para Manicures Profissionais Sobre a Importância da Saúde das Unhas",
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "secoes": [
+              {
+                "titulo": "Quem sou eu?",
+                "p": "",
+                "extra": "sobre"
+              },
+              {
+                "titulo": "P1",
+                "p": "P1",
+                "extra": ""
+              },
+              {
+                "titulo": "P2",
+                "p": "P2",
+                "extra": ""
+              },
+              {
+                "titulo": "P3",
+                "p": "P3",
+                "extra": ""
+              },
+              {
+                "titulo": "P4",
+                "p": "P4",
+                "extra": ""
+              },
+              {
+                "titulo": "P5",
+                "p": "P5",
+                "extra": ""
+              },
+              {
+                "titulo": "P6",
+                "p": "P6",
+                "extra": ""
+              },
+              {
+                "titulo": "Agradecimentos",
+                "p": "",
+                "extra": "finalizacao"
+              }
+            ],
+            "totalPosts": 12,
+            "conteudo": {
+              "P1": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P1___Meu_desafio.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 4,
+                    "caracteres": 6038,
+                    "publicadoEm": "2026-11-27T19:41:38.733Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-27T19:41:38.733Z"
+                ],
+                "caracteres": 6238
+              },
+              "P2": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P2___Roteiro_do_video_do_desafio.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 5,
+                    "caracteres": 3095,
+                    "publicadoEm": "2026-11-27T19:43:33.824Z"
+                  },
+                  {
+                    "nome": "Capacita__o_digital_para_mani_cures_Profissionais_sobre_a_Importancia_da_Saude_das_Unhas.mp4",
+                    "tipo": "vídeo",
+                    "lido": false,
+                    "publicadoEm": "2026-11-27T19:44:04.069Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-27T19:43:33.824Z",
+                  "2026-11-27T19:44:04.069Z"
+                ],
+                "caracteres": 3272
+              },
+              "P3": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P3___Modelo_da_proposta_formativa.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 5,
+                    "caracteres": 6853,
+                    "publicadoEm": "2026-11-24T23:43:33.064Z"
+                  },
+                  {
+                    "nome": "curso_hibrido.jfif",
+                    "tipo": "link",
+                    "lido": false,
+                    "publicadoEm": "2026-11-24T23:49:12.997Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-24T23:43:33.064Z",
+                  "2026-11-24T23:49:12.997Z"
+                ],
+                "caracteres": 7156
+              },
+              "P4": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P4__PODCAST_TEDPRO.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 5,
+                    "caracteres": 6284,
+                    "publicadoEm": "2026-11-27T19:45:13.506Z"
+                  },
+                  {
+                    "nome": "podcas.jfif",
+                    "tipo": "link",
+                    "lido": false,
+                    "publicadoEm": "2026-11-27T19:46:00.047Z"
+                  }
+                ],
+                "links": [
+                  {
+                    "url": "https://open.spotify.com/episode/0jJEHiYlDVipLgDTrGo891",
+                    "tipo": "podcast"
+                  }
+                ],
+                "datas": [
+                  "2026-11-27T19:45:13.506Z",
+                  "2026-11-27T19:46:00.047Z"
+                ],
+                "caracteres": 6569
+              },
+              "P5": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P5___Intera__o_com_Agente_de_IA___2_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 22,
+                    "caracteres": 33208,
+                    "publicadoEm": "2026-11-25T00:10:12.030Z"
+                  },
+                  {
+                    "nome": "2b95e429b99f",
+                    "tipo": "agente (Gem)",
+                    "lido": false,
+                    "publicadoEm": "2026-11-25T00:25:18.173Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-25T00:10:12.030Z",
+                  "2026-11-25T00:25:18.173Z"
+                ],
+                "caracteres": 22004
+              },
+              "P6": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P6__Relato_de_experie_ncia_Tedpro.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 7,
+                    "caracteres": 18673,
+                    "publicadoEm": "2026-12-04T20:46:15.701Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-04T20:46:15.701Z"
+                ],
+                "caracteres": 18911
+              }
+            },
+            "extras": {
+              "sobre": "Sou Karina Biazussi, graduada em Podologia, Manicure Profissional e empreendedora em Tubarão/SC. Trabalho no meu próprio espaço na área da beleza e, na minha rotina, percebi o quanto as manicures profissionais precisam de mais conhecimento sobre a saúde das unhas. Mãe do João Augusto e Isabela, casada com Eduardo Biazussi, encontrei na Manicure não apenas uma profissão, mas um propósito: promover bem-estar, autoestima e qualidade de vida através do seu trabalho.",
+              "finalizacao": "Agradecimentos · Meu muito obrigada aos professores da pós-graduação TEDPRO 2026 pela formação enriquecedora. E um agradecimento especial e cheio de afeto à minha orientadora, Marcela Kruger Corrêa. Sua atenção constante, compromisso e carinho fizeram toda a diferença na construção deste projeto. Sou imensamente grata por ter sido orientada com tanto amor, sabedoria e tranquilidade.",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-09T00:05:33.324Z",
+            "origem": "padlet-publico"
+          },
           "criadoEm": "2026-12-09T00:02:57.646Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false
+          "nomeDigitado": false,
+          "erroLeitura": ""
         },
         {
           "id": "201d4927d2",
