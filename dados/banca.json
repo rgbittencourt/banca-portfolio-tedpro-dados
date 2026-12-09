@@ -6244,7 +6244,7 @@
     },
     "92de816437": {
       "id": "92de816437",
-      "data": "2026/12/10",
+      "data": "2026-12-10",
       "titulo": "Noite - 10/12 - Bloco Único",
       "criadaEm": "2026-12-08T19:46:53.379Z",
       "estudantes": [
@@ -16823,8 +16823,8 @@
           },
           "criadoEm": "2026-12-09T00:02:57.646Z",
           "erroProc": "",
-          "tituloTcc": "Alfabetização digital de adultos e idosos da comunidade de Indiara por meio de tecnologias e recursos educacionais digitais",
-          "orientador": "Marcela Kruger Corrêa",
+          "tituloTcc": "",
+          "orientador": "",
           "erroLeitura": "",
           "nomeDigitado": false
         }
