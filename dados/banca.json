@@ -14,17 +14,17 @@
           "fatos": null,
           "ordem": 1,
           "aoVivo": null,
+          "status": {
+            "etapa": "lendo o Padlet e os documentos",
+            "desde": "2026-12-09T00:17:52.625Z"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-09T00:17:48.577Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-09T00:17:51.721Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "0878c9d89f",
@@ -34,17 +34,17 @@
           "fatos": null,
           "ordem": 2,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-09T00:17:51.721Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-09T00:17:48.577Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-09T00:17:51.721Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "9128fbf3ff",
@@ -54,17 +54,17 @@
           "fatos": null,
           "ordem": 3,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-09T00:17:51.721Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-09T00:17:48.577Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-09T00:17:51.721Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "1ac7f5156c",
@@ -74,17 +74,17 @@
           "fatos": null,
           "ordem": 4,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-09T00:17:51.721Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-09T00:17:48.577Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-09T00:17:51.721Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "7fb16d18e5",
@@ -94,17 +94,17 @@
           "fatos": null,
           "ordem": 5,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-09T00:17:51.721Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-09T00:17:48.577Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-09T00:17:51.721Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "99abfb2174",
@@ -114,17 +114,17 @@
           "fatos": null,
           "ordem": 6,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-09T00:17:51.721Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-09T00:17:48.577Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-09T00:17:51.721Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "27331b808f",
@@ -134,17 +134,17 @@
           "fatos": null,
           "ordem": 7,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-09T00:17:51.721Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-09T00:17:48.577Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-09T00:17:51.721Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         }
       ]
     },
