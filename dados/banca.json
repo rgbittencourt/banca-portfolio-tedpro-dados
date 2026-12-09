@@ -6533,7 +6533,502 @@
             "desde": "2026-12-09T00:03:22.422Z",
             "etapa": "analisando o portfólio"
           },
-          "analise": null,
+          "analise": {
+            "conteudo": {
+              "estudante": {
+                "nome": "João Carlos Miranda Severiano",
+                "titulo_tcc": "Modelo de Design Instrucional Macro com protocolo de diagnóstico organizacional para capacitação EaD em implantações de Sistemas de ERP",
+                "orientador_citado": "Rogério Gonçalves Bittencourt"
+              },
+              "desafio": {
+                "pergunta": "Como podemos identificar e mitigar preventivamente sinais de bloqueio e resistência organizacional à adoção de Sistemas de ERP em PMEs durante o processo de capacitação EaD, antes da entrada em operação definitiva (go-live)?",
+                "publico": "Consultores de implantação de ERP, gestores e líderes de PMEs e colaboradores operacionais (compras, estoque, financeiro, vendas). Na P3, os aprendizes são os colaboradores. Consultores e gestores são atores secundários e usuários dos dados e do agente.",
+                "contexto": "Educação corporativa não-formal em pequenas e médias empresas em transição sistêmica para um ERP, em formação EaD híbrida (Moodle, simuladores H5P e Webprática RNP) antes do go-live.",
+                "transformacao": "Passar de uma capacitação puramente instrumental (\"apertar botões\") para uma capacitação que também gera sinais diagnósticos de prontidão organizacional (rastro digital e indicador P_done,T). Assim o consultor pode agir sobre bloqueios culturais e de poder antes da virada do sistema.",
+                "solucoes": "Duas ideias no vídeo (P2): (1) proposta formativa híbrida de 40h com simuladores H5P e monitoramento por Learning Analytics, com alerta se P_done,T for menor ou igual a 0,30 duas semanas antes do go-live; (2) agente de IA (Gem) que emite pareceres de prontidão. Há ainda um podcast de sensibilização para consultores e gestores."
+              },
+              "sintese": "O portfólio trata da falha de adoção de ERP em PMEs por causas organizacionais e propõe transformar a capacitação EaD em instrumento de diagnóstico preventivo. A coerência entre P1 e P6 é alta: a mesma pergunta-desafio, o mesmo indicador (P_done,T) e o mesmo vocabulário aparecem em todas as etapas. A P3 é detalhada, com dinâmica por espaços, papéis, avaliação e cuidados de LGPD. A P6 é reflexiva e honesta sobre o caráter de prototipagem e sobre a competência C2. As fragilidades são: links de vídeo, podcast e Gem ausentes no Padlet, estatísticas inconsistentes entre as etapas, afirmações fortes sobre o agente a partir de um único teste e a pouca discussão dos limites do protocolo (um indicador, um limiar, grupos pequenos).",
+              "veredito": {
+                "situacao": "adequado",
+                "frase": "Percurso coerente, bem articulado e com reflexão honesta, mas com recursos não verificáveis no Padlet e afirmações sobre o protocolo e o agente maiores que a evidência apresentada."
+              },
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento de 3 páginas com pergunta-desafio no formato \"Como podemos...\", público, contexto não-formal, relato pessoal (gestor que concentrou o treinamento), literatura e declaração de uso de IA (NotebookLM).",
+                  "relacao_desafio": "Define o desafio, o público e a relação com tecnologia (Moodle, H5P, Learning Analytics). Já antecipa a métrica P_done,T como caminho.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro em 5 cenas (cerca de 1min45s) com metáfora do iceberg (10% sistema, 90% cultura), contexto, público, exemplo do supervisor do Financeiro e as duas ideias de solução. O vídeo não foi localizado pela conferência automática.",
+                  "relacao_desafio": "Comunica os cinco elementos pedidos e liga as duas ideias (Learning Analytics com H5P e agente de IA) às etapas seguintes.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Minicurso híbrido de 40h (26h assíncronas no Moodle, 14h síncronas na Webprática RNP), 3 eixos, sala de aula invertida com estudo de casos e Design Thinking, 6 a 12 participantes, avaliação em três dimensões, definição operacional de P_done,T com limiar de 0,30, LGPD e tabela de dinâmica com papéis.",
+                  "relacao_desafio": "Operacionaliza o desafio: o assíncrono gera logs e o síncrono serve para investigar causas e pactuar tempo e mediação cultural.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Roteiro de podcast solo de 3min15s (\"Sinais de Alerta: Como o Rastro Digital Salva a Implantação do ERP\"), diretrizes de estilo, contribuição esperada e relato de produção (3 takes, Audacity/CapCut, trilha a -18 dB, 4 efeitos). O campo do link permanece com o texto-modelo e o áudio não foi verificável.",
+                  "relacao_desafio": "Sensibiliza consultores e gestores de que o Moodle pode funcionar como \"sensor de comportamento\". O público difere dos aprendizes da P3, o que é coerente com o papel de sensibilização.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P5",
+                  "entregou": "Gem \"Diagnóstico ERP - Analista de Prontidão e Rastro Digital\" com descrição, instruções completas (4 blocos de parecer), 3 fontes autorais e científicas, citações ativadas e um teste (P_done,T = 15% no setor Financeiro, supervisor alega \"falta de tempo\"). Link no documento (gemini.google.com/gem/ef34d0ab2d94), mas não detectado como campo do Padlet.",
+                  "relacao_desafio": "Apoia a parte interpretativa do desafio, transformando o dado de engajamento em parecer e recomendações de mediação para o consultor.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato de 7 páginas com título, resumo (191 palavras), 3 palavras-chave, narrativa por etapa com obstáculos, quadro de competências, autoavaliação (C2 não desenvolvida), limites de prototipagem, próximos passos e declaração de IA.",
+                  "relacao_desafio": "Integra P1 a P5, reconhece que não houve aplicação real e trata P_done,T como hipótese diagnóstica, não como prova.",
+                  "coerencia": "forte"
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "resultado": "sim",
+                  "evidencia": "A pergunta-desafio começa com \"Como podemos\" e traz o quê (sinais de bloqueio), para quem/contexto (ERP em PMEs, capacitação EaD), tecnologia (EaD, Moodle) e prazo (antes do go-live)."
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "resultado": "sim",
+                  "evidencia": "A mesma pergunta aparece literalmente em P1, P2, P3, P4, P5 e P6. O vocabulário do desafio está presente em 53% a 67% das etapas."
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "resultado": "parcial",
+                  "evidencia": "O roteiro da P2 cobre desafio, descoberta, contexto, público e duas ideias, mas o vídeo (YouTube, segundo a P6) não foi encontrado como link ou arquivo no Padlet."
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "resultado": "parcial",
+                  "evidencia": "A P3 articula público, objetivos, conteúdos, metodologia, recursos, avaliação e dinâmica (espaços, tempos, papéis). Inconsistência: Eixo 2 está declarado com 14h e Eixo 3 com 12h, mas a tabela soma 12h (8+4) e 14h (8+6). Os totais de 40h, 26h e 14h fecham."
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "resultado": "parcial",
+                  "evidencia": "Roteiro, estilo, relato de produção e contribuição estão na P4, mas o campo \"Link do podcast\" mantém o texto-modelo e o áudio não foi verificável. O encerramento do roteiro repete a mesma frase duas vezes."
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "resultado": "parcial",
+                  "evidencia": "A P5 traz demanda, público, instruções, fontes e um teste com resposta integral e captura de tela. O link do Gem consta apenas no PDF, e as instruções copiadas não contêm a régua de risco nem a regra de tratar P_done,T como hipótese, ajustes que a P5 (seção 5) e a P6 dizem ter feito."
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "resultado": "sim",
+                  "evidencia": "O PDF da P6 tem título, resumo de 191 palavras e palavras-chave (Design Instrucional Macro; Sistemas de ERP; Learning Analytics). A conferência automática leu \"Nome completo\" como título, provável efeito do cabeçalho. Não há lista de referências, embora o texto cite vários autores."
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "resultado": "sim",
+                  "evidencia": "Há declaração de uso de IA em P1 a P6 (NotebookLM e Gemini), com finalidade e revisão. A P2 menciona \"pesquisa SEBRAE\" que não aparece no roteiro."
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "resultado": "sim",
+                  "evidencia": "A P6 afirma que os resultados são de \"prototipagem conceitual, simulação pedagógica e validação de arquitetura\" e que P_done,T de 15% é \"hipótese diagnóstica, não prova\". Isso está de acordo com a orientação da coordenação."
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "resultado": "parcial",
+                  "evidencia": "Os números oscilam entre as etapas: P1 \"50% a 75% falham\" e \"mais de 65% das causas são humanas\"; P2 \"mais de 60%\"; P4 \"até 65% das falhas pós-implantação\"; P5 \"até 65% dos casos\" falham; P6 \"mais de 60%\". O iceberg 10%/90% não tem fonte. A P5 fala em \"reduzir substancialmente a taxa de insucesso de 65%\"."
+                }
+              ],
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Só se avalia ao vivo.",
+                  "evidencias": [
+                    "Padlet com seções Sobre mim, P1 a P6 e sem postagem de finalização"
+                  ],
+                  "observar": "Se cumpre 10 minutos, se percorre P1 a P6 de forma equilibrada e se usa o Padlet e trechos (não o conteúdo inteiro) para situar as etapas. Verificar se não gasta o tempo todo em P3 e P5."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "A P1 traz pergunta-desafio, público, contexto não-formal, justificativa pessoal e na literatura, relação com tecnologia e transformação pretendida.",
+                  "evidencias": [
+                    "\"Como podemos identificar e mitigar preventivamente sinais de bloqueio...\"",
+                    "relato do gestor intermediário que concentrou o treinamento",
+                    "uso de Learning Analytics e simuladores H5P no Moodle"
+                  ],
+                  "observar": "Se consegue dizer em poucas frases quem é o público central (colaboradores, consultores ou gestores) e a transformação pretendida. Os números de falha de ERP variam entre as etapas."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro tem 5 cenas organizadas, escolha da metáfora do iceberg, exemplo prático e as duas ideias de solução. A P6 registra a aprendizagem (transposição didática e cronometragem). O vídeo não foi verificável.",
+                  "evidencias": [
+                    "Cena 2: metáfora do iceberg (10% sistema, 90% cultura)",
+                    "Cena 5: \"duas soluções integradas\"",
+                    "P6: \"intensa transposição didática\""
+                  ],
+                  "observar": "Pedir que explique por que o iceberg e de onde vêm os 10%/90%. Confirmar que o vídeo existe e dura cerca de 2 minutos. Se não houver vídeo acessível, a nota deve ser tratada com cautela e sem penalização indevida."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "A proposta articula público, objetivos, conteúdos, metodologia, tecnologias, avaliação e uma tabela de dinâmica com espaços, tempos e papéis de estudantes e professor. É coerente com o desafio.",
+                  "evidencias": [
+                    "40h: 26h assíncronas e 14h síncronas",
+                    "avaliação diagnóstica, formativa e somativa",
+                    "tabela com 6 espaços e papéis do aluno e do professor",
+                    "limiar P_done,T menor ou igual a 0,30 e LGPD"
+                  ],
+                  "observar": "O desalinhamento de horas dos Eixos 2 e 3 (14h e 12h declaradas contra 12h e 14h na tabela) é detalhe menor. O essencial a perguntar é como o curso trata a dupla função: treinar o colaborador e produzir diagnóstico sobre ele, e como isso é comunicado a quem é monitorado."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro está completo, com estilo justificado ao público (tom profissional e direto), planejamento por blocos e efeitos, relato de produção com aprendizagens e contribuição declarada. O áudio não foi verificável.",
+                  "evidencias": [
+                    "Roteiro de 3min15s com abertura, desenvolvimento e encerramento",
+                    "3 takes, redução de ruído, trilha a -18 dB, 4 efeitos",
+                    "contribuição: \"canal ágil e móvel de sensibilização\""
+                  ],
+                  "observar": "Confirmar que o áudio existe e abre sem restrição. Perguntar por que consultores e gestores, e não os colaboradores, são o público, e como saberia se o podcast sensibiliza."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 0.5,
+                  "justificativa": "Demanda, público, instruções, fontes e um teste estão bem descritos. Faltam síntese de mais de um teste, ajustes visíveis nas instruções copiadas e reconhecimento claro dos limites do agente: a P5 afirma que evita alucinações e reduz \"substancialmente\" o insucesso de 65%. Pode subir para 1 se reconhecer os limites ao vivo.",
+                  "evidencias": [
+                    "Teste único: P_done,T = 15% no Financeiro",
+                    "\"A testagem comprovou que a inclusão de uma Base de Conhecimento autoral evita alucinações\"",
+                    "\"reduzindo substancialmente a taxa de insucesso de 65%\"",
+                    "P6: o agente deve tratar P_done,T como hipótese, regra ausente nas instruções da P5"
+                  ],
+                  "observar": "Pedir um segundo cenário (por exemplo, P_done,T baixo por falha de infraestrutura ou por sobrecarga) e ver se o agente não conclui automaticamente por resistência. Confirmar o link do Gem e se ele abre."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "A P6 é narrativa e articula as etapas, as escolhas e os obstáculos de cada P, as competências (com autoavaliação crítica), os limites de prototipagem e três próximos passos. Pequenos desvios não comprometem a consistência.",
+                  "evidencias": [
+                    "\"os resultados (P2 a P5) situam-se no plano da prototipagem conceitual\"",
+                    "\"não desenvolvi a competência C2\"",
+                    "próximos passos: parcerias de teste, validação com especialistas, artigo para o CBIE",
+                    "recurso adicional: dashboard de Learning Analytics"
+                  ],
+                  "observar": "O quadro marca C2 em todas as etapas, mas o texto diz que a competência não foi desenvolvida. O resumo diz que os resultados \"demonstraram a viabilidade\", mais forte do que o corpo do texto. Perguntar como ele resolve essas duas coisas."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Só se avalia ao vivo.",
+                  "evidencias": [
+                    "Trabalho com vocabulário técnico denso (Learning Analytics, P_done,T, H5P, go-live)"
+                  ],
+                  "observar": "Se explica P_done,T com clareza para quem não é da área de ERP. Se justifica o limiar de 0,30, os grupos de 6 a 12 pessoas e a escolha de cada recurso, e se mostra a ligação entre desafio, público, proposta e recursos sem depender do texto."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Coerência forte: a mesma pergunta-desafio, o mesmo indicador (P_done,T) e a mesma lógica (rastro digital gera alerta e o síncrono investiga) atravessam P1 a P6.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Proposta formativa detalhada: tabela de dinâmica com espaços, horas, papéis do aluno e do professor, avaliação em três dimensões, definição operacional do indicador com limiar e alerta, e cuidados de LGPD (finalidade formativa, agregação por setor, consentimento).",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Experiência profissional real e concreta como ponto de partida (gestor que concentrou o treinamento), traduzida em pergunta investigativa e exemplo que aparece em P1, P2 e P5.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Honestidade intelectual na P6: reconhece que não houve aplicação real, que P_done,T é hipótese e não prova, que a competência C2 não foi desenvolvida e que a IA gerou exageros que precisou corrigir.",
+                  "ps": [
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Agente com função bem delimitada (parecer em 4 blocos, foco comportamental, sem corrigir bugs do ERP), fontes autorais e científicas com justificativa de cada uma, citações ativadas e uma régua visual de risco pensada para gestores.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Relato de produção do podcast e do vídeo com aprendizagens técnicas concretas (takes, redução de ruído, trilha a -18 dB, cronometragem do roteiro) e declarações de uso de IA completas em todas as etapas.",
+                  "ps": [
+                    "P2",
+                    "P4",
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "O protocolo de diagnóstico se apoia essencialmente em um único indicador (P_done,T) e um limiar (menor ou igual a 0,30) sem justificativa. Grupos de 6 a 12 pessoas, divididos por setor, são pequenos para falar em \"análise granular\", \"Big Data\" ou \"análise preditiva\". A base de 83% de precisão vem de um contexto acadêmico de retenção, não de adultos em PMEs.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Vídeo (P2), podcast (P4) e link do Gem (P5) não estão no Padlet. O campo de link da P4 mantém o texto-modelo. A P6 cita \"gestão de permissões de links públicos para evitar acessos quebrados\" como dificuldade superada.",
+                  "ps": [
+                    "P2",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A P5 sustenta conclusões fortes com um único teste: \"evita alucinações\", \"reduzindo substancialmente a taxa de insucesso de 65%\", \"de horas para poucos minutos\". Na resposta do Gem a justificativa de \"falta de tempo\" é lida como \"resposta defensiva padrão\", o que contraria a regra da hipótese diagnóstica descrita na P6. O prompt copiado não mostra os ajustes relatados.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Tensão ética pouco discutida: o curso monitora o engajamento dos colaboradores para revelar \"estruturas de poder\" e o medo de supervisores. Setores pequenos tornam a agregação pouco anônima, e o supervisor tende a perceber o monitoramento como vigilância. A LGPD foi tratada, mas o risco de uso punitivo e de efeito sobre a confiança não.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Estatísticas inconsistentes e frágeis entre as etapas (50% a 75% de falha; 60%, 65% de causas humanas; 65% de falhas; iceberg 10%/90% sem fonte). A P5 confunde \"65% das causas são humanas\" com \"65% das implantações falham\".",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Na P3, a distribuição de horas por eixo (Eixo 2 = 14h; Eixo 3 = 12h) não bate com a tabela (12h e 14h). Os objetivos são mais operacionais que diagnósticos e o texto inicial \"O objetivo central desta proposta Ao final\" tem resíduo de edição.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "A P6 não traz lista de referências, embora cite vários autores. O resumo diz que \"os resultados demonstraram a viabilidade\", mais forte que o corpo do texto, e inclui o Padlet como \"quinto recurso\". O quadro marca C2 em todas as etapas, enquanto o texto diz que a competência não foi desenvolvida.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O roteiro do podcast repete a mesma frase de fechamento duas vezes e tem curta duração para tantos conceitos. A P2 declara uso de IA para sintetizar \"pesquisa SEBRAE\" que não aparece no roteiro.",
+                  "ps": [
+                    "P2",
+                    "P4"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "Quadro de competências da P6 marca C2 em todas as etapas, mas o texto diz que a competência C2 não foi desenvolvida.",
+                  "ps": [
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P6 diz que o prompt do Gem foi refinado para tratar P_done,T como hipótese e incluir régua visual, mas a P5 apresenta instruções sem essas regras. Além disso, a resposta do teste já traz a régua, embora a P5 a descreva como melhoria posterior à primeira interação.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Percentuais de falha e de causas humanas variam: 50% a 75% e mais de 65% (P1), mais de 60% (P2 e P6), até 65% das falhas (P4), até 65% dos casos falham (P5).",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P6 diz que as dificuldades de links públicos foram superadas, mas vídeo, podcast e Gem não aparecem como links no Padlet (conferência automática).",
+                  "ps": [
+                    "P2",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Na P3, Eixo 2 (14h) e Eixo 3 (12h) não coincidem com a soma de horas da tabela de dinâmica (12h e 14h).",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "O título do Padlet (\"TCC Pós TEDPRO, João Carlos Miranda Severiano\") difere do título da P6. A P6 afirma vídeo de 2 minutos, enquanto o roteiro estima 1min45s a 1min55s (diferença menor).",
+                  "ps": [
+                    "P2",
+                    "P6"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "Seu protocolo depende de P_done,T menor ou igual a 0,30 duas semanas antes do go-live, em grupos de 6 a 12 pessoas. Como você chegou a esse limiar, o que pode fazer o indicador acusar \"risco\" falsamente ou deixar de acusá-lo, e que outros sinais completariam o protocolo?",
+                  "porque": "É a fragilidade essencial: o \"protocolo de diagnóstico\" do título depende de uma métrica e um limiar sem validação, e as amostras são pequenas.",
+                  "boa_resposta": "Reconhece que o limiar é provisório e vem do artigo de retenção. Cita falsos positivos (sobrecarga, falha de infraestrutura, dúvida técnica) e falsos negativos (cliques sem engajamento real). Propõe sinais complementares (tempo em tarefa, participação em fóruns, observação nas Webpráticas) e validação futura em piloto.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "Na P3 você monitora o engajamento dos colaboradores e revela \"estruturas de poder invisíveis\", como um supervisor que retém acesso. Como o colaborador, o supervisor e a diretoria seriam informados e protegidos para que isso não vire vigilância ou punição, sobretudo em setores de 2 ou 3 pessoas?",
+                  "porque": "A LGPD foi tratada formalmente, mas o desenho pode afetar a confiança que o próprio diagnóstico exige.",
+                  "boa_resposta": "Explica a comunicação prévia e o consentimento, a agregação mínima por setor, a vedação de uso punitivo, o papel do consultor como mediador e a forma de apresentar o dado ao supervisor sem expô-lo. Admite que setores pequenos limitam o anonimato.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "No teste da P5, o Gem concluiu que a \"falta de tempo\" do supervisor encobria medo de perda de autoridade. Isso não contradiz o princípio de que P_done,T é só uma hipótese? Que outros testes você faria (por exemplo, queda por falha de infraestrutura) e quais ajustes concretos fez nas instruções?",
+                  "porque": "Liga P5 e P6 e testa se o estudante enxerga os limites do agente, já que as instruções copiadas não mostram os ajustes relatados.",
+                  "boa_resposta": "Reconhece o tom determinista da resposta e mostra a instrução que ajustou (ou que ajustaria): listar hipóteses alternativas, pedir mais dados, evitar atribuir causa única. Descreve um segundo cenário e seu resultado esperado.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Vídeo, podcast e Gem têm públicos diferentes (colaboradores, consultores e gestores). Quem exatamente é o usuário principal da sua solução e como esses três recursos e a formação de 40h se encadeiam na rotina de uma implantação real?",
+                  "porque": "A cadeia de uso entre P2, P3, P4 e P5 não é explícita: quem vê o podcast, quem cursa a P3, quem usa o Gem e quando.",
+                  "boa_resposta": "Descreve uma linha do tempo (sensibilização de consultores e gestores com vídeo e podcast, execução da formação com colaboradores, uso do Gem pelo consultor durante o assíncrono, decisão nas Webpráticas) e mostra como um recurso alimenta o outro.",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Como você chegou aos números de falha de ERP e à proporção do iceberg (10% e 90%) que aparecem no vídeo e no podcast? Qual número você sustentaria diante de um gestor de PME?",
+                  "porque": "Os percentuais variam entre as Ps e a P5 confunde falha de projeto com causas humanas. Isso afeta a credibilidade do Gem e do podcast.",
+                  "boa_resposta": "Diferencia taxa de falha de implantações e proporção de causas humanas, cita as fontes exatas (Standish, Gartner, Davenport), admite que o iceberg é metáfora ilustrativa e propõe uma redação padronizada.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P4",
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você diz na P6 que não desenvolveu a competência C2, mas o quadro marca C2 em todas as etapas e você termina com entusiasmo pelo ensino na EPT. Como você interpreta C2 e o que mudaria no seu portfólio para atender perfis mais diversos?",
+                  "porque": "Contradição entre quadro e texto na P6, além de uma leitura restrita de C2 (adultos de PMEs também têm perfis heterogêneos, como a própria P3 descreve).",
+                  "boa_resposta": "Explica a coerência (marcou o que tocou, mas avalia que faltou diversidade), reconhece a heterogeneidade de letramento digital já tratada na P3 e cita adaptações concretas (acessibilidade, trilhas diferenciadas, linguagem para quem tem tech-stress).",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Na P3, a avaliação somativa depende de participação nas dinâmicas e de simulações \"satisfatórias\", e o produto final é um relatório de prontidão do consultor. Como saber que a aprendizagem operacional do ERP aconteceu e que o relatório realmente reduz o risco de fracasso?",
+                  "porque": "A avaliação mistura aprendizagem do sistema e diagnóstico organizacional, sem critérios de sucesso claros.",
+                  "boa_resposta": "Define critérios (conclusão dos simuladores, rubrica das simulações, plano de prontidão pactuado), diferencia avaliar pessoas e avaliar a organização e indica como validar o relatório em um piloto.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você faria o podcast de outra forma, com diálogo dramático entre supervisor e consultor. Que ganho de aprendizagem espera dessa mudança e como saberia se o podcast sensibiliza consultores e gestores?",
+                  "porque": "A P6 aponta melhoria, mas o podcast (3min15s, voz solo) é o recurso mais declarativo, e o estudante pouco discute seu efeito.",
+                  "boa_resposta": "Justifica a dramatização (identificação com o caso, escuta de múltiplas vozes) e propõe uma forma simples de testar a recepção (ouvintes-piloto, perguntas rápidas após a escuta).",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "João, parabéns pelo trabalho. Você partiu de uma experiência real de consultoria, o gestor que concentrou o treinamento, e a transformou em um desafio investigativo que atravessa todas as etapas do portfólio. A proposta de 40h tem uma dinâmica bem desenhada e a sua P6 é muito honesta sobre o que é protótipo e o que não é.",
+                "ponto_essencial": "O ponto mais importante para a continuidade é o protocolo de diagnóstico: hoje ele repousa em um indicador, P_done,T, com limiar de 30%, em grupos pequenos. Vale deixar claro que o indicador é um sinal para investigar, não uma conclusão, e que o agente e os materiais devem tratá-lo assim.",
+                "pergunta": "Como você chegou ao limiar de 30%, o que pode fazer esse indicador acusar risco falsamente e como protegeria os colaboradores e o supervisor de uma leitura de vigilância?",
+                "texto": "João, parabéns pelo trabalho. Gostei muito de ver como você partiu de uma situação real da sua consultoria, aquele gestor que concentrou o treinamento, e a transformou em uma pergunta-desafio que atravessa todo o portfólio, do documento do desafio até o relato. A proposta formativa de 40 horas está bem desenhada, com a dinâmica entre Moodle e Webprática, os papéis de estudantes e professor e o cuidado com a LGPD. Também valorizo a honestidade da sua P6, quando você diz com clareza que os resultados são de prototipagem e que o P_done,T é uma hipótese diagnóstica, não uma prova. O ponto que considero essencial para a evolução do projeto é o protocolo de diagnóstico: hoje ele se apoia em um indicador e em um limiar de 30%, em grupos pequenos. O agente e os materiais precisam tratar esse sinal sempre como algo a ser investigado, e acho que o teste do Gem ainda conclui causa com certa segurança demais. Então fica a minha pergunta: como você chegou ao limiar de 30%, o que poderia fazer o indicador acusar risco falsamente e como você protegeria colaboradores e supervisores para que o diagnóstico não seja lido como vigilância?"
+              },
+              "p6_biblioteca": {
+                "titulo": "Modelo de Design Instrucional Macro com protocolo de diagnóstico organizacional para capacitação EaD em implantações de Sistemas de ERP",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "O PDF tem título, resumo de 191 palavras e 3 palavras-chave. Verificar com a coordenação se a conferência automática, que leu \"Nome completo\" como título, indica problema de metadados no PDF. O símbolo de P_done,T no resumo aparece quebrado na extração e convém usar texto simples (\"P done,T\"). O resumo diz que os resultados \"demonstraram a viabilidade\", e seria prudente suavizar para \"indicaram a viabilidade conceitual\". Não há lista de referências, embora o texto cite Standish Group, Davenport, Siemens e Long, Barros et al., Christensen, Horn e Staker, Bacich, Neto e Trevisani, e Bergmann e Sams. O título do Padlet difere do título da P6."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "Vídeo da P2, podcast da P4 e link do Gem da P5 não foram localizados no Padlet pela conferência automática. O campo de link da P4 está com o texto-modelo. Confirmar com o orientador se os links existem, estão públicos e serão mostrados na banca, para evitar constrangimento ao vivo. Isso não deve reduzir a nota se for esclarecido.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "A conferência automática leu \"Nome completo: João Carlos Miranda Severiano\" como título da P6 e o título do Padlet difere do título da P6. Verificar se há problema de metadados antes do depósito na Biblioteca e se o PDF correto está no Padlet. O PDF não traz lista de referências.",
+                  "contatar": "coordenação"
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (existência, link no YouTube, duração real e conteúdo visual)",
+                "Áudio do podcast da P4 (link ausente, qualidade e duração real)",
+                "Gem da P5: acesso ao link gemini.google.com/gem/ef34d0ab2d94 e comportamento real do agente (só há um teste em texto e a captura de tela não foi lida)",
+                "Captura de tela da conversa com o Gem na P5 (imagem)",
+                "Fórmula P_done,T e figuras nos PDFs (símbolos não extraídos corretamente)",
+                "Aparência e organização visual do Padlet (seções e ordem das produções)",
+                "Artigo de Learning Analytics (CBIE) citado como fonte do Gem e as fontes dos percentuais de falha de ERP"
+              ]
+            },
+            "em": "2026-12-09T00:07:32.394Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "3852737900eed3ef"
+          },
           "leitura": {
             "extras": {
               "sobre": "Tecnologo em Informatica para gestão de negocios\nMeu nome é João Carlos Miranda Severiano, atuo profissionalmente como consultor de implantação de sistemas de gestão integrada (ERP) e ingressei na Especialização em Tecnologias para Educação Profissional e Tecnológica (TEDPRO) do Instituto Federal de Santa Catarina (IFSC — Câmpus Florianópolis-Continente). \n Minha principal motivação para realizar esta formação foi a necessidade de superar abordagens meramente instrumentalistas na capacitação corporativa, integrando o Design Instrucional e as tecnologias digitais como dispositivos pedagógicos de mediação e gestão da mudança",
@@ -7538,342 +8033,334 @@
           "nome": "",
           "bloco": 1,
           "fatos": {
-            "identificacao": {
-              "nome": "Karina Mendes dos Santos Biazussi",
-              "nomeDe": "P6",
-              "matricula": "20261400112",
-              "orientador": "Marcela Kruger Corrêa",
-              "orientadorDe": "P6",
-              "titulo": "Capacitação Digital para Manicures Profissionais sobre a Importância da Saúde das Unhas",
-              "tituloDe": "P6",
-              "tituloPadlet": "Capacitação Digital para Manicures Profissionais Sobre a Importância da Saúde das Unhas"
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "p6": {
+              "resumo": true,
+              "titulo": "Relato de Experiência · Relato de Experiência finalizado sobre o meu Desafio, integrando podologia, biossegurança e tecnologias digitais na formação de manicures profissionais.",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": true,
+              "palavrasChave": [
+                "Capacitação Digital",
+                "Saúde das Unhas",
+                "Educação Profissional"
+              ],
+              "palavrasResumo": 231
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 6238,
                 "itens": [
                   {
-                    "item": "Documento do desafio legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "Documento do desafio legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 6238,
                 "ultimaData": "2026-11-27T19:41:38.733Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "Capacita__o_digital_para_mani_cures_Profissionais_sobre_a_Importancia_da_Saude_das_Unhas.mp4",
                     "tipo": "vídeo",
-                    "lido": false,
                     "publicadoEm": "2026-11-27T19:44:04.069Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 3272,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-11-27T19:44:04.069Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "curso_hibrido.jfif",
                     "tipo": "link",
-                    "lido": false,
                     "publicadoEm": "2026-11-24T23:49:12.997Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 7156,
-                "itens": [
-                  {
-                    "item": "Plano de formação legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-11-24T23:49:12.997Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
+                "itens": [
                   {
-                    "nome": "podcas.jfif",
-                    "tipo": "link",
-                    "lido": false,
-                    "publicadoEm": "2026-11-27T19:46:00.047Z"
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Podcast (link ou áudio)"
                   }
                 ],
+                "lidos": 1,
                 "links": [
                   {
                     "url": "https://open.spotify.com/episode/0jJEHiYlDVipLgDTrGo891",
                     "tipo": "podcast"
                   }
                 ],
-                "caracteres": 6569,
-                "itens": [
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
                   {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": true
+                    "lido": false,
+                    "nome": "podcas.jfif",
+                    "tipo": "link",
+                    "publicadoEm": "2026-11-27T19:46:00.047Z"
                   }
                 ],
-                "completo": true,
+                "presente": true,
+                "caracteres": 6569,
                 "ultimaData": "2026-11-27T19:46:00.047Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "2b95e429b99f",
                     "tipo": "agente (Gem)",
-                    "lido": false,
                     "publicadoEm": "2026-11-25T00:25:18.173Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 22004,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": true
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-11-25T00:25:18.173Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 18911,
                 "itens": [
                   {
-                    "item": "PDF do relato legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "PDF do relato legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 18911,
                 "ultimaData": "2026-12-04T20:46:15.701Z"
               }
             ],
+            "alertas": [],
+            "pergunta": "Como podemos utilizar tecnologias digitais para capacitar manicures profissio-nais sobre a importância da saúde das unhas?",
             "completas": 6,
             "presentes": 6,
-            "pergunta": "Como podemos utilizar tecnologias digitais para capacitar manicures profissio-nais sobre a importância da saúde das unhas?",
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Karina Mendes dos Santos Biazussi",
+              "nomeDe": "P6",
+              "titulo": "Capacitação Digital para Manicures Profissionais sobre a Importância da Saúde das Unhas",
+              "tituloDe": "P6",
+              "matricula": "20261400112",
+              "orientador": "Marcela Kruger Corrêa",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Capacitação Digital para Manicures Profissionais Sobre a Importância da Saúde das Unhas"
+            },
+            "temFinalizacao": true,
             "coerenciaLexical": {
               "P2": 41,
               "P3": 43,
               "P4": 43,
               "P5": 69,
               "P6": 65
-            },
-            "p6": {
-              "temTexto": true,
-              "titulo": "Relato de Experiência · Relato de Experiência finalizado sobre o meu Desafio, integrando podologia, biossegurança e tecnologias digitais na formação de manicures profissionais.",
-              "resumo": true,
-              "palavrasResumo": 231,
-              "palavrasChave": [
-                "Capacitação Digital",
-                "Saúde das Unhas",
-                "Educação Profissional"
-              ],
-              "abstract": false,
-              "referencias": true
-            },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": true,
-            "alertas": [],
-            "versaoIdent": 3
+            }
           },
           "ordem": 3,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:05:19.225Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "desde": "2026-12-09T00:05:33.939Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
-            "titulo": "Capacitação Digital para Manicures Profissionais Sobre a Importância da Saúde das Unhas",
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "extras": {
+              "sobre": "Sou Karina Biazussi, graduada em Podologia, Manicure Profissional e empreendedora em Tubarão/SC. Trabalho no meu próprio espaço na área da beleza e, na minha rotina, percebi o quanto as manicures profissionais precisam de mais conhecimento sobre a saúde das unhas. Mãe do João Augusto e Isabela, casada com Eduardo Biazussi, encontrei na Manicure não apenas uma profissão, mas um propósito: promover bem-estar, autoestima e qualidade de vida através do seu trabalho.",
+              "semLugar": "",
+              "finalizacao": "Agradecimentos · Meu muito obrigada aos professores da pós-graduação TEDPRO 2026 pela formação enriquecedora. E um agradecimento especial e cheio de afeto à minha orientadora, Marcela Kruger Corrêa. Sua atenção constante, compromisso e carinho fizeram toda a diferença na construção deste projeto. Sou imensamente grata por ter sido orientada com tanto amor, sabedoria e tranquilidade."
+            },
+            "lidoEm": "2026-12-09T00:05:33.324Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Quem sou eu?",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Quem sou eu?"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               },
               {
-                "titulo": "Agradecimentos",
                 "p": "",
-                "extra": "finalizacao"
+                "extra": "finalizacao",
+                "titulo": "Agradecimentos"
               }
             ],
-            "totalPosts": 12,
+            "titulo": "Capacitação Digital para Manicures Profissionais Sobre a Importância da Saúde das Unhas",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-11-27T19:41:38.733Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P1___Meu_desafio.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 4,
                     "caracteres": 6038,
                     "publicadoEm": "2026-11-27T19:41:38.733Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-27T19:41:38.733Z"
-                ],
                 "caracteres": 6238
               },
               "P2": {
+                "datas": [
+                  "2026-11-27T19:43:33.824Z",
+                  "2026-11-27T19:44:04.069Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P2___Roteiro_do_video_do_desafio.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 5,
                     "caracteres": 3095,
                     "publicadoEm": "2026-11-27T19:43:33.824Z"
                   },
                   {
+                    "lido": false,
                     "nome": "Capacita__o_digital_para_mani_cures_Profissionais_sobre_a_Importancia_da_Saude_das_Unhas.mp4",
                     "tipo": "vídeo",
-                    "lido": false,
                     "publicadoEm": "2026-11-27T19:44:04.069Z"
                   }
-                ],
-                "links": [],
-                "datas": [
-                  "2026-11-27T19:43:33.824Z",
-                  "2026-11-27T19:44:04.069Z"
                 ],
                 "caracteres": 3272
               },
               "P3": {
+                "datas": [
+                  "2026-11-24T23:43:33.064Z",
+                  "2026-11-24T23:49:12.997Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P3___Modelo_da_proposta_formativa.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 5,
                     "caracteres": 6853,
                     "publicadoEm": "2026-11-24T23:43:33.064Z"
                   },
                   {
+                    "lido": false,
                     "nome": "curso_hibrido.jfif",
                     "tipo": "link",
-                    "lido": false,
                     "publicadoEm": "2026-11-24T23:49:12.997Z"
                   }
-                ],
-                "links": [],
-                "datas": [
-                  "2026-11-24T23:43:33.064Z",
-                  "2026-11-24T23:49:12.997Z"
                 ],
                 "caracteres": 7156
               },
               "P4": {
-                "posts": 2,
-                "fontes": [
-                  {
-                    "nome": "P4__PODCAST_TEDPRO.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 5,
-                    "caracteres": 6284,
-                    "publicadoEm": "2026-11-27T19:45:13.506Z"
-                  },
-                  {
-                    "nome": "podcas.jfif",
-                    "tipo": "link",
-                    "lido": false,
-                    "publicadoEm": "2026-11-27T19:46:00.047Z"
-                  }
+                "datas": [
+                  "2026-11-27T19:45:13.506Z",
+                  "2026-11-27T19:46:00.047Z"
                 ],
                 "links": [
                   {
@@ -7881,70 +8368,78 @@
                     "tipo": "podcast"
                   }
                 ],
-                "datas": [
-                  "2026-11-27T19:45:13.506Z",
-                  "2026-11-27T19:46:00.047Z"
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P4__PODCAST_TEDPRO.pdf",
+                    "tipo": "PDF",
+                    "paginas": 5,
+                    "caracteres": 6284,
+                    "publicadoEm": "2026-11-27T19:45:13.506Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "podcas.jfif",
+                    "tipo": "link",
+                    "publicadoEm": "2026-11-27T19:46:00.047Z"
+                  }
                 ],
                 "caracteres": 6569
               },
               "P5": {
+                "datas": [
+                  "2026-11-25T00:10:12.030Z",
+                  "2026-11-25T00:25:18.173Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P5___Intera__o_com_Agente_de_IA___2_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 22,
                     "caracteres": 33208,
                     "publicadoEm": "2026-11-25T00:10:12.030Z"
                   },
                   {
+                    "lido": false,
                     "nome": "2b95e429b99f",
                     "tipo": "agente (Gem)",
-                    "lido": false,
                     "publicadoEm": "2026-11-25T00:25:18.173Z"
                   }
-                ],
-                "links": [],
-                "datas": [
-                  "2026-11-25T00:10:12.030Z",
-                  "2026-11-25T00:25:18.173Z"
                 ],
                 "caracteres": 22004
               },
               "P6": {
+                "datas": [
+                  "2026-12-04T20:46:15.701Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P6__Relato_de_experie_ncia_Tedpro.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 7,
                     "caracteres": 18673,
                     "publicadoEm": "2026-12-04T20:46:15.701Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-04T20:46:15.701Z"
-                ],
                 "caracteres": 18911
               }
             },
-            "extras": {
-              "sobre": "Sou Karina Biazussi, graduada em Podologia, Manicure Profissional e empreendedora em Tubarão/SC. Trabalho no meu próprio espaço na área da beleza e, na minha rotina, percebi o quanto as manicures profissionais precisam de mais conhecimento sobre a saúde das unhas. Mãe do João Augusto e Isabela, casada com Eduardo Biazussi, encontrei na Manicure não apenas uma profissão, mas um propósito: promover bem-estar, autoestima e qualidade de vida através do seu trabalho.",
-              "finalizacao": "Agradecimentos · Meu muito obrigada aos professores da pós-graduação TEDPRO 2026 pela formação enriquecedora. E um agradecimento especial e cheio de afeto à minha orientadora, Marcela Kruger Corrêa. Sua atenção constante, compromisso e carinho fizeram toda a diferença na construção deste projeto. Sou imensamente grata por ter sido orientada com tanto amor, sabedoria e tranquilidade.",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-09T00:05:33.324Z",
-            "origem": "padlet-publico"
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "totalPosts": 12
           },
           "criadoEm": "2026-12-09T00:02:57.646Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "nomeDigitado": false
         },
         {
           "id": "201d4927d2",
