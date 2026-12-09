@@ -4030,191 +4030,169 @@
           "nome": "",
           "bloco": 2,
           "fatos": {
-            "identificacao": {
-              "nome": "Daniéle Rodrigues dos Santos",
-              "nomeDe": "P6",
-              "matricula": "20261400051",
-              "orientador": "Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "titulo": "A gamificação na educação como recurso didático para estudantes do 7º ano do ensino fundamental na Escola Estadual Técnica Affonso Wolf",
-              "tituloDe": "P6",
-              "tituloPadlet": "TCC PÓS TEDPRO - Daniéle Rodrigues dos Santos"
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "p6": {
+              "resumo": true,
+              "titulo": "Nesta etapa do desafio pude sintetizar todas as aprendizagens que tive ao longo do curso.",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": false,
+              "palavrasChave": [
+                "Educação",
+                "Gamificação",
+                "Recursos tecnológicos digitais"
+              ],
+              "palavrasResumo": 183
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 5343,
                 "itens": [
                   {
-                    "item": "Documento do desafio legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "Documento do desafio legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 5343,
                 "ultimaData": "2026-12-06T20:18:48.784Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "TEDPRO_Dani_le_Rodrigues_dos_Santos_.mp4",
                     "tipo": "vídeo",
-                    "lido": false,
                     "publicadoEm": "2026-12-06T20:34:55.909Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 3678,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-12-06T20:36:21.709Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 5915,
                 "itens": [
                   {
-                    "item": "Plano de formação legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "Plano de formação legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 5915,
                 "ultimaData": "2026-12-06T21:13:50.303Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [
+                "itens": [
                   {
-                    "nome": "https://drive.google.com/file/d/1axtGT2DjHGmOqNnxO-Xa",
-                    "tipo": "Google Drive",
-                    "lido": false,
-                    "erro": "não abriu (404): pode ser privado"
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": false,
+                    "item": "Podcast (link ou áudio)"
                   }
                 ],
+                "lidos": 1,
                 "links": [
                   {
                     "url": "https://drive.google.com/file/d/1axtGT2DjHGmOqNnxO-Xa",
                     "tipo": "Google Drive"
                   }
                 ],
-                "caracteres": 7343,
-                "itens": [
+                "posts": 1,
+                "completo": false,
+                "naoLidos": [
                   {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": false
+                    "erro": "não abriu (404): pode ser privado",
+                    "lido": false,
+                    "nome": "https://drive.google.com/file/d/1axtGT2DjHGmOqNnxO-Xa",
+                    "tipo": "Google Drive"
                   }
                 ],
-                "completo": false,
+                "presente": true,
+                "caracteres": 7343,
                 "ultimaData": "2026-12-06T21:19:30.843Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
-                "presente": true,
-                "posts": 1,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
                 "lidos": 1,
-                "naoLidos": [],
                 "links": [
                   {
                     "url": "https://gemini.google.com/gem/1zpDI-rgeNpd3ovagMHZjslSqcvl11ecl?usp=sharing",
                     "tipo": "agente (Gem)"
                   }
                 ],
-                "caracteres": 22004,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": true
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 22004,
                 "ultimaData": "2026-12-06T21:22:48.329Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 10793,
                 "itens": [
                   {
-                    "item": "PDF do relato legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "PDF do relato legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 10793,
                 "ultimaData": "2026-12-06T22:47:10.360Z"
               }
             ],
-            "completas": 5,
-            "presentes": 6,
-            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
-            "coerenciaLexical": {
-              "P2": 60,
-              "P3": 52,
-              "P4": 60,
-              "P5": 60,
-              "P6": 58
-            },
-            "p6": {
-              "temTexto": true,
-              "titulo": "Nesta etapa do desafio pude sintetizar todas as aprendizagens que tive ao longo do curso.",
-              "resumo": true,
-              "palavrasResumo": 183,
-              "palavrasChave": [
-                "Educação",
-                "Gamificação",
-                "Recursos tecnológicos digitais"
-              ],
-              "abstract": false,
-              "referencias": false
-            },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": false,
             "alertas": [
               {
                 "nivel": "medio",
@@ -4229,135 +4207,148 @@
                 "texto": "O título do Padlet (\"TCC PÓS TEDPRO - Daniéle Rodrigues dos Santos\") é diferente do título da P6 (\"A gamificação na educação como recurso didático para estudantes do 7º ano do ens\")."
               }
             ],
-            "versaoIdent": 3
+            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
+            "completas": 5,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Daniéle Rodrigues dos Santos",
+              "nomeDe": "P6",
+              "titulo": "A gamificação na educação como recurso didático para estudantes do 7º ano do ensino fundamental na Escola Estadual Técnica Affonso Wolf",
+              "tituloDe": "P6",
+              "matricula": "20261400051",
+              "orientador": "Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "tituloPadlet": "TCC PÓS TEDPRO - Daniéle Rodrigues dos Santos"
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 60,
+              "P3": 52,
+              "P4": 60,
+              "P5": 60,
+              "P6": 58
+            }
           },
           "ordem": 6,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:27:28.926Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-09T00:27:41.427Z"
           },
           "analise": null,
           "leitura": {
-            "titulo": "TCC PÓS TEDPRO - Daniéle Rodrigues dos Santos",
-            "descricao": "Criado com o Padlet",
+            "extras": {
+              "sobre": "Sou a Professora Daniéle Rodrigues dos Santos - Sou formada em História Licenciatura, tenho PÓS Graduação em Educação, Cultura e Diversidade - EJA - Educação Especial Inclusiva e Temas e Metodologias Emergentes na Educação Contemporânea e estou finalizando a PÓS TEDPRO, sempre gostei de Tecnologia e com o convívio em sala de aula identifiquei que os alunos também se interessam por essa temática. Atualmente atuo como professora de Educação Especial e na área de História/Geografia. Deixo aqui também meu Lattes https://lattes.cnpq.br/7621009606856147 https://lattes.cnpq.br/7621009606856147",
+              "semLugar": "",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-09T00:27:39.825Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Quem sou?",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Quem sou?"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               }
             ],
-            "totalPosts": 8,
+            "titulo": "TCC PÓS TEDPRO - Daniéle Rodrigues dos Santos",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-12-06T20:18:48.784Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P1___Meu_desafio_Dani_le_R_Santos__5_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 3,
                     "caracteres": 5052,
                     "publicadoEm": "2026-12-06T20:18:48.784Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-06T20:18:48.784Z"
-                ],
                 "caracteres": 5343
               },
               "P2": {
+                "datas": [
+                  "2026-12-06T20:34:55.909Z",
+                  "2026-12-06T20:36:21.709Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P2___Roteiro_do_video_do_desafio_Dani_le_Rodrigues_dos_Santos_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 2,
                     "caracteres": 3484,
                     "publicadoEm": "2026-12-06T20:36:21.709Z"
                   },
                   {
+                    "lido": false,
                     "nome": "TEDPRO_Dani_le_Rodrigues_dos_Santos_.mp4",
                     "tipo": "vídeo",
-                    "lido": false,
                     "publicadoEm": "2026-12-06T20:34:55.909Z"
                   }
-                ],
-                "links": [],
-                "datas": [
-                  "2026-12-06T20:34:55.909Z",
-                  "2026-12-06T20:36:21.709Z"
                 ],
                 "caracteres": 3678
               },
               "P3": {
+                "datas": [
+                  "2026-12-06T21:13:50.303Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P3___Modelo_da_proposta_formativa_para_o_seu_desafio_Daniele_santos_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 4,
                     "caracteres": 5739,
                     "publicadoEm": "2026-12-06T21:13:50.303Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-06T21:13:50.303Z"
-                ],
                 "caracteres": 5915
               },
               "P4": {
-                "posts": 1,
-                "fontes": [
-                  {
-                    "nome": "Podcast___Geo_Brasil.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 5,
-                    "caracteres": 7108,
-                    "publicadoEm": "2026-12-06T21:19:30.843Z"
-                  },
-                  {
-                    "nome": "https://drive.google.com/file/d/1axtGT2DjHGmOqNnxO-Xa",
-                    "tipo": "Google Drive",
-                    "lido": false,
-                    "erro": "não abriu (404): pode ser privado"
-                  }
+                "datas": [
+                  "2026-12-06T21:19:30.843Z"
                 ],
                 "links": [
                   {
@@ -4365,22 +4356,28 @@
                     "tipo": "Google Drive"
                   }
                 ],
-                "datas": [
-                  "2026-12-06T21:19:30.843Z"
+                "posts": 1,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "Podcast___Geo_Brasil.pdf",
+                    "tipo": "PDF",
+                    "paginas": 5,
+                    "caracteres": 7108,
+                    "publicadoEm": "2026-12-06T21:19:30.843Z"
+                  },
+                  {
+                    "erro": "não abriu (404): pode ser privado",
+                    "lido": false,
+                    "nome": "https://drive.google.com/file/d/1axtGT2DjHGmOqNnxO-Xa",
+                    "tipo": "Google Drive"
+                  }
                 ],
                 "caracteres": 7343
               },
               "P5": {
-                "posts": 1,
-                "fontes": [
-                  {
-                    "nome": "P5___Intera__o_com_Agente_de_IA___Dani_le_Rodrigues_dos_Santos_.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 22,
-                    "caracteres": 31126,
-                    "publicadoEm": "2026-12-06T21:22:48.329Z"
-                  }
+                "datas": [
+                  "2026-12-06T21:22:48.329Z"
                 ],
                 "links": [
                   {
@@ -4388,44 +4385,47 @@
                     "tipo": "agente (Gem)"
                   }
                 ],
-                "datas": [
-                  "2026-12-06T21:22:48.329Z"
+                "posts": 1,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P5___Intera__o_com_Agente_de_IA___Dani_le_Rodrigues_dos_Santos_.pdf",
+                    "tipo": "PDF",
+                    "paginas": 22,
+                    "caracteres": 31126,
+                    "publicadoEm": "2026-12-06T21:22:48.329Z"
+                  }
                 ],
                 "caracteres": 22004
               },
               "P6": {
+                "datas": [
+                  "2026-12-06T22:47:10.360Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P6___Relato_de_experi_ncia_Tedpro.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 5,
                     "caracteres": 10642,
                     "publicadoEm": "2026-12-06T22:47:10.360Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-06T22:47:10.360Z"
-                ],
                 "caracteres": 10793
               }
             },
-            "extras": {
-              "sobre": "Sou a Professora Daniéle Rodrigues dos Santos - Sou formada em História Licenciatura, tenho PÓS Graduação em Educação, Cultura e Diversidade - EJA - Educação Especial Inclusiva e Temas e Metodologias Emergentes na Educação Contemporânea e estou finalizando a PÓS TEDPRO, sempre gostei de Tecnologia e com o convívio em sala de aula identifiquei que os alunos também se interessam por essa temática. Atualmente atuo como professora de Educação Especial e na área de História/Geografia. Deixo aqui também meu Lattes https://lattes.cnpq.br/7621009606856147 https://lattes.cnpq.br/7621009606856147",
-              "finalizacao": "",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-09T00:27:39.825Z",
-            "origem": "padlet-publico"
+            "descricao": "Criado com o Padlet",
+            "totalPosts": 8
           },
           "criadoEm": "2026-12-09T00:17:48.577Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "nomeDigitado": false
         },
         {
           "id": "27331b808f",
