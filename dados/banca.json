@@ -213,7 +213,489 @@
             "desde": "2026-12-09T00:18:15.921Z",
             "etapa": "analisando o portfólio"
           },
-          "analise": null,
+          "analise": {
+            "conteudo": {
+              "estudante": {
+                "nome": "Luana Rodrigues de Oliveira",
+                "titulo_tcc": "Aprimorar a qualidade do ensino em sala de aula na Escola Jesus Menino por meio da inovação das práticas pedagógicas, utilizando novas tecnologias, metodologias ativas e recursos diversificados de aprendizagem para tornar o ambiente escolar mais acolhedor, dinâmico e estimulante, despertando o interesse dos alunos e promovendo uma aprendizagem mais significativa",
+                "orientador_citado": "Rogério Gonçalves Bittencourt"
+              },
+              "desafio": {
+                "pergunta": "Como podemos aprimorar a qualidade do ensino em sala de aula, com docentes e discentes na escola Jesus Menino (escola em que trabalho) utilizando novos recursos de aprendizagem construindo com o ambiente escolar um meio que façam que os alunos sintam prazer ao está em sala de aula.",
+                "publico": "Alunos e professores da Escola Jesus Menino. A P1 também cita pais, e a P2 amplia para direção e coordenação. A P3, a P4 e a P5 tratam os professores como público direto.",
+                "contexto": "Educação formal, sala de aula da Escola Jesus Menino (escola onde a estudante é professora), em São Luís (MA).",
+                "transformacao": "Tornar a aula de 50 minutos mais dinâmica e interessante, para que ir à escola 'não seja um fardo e sim um prazer'. Motivo: estudantes imediatistas, com dificuldade de foco, expostos a jogos e redes sociais.",
+                "solucoes": "P2: metodologias ativas e novas tecnologias/recursos. P3: capacitação presencial de 8h para 10 professores sobre 8 metodologias ativas. P4: podcast para professores sobre como prender a atenção. P5: Gem 'Inovação pedagógica – escola jesus menino' para apoiar um Plano de Inovação das Práticas Pedagógicas."
+              },
+              "sintese": "O portfólio parte de um problema vivido pela estudante na escola: a dificuldade de manter a atenção dos alunos em aulas de 50 minutos. Entrega as seis Ps, com roteiro, proposta formativa, roteiro e episódio de podcast, Gem e relato. A P3, a P4 e a P5 se voltam aos professores como público direto, e o aluno aparece só como beneficiário indireto, sem que essa cadeia seja explicada. O desafio é reformulado de uma P para outra (P1, P2, P3, P4). Há muitos trechos de template não preenchidos ou não limpos na P5 e na P6 (campos 'ESCREVA AQUI', captura de tela não colada, 'preencher conforme exemplos'). O relato final é positivo, mas pouco crítico e afirma aplicação e resultados sem evidência. O ponto mais forte é o podcast, com exemplos de História, coerente com a formação da estudante.",
+              "veredito": {
+                "situacao": "adequado",
+                "frase": "Percurso completo e com motivação genuína, mas com desafio e público que oscilam entre as Ps, P5 e P6 com campos de template em aberto e pouca análise crítica."
+              },
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento com três desejos, pergunta-desafio, justificativa (geração imediatista, dopamina, aula de 50 min) e o que pretende alcançar. Alguns campos sobre tecnologias digitais ficaram em branco, e a matrícula não foi preenchida.",
+                  "relacao_desafio": "Define o desafio e o público (alunos e professores; a escolha C cita pais). A relação com tecnologias aparece só de forma geral ('usar a tecnologia ao nosso favor').",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro em 5 cenas (desafio, como descobri, contexto, público, duas ideias). Vídeo no Google Drive, não lido pela análise automática.",
+                  "relacao_desafio": "Reapresenta o desafio de forma resumida ('qualidade de ensino em sala de aula'). Público: direção, coordenação, professores e alunos. As duas ideias (metodologias ativas; novas tecnologias e recursos) são só nomeadas.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Capacitação presencial de 8h para 10 professores sobre 8 metodologias ativas: sala de aula invertida, gamificação, rotação por estações e desafio final com ABP. Inclui cronograma, 5 professores facilitadores e avaliação por relatório e atividade.",
+                  "relacao_desafio": "O desafio é reescrito ('melhorar as metodologias de ensino'). O público passa a ser os professores. Chega ao aluno só por efeito indireto. A proposta é toda presencial, com pouco de ensino híbrido.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Roteiro e episódio no Spotify, 'Como prender a atenção dos meus alunos em sala de aula?', com curiosidade, participação, relação com a realidade e variação de estratégias. Exemplos de História (Revolução Francesa, globalização). Feito com Adobe Podcast e Spotify for Creators.",
+                  "relacao_desafio": "É o produto mais próximo do problema real (atenção em aula). Dirige-se a professores. A contribuição declarada é 'troca de experiências', embora o formato seja monólogo.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P5",
+                  "entregou": "PDF com instruções do Gem, uma fonte indicada (Alves 2014; Carolei/SENAC 2013; material do Anglo), link do Gem e um teste descrito só em texto. Seções 3.4 e 5, objetivo do teste e captura de tela estão vazias, e as linhas 2 e 3 de fontes continuam como 'ESCREVA AQUI'.",
+                  "relacao_desafio": "A demanda é ampla ('Plano de inovação das práticas pedagógicas'), não específica. Público: professores. Cita um teste com uma turma e a dificuldade de atenção, mas sem evidências.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato de 7 páginas com título, resumo (189 palavras), 5 palavras-chave, aprendizados e dificuldades por P, quadro de competências e declaração de IA (ChatGPT e Gemini). Mantém instruções do modelo e campos 'preencher conforme exemplos'.",
+                  "relacao_desafio": "Retoma a pergunta da P1 e percorre as Ps, mas sem análise integrada. Diz ter colocado em prática e obtido resultados. Não indica limites, melhorias nem recursos que faria diferente.",
+                  "coerencia": "parcial"
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "resultado": "parcial",
+                  "evidencia": "A pergunta-desafio muda: P1 'qualidade do ensino... Escola Jesus Menino'; P2 'qualidade de ensino em sala de aula'; P3 'melhorar... metodologias de ensino em sala de aula'; P4 'Como prender a atenção dos meus alunos'. A P5 e a P6 retomam a P1."
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "resultado": "parcial",
+                  "evidencia": "Público varia: P1 pais, professores e alunos; P2 direção, coordenação, professores e alunos; P3, P4 e P5 professores; P6 alunos e professores."
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "resultado": "nao_verificavel",
+                  "evidencia": "Vídeo da P2 em link do Google Drive, com falha de leitura (fetch failed). O roteiro foi lido."
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "resultado": "parcial",
+                  "evidencia": "A P3 tem público, objetivo, conteúdo, estratégia, 8h, 10 participantes, recursos, avaliação e cronograma somando 8h. É toda presencial e com 5 facilitadores para 10 participantes. O objetivo é genérico ('aprender de forma eficiente')."
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "resultado": "parcial",
+                  "evidencia": "Link do Spotify presente e roteiro legível. O áudio não foi ouvido. O estilo declarado é 'mais formal' e 'em tom de conversa' ao mesmo tempo."
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "resultado": "parcial",
+                  "evidencia": "Há link do Gem no PDF (gemini.google.com/gem/...) e um share.gemini no post, então o alerta automático de falta de link é parcialmente falso. Não verificável se estão abertos. Instruções presentes, mas teste sem objetivo e sem captura de tela, seção 5 vazia e fontes 2 e 3 como 'ESCREVA AQUI'."
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "resultado": "sim",
+                  "evidencia": "P6 com título, resumo (189 palavras) e 5 palavras-chave no PDF. O detector leu o título como 'Nome completo' e 3 palavras-chave, falha provável de leitura. O título é muito longo."
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "resultado": "parcial",
+                  "evidencia": "A P1 declara não usar IA. P2, P3, P4, P5 e P6 declaram uso, em geral de forma breve ('usei o chat'). Na P6 a resposta sobre editar e validar é confusa ('não... Algumas sim... Nenhum')."
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "resultado": "nao",
+                  "evidencia": "Orientador diverge: Douglas Juliani (P1, P2, P3), 'Douglas Juliane' (P4), 'luis lindiner' (P5), Rogério Gonçalves Bittencourt (P6 e cabeçalho)."
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "resultado": "parcial",
+                  "evidencia": "A P6 diz 'coloquei em prática', 'estou aplicando' e cita 'opinião do público-alvo', mas as Ps só mostram planejamento e teste próprio. A aplicação não é exigida. Falta explicar do que se trata. A P6 também descreve o podcast como recurso para alunos, enquanto a P4 o dirige a professores."
+                }
+              ],
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "Sem dados do Padlet sobre tempo ou organização."
+                  ],
+                  "observar": "Cumprimento dos 10 minutos, sequência P1 a P6 usando o Padlet e equilíbrio entre as etapas. Atenção ao uso de trechos das produções em vez de leitura do relato."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 0.5,
+                  "justificativa": "Há pergunta-desafio, contexto (Escola Jesus Menino), justificativa clara e o que pretende alcançar. O público oscila entre as Ps, e a relação com tecnologias digitais é genérica ('novos recursos de aprendizagem'). Os campos sobre tecnologias digitais da P1 ficaram em branco.",
+                  "evidencias": [
+                    "'geração imediatista... dificuldade em ficar 50 minutos em sala de aula'",
+                    "'Então porque não utilizar as tecnologias ao nosso favor?'",
+                    "P1 desejo C cita pais; P2 inclui direção e coordenação"
+                  ],
+                  "observar": "Se ela define com precisão o público principal (alunos? professores?) e explica o que são os 'novos recursos' e como as tecnologias digitais entram na transformação."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 0.5,
+                  "justificativa": "O roteiro cobre as cinco informações, mas de forma sintética. As duas ideias de solução são só nomeadas ('metodologias ativas' e 'novas tecnologias e novos recursos'). O vídeo não pôde ser verificado. A P6 cita a aprendizagem com Canva e a dificuldade com a fala diante da câmera.",
+                  "evidencias": [
+                    "Cena 5: 'metodologias ativas... novas tecnologias e novos recursos'",
+                    "P6: 'descoberta de ferramentas simples... como o canva'",
+                    "Link do Drive não lido"
+                  ],
+                  "observar": "Assistir ao vídeo antes da banca (verificar permissão). Perguntar por que escolheu as duas ideias, como o roteiro virou vídeo (Canva/Loom) e o que mudaria."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 1,
+                  "justificativa": "A P3 articula público, objetivo, conteúdos, estratégias, recursos, avaliação e cronograma de 8h, com papéis de alunos e professores. Fica parcial por causa de: desafio reformulado e foco em professores sem ligação clara com o aluno; objetivo genérico; proposta toda presencial (pouco ensino híbrido); 5 facilitadores para 10 participantes; ausência de critérios de avaliação. Pode chegar a 2 se explicar bem ao vivo.",
+                  "evidencias": [
+                    "'Os alunos serão os professores.'",
+                    "8h: 30min abertura, 2h exposição, 1h gamificação, 2h rotação, 1:30 produção, 30min encerramento",
+                    "'sala de aula invertida, o material será enviado... com antecedência'",
+                    "'Haverá ao todo 5 professores'"
+                  ],
+                  "observar": "Como a capacitação de professores chega ao aluno da Escola Jesus Menino, qual o componente híbrido, como a carga de 8h foi definida e como avaliaria o aprendizado."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 0.5,
+                  "justificativa": "O roteiro é claro, com exemplos de História e abertura por pergunta. Registra ferramentas (Adobe Podcast, Spotify for Creators) e dificuldades. A justificativa de estilo e público é breve ('mais formal, porém em tom de conversa'), e a contribuição ('troca de experiências') não combina com o monólogo.",
+                  "evidencias": [
+                    "'despertar a curiosidade do aluno'... exemplo da Revolução Francesa",
+                    "'adobe podcast e for creators spotify'",
+                    "'Promover a troca de experiências, levando o professor à reflexão'"
+                  ],
+                  "observar": "Ouvir o episódio. Pedir justificativa do estilo para professores e o uso previsto (onde e quando seria ouvido). Ver se o episódio segue o roteiro."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 0.5,
+                  "justificativa": "O agente existe, com instruções e uma fonte. A demanda é ampla (plano de inovação) e a configuração é parcial (ferramenta padrão em branco, fontes 2 e 3 vazias). Há descrição de um teste só em texto. Não há análise de limites nem ajustes (diz que não ajustou nem pretende). Reconhece, em geral, o limite de não depender totalmente da IA.",
+                  "evidencias": [
+                    "'Plano de inovação das práticas pedagógicas.'",
+                    "'ESCREVA AQUI' nas fontes 2 e 3",
+                    "'COLE AQUI A(S) CAPTURA(S) DE TELA DO TESTE'",
+                    "'Não realizei nenhum ajuste e nem pretendo.'"
+                  ],
+                  "observar": "Abrir o Gem ao vivo ou antes. Pedir um prompt real, a resposta e o que ela avaliou. Perguntar como verifica as respostas contra as fontes. Os testes dela contam, mesmo sem aplicação externa."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 1,
+                  "justificativa": "O relato percorre as Ps com aprendizados e dificuldades e preenche o quadro de competências. Falta análise crítica: não há dificuldade na P6, não faria nada diferente, não criaria outro recurso. Há campos do modelo não preenchidos (pesquisa, ferramentas). Diz ter 'colocado em prática' sem evidência. Os próximos passos são genéricos. Também não articula bem as Ps com o desafio.",
+                  "evidencias": [
+                    "'Fiz apenas uma pesquisa na escola mesmo'",
+                    "'Não teve dificuldade'",
+                    "'Você faria algum deles de maneira diferente? Não'",
+                    "'preencher conforme exemplos'",
+                    "'Conseguiu alcançar todos os resultados previstos, coloquei em prática'"
+                  ],
+                  "observar": "Peça a ela ligar as Ps entre si, citar um limite concreto de cada produção e apontar o próximo passo real. Esclarecer o que 'coloquei em prática' significa."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "Não se aplica ao material escrito."
+                  ],
+                  "observar": "Se explica a relação entre o desafio (aluno) e os produtos dirigidos a professores, justifica as escolhas e demonstra domínio das metodologias citadas na P3 e do funcionamento do Gem."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "O desafio nasce de uma observação vivida na escola e é justificado com clareza (atenção, imediatismo, aula de 50 minutos). A motivação é genuína e o tom é de professora comprometida.",
+                  "ps": [
+                    "P1",
+                    "P2"
+                  ]
+                },
+                {
+                  "texto": "A P3 apresenta um plano completo: cronograma de 8h somando corretamente, quatro metodologias combinadas (invertida, gamificação, rotação por estações, ABP), papéis do aluno e do professor, produção de um recurso ao final e avaliação por relatório.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "O podcast é o produto mais ligado ao problema da atenção. O roteiro é claro e tem exemplos concretos de História (Revolução Francesa, globalização), alinhados à formação da estudante, e fecha com uma boa reflexão sobre vontade de participar.",
+                  "ps": [
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "O Gem tem instruções com papel, tarefas e regras contra invenção de leis, dados ou citações, e há indicação de fonte bibliográfica sobre gamificação e metodologias ativas. A estudante reconhece o limite de não depender só da IA.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "O relato percorre todas as Ps, preenche o quadro de competências, declara o uso de IA (ChatGPT e Gemini) e a P6 tem título, resumo de 189 palavras e palavras-chave.",
+                  "ps": [
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "Desafio e público oscilam. O desafio mira o aluno, mas P3, P4 e P5 se dirigem a professores, e a cadeia 'professor capacitado, aula melhor, aluno com mais prazer' não é explicada. A pergunta muda de redação na P2, P3 e P4.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A P5 está incompleta: demanda ampla, ferramenta padrão em branco, fontes 2 e 3 vazias, teste sem objetivo nem captura de tela, seção de análise vazia, nenhum ajuste previsto. Os resultados são descritos só por declaração da estudante.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O relato (P6) tem pouca autocrítica: não identifica limites nem melhorias, diz que não faria nada diferente e que não teve dificuldade. Afirma resultados e aplicação sem evidência ('coloquei em prática'). Os campos de pesquisa e ferramentas ficaram com texto de modelo.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A proposta formativa é presencial, com poucos elementos de ensino híbrido (apenas material enviado antes). O objetivo é genérico, não há critérios de avaliação e há razão de 1 facilitador para 2 participantes.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O título da P6 é muito longo (cerca de 45 palavras) e repete a pergunta-desafio. O resumo é genérico, sem citar vídeo, proposta formativa, podcast nem agente. Não há referências, embora o Gem cite fontes bibliográficas.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O podcast tem estilo descrito de forma contraditória ('mais formal' e 'tom de conversa'). A contribuição ('troca de experiências') não condiz com um monólogo. Sobra um asterisco no roteiro. Não há fontes teóricas.",
+                  "ps": [
+                    "P4"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O roteiro da P2 é muito sintético, com colunas de imagem do modelo mantidas ('Ex:'). As duas ideias de solução são só nomeadas. O orientador está escrito de forma diferente em quase toda P.",
+                  "ps": [
+                    "P2",
+                    "P5"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "Orientador: Douglas Juliani (P1, P2, P3), 'Douglas Juliane' (P4), 'luis lindiner' (P5) e Rogério Gonçalves Bittencourt (P6).",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Desafio e público variam: P1 trata de qualidade do ensino, alunos e professores (e pais); P3 de metodologias de ensino, público professores; P4 de prender atenção de alunos, público professores.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "A P6 apresenta o podcast como recurso para os alunos ('maneiras de passar um conteúdo para os meus alunos', ouvir no ônibus), mas a P4 o define para professores.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P6 diz que colocou em prática e obteve resultados e 'opinião do público-alvo'. A P5 relata só testes próprios, e o relato não descreve aplicação.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P1 declara não usar IA. P2, P3, P4, P5 e P6 declaram uso. Na P6 diz que não editou o texto da IA e afirma que 'algumas' informações foram checadas, sem explicar.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P5 afirma que o Gem trouxe 'dados de acordo com o material adicionado', mas lista só livros e material pedagógico, sem dados.",
+                  "ps": [
+                    "P5"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "Seu desafio fala em alunos sentirem prazer em sala de aula, mas a capacitação (P3), o podcast (P4) e o Gem (P5) têm professores como público. Como você explicaria o caminho entre o que produziu e a mudança na aula do aluno? Qual é, afinal, o seu público principal?",
+                  "porque": "É a fragilidade central: o público e a pergunta mudam entre as Ps e o aluno aparece só como beneficiário indireto.",
+                  "boa_resposta": "Define o público principal e explica a cadeia (professor formado, aula planejada, aluno engajado). Indica o que cada P faz nessa cadeia e como saberia se funcionou.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "Escolha uma pergunta real que você fez ao Gem. O que você esperava, o que ele respondeu e o que você avaliou como bom ou ruim? O que mudaria nas instruções ou nas fontes?",
+                  "porque": "A P5 não tem objetivo do teste, captura de tela nem ajustes. A rubrica valoriza testes, ajustes e limites.",
+                  "boa_resposta": "Relata um caso concreto (turma, problema de atenção), descreve a resposta e verifica contra as fontes ou a realidade. Aponta pelo menos um limite (resposta genérica, fontes pouco exploradas) e um ajuste possível (outras fontes, instruções mais específicas).",
+                  "ps": [
+                    "P5"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "No relato você diz que 'coloquei em prática e vi que é possível sim'. O que exatamente foi colocado em prática, com quem e o que você observou? Se não houve aplicação, que resultados você consegue sustentar?",
+                  "porque": "A P6 sugere aplicação e opinião do público, o que não aparece nas Ps. A aplicação não é exigida, mas a afirmação precisa de esclarecimento.",
+                  "boa_resposta": "Distingue o que foi testado (por exemplo, o Gem) do que é plano. Cita resultados reais sobre as produções e as aprendizagens (ferramentas, competências), sem inflar o impacto. Aponta o que ainda falta experimentar.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Qual foi o limite de cada produto (vídeo, capacitação, podcast, Gem) e o que você faria de diferente com mais tempo? No relato você diz que não faria nada diferente.",
+                  "porque": "A P6 tem pouca autocrítica e a rubrica pede limites e melhorias. Também testa a integração das Ps.",
+                  "boa_resposta": "Aponta um limite específico por produto (por exemplo, capacitação presencial sem componente híbrido, podcast em monólogo, Gem só testado por ela). Liga cada melhoria ao desafio e prioriza um próximo passo.",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Sua capacitação reúne 10 professores em 8 horas, com 8 metodologias e 5 facilitadores. Por que esse formato? Como ele seria mais híbrido e como você saberia que os professores aprenderam e aplicariam em sala?",
+                  "porque": "A P3 é presencial, com poucos elementos de ensino híbrido e sem critérios de avaliação. A razão professores e facilitadores pode ser irreal na escola.",
+                  "boa_resposta": "Justifica a carga horária e os recursos disponíveis na escola. Propõe uma parte on-line (material prévio, acompanhamento depois) e critérios claros (por exemplo, atividade ABP produzida). Considera a realidade da escola, com menos facilitadores.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Quais pesquisas ou referências você usou para entender o desafio e escolher metodologias como sala de aula invertida e rotação por estações? Como o que leu apareceu no podcast e no Gem?",
+                  "porque": "A P6 diz que fez 'apenas uma pesquisa na escola' e não tem referências. O Gem cita fontes bibliográficas, mas elas não aparecem nas outras Ps.",
+                  "boa_resposta": "Cita ao menos as fontes do Gem (Alves, Carolei) e como orientaram escolhas. Descreve como observou o problema na escola e, se possível, algum dado ou relato. Reconhece a lacuna e como a supriria.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Por que o podcast é um formato adequado para professores da sua escola? Em que momento eles ouviriam e como saberia se o episódio ajudou? Como você pensou o estilo, formal mas em tom de conversa?",
+                  "porque": "A P4 afirma contribuição de 'troca de experiências' em formato de monólogo, e a P6 fala em ouvir no ônibus, o que não combina com o público declarado.",
+                  "boa_resposta": "Justifica o formato (curto, acessível, mobilidade) e o estilo para o público. Propõe como ele circularia (grupo, reunião pedagógica) e como abrir diálogo depois do episódio.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você declarou usar o ChatGPT e o Gemini em várias etapas. Em que momento a IA ajudou e em qual você discordou ou precisou corrigir? O que fez para que o texto soasse como seu?",
+                  "porque": "As declarações de IA são curtas, e na P6 a resposta sobre edição e validação está confusa. A banca deve entender o uso crítico e autoral da IA.",
+                  "boa_resposta": "Dá um exemplo concreto de uso e de correção. Explica como conferiu informações e adaptou ao contexto da escola. Mostra consciência dos limites (respostas genéricas, risco de erro).",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Luana, percebi uma motivação genuína. Seu desafio nasce de algo que você vive na escola, a dificuldade de manter a atenção dos alunos em aulas de 50 minutos. O roteiro do podcast, com perguntas como a da Revolução Francesa, mostra bem a sua formação em História e a criatividade na sala de aula.",
+                "ponto_essencial": "O ponto que eu destacaria é o fio entre as produções: o desafio fala do aluno, mas capacitação, podcast e Gem se dirigem ao professor. Também seria importante que o relato indicasse limites e próximos passos concretos.",
+                "pergunta": "Se você pudesse levar apenas um desses recursos para a Escola Jesus Menino na próxima semana, qual escolheria, como ele chegaria até o aluno e o que você observaria para saber que a aula ficou mais atraente?",
+                "texto": "Luana, parabéns pelo percurso. Gostei muito de ver que o seu desafio nasce de algo que você vive na escola: a dificuldade de manter a atenção dos alunos em uma aula de 50 minutos. O podcast me chamou a atenção, porque o roteiro começa com perguntas, como a da Revolução Francesa, e mostra a sua formação em História e a sua criatividade. Um ponto para pensar: o seu desafio fala do aluno, mas a capacitação, o podcast e o Gem se dirigem ao professor. Isso pode funcionar, mas o caminho entre o que você produziu e a mudança na aula ainda precisa ficar mais claro. No relato, também senti falta de um olhar mais crítico, com limites e melhorias de cada produção. Minha pergunta: se você pudesse levar apenas um desses recursos para a Escola Jesus Menino na próxima semana, qual escolheria, como ele chegaria até o aluno e o que você observaria para saber que a aula ficou mais atraente?"
+              },
+              "p6_biblioteca": {
+                "titulo": "Aprimorar a qualidade do ensino em sala de aula na Escola Jesus Menino por meio da inovação das práticas pedagógicas, utilizando novas tecnologias, metodologias ativas e recursos diversificados de aprendizagem para tornar o ambiente escolar mais acolhedor, dinâmico e estimulante, despertando o interesse dos alunos e promovendo uma aprendizagem mais significativa",
+                "titulo_ok": false,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "O título está definido no PDF, mas é muito longo (cerca de 45 palavras) e repete a pergunta-desafio. Sugerir versão curta, por exemplo com foco em inovação das práticas pedagógicas na Escola Jesus Menino. A leitura automática pegou 'Nome completo' como título e 3 palavras-chave, mas o PDF traz 5 palavras-chave e título; conferir o PDF final. O resumo (189 palavras) está adequado em tamanho, mas é genérico: não cita vídeo, proposta formativa, podcast nem agente. O PDF não tem abstract nem referências (se exigidos) e mantém trechos de modelo ('preencher conforme exemplos', instruções em itálico) que devem ser limpos antes do depósito."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "O orientador aparece com nomes diferentes: Douglas Juliani (P1, P2, P3), 'Douglas Juliane' (P4), 'luis lindiner' (P5) e Rogério Gonçalves Bittencourt (P6 e cabeçalho). Confirmar quem é o orientador oficial.",
+                  "contatar": "coordenação"
+                },
+                {
+                  "texto": "A P6 (que vai para a Biblioteca) mantém trechos do modelo sem preencher ('preencher conforme exemplos' nas ferramentas, 'relate sobre como você fez essa pesquisa'), a lista de assuntos pesquisados está vazia e há afirmações de aplicação sem evidência. Vale combinar com o orientador antes do depósito.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "O vídeo da P2 (Google Drive) não pôde ser aberto e o alerta automático indicou falta de link do Gem. O Gem tem link no PDF e há um link de conversa compartilhada no post. Confirmar se os links estão públicos.",
+                  "contatar": "coordenação"
+                },
+                {
+                  "texto": "A P5 tem seções vazias (ferramenta padrão, objetivo do teste, captura de tela, análise e ajustes) e fontes 2 e 3 como 'ESCREVA AQUI'. Pode comprometer a avaliação do C6. Avisar o orientador para orientar a estudante a preparar a síntese dos testes para a apresentação.",
+                  "contatar": "orientador"
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (link do Google Drive, falha de leitura): assistir e conferir permissão de acesso.",
+                "Episódio de podcast da P4 no Spotify: ouvir e comparar com o roteiro.",
+                "Gem da P5 (links gemini.google.com/gem e share.gemini.google): abrir e testar um prompt, verificar se estão públicos.",
+                "Capturas de tela dos testes do Gem: não foram coladas no PDF da P5.",
+                "Imagens geradas por ChatGPT nos slides da P2: não visíveis na análise.",
+                "Padlet: seção 'Finalização' sem conteúdo."
+              ]
+            },
+            "em": "2026-12-09T00:22:24.731Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "94621e4d4c8da6d0"
+          },
           "leitura": {
             "extras": {
               "sobre": "Me chamo LUANA, sou formada em licenciatura em História estou fazendo pós em HISTÓRIA DO BRASIL, SUPERVISÃO E COORDENAÇÃO pela LÍBANO e agora iniciei mais um desafio na IFSC.",
@@ -1360,8 +1842,8 @@
           "ordem": 3,
           "aoVivo": null,
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-09T00:22:19.423Z"
+            "desde": "2026-12-09T00:22:19.423Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": null,
           "leitura": null,
