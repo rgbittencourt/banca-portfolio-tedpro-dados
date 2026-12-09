@@ -2034,8 +2034,8 @@
           "ordem": 3,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-09T00:22:38.324Z"
+            "desde": "2026-12-09T00:22:38.324Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
@@ -2205,7 +2205,219 @@
           "url": "https://padlet.com/brunopd21/programacao-em-ladder-plc-programmable-logic-controller-bnypsjs16xfrmf4o",
           "nome": "",
           "bloco": 1,
-          "fatos": null,
+          "fatos": {
+            "identificacao": {
+              "nome": "Bruno Pairet Chagas Duarte",
+              "nomeDe": "P6",
+              "matricula": "20261400076",
+              "orientador": "Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "titulo": "",
+              "tituloDe": "",
+              "tituloPadlet": "Programação em Ladder - PLC Programmable Logic Controller"
+            },
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 5896,
+                "itens": [
+                  {
+                    "item": "Documento do desafio legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-29T00:19:03.238Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "ZheODAUKCnc",
+                    "tipo": "vídeo",
+                    "lido": false,
+                    "publicadoEm": "2026-07-02T16:39:50.925Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 2660,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-29T00:48:34.478Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "P3.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-29T00:42:37.711Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 8934,
+                "itens": [
+                  {
+                    "item": "Plano de formação legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-29T01:05:22.762Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "P4.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-29T01:10:01.094Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 9746,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Podcast (link ou áudio)",
+                    "ok": false
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-11-29T01:10:01.094Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "P5.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-29T01:36:58.902Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 22004,
+                "itens": [
+                  {
+                    "item": "Link do agente (Gem)",
+                    "ok": false
+                  },
+                  {
+                    "item": "Documento do agente legível",
+                    "ok": true
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-11-29T01:36:58.902Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "P6.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-29T01:39:18.125Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 15917,
+                "itens": [
+                  {
+                    "item": "PDF do relato legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-12-05T02:02:09.506Z"
+              }
+            ],
+            "completas": 4,
+            "presentes": 6,
+            "pergunta": "O que você gostaria de melhorar ou resolver no seu entorno (especialmente profissional) e que está ao seu alcance?",
+            "coerenciaLexical": {
+              "P2": 57,
+              "P3": 67,
+              "P4": 71,
+              "P5": 73,
+              "P6": 72
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "Relato de experiência e finalização do Padlet",
+              "resumo": true,
+              "palavrasResumo": 202,
+              "palavrasChave": [
+                "Automação Industrial",
+                "Controlador Lógico Programável",
+                "Educação"
+              ],
+              "abstract": false,
+              "referencias": true
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": false,
+            "alertas": [
+              {
+                "nivel": "medio",
+                "texto": "P4: falta podcast (link ou áudio)."
+              },
+              {
+                "nivel": "medio",
+                "texto": "P5: falta link do agente (gem)."
+              },
+              {
+                "nivel": "medio",
+                "texto": "Não encontrei o título do trabalho no cabeçalho da P6 (\"TÍTULO:\")."
+              }
+            ],
+            "versaoIdent": 3
+          },
           "ordem": 4,
           "aoVivo": null,
           "status": {
@@ -2213,12 +2425,206 @@
             "etapa": "lendo o Padlet e os documentos"
           },
           "analise": null,
-          "leitura": null,
+          "leitura": {
+            "titulo": "Programação em Ladder - PLC Programmable Logic Controller",
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "secoes": [
+              {
+                "titulo": "Quem sou eu?",
+                "p": "",
+                "extra": "sobre"
+              },
+              {
+                "titulo": "Desafio",
+                "p": "",
+                "extra": ""
+              },
+              {
+                "titulo": "Apresentação",
+                "p": "",
+                "extra": ""
+              },
+              {
+                "titulo": "Proposta Formativa",
+                "p": "P3",
+                "extra": ""
+              },
+              {
+                "titulo": "P4",
+                "p": "P4",
+                "extra": ""
+              },
+              {
+                "titulo": "P5",
+                "p": "P5",
+                "extra": ""
+              },
+              {
+                "titulo": "P6",
+                "p": "P6",
+                "extra": ""
+              }
+            ],
+            "totalPosts": 14,
+            "conteudo": {
+              "P1": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P1___Meu_desafio_Bruno_Duarte.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 3,
+                    "caracteres": 5856,
+                    "publicadoEm": "2026-11-29T00:19:03.238Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-29T00:19:03.238Z"
+                ],
+                "caracteres": 5896
+              },
+              "P2": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "N_o_Ajustado___P2___Roteiro_do_video_do_desafio.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 2,
+                    "caracteres": 2562,
+                    "publicadoEm": "2026-11-29T00:48:34.478Z"
+                  },
+                  {
+                    "nome": "ZheODAUKCnc",
+                    "tipo": "vídeo",
+                    "lido": false,
+                    "publicadoEm": "2026-07-02T16:39:50.925Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-07-02T16:39:50.925Z",
+                  "2026-11-29T00:48:34.478Z"
+                ],
+                "caracteres": 2660
+              },
+              "P3": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P3.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-29T00:42:37.711Z"
+                  },
+                  {
+                    "nome": "P3___Proposta_formativa_Bruno_Duarte_NF.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 5,
+                    "caracteres": 8884,
+                    "publicadoEm": "2026-11-29T01:05:22.762Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-29T00:42:37.711Z",
+                  "2026-11-29T01:05:22.762Z"
+                ],
+                "caracteres": 8934
+              },
+              "P4": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P4.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-29T01:10:01.094Z"
+                  },
+                  {
+                    "nome": "P4___PodCast_TEDPRO_Bruno_Duarte.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 6,
+                    "caracteres": 9703,
+                    "publicadoEm": "2026-11-29T01:09:52.472Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-29T01:09:52.472Z",
+                  "2026-11-29T01:10:01.094Z"
+                ],
+                "caracteres": 9746
+              },
+              "P5": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P5.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-29T01:36:58.902Z"
+                  },
+                  {
+                    "nome": "P5___Intera__o_com_Agente_de_IA.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 19,
+                    "caracteres": 28232,
+                    "publicadoEm": "2026-11-29T01:28:55.012Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-29T01:28:55.012Z",
+                  "2026-11-29T01:36:58.902Z"
+                ],
+                "caracteres": 22004
+              },
+              "P6": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P6.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-29T01:39:18.125Z"
+                  },
+                  {
+                    "nome": "P6___Modelo_relato_de_experi_ncia_Tedpro.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 6,
+                    "caracteres": 15866,
+                    "publicadoEm": "2026-12-05T02:02:09.506Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-29T01:39:18.125Z",
+                  "2026-12-05T02:02:09.506Z"
+                ],
+                "caracteres": 15917
+              }
+            },
+            "extras": {
+              "sobre": "Meu nome é Bruno Pairet Chagas Duarte. Sou casado e pai de uma menina de 5 meses, e busco equilibrar minha vida familiar com o crescimento pessoal e profissional.\n Tenho formação técnica em Eletrônica e Mecânica, além de ser graduado em Licenciatura em Computação pela Universidade Federal de Santa Maria (UFSM). \n Atualmente, estou cursando Bacharelado em Engenharia Eletrônica pelo IFRS e também uma pós-graduação em Tecnologias para Educação Profissional pelo IFSC.\n Atuo profissionalmente na área de automação industrial como programador de robôs e PLCs, trabalhando na General Motors uma montadora de automóveis em Gravataí (RS).",
+              "finalizacao": "",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-09T00:22:50.427Z",
+            "origem": "padlet-publico"
+          },
           "criadoEm": "2026-12-09T00:17:48.577Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false
+          "nomeDigitado": false,
+          "erroLeitura": ""
         },
         {
           "id": "7fb16d18e5",
