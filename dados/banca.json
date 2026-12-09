@@ -9302,8 +9302,8 @@
           "ordem": 5,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:02:59.725Z",
-            "etapa": "na fila"
+            "etapa": "lendo o Padlet e os documentos",
+            "desde": "2026-12-09T00:09:37.425Z"
           },
           "analise": null,
           "leitura": null,
