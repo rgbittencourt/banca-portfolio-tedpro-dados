@@ -8444,384 +8444,384 @@
           "nome": "",
           "bloco": 2,
           "fatos": {
-            "identificacao": {
-              "nome": "Anderson Antunes Alberton",
-              "nomeDe": "P6",
-              "matricula": "20261400023",
-              "orientador": "Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "titulo": "Capacitação de artistas visuais independentes de Joinville em estratégias de vendas e negociação com o uso de inteligência artificial no contexto da educação profissional não formal",
-              "tituloDe": "P6",
-              "tituloPadlet": "Descobrir meu desafio"
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "p6": {
+              "resumo": true,
+              "titulo": "Nome completo: Anderson Antunes Alberton",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": false,
+              "palavrasChave": [
+                "Artes Visuais",
+                "Inteligência Artificial",
+                "Educação Não Formal"
+              ],
+              "palavrasResumo": 207
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 6118,
                 "itens": [
                   {
-                    "item": "Documento do desafio legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "Documento do desafio legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 6118,
                 "ultimaData": "2026-05-19T11:10:27.887Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "mHuYOY7evac",
                     "tipo": "vídeo",
-                    "lido": false,
                     "publicadoEm": "2026-09-13T22:23:26.700Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 4910,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-09-13T22:23:45.361Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 15772,
                 "itens": [
                   {
-                    "item": "Plano de formação legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "Plano de formação legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 15772,
                 "ultimaData": "2026-09-13T22:24:09.199Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Podcast (link ou áudio)"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "7M2Z1RFPBaMjmoJmRqmxRP",
                     "tipo": "podcast",
-                    "lido": false,
                     "publicadoEm": "2026-09-13T22:27:21.554Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 11324,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-09-13T22:27:21.554Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "1Yubs-4ZNwL3PNu-nHkbE_M72UpPdEua3",
                     "tipo": "agente (Gem)",
-                    "lido": false,
                     "publicadoEm": "2026-11-25T00:16:05.587Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 17409,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": true
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-11-25T00:16:05.587Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 21934,
                 "itens": [
                   {
-                    "item": "PDF do relato legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "PDF do relato legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 21934,
                 "ultimaData": "2026-12-04T20:55:38.435Z"
               }
             ],
+            "alertas": [],
+            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
             "completas": 6,
             "presentes": 6,
-            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Anderson Antunes Alberton",
+              "nomeDe": "P6",
+              "titulo": "Capacitação de artistas visuais independentes de Joinville em estratégias de vendas e negociação com o uso de inteligência artificial no contexto da educação profissional não formal",
+              "tituloDe": "P6",
+              "matricula": "20261400023",
+              "orientador": "Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Descobrir meu desafio"
+            },
+            "temFinalizacao": false,
             "coerenciaLexical": {
               "P2": 59,
               "P3": 67,
               "P4": 57,
               "P5": 66,
               "P6": 62
-            },
-            "p6": {
-              "temTexto": true,
-              "titulo": "Nome completo: Anderson Antunes Alberton",
-              "resumo": true,
-              "palavrasResumo": 207,
-              "palavrasChave": [
-                "Artes Visuais",
-                "Inteligência Artificial",
-                "Educação Não Formal"
-              ],
-              "abstract": false,
-              "referencias": false
-            },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": false,
-            "alertas": [],
-            "versaoIdent": 3
+            }
           },
           "ordem": 4,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:07:33.922Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-09T00:07:48.533Z"
           },
           "analise": null,
           "leitura": {
-            "titulo": "Descobrir meu desafio",
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "extras": {
+              "sobre": "Anderson Alberton · Artista visual com uma trajetória consolidada de mais de 20 anos, marcada por diversas exposições individuais e coletivas. Minha prática artística investiga múltiplas linguagens, com ênfase em desenhos de linha única, murais, videoarte e fotografia. Paralelamente à produção autoral, atuo há 8 anos como agente administrativo na Secretaria do Meio Ambiente de Joinville, experiência que complementa meu perfil com competências em gestão e organização. Domino ferramentas de design gráfico e edição audiovisual, integrando técnica e sensibilidade na construção de novos projetos artísticos.\nMeu site, desenvolvido por mim com ajuda da IA Gemini.",
+              "semLugar": "",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-09T00:07:47.433Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Sobre mim",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Sobre mim"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               }
             ],
-            "totalPosts": 11,
+            "titulo": "Descobrir meu desafio",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-05-19T11:10:27.887Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P1___Meu_desafio__Anderson_Antunes_Alberton_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 3,
                     "caracteres": 5826,
                     "publicadoEm": "2026-05-19T11:10:27.887Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-05-19T11:10:27.887Z"
-                ],
                 "caracteres": 6118
               },
               "P2": {
+                "datas": [
+                  "2026-09-13T22:23:26.700Z",
+                  "2026-09-13T22:23:45.361Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P2___Roteiro_do_video_do_desafio__Anderson_Antunes_Alberton_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 2,
                     "caracteres": 4760,
                     "publicadoEm": "2026-09-13T22:23:45.361Z"
                   },
                   {
+                    "lido": false,
                     "nome": "mHuYOY7evac",
                     "tipo": "vídeo",
-                    "lido": false,
                     "publicadoEm": "2026-09-13T22:23:26.700Z"
                   }
-                ],
-                "links": [],
-                "datas": [
-                  "2026-09-13T22:23:26.700Z",
-                  "2026-09-13T22:23:45.361Z"
                 ],
                 "caracteres": 4910
               },
               "P3": {
+                "datas": [
+                  "2026-09-13T22:24:09.199Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P3___Proposta_formativa_para_o_desafio___Anderson_Antunes_Alberton.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 7,
                     "caracteres": 15648,
                     "publicadoEm": "2026-09-13T22:24:09.199Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-09-13T22:24:09.199Z"
-                ],
                 "caracteres": 15772
               },
               "P4": {
+                "datas": [
+                  "2026-09-13T22:24:37.328Z",
+                  "2026-09-13T22:27:21.554Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P4___PODCAST_TEDPRO__ANDERSON_ANTUNES_ALBERTON_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 9,
                     "caracteres": 11162,
                     "publicadoEm": "2026-09-13T22:24:37.328Z"
                   },
                   {
+                    "lido": false,
                     "nome": "7M2Z1RFPBaMjmoJmRqmxRP",
                     "tipo": "podcast",
-                    "lido": false,
                     "publicadoEm": "2026-09-13T22:27:21.554Z"
                   }
-                ],
-                "links": [],
-                "datas": [
-                  "2026-09-13T22:24:37.328Z",
-                  "2026-09-13T22:27:21.554Z"
                 ],
                 "caracteres": 11324
               },
               "P5": {
+                "datas": [
+                  "2026-11-25T00:15:32.590Z",
+                  "2026-11-25T00:16:05.587Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P5___Intera__o_com_Agente_de_IA__Anderson_Antunes_Alberton___2_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 12,
                     "caracteres": 17117,
                     "publicadoEm": "2026-11-25T00:15:32.590Z"
                   },
                   {
+                    "lido": false,
                     "nome": "1Yubs-4ZNwL3PNu-nHkbE_M72UpPdEua3",
                     "tipo": "agente (Gem)",
-                    "lido": false,
                     "publicadoEm": "2026-11-25T00:16:05.587Z"
                   }
-                ],
-                "links": [],
-                "datas": [
-                  "2026-11-25T00:15:32.590Z",
-                  "2026-11-25T00:16:05.587Z"
                 ],
                 "caracteres": 17409
               },
               "P6": {
+                "datas": [
+                  "2026-12-04T20:55:38.435Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P6___Anderson_Antunes_Alberton.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 9,
                     "caracteres": 20601,
                     "publicadoEm": "2026-12-04T20:55:38.435Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-04T20:55:38.435Z"
-                ],
                 "caracteres": 21934
               }
             },
-            "extras": {
-              "sobre": "Anderson Alberton · Artista visual com uma trajetória consolidada de mais de 20 anos, marcada por diversas exposições individuais e coletivas. Minha prática artística investiga múltiplas linguagens, com ênfase em desenhos de linha única, murais, videoarte e fotografia. Paralelamente à produção autoral, atuo há 8 anos como agente administrativo na Secretaria do Meio Ambiente de Joinville, experiência que complementa meu perfil com competências em gestão e organização. Domino ferramentas de design gráfico e edição audiovisual, integrando técnica e sensibilidade na construção de novos projetos artísticos.\nMeu site, desenvolvido por mim com ajuda da IA Gemini.",
-              "finalizacao": "",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-09T00:07:47.433Z",
-            "origem": "padlet-publico"
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "totalPosts": 11
           },
           "criadoEm": "2026-12-09T00:02:57.646Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "nomeDigitado": false
         },
         {
           "id": "668b52a518",
