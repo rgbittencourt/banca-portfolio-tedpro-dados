@@ -3098,20 +3098,440 @@
           "url": "https://padlet.com/jorgeromeromg2/mackguide-transformacao-digital-na-gestao-academica-do-tcc-uw3oekfcvs3jl2vh",
           "nome": "",
           "bloco": 2,
-          "fatos": null,
+          "fatos": {
+            "identificacao": {
+              "nome": "Jorge Luiz Romero Monteiro",
+              "nomeDe": "P6",
+              "matricula": "20261400279",
+              "orientador": "Douglas Paulesky Juliani",
+              "orientadorDe": "P6",
+              "titulo": "MackGuide: centralização da comunicação e otimização da jornada de desenvolvimento do TCC",
+              "tituloDe": "P6",
+              "tituloPadlet": "MackGuide - Transformação Digital na Gestão Acadêmica do TCC"
+            },
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "Gemini_Generated_Image_j5uvfyj5uvfyj5uv.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-28T15:11:11.132Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 10871,
+                "itens": [
+                  {
+                    "item": "Documento do desafio legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-28T15:11:11.132Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "watch",
+                    "tipo": "vídeo",
+                    "lido": false,
+                    "publicadoEm": "2026-11-28T14:44:17.689Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 7610,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-28T14:44:17.689Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 10940,
+                "itens": [
+                  {
+                    "item": "Plano de formação legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-28T14:26:54.615Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "6ME7zU7EbHiRLJiWUBaorp",
+                    "tipo": "podcast",
+                    "lido": false,
+                    "publicadoEm": "2026-11-28T14:42:34.771Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 14914,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Podcast (link ou áudio)",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-28T14:42:54.654Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "presente": true,
+                "posts": 3,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "1k9lBv4OVPwRPEgaAb4aTUiaWw4rbDfbO",
+                    "tipo": "link",
+                    "lido": false,
+                    "publicadoEm": "2026-11-28T15:08:53.318Z"
+                  }
+                ],
+                "links": [
+                  {
+                    "url": "https://gemini.google.com/",
+                    "tipo": "link"
+                  }
+                ],
+                "caracteres": 22004,
+                "itens": [
+                  {
+                    "item": "Link do agente (Gem)",
+                    "ok": false
+                  },
+                  {
+                    "item": "Documento do agente legível",
+                    "ok": true
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-11-28T15:11:32.088Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "presente": true,
+                "posts": 4,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "Captura_de_tela_2026_12_06_202851.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-12-06T23:29:38.312Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 29933,
+                "itens": [
+                  {
+                    "item": "PDF do relato legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-12-06T23:36:17.314Z"
+              }
+            ],
+            "completas": 5,
+            "presentes": 6,
+            "pergunta": "Como podemos centralizar a comunicação e otimizar a jornada de desenvolvimento do TCC 1 e 2 para alunos e orientadores do curso de Pedagogia da Universidade Presbiteriana Mackenzie, utilizando ferramentas estruturadas do ecossistema Microsoft?",
+            "coerenciaLexical": {
+              "P2": 66,
+              "P3": 70,
+              "P4": 80,
+              "P5": 77,
+              "P6": 83
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "O documento reúne as pesquisas, experimentações, produções e reflexões realizadas durante o desenvolvimento do projeto MackGuide, desde a identificação do desafio educacional até a elaboração de recursos digitais e inter",
+              "resumo": true,
+              "palavrasResumo": 233,
+              "palavrasChave": [
+                "Gestão educacional",
+                "Tecnologias digitais",
+                "Orientação acadêmica"
+              ],
+              "abstract": false,
+              "referencias": true
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": false,
+            "alertas": [
+              {
+                "nivel": "medio",
+                "texto": "P5: falta link do agente (gem)."
+              },
+              {
+                "nivel": "baixo",
+                "texto": "O título do Padlet (\"MackGuide - Transformação Digital na Gestão Acadêmica do TCC\") é diferente do título da P6 (\"MackGuide: centralização da comunicação e otimização da jornada de desenvolvimen\")."
+              }
+            ],
+            "versaoIdent": 3
+          },
           "ordem": 5,
           "aoVivo": null,
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-09T00:26:45.326Z"
+            "desde": "2026-12-09T00:26:45.326Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": null,
-          "leitura": null,
+          "leitura": {
+            "titulo": "MackGuide - Transformação Digital na Gestão Acadêmica do TCC",
+            "descricao": "O MackGuide é uma proposta de transformação digital aplicada à gestão educacional, voltada à organização e ao aprimoramento da jornada do Trabalho de Conclusão de Curso (TCC) dos estudantes de Pedagogia da Universidade Presbiteriana Mackenzie. O projeto busca centralizar informações, integrar processos acadêmicos e fortalecer a comunicação entre estudantes, orientadores e coordenação, utilizando ferramentas do ecossistema Microsoft 365, como SharePoint, Teams e Power Automate. Este portfólio reúne as pesquisas, experimentações, recursos educacionais e reflexões desenvolvidos durante a Especialização em Tecnologias para Educação Profissional (TEDPRO) do IFSC, evidenciando a articulação entre tecnologia, inovação e gestão educacional.",
+            "secoes": [
+              {
+                "titulo": "Sobre Mim",
+                "p": "",
+                "extra": "sobre"
+              },
+              {
+                "titulo": "Meu Desafio",
+                "p": "P1",
+                "extra": ""
+              },
+              {
+                "titulo": "P1 – Descobrindo meu desafio",
+                "p": "P1",
+                "extra": ""
+              },
+              {
+                "titulo": "P2 – Apresentando meu desafio",
+                "p": "P2",
+                "extra": ""
+              },
+              {
+                "titulo": "P3 – Meu desafio como proposta formativa",
+                "p": "P3",
+                "extra": ""
+              },
+              {
+                "titulo": "P4 – Podcast educacional",
+                "p": "P4",
+                "extra": ""
+              },
+              {
+                "titulo": "P5 – Agente mediador com IA",
+                "p": "P5",
+                "extra": ""
+              },
+              {
+                "titulo": "P6 – Relato de experiência",
+                "p": "P6",
+                "extra": ""
+              }
+            ],
+            "totalPosts": 15,
+            "conteudo": {
+              "P1": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "Gemini_Generated_Image_j5uvfyj5uvfyj5uv.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-28T15:11:11.132Z"
+                  },
+                  {
+                    "nome": "P1___MackGuide__Gest_o_Inteligente_e_Trilha_de_Suporte_para_o_TCC_em_Pedagogia.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 4,
+                    "caracteres": 8670,
+                    "publicadoEm": "2026-11-28T14:19:56.371Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-28T14:19:56.371Z",
+                  "2026-11-28T15:11:11.132Z"
+                ],
+                "caracteres": 10871
+              },
+              "P2": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P2___MackGuide__Gest_o_Inteligente_e_Trilha_de_Suporte_para_o_TCC_em_Pedagogia___Jorge_Luiz_Romero_Monteiro.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 3,
+                    "caracteres": 6390,
+                    "publicadoEm": "2026-11-28T14:44:01.567Z"
+                  },
+                  {
+                    "nome": "watch",
+                    "tipo": "vídeo",
+                    "lido": false,
+                    "publicadoEm": "2026-11-28T14:44:17.689Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-28T14:44:01.567Z",
+                  "2026-11-28T14:44:17.689Z"
+                ],
+                "caracteres": 7610
+              },
+              "P3": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P3___MackGuide__Gest_o_Inteligente_e_Trilha_de_Suporte_para_o_TCC_em_Pedagogia.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 5,
+                    "caracteres": 9950,
+                    "publicadoEm": "2026-11-28T14:26:54.615Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-28T14:26:54.615Z"
+                ],
+                "caracteres": 10940
+              },
+              "P4": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P4___MackGuide__Gest_o_Inteligente_e_Trilha_de_Suporte_para_o_TCC_em_Pedagogia___Jorge_Luiz_Romero_Monteiro.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 9,
+                    "caracteres": 13501,
+                    "publicadoEm": "2026-11-28T14:42:54.654Z"
+                  },
+                  {
+                    "nome": "6ME7zU7EbHiRLJiWUBaorp",
+                    "tipo": "podcast",
+                    "lido": false,
+                    "publicadoEm": "2026-11-28T14:42:34.771Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-28T14:42:34.771Z",
+                  "2026-11-28T14:42:54.654Z"
+                ],
+                "caracteres": 14914
+              },
+              "P5": {
+                "posts": 3,
+                "fontes": [
+                  {
+                    "nome": "P5___Intera__o_com_Agente_de_IA___JORGE_LUIZ_ROMERO_MONTEIRO.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 18,
+                    "caracteres": 39386,
+                    "publicadoEm": "2026-11-28T15:07:52.697Z"
+                  },
+                  {
+                    "nome": "1k9lBv4OVPwRPEgaAb4aTUiaWw4rbDfbO",
+                    "tipo": "link",
+                    "lido": false,
+                    "publicadoEm": "2026-11-28T15:08:53.318Z"
+                  }
+                ],
+                "links": [
+                  {
+                    "url": "https://gemini.google.com/",
+                    "tipo": "link"
+                  }
+                ],
+                "datas": [
+                  "2026-11-28T15:07:52.697Z",
+                  "2026-11-28T15:08:53.318Z",
+                  "2026-11-28T15:11:32.088Z"
+                ],
+                "caracteres": 22004
+              },
+              "P6": {
+                "posts": 4,
+                "fontes": [
+                  {
+                    "nome": "P6___Modelo_relato_de_experi_ncia_Tedpro.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 9,
+                    "caracteres": 26067,
+                    "publicadoEm": "2026-12-06T23:36:17.314Z"
+                  },
+                  {
+                    "nome": "Captura_de_tela_2026_12_06_202851.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-12-06T23:29:38.312Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-06T23:29:38.312Z",
+                  "2026-12-06T23:30:49.656Z",
+                  "2026-12-06T23:31:51.452Z",
+                  "2026-12-06T23:36:17.314Z"
+                ],
+                "caracteres": 29933
+              }
+            },
+            "extras": {
+              "sobre": "Jorge Luiz Romero Monteiro · Atualmente, atuo como auxiliar administrativo na Universidade Presbiteriana Mackenzie, acompanhando de perto os processos acadêmicos e os desafios presentes no ambiente educacional.\n \n\n Sou formado em Análise e Desenvolvimento de Sistemas, pós-graduado em Inteligência Artificial e Análise de Dados e estudante da Especialização em Tecnologias para Educação Profissional (TEDPRO) do Instituto Federal de Santa Catarina (IFSC).\n \n\n Sou carioca, resido atualmente em São Paulo, sou casado e pai de dois filhos.\n \n\n Tenho grande interesse por tecnologia, inovação, transformação digital e pela aplicação desses conhecimentos no aprimoramento dos processos acadêmicos e educacionais.\n \n\n Minha trajetória profissional e acadêmica motivou o desenvolvimento do projeto MackGuide, que busca aproximar as possibilidades oferecidas pela tecnologia das necessidades reais da comunidade acadêmica.",
+              "finalizacao": "",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-09T00:27:04.520Z",
+            "origem": "padlet-publico"
+          },
           "criadoEm": "2026-12-09T00:17:48.577Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false
+          "nomeDigitado": false,
+          "erroLeitura": ""
         },
         {
           "id": "99abfb2174",
