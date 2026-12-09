@@ -9105,7 +9105,461 @@
             "desde": "2026-12-09T00:07:48.533Z",
             "etapa": "analisando o portfólio"
           },
-          "analise": null,
+          "analise": {
+            "conteudo": {
+              "estudante": {
+                "nome": "Anderson Antunes Alberton",
+                "titulo_tcc": "Capacitação de artistas visuais independentes de Joinville em estratégias de vendas e negociação com o uso de inteligência artificial no contexto da educação profissional não formal",
+                "orientador_citado": "Rogério Gonçalves Bittencourt"
+              },
+              "desafio": {
+                "pergunta": "Como podemos capacitar artistas visuais independentes de Joinville em estratégias de vendas e negociação, utilizando Inteligência Artificial, no contexto da educação profissional não-formal?",
+                "publico": "Artistas visuais independentes (pintores, escultores, gravadores, fotógrafos, ilustradores) de Joinville e região, incluindo os que não têm como pagar produtora cultural.",
+                "contexto": "Educação profissional não formal, em ambiente virtual, fora do sistema de ensino tradicional. Referência local ao Simdec (Sistema Municipal de Desenvolvimento Cultural de Joinville).",
+                "transformacao": "Democratizar o acesso ao conhecimento de mercado, para que o artista ganhe autonomia financeira e sustentabilidade na carreira, sem perder a autoria.",
+                "solucoes": "Duas ideias na P2: a IA como mentora acessível para projetos e marketing, e materiais visuais interativos ou vídeos instrutivos. Os produtos finais foram uma trilha de 20 h em 4 módulos (P3), o podcast 'O Despertar do Artista Empreendedor' (P4) e o Gem 'Assistente de Carreira Artística' (P5)."
+              },
+              "sintese": "O portfólio parte de uma dor vivida pelo próprio autor: artistas formados em técnica e estética, mas sem preparo para vender, divulgar e escrever projetos para editais. A pergunta-desafio se mantém idêntica da P1 à P6, e o vocabulário do desafio aparece de forma consistente em todas as entregas (57% a 67%). A trilha de 20 h (P3) é bem articulada, o podcast e o agente têm papéis claros nela, e o agente usa o andaime pedagógico de forma coerente. O relato (P6) é honesto: admite que a trilha não foi aplicada, que só o autor testou o agente e que a competência C4 está pouco desenvolvida. A principal lacuna é que 'negociação' quase não aparece nos produtos, que se concentram em editais, textos de venda e marketing. Há também pequenas inconsistências de dados e de declaração de IA entre as entregas.",
+              "veredito": {
+                "situacao": "solido",
+                "frase": "Percurso coerente e autoral, com reflexão honesta no relato; faltam cobertura real de 'negociação', evidências de teste mais amplas e acertos de consistência entre as entregas."
+              },
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento de 3 páginas com a ideia, a justificativa, o público (artistas visuais independentes), o local (Joinville), o contexto não formal, a relação com tecnologia (IA como mentora) e a pergunta-desafio.",
+                  "relacao_desafio": "Define o desafio com o quê, para quem, onde e tecnologia. A justificativa vem da experiência pessoal, sem dados ou referências sobre o mercado de arte em Joinville.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro de 5 cenas (desafio, como descobri, contexto, público, duas ideias) mais vídeo publicado.",
+                  "relacao_desafio": "Cobre as informações pedidas e comunica o desafio em primeira pessoa. As duas ideias são o mentor de IA e materiais interativos. O ícone 'Oficinas Colaborativas' do roteiro não corresponde ao texto narrado. O vídeo não foi lido.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Trilha de aprendizagem de 20 h (4+5+7+4), 4 módulos, até 40 participantes, com AVA, Gemini/ChatGPT, Canva, YouTube, Padlet, WhatsApp e Forms. Avaliação formativa por logs de prompts, portfólio comercial, pares e autoavaliação. Quadro de espaços, atividades, duração e papéis.",
+                  "relacao_desafio": "Articula objetivos, conteúdos, PBL, microlearning e avaliação ao desafio. Conteúdo pesado em prompts, marketing e editais, com pouco sobre negociação. Toda assíncrona e online, o que dá pouca base para o 'ensino híbrido' pedido.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Roteiro do episódio 1 'O Despertar do Artista Empreendedor' (roteiro de 3:30), estilo 'conversa de ateliê' com trilha lo-fi, link no Spotify, registro do retorno de amigos artistas.",
+                  "relacao_desafio": "Funciona como acolhimento do Módulo 1, atacando o medo de que a IA substitua a criatividade. O estilo é adequado ao público. A duração varia entre as peças (3:30 no roteiro, 2'45'' no feedback, cerca de 2 min e meio no P6). O áudio não foi ouvido.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P5",
+                  "entregou": "Gem 'Assistente de Carreira Artística' com persona, instruções (uma pergunta por vez, sem juízo estético, sem entregar tudo pronto), Pesquisa Google, citações ativadas e 4 fontes (Guia do Artista Visual, 2 guias Arte Index, classificação indicativa). Um teste com o projeto MANGUE.",
+                  "relacao_desafio": "Atende a parte de projetos culturais e textos comerciais do Módulo 3. O foco é editais e redação, mais do que negociação. O Simdec é citado como foco, mas o edital não está na base de conhecimento (será incluído depois). O Gem e as capturas não foram vistos.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato de 9 páginas com título, resumo de 207 palavras, 3 palavras-chave, percurso das P1 a P5, quadro de competências, resultados, limites, próximos passos e declaração de IA (Claude).",
+                  "relacao_desafio": "Integra as etapas, reconhece que a trilha não foi aplicada e que só o autor testou o agente, e propõe um guia de exemplos de prompts. Há uma digressão sobre o site sodeleve.com e o protótipo Biomas. A frase 'testada com o público' é mais forte do que o feito.",
+                  "coerencia": "forte"
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "resultado": "sim",
+                  "evidencia": "A pergunta-desafio traz o quê (capacitar em vendas e negociação), para quem (artistas visuais independentes), onde (Joinville, educação não formal) e tecnologia (IA)."
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "resultado": "sim",
+                  "evidencia": "A mesma pergunta aparece literalmente em P1, P2, P3, P4, P5 e P6. O P6 afirma: 'A pergunta-desafio continuou a mesma do começo ao fim'."
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "resultado": "sim",
+                  "evidencia": "O público é descrito de modo consistente: artistas visuais independentes de Joinville e região, com a variante 'sem capital para produtora cultural' na P5."
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "resultado": "sim",
+                  "evidencia": "A P3 traz público, objetivos (3 capacidades), 5 conteúdos, PBL, microlearning e pares, carga de 20 h, recursos, avaliação por logs, portfólio e Forms, mais o quadro de espaços, tempos e papéis do aluno e do professor."
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "resultado": "parcial",
+                  "evidencia": "A proposta se declara 'Ensino Híbrido Assíncrono', mas os 4 módulos são 'On-line Assíncrono' e não há momento presencial ou síncrono. O papel de WhatsApp e Padlet dá algum caráter híbrido, mas a P3 deveria ser baseada em ensino híbrido."
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "resultado": "parcial",
+                  "evidencia": "O desafio fala em 'vendas e negociação'. Há prompts para perfil de compradores, pitch, marketing, precificação (fonte Arte Index) e muito sobre editais. Não aparecem técnicas de negociação (contraproposta, galerias, objeções, descontos)."
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "resultado": "parcial",
+                  "evidencia": "P5 traz demanda, público, instruções integrais, fontes com função e ajustes previstos. Há apenas 1 teste (MANGUE) e a falha apontada em 'o que precisa melhorar' é um risco teórico. Capturas, Gem, vídeo e podcast não foram verificáveis."
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "resultado": "sim",
+                  "evidencia": "A P6 tem título completo, resumo de 207 palavras e palavras-chave 'Artes Visuais; Inteligência Artificial; Educação Não Formal'. Não há abstract nem referências no PDF."
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "resultado": "parcial",
+                  "evidencia": "Todas as Ps trazem declaração de IA. A P6 diz que usou Perplexity e Claude na P5, mas a declaração da P5 cita só o Gemini. A declaração da P2 cita Gemini, enquanto o P6 menciona 'ferramentas de edição da Meta' sem declarar IA nessa etapa."
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "resultado": "parcial",
+                  "evidencia": "Carreira de 'mais de 20 anos' (P1, P6) e 'mais de 25 anos' (P2, P4). Podcast com 3:30 (roteiro), 2'45'' (feedback) e 'cerca de 2 minutos e meio' (P6). O cabeçalho da P5 traz 'Nome completo: SEU NOME'."
+                }
+              ],
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "Há 6 Ps, 1 vídeo, 1 podcast e 1 Gem para sintetizar em 10 minutos."
+                  ],
+                  "observar": "Se cumpre os 10 minutos, se percorre P1 a P6 de forma equilibrada usando o Padlet, e se não gasta tempo demais com o site sodeleve.com ou o protótipo Biomas."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "Pergunta-desafio completa, público e contexto claros, motivo da escolha pessoal, relação com IA e transformação pretendida (autonomia e sustentabilidade). Faltam dados ou referências na justificativa, o que é correção menor.",
+                  "evidencias": [
+                    "'Como podemos capacitar artistas visuais independentes de Joinville ... utilizando Inteligência Artificial, no contexto da educação profissional não-formal?'",
+                    "'Sou artista visual independente há mais de 20 anos ... observo muita dificuldade na gestão de projetos, editais, divulgação e marketing'",
+                    "'Democratizar o acesso ao conhecimento de mercado'"
+                  ],
+                  "observar": "Se mostra algum dado ou conversa com colegas que sustente a dor. Se explica por que a IA, e não um curso tradicional, é a resposta."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro cobre desafio, descoberta, contexto, público e duas ideias, com orientações de imagem, tom e texto na tela. O P6 relata o aprendizado de enxugar a ideia e de assumir o desafio em público. O vídeo não foi verificado.",
+                  "evidencias": [
+                    "Roteiro com 5 cenas: 'O desafio', 'Como descobri?', 'Contexto', 'Público', 'Duas ideias'.",
+                    "P6: 'Esse exercício de enxugar a ideia foi o que mais me ensinou'."
+                  ],
+                  "observar": "Se o vídeo publicado segue o roteiro. Se explica a escolha de ele aparecer no ateliê e se as 'duas ideias' ficaram distintas (mentoria de IA e materiais visuais)."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "A proposta é coerente com o desafio e articula público, objetivos, conteúdos, metodologias, tecnologias e avaliação. Sintetiza espaços, tempos e papéis. As ressalvas são a natureza integralmente assíncrona (o híbrido é fraco) e a pouca presença de negociação. Para pontuação máxima, o estudante deve conseguir explicar a dinâmica ao vivo.",
+                  "evidencias": [
+                    "Módulos de 4, 5, 7 e 4 h, totalizando 20 h, com quadro de espaços, atividades, papéis do aluno e do professor.",
+                    "Avaliação: 'envio do log de interações com a IA', portfólio no Padlet, pares e Google Forms."
+                  ],
+                  "observar": "Como justifica o 'híbrido' sem encontros síncronos ou presenciais. Quem faz o papel de tutor para 40 participantes. Onde entra negociação nos módulos."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 1,
+                  "justificativa": "Estilo 'conversa de ateliê' adequado ao público, roteiro com minutagem e SFX, ligação clara com o Módulo 1, relato de aprendizagens (tom de voz, intencionalidade pedagógica) e validação informal com colegas. O áudio não foi ouvido.",
+                  "evidencias": [
+                    "'estilo de conversa de ateliê, com tom empático ... trilha lo-fi'",
+                    "'quebrar o gelo e desmistificar o medo de que a Inteligência Artificial seja uma ameaça à criatividade'",
+                    "'A maior dificuldade foi fazer uma gravação em tom coerente com a proposta'"
+                  ],
+                  "observar": "Ouvir um trecho do episódio. Esclarecer a duração (3:30, 2'45'' ou cerca de 2 min e meio) e o que mudaria no tom de voz."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 1,
+                  "justificativa": "Demanda específica, público, instruções integrais, 4 fontes com função, análise do que funcionou, ajustes previstos e limites éticos (autoria permanece com o artista). A testagem é modesta (1 teste, feito pelo próprio autor), o que a coordenação aceita. O Gem e as capturas não foram verificados.",
+                  "evidencias": [
+                    "'O agente deverá atuar como um assistente de carreira ... propostas culturais (Simdec) e textos comerciais'",
+                    "Restrição 'Faça apenas uma pergunta por vez e aguarde a resposta'",
+                    "'O limite estrutural e ético ... permanece sob a exclusiva agência e responsabilidade do artista humano.'"
+                  ],
+                  "observar": "Mostrar um trecho do teste MANGUE. Perguntar se o agente respeita a regra de uma pergunta por vez em situações diferentes (pitch de venda, precificação) e como a base trata os editais reais do Simdec."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "Reflexão consistente, que articula P1 a P5 ('o vídeo apresenta o problema, a trilha organiza o percurso, o podcast aproxima, o agente acompanha'). Discute dificuldades por entrega, quadro de competências com justificativa (C4 como a menos desenvolvida), limites reconhecidos e próximos passos concretos (guia de prompts, abrir o agente, atualizar editais, licenciatura).",
+                  "evidencias": [
+                    "'A C4 é a competência que sinto menos desenvolvida ... nunca dei aula e ainda não conduzi uma turma pela trilha'",
+                    "'Ainda falta aplicar a trilha completa com uma turma e colocar outros artistas para testar o agente.'",
+                    "'pretendo criar um guia de exemplos de pedidos à IA'"
+                  ],
+                  "observar": "Se retoma a lacuna da negociação e o resultado aparece na apresentação oral. Cuidado com a frase 'testada com o público', que é mais forte do que o realizado."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "O percurso tem boa coerência escrita; falta verificar se o estudante a domina oralmente."
+                  ],
+                  "observar": "Se justifica a escolha de IA para um público com receio, se explica o que o Gem faz de diferente de um chat comum e se reconhece o que o Gem não faz (negociação). Verificar se fala com segurança sobre o que foi feito com IA e o que é autoral."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Desafio nasce da vivência do estudante (artista há mais de 20 anos e servidor), e mantém a mesma pergunta em todas as Ps, com vocabulário coeso.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Proposta formativa completa: 4 módulos somando 20 h, metodologias coerentes (PBL, microlearning, pares), avaliação formativa com logs de prompts, portfólio e autoavaliação, e quadro de espaços, tempos e papéis.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "O podcast tem função clara na trilha (acolhimento do Módulo 1) e o estilo ('conversa de ateliê') é adequado ao público. O autor coletou feedback real de colegas, com sugestões que viraram próximo passo (guia de prompts).",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "O Gem é pensado pedagogicamente: andaime, uma pergunta por vez, sem juízo estético, preservação da autoria e fontes com função declarada. Há também clareza sobre o limite do agente.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Relato honesto: admite C4 como a competência menos desenvolvida, reconhece que a trilha não foi aplicada, que só ele testou o agente, e propõe melhorias concretas. Declaração de uso de IA detalhada e crítica.",
+                  "ps": [
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "'Negociação' está no desafio, mas quase não aparece nos produtos. Os conteúdos e o agente focam em editais, textos de venda, marketing e precificação. Faltam técnicas de negociação (propostas a galerias, compradores, contraproposta, objeções).",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A proposta formativa é 100% online assíncrona, embora a P3 deva se basear em ensino híbrido. Com 40 participantes e um tutor, há risco de evasão e pouca mediação. Não aparece como lidar com baixa familiaridade digital dos artistas.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Teste do agente limitado a um caso (MANGUE), feito pelo próprio autor, e a falha apontada é um risco hipotético, não observado. A base não contém o edital do Simdec, que é o foco declarado, e o limite de alucinação em prazos e preços não foi testado.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A justificativa do desafio (P1) não traz dados ou referências sobre o mercado de arte em Joinville ou a carência de formação comercial, apesar de pedir 'fatos, dados e referências'.",
+                  "ps": [
+                    "P1"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O podcast foi validado informalmente com amigos, sem roteiro de perguntas, e o episódio atende só ao acolhimento, sem exemplo prático. O tom de voz, ponto central do retorno, segue sem ajuste feito.",
+                  "ps": [
+                    "P4"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O resumo da P6 é narrativo, em primeira pessoa e longo (207 palavras), sem objetivo, método e resultados. Não há abstract nem referências, apesar de citar Bloom, Design Thinking e guias. A digressão sobre o site e o protótipo Biomas dilui o foco.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Duas ideias de solução na P2 e produtos finais: a segunda ideia (materiais interativos, oficinas) não virou entrega visível. O roteiro de P2 mostra 'Oficinas Colaborativas' que não existem na trilha.",
+                  "ps": [
+                    "P2",
+                    "P3"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "Tempo de carreira: 'mais de 20 anos' (P1, P6, Sobre mim) versus 'mais de 25 anos' (P2 e P4).",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "Duração do podcast: roteiro estimado em 3:30 (P4), 'áudio de 2'45''' enviado aos colegas (P4) e 'aproximadamente 2 minutos e meio' (P6).",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Cabeçalho da P5 com 'Nome completo: SEU NOME' (campo de modelo não preenchido), embora a matrícula e o orientador estejam corretos.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Declaração de IA: a P5 declara só o Gemini, mas a P6 afirma que Perplexity e Claude também foram usados na P5. A P3 cita a P2 como fonte do contexto, quando o contexto vem da P1.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "O P6 diz que a proposta foi 'testada com o público', mas a trilha não foi aplicada, só o autor testou o agente e o podcast foi enviado a amigos de modo informal. O próprio relato reconhece isso adiante.",
+                  "ps": [
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "O post da P5 descreve o agente como apoio 'na inscrição para projetos conforme editais', mais estreito que a descrição do Gem (editais, pitch, redes e precificação) e que o desafio (vendas e negociação).",
+                  "ps": [
+                    "P5",
+                    "P1"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "O desafio fala em 'vendas e negociação'. Em que ponto da trilha e do agente o artista aprende a negociar de fato, por exemplo com um comprador, uma galeria ou um proponente de edital? Se o foco está mais em editais e textos de venda, o que isso muda no desafio?",
+                  "porque": "É a lacuna essencial de coerência: a palavra 'negociação' está na pergunta-desafio, mas os produtos se concentram em redação e editais.",
+                  "boa_resposta": "Reconhece que a negociação está pouco coberta e indica onde incluiria (por exemplo, uma missão no Módulo 3 ou um novo módulo, simulação de negociação com o Gem, ou ajuste do desafio para 'vendas e captação de recursos'). Cita um caso concreto de negociação que o artista enfrenta.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P5"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "Sua P3 se baseia em ensino híbrido, mas os quatro módulos são on-line e assíncronos. Que partes são realmente híbridas? E como um tutor acompanharia 40 artistas, alguns com pouca familiaridade digital, sem que a trilha vire só conteúdo para consumir?",
+                  "porque": "A proposta se declara híbrida, mas tem apenas componente remoto assíncrono. Há risco de evasão e pouca mediação em turmas grandes.",
+                  "boa_resposta": "Admite o limite e propõe um encontro síncrono ou presencial (abertura, oficina de prompt ou mostra final), turmas menores ou monitores, marcos de acompanhamento e alternativas para quem tem pouca fluência digital. Usa a trilha de aprendizagem e o Padlet como ponto de apoio.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "Você testou o Gem sozinho, com um projeto seu. Se um artista iniciante desse todas as informações de uma vez, ou pedisse um preço para uma obra, o agente manteria 'uma pergunta por vez'? O que o agente diria se o edital do Simdec não está na base?",
+                  "porque": "A testagem é limitada a um caso. O próprio texto antecipa o risco de o agente entregar tudo, mas não o testou, e o Simdec é o foco declarado, sem o edital na base.",
+                  "boa_resposta": "Descreve um segundo e um terceiro cenário de teste (um iniciante, pedido de precificação, pergunta sobre o Simdec), os critérios de sucesso, como verificaria as citações, e como ajustaria as instruções (por exemplo, instruir o agente a dizer 'não tenho essa informação' e pedir o edital).",
+                  "ps": [
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Que evidências você tem de que a dor dos artistas de Joinville está em vender e negociar, e não, por exemplo, em acesso a editais ou em visibilidade? E quem ofereceria essa trilha, por qual canal e para qual primeiro grupo?",
+                  "porque": "A P1 sustenta o desafio com experiência pessoal, sem dados. A P3 supõe 'ciclos de oferta' e tutor, mas não diz quem oferece.",
+                  "boa_resposta": "Cita conversas com colegas, dados ou documentos locais (Simdec, Fundação Cultural, coletivos), propõe um piloto pequeno (por exemplo, 8 a 10 artistas do seu círculo) e identifica um parceiro institucional ou um canal para a oferta.",
+                  "ps": [
+                    "P1",
+                    "P3"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Seus colegas disseram que o tom do podcast pode melhorar e pediram exemplos de prompts. Como você mudaria o episódio, e o que o guia de exemplos faria que o podcast não faz? Qual é a duração correta do episódio?",
+                  "porque": "Liga o feedback do P4 ao próximo passo do P6 e confirma o domínio do material (3:30, 2'45'' ou 2 min e meio).",
+                  "boa_resposta": "Indica ajustes concretos de tom (ritmo, ênfases, nova gravação), um exemplo de prompt para o episódio seguinte, define a duração real e explica como o guia entra no Módulo 2 e prepara o uso do agente.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você usou Gemini, Perplexity e Claude em várias entregas. Como separa, na prática, o que veio da IA e o que é seu, e como testaria se os artistas da trilha fazem a mesma revisão crítica que você relata?",
+                  "porque": "O desafio é usar IA preservando a autoria, e as declarações de uso variam entre as Ps. É a chance de mostrar consistência entre o que ensina e o que pratica.",
+                  "boa_resposta": "Dá exemplos de decisões próprias (cortes, reescrita do roteiro, instruções do Gem), reconhece o que a IA estruturou, explica a divergência entre a declaração da P5 e a P6, e liga isso aos logs de prompts e à edição humana exigidos no Módulo 3.",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "O Gem dá orientações sobre preços, prazos de editais e classificação indicativa. Que riscos de erro ou de dados desatualizados você vê, e que cuidado o artista deve ter antes de usar essas informações num edital ou numa venda?",
+                  "porque": "Toca limites do agente (alucinação, desatualização) e responsabilidade com o público, que depende de informação correta para inscrever projetos.",
+                  "boa_resposta": "Reconhece o risco, descreve como as citações permitem conferir, orienta sempre validar o edital oficial e propõe um aviso no próprio agente ou na trilha, além do plano de atualização da base.",
+                  "ps": [
+                    "P5",
+                    "P3"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você marca C4 (planejar cursos a distância e mediar) como a competência menos desenvolvida. Se fosse conduzir a primeira turma da trilha amanhã, o que faria primeiro e o que mudaria na P3 por causa dessa lacuna?",
+                  "porque": "Convida a transformar a autocrítica do P6 em ação concreta e a mostrar o amadurecimento do percurso.",
+                  "boa_resposta": "Indica um piloto reduzido, a mediação no Módulo 1, a coleta de feedback para ajustes e um ajuste específico na P3 (por exemplo, encontro síncrono ou rubrica de feedback).",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "O desafio nasce de uma dor que ele vive como artista há mais de 20 anos, as entregas mantêm a mesma pergunta do início ao fim e o relato é honesto sobre limites.",
+                "ponto_essencial": "O desafio fala em 'vendas e negociação', mas trilha, podcast e agente se concentram em textos, marketing e editais, e a negociação em si quase não aparece.",
+                "pergunta": "Em que parte da trilha ou do agente o artista aprende a negociar de fato, e o que você ajustaria para cobrir isso?",
+                "texto": "Anderson, parabéns pelo trabalho. O que mais me chamou a atenção é que o seu desafio nasce de uma dor que você vive como artista há mais de 20 anos, e isso aparece em todas as entregas: a mesma pergunta atravessa o vídeo, a trilha, o podcast e o agente. Gostei muito da trilha de 20 horas, bem articulada, e da ideia do agente que faz uma pergunta de cada vez para preservar a autoria do artista. Também reconheço a honestidade do seu relato, quando você diz que a trilha ainda não foi aplicada, que só você testou o agente e que a mediação com uma turma é a competência que falta. Isso mostra maturidade. Um ponto que eu gostaria de destacar é que a sua pergunta fala em vendas e negociação, mas os produtos se concentram em textos de venda, marketing e editais, e a negociação em si, com comprador, galeria ou proponente, aparece pouco. Então a minha pergunta é: em que parte da trilha ou do agente o artista aprende a negociar de fato, e o que você ajustaria para cobrir isso?"
+              },
+              "p6_biblioteca": {
+                "titulo": "Capacitação de artistas visuais independentes de Joinville em estratégias de vendas e negociação com o uso de inteligência artificial no contexto da educação profissional não formal",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "Título completo e coerente com a P1. A conferência automática leu o título como 'Nome completo: ...', então vale confirmar se o PDF depositado mostra o título correto no cabeçalho e nos metadados. O resumo (207 palavras) é narrativo e em primeira pessoa, sem objetivo, método e resultados; convém condensá-lo (por volta de 150 palavras) e incluir o que foi produzido e as conclusões. Verificar se a Biblioteca exige abstract (ausente) e referências (ausentes, embora cite Bloom, Design Thinking e guias). As 3 palavras-chave são adequadas e poderiam incluir 'Educação Profissional' ou 'Ensino Híbrido'."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "O cabeçalho da P5 está com 'Nome completo: SEU NOME' (campo do modelo não preenchido), embora matrícula e orientador estejam corretos. Pedir correção ao estudante, sem constrangimento.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "Divergência na declaração de IA: o P6 diz que Perplexity e Claude também foram usados na P5, mas a declaração da P5 cita só o Gemini. Confirmar com o orientador se a P5 deve ser corrigida ou se basta o esclarecimento na banca.",
+                  "contatar": "orientador"
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (mHuYOY7evac): conferir se segue o roteiro, a duração e as duas ideias de solução.",
+                "Podcast da P4 (Spotify 7M2Z1RFPBaMjmoJmRqmxRP): ouvir o tom de voz e confirmar a duração real (3:30, 2'45'' ou 2 min e meio).",
+                "Gem da P5 (1Yubs-4ZNwL3PNu-nHkbE_M72UpPdEua3): abrir e conferir instruções, fontes, citações e se mantém uma pergunta por vez.",
+                "Capturas de tela do teste MANGUE na P5 (imagens do PDF não lidas): ver se mostram pedido e resposta do agente.",
+                "Metadados e título do PDF da P6, porque a conferência automática leu o título como 'Nome completo: ...'."
+              ]
+            },
+            "em": "2026-12-09T00:11:38.233Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "3cb550088fb9ebcb"
+          },
           "leitura": {
             "extras": {
               "sobre": "Anderson Alberton · Artista visual com uma trajetória consolidada de mais de 20 anos, marcada por diversas exposições individuais e coletivas. Minha prática artística investiga múltiplas linguagens, com ênfase em desenhos de linha única, murais, videoarte e fotografia. Paralelamente à produção autoral, atuo há 8 anos como agente administrativo na Secretaria do Meio Ambiente de Joinville, experiência que complementa meu perfil com competências em gestão e organização. Domino ferramentas de design gráfico e edição audiovisual, integrando técnica e sensibilidade na construção de novos projetos artísticos.\nMeu site, desenvolvido por mim com ajuda da IA Gemini.",
@@ -9479,8 +9933,8 @@
           "ordem": 5,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-09T00:09:54.629Z"
+            "desde": "2026-12-09T00:09:54.629Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
