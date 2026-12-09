@@ -6530,8 +6530,8 @@
           "ordem": 1,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-09T00:03:22.422Z"
+            "desde": "2026-12-09T00:03:22.422Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
@@ -6705,7 +6705,188 @@
           "url": "https://padlet.com/deidilenewed/portifolio-educacional-com-padlet-7ohf4g63w52egy6f",
           "nome": "",
           "bloco": 1,
-          "fatos": null,
+          "fatos": {
+            "identificacao": {
+              "nome": "Deidilene Ferreira dos Santos Costa",
+              "nomeDe": "P6",
+              "matricula": "20261400053",
+              "orientador": "Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "titulo": "Uso de recursos gamificados e tecnologias assistivas para potencializar o aprendizado das operações matemáticas básicas de alunos neurodivergentes do 6º ao 8º ano da Escola Diante do Aprender",
+              "tituloDe": "P6",
+              "tituloPadlet": "Portifólio educacional com Padlet"
+            },
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 7753,
+                "itens": [
+                  {
+                    "item": "Documento do desafio legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-12-06T06:26:42.191Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 4800,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": false
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-12-06T06:32:32.249Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 7767,
+                "itens": [
+                  {
+                    "item": "Plano de formação legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-12-06T06:34:02.360Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 9043,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Podcast (link ou áudio)",
+                    "ok": false
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-12-06T06:34:37.788Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 22004,
+                "itens": [
+                  {
+                    "item": "Link do agente (Gem)",
+                    "ok": false
+                  },
+                  {
+                    "item": "Documento do agente legível",
+                    "ok": true
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-12-06T06:36:05.736Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 17468,
+                "itens": [
+                  {
+                    "item": "PDF do relato legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-12-06T07:24:58.445Z"
+              }
+            ],
+            "completas": 3,
+            "presentes": 6,
+            "pergunta": "Como podemos utilizar recursos gamificados e tecnologias assistivas para potencializar o aprendizado das operações matemáticas básicas de alunos neurodivergentes do 6º, 7º e 8º ano da Escola Diante do Aprender, respeitando seus ritmos individuais?",
+            "coerenciaLexical": {
+              "P2": 56,
+              "P3": 52,
+              "P4": 55,
+              "P5": 73,
+              "P6": 72
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "Nome completo: DEIDILENE FERREIRA DOS SANTOS COSTA",
+              "resumo": true,
+              "palavrasResumo": 203,
+              "palavrasChave": [
+                "Tecnologias Assistivas",
+                "Gamificação Matemática",
+                "Neurodivergência"
+              ],
+              "abstract": false,
+              "referencias": false
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": false,
+            "alertas": [
+              {
+                "nivel": "medio",
+                "texto": "P2: falta vídeo (link ou arquivo)."
+              },
+              {
+                "nivel": "medio",
+                "texto": "P4: falta podcast (link ou áudio)."
+              },
+              {
+                "nivel": "medio",
+                "texto": "P5: falta link do agente (gem)."
+              },
+              {
+                "nivel": "baixo",
+                "texto": "O título do Padlet (\"Portifólio educacional com Padlet\") é diferente do título da P6 (\"Uso de recursos gamificados e tecnologias assistivas para potencializar o aprend\")."
+              }
+            ],
+            "versaoIdent": 3
+          },
           "ordem": 2,
           "aoVivo": null,
           "status": {
@@ -6713,12 +6894,171 @@
             "etapa": "lendo o Padlet e os documentos"
           },
           "analise": null,
-          "leitura": null,
+          "leitura": {
+            "titulo": "Portifólio educacional com Padlet",
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "secoes": [
+              {
+                "titulo": "Sobre mim",
+                "p": "",
+                "extra": "sobre"
+              },
+              {
+                "titulo": "P1",
+                "p": "P1",
+                "extra": ""
+              },
+              {
+                "titulo": "P2",
+                "p": "P2",
+                "extra": ""
+              },
+              {
+                "titulo": "P3",
+                "p": "P3",
+                "extra": ""
+              },
+              {
+                "titulo": "P4",
+                "p": "P4",
+                "extra": ""
+              },
+              {
+                "titulo": "P5",
+                "p": "P5",
+                "extra": ""
+              },
+              {
+                "titulo": "P6",
+                "p": "P6",
+                "extra": ""
+              }
+            ],
+            "totalPosts": 7,
+            "conteudo": {
+              "P1": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P1_Meu_desafio__DEIDILENE_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 4,
+                    "caracteres": 7254,
+                    "publicadoEm": "2026-12-06T06:26:42.191Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-06T06:26:42.191Z"
+                ],
+                "caracteres": 7753
+              },
+              "P2": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P2_Roteiro_do_video_do_desafio__Deidilene_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 3,
+                    "caracteres": 4429,
+                    "publicadoEm": "2026-12-06T06:32:32.249Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-06T06:32:32.249Z"
+                ],
+                "caracteres": 4800
+              },
+              "P3": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P3_Proposta_formativa_Deidilene.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 4,
+                    "caracteres": 7339,
+                    "publicadoEm": "2026-12-06T06:34:02.360Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-06T06:34:02.360Z"
+                ],
+                "caracteres": 7767
+              },
+              "P4": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P4_TEMPLATE_PODCAST_TEDPRO__Deidilene_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 6,
+                    "caracteres": 8629,
+                    "publicadoEm": "2026-12-06T06:34:37.788Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-06T06:34:37.788Z"
+                ],
+                "caracteres": 9043
+              },
+              "P5": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P5_Intera__o_com_Agente_de_IA__DEIDILENE_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 12,
+                    "caracteres": 21781,
+                    "publicadoEm": "2026-12-06T06:36:05.736Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-06T06:36:05.736Z"
+                ],
+                "caracteres": 22004
+              },
+              "P6": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P6___Modelo_relato_de_experi_ncia_Tedpro_Deidilene.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 7,
+                    "caracteres": 17077,
+                    "publicadoEm": "2026-12-06T07:24:58.445Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-06T07:24:58.445Z"
+                ],
+                "caracteres": 17468
+              }
+            },
+            "extras": {
+              "sobre": "Olá! Meu nome é Deidilene Costa. Atuo como professora de Matemática na Escola Diante do Aprender (em São Luís/MA) e sou completamente apaixonada pela área da educação. Sou casada e mãe da Ana Maria e do Gabriel, que são meus maiores presentes e minha motivação diária.\n Neste portfólio, compartilho a minha trajetória na especialização em Tecnologias para Educação Profissional (TEDPRO/IFSC) — uma jornada em que busquei aprender, me desenvolver e construir soluções pedagógicas inclusivas para potencializar o aprendizado de estudantes neurodivergentes. Aqui você encontrará todas as etapas desse percurso: desde a definição do meu desafio e o vídeo de apresentação até a proposta formativa, o podcast \"Matemática para Todos\" , o agente de Inteligência Artificial \"MultiplicaInclusivo\" e o relato final dessa experiência transformadora.",
+              "finalizacao": "",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-09T00:03:27.328Z",
+            "origem": "padlet-publico"
+          },
           "criadoEm": "2026-12-09T00:02:57.646Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false
+          "nomeDigitado": false,
+          "erroLeitura": ""
         },
         {
           "id": "9ea5e7f039",
