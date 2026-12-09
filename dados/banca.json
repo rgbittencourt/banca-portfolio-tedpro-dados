@@ -3809,7 +3809,445 @@
             "desde": "2026-12-09T00:27:05.728Z",
             "etapa": "analisando o portfólio"
           },
-          "analise": null,
+          "analise": {
+            "conteudo": {
+              "estudante": {
+                "nome": "Jorge Luiz Romero Monteiro",
+                "titulo_tcc": "MackGuide: centralização da comunicação e otimização da jornada de desenvolvimento do TCC 1 e TCC 2 no curso de Pedagogia da Universidade Presbiteriana Mackenzie por meio de ferramentas do ecossistema Microsoft.",
+                "orientador_citado": "Douglas Paulesky Juliani"
+              },
+              "desafio": {
+                "pergunta": "Como podemos centralizar a comunicação e otimizar a jornada de desenvolvimento do TCC 1 e 2 para alunos e orientadores do curso de Pedagogia da Universidade Presbiteriana Mackenzie, utilizando ferramentas estruturadas do ecossistema Microsoft?",
+                "publico": "Estudantes de TCC 1 e TCC 2, professores orientadores e coordenação do curso de Pedagogia (na P3 e na P4 o foco formativo recai nos professores orientadores, com mediação do coordenador).",
+                "contexto": "Educação formal, curso de Pedagogia da Universidade Presbiteriana Mackenzie (São Paulo). O estudante é auxiliar administrativo na instituição e parte da observação junto à coordenação.",
+                "transformacao": "Passar de informações dispersas em e-mails, mensagens e documentos, com perda de prazos, insegurança no TCC 1 e retrabalho administrativo nas bancas, para uma jornada centralizada, clara e autônoma, apoiada em SharePoint, Teams e Power Automate.",
+                "solucoes": "Duas ideias na P2: portal SharePoint como trilha de aprendizagem do TCC e automações no Power Automate (lembretes, bancas, documentos). Recursos produzidos: trilha formativa autoinstrucional para orientadores (P3), podcast de microaprendizagem com 3 práticas (P4) e Gem 'MackGuide TCC | Orientador de Jornada' para estudantes, baseado nos PPCs 2025 (P5)."
+              },
+              "sintese": "O portfólio parte de uma dor real e bem conhecida pelo estudante, a fragmentação da comunicação do TCC de Pedagogia no Mackenzie. Desenvolve o tema em seis entregas com vocabulário e problema consistentes: roteiro e vídeo, trilha formativa para orientadores, podcast de 4 minutos e um Gem configurado com PPCs e página do CEFT. O ponto mais forte é o cuidado do agente com limites e fontes, junto com um relato final honesto sobre dificuldades, competências e continuidade. A fragilidade essencial é que a solução central (portal SharePoint e automações Power Automate) permanece só como proposta, e os recursos produzidos falam dela sem construí-la nem mostrá-la. O foco também oscila entre orientadores (P3, P4) e estudantes (P5). No geral, é um trabalho coerente, bem documentado e com declarações de IA em todas as etapas.",
+              "veredito": {
+                "situacao": "solido",
+                "frase": "Percurso coerente e honesto, com agente de IA bem delimitado, mas a solução central (SharePoint e Power Automate) segue apenas planejada e o público-foco varia entre as peças."
+              },
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento com três desejos (centralizar informações, reduzir insegurança no TCC 1, otimizar processos da coordenação), escolha de um desafio, justificativa, resultados pretendidos e declaração de IA (Prof. Edu/Gemini).",
+                  "relacao_desafio": "Define a pergunta-desafio, os três públicos e o contexto, e liga o problema a SharePoint, Teams e Power Automate. O PDF traz uma versão da pergunta mais ampla ('sanar dúvidas, centralizar a comunicação, facilitar a gestão administrativa') que difere da usada depois.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro em quadro (voz, imagens, observações) com 5 cenas: desafio, como descobri, contexto, público e duas ideias de solução, mais vídeo publicado (não verificado).",
+                  "relacao_desafio": "Cobre as cinco informações pedidas e apresenta as duas soluções, SharePoint como trilha e Power Automate para automações, com mockup e matriz 'Antes e Depois' previstos.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Trilha formativa digital autoinstrucional de 3h para 5 a 10 professores orientadores, com mediação do coordenador. Inclui objetivo, conteúdos, microaprendizagem, avaliação formativa no Forms, simulação prática com dados fictícios e quadro de dinâmica por espaço.",
+                  "relacao_desafio": "Converte o desafio em capacitação dos orientadores para usar SharePoint, Teams, OneDrive e Word Online. Desloca o público-foco dos estudantes e da coordenação para os orientadores, com os estudantes como beneficiários indiretos.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Roteiro e episódio 'Orientação de TCC sem ruídos: 3 práticas para organizar o acompanhamento' (cerca de 4 min), com diretrizes de estilo, relato da produção (celular, Adobe Podcast, Spotify) e contribuição esperada. O áudio não foi ouvido.",
+                  "relacao_desafio": "Traduz a proposta em três práticas aplicáveis: ponto único de referência, versões e canal combinado. Mira os orientadores e complementa a trilha da P3.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P5",
+                  "entregou": "Gem 'MackGuide TCC | Orientador de Jornada' com demanda, público, descrição, instruções extensas, base de conhecimento (2 PPCs 2025, Res. RE-CEPE-018/2025, docs autorais P1 e P3, página do CEFT) e ferramenta padrão 'nenhuma'. Link funcional do Gem não confirmado; testes e ajustes ficam no trecho final do PDF, que não foi possível ler aqui.",
+                  "relacao_desafio": "Ataca a dúvida do estudante sobre etapas do TCC I e II e a dispersão de informação, com limites claros (não é canal oficial, não inventa prazos, diferencia PPC, edital e sugestão). Muda o público para o estudante.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato de 9 páginas com título, resumo (233 palavras), palavras-chave e referências. Traz percurso por P, dificuldades, quadro de competências TEDPRO, ferramentas, resultados, limites e continuidade, mais declaração detalhada de IA. O Padlet acrescenta 3 posts de síntese.",
+                  "relacao_desafio": "Articula as seis etapas, reconhece que os recursos 'ainda não são suficientes' e nomeia o que falta: portal SharePoint, fluxos no Power Automate, painéis e novos testes do agente.",
+                  "coerencia": "forte"
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "resultado": "parcial",
+                  "evidencia": "Pergunta-desafio idêntica em P1 (post), P2, P3, P4 e P6. O PDF da P1 e a P5 trazem outra redação: 'otimizar a jornada... utilizando sites estruturados e automações... para sanar dúvidas dos alunos, centralizar a comunicação da orientação e facilitar a gestão administrativa'. A essência é a mesma, mas há duas versões."
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "resultado": "parcial",
+                  "evidencia": "Público consistente na P1, na P2 e na P6 (estudantes, orientadores, coordenação). Na P3 e na P4 o público formativo são os orientadores, e na P5 são os estudantes. Faltou explicar de forma explícita essa distribuição entre peças."
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "resultado": "sim",
+                  "evidencia": "Vocabulário do desafio (TCC, Microsoft, SharePoint, comunicação) presente em todas as Ps: 66% na P2, 70% na P3, 80% na P4, 77% na P5, 83% na P6, segundo a conferência automática."
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "resultado": "nao_verificavel",
+                  "evidencia": "Vídeo da P2 e podcast da P4 (link do Spotify) existem, mas não foram assistidos nem ouvidos. O roteiro do podcast marca 'aprox. 4min15s' e termina em 4:28, divergência pequena a conferir no áudio."
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "resultado": "parcial",
+                  "evidencia": "A conferência automática aponta falta do link do Gem. O post traz apenas https://gemini.google.com/ (genérico) e um anexo com identificador do tipo Drive (não lido). Não se sabe se a banca consegue abrir o agente."
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "resultado": "nao_verificavel",
+                  "evidencia": "O PDF da P5 tem 18 páginas, mas o texto disponibilizado termina na seção 3.5. A síntese de testes, resultados e ajustes não foi vista. A P6 diz que 'durante os testes, identifiquei oportunidades de melhoria na objetividade das respostas, na atualização das informações e na adequação da linguagem'."
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "resultado": "sim",
+                  "evidencia": "P6 com título, resumo de 233 palavras, três palavras-chave (Gestão educacional; Tecnologias digitais; Orientação acadêmica), referências e declaração de IA. Não há abstract."
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "resultado": "parcial",
+                  "evidencia": "Título do Padlet ('MackGuide - Transformação Digital na Gestão Acadêmica do TCC') difere do título da P6 ('MackGuide: centralização da comunicação e otimização da jornada... por meio de ferramentas do ecossistema Microsoft'). Divergência de nomenclatura, sem gravidade pedagógica."
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "resultado": "sim",
+                  "evidencia": "Declaração de IA em todas as Ps: Prof. Edu/Gemini (P1), ChatGPT e ferramentas Google para imagens e música (P2), ChatGPT (P3, P4, P6). O quadro da P6 cita também Canva e YouTube na P2, que não aparecem na declaração da P2 (detalhe menor)."
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "resultado": "parcial",
+                  "evidencia": "A P6 afirma que 'compartilhei com a coordenação e alguns professores diversas ferramentas' e cita 'resultados significativos', mas a seção pede 'opinião do público-alvo' e não há retorno de público descrito. Pela coordenação, não se exige aplicação, mas convém pedir detalhes ao vivo."
+                }
+              ],
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "Há nove produções e um Padlet bem sequenciado (P1 a P6), o que facilita uma apresentação organizada."
+                  ],
+                  "observar": "Se cumpre os 10 minutos, se usa o Padlet para situar cada etapa e se equilibra as seis peças, sem gastar o tempo todo no desafio e na P3."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, justificativa ('fragmentação processual'), relação com tecnologias (SharePoint, Teams, Power Automate) e transformação pretendida (Sistema Digital de Gestão de TCC).",
+                  "evidencias": [
+                    "'Como podemos centralizar a comunicação e otimizar a jornada de desenvolvimento do TCC 1 e 2...'",
+                    "'Alunos: terão autonomia através de um site (SharePoint)... Coordenação: painel de controle... Processos Administrativos: automatizar agendamento de bancas'"
+                  ],
+                  "observar": "Qual versão da pergunta é a definitiva (P1 PDF e P5 divergem das demais) e como ele delimita o escopo diante de três públicos."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro tem 5 cenas que cobrem desafio, descoberta, contexto, público e duas ideias, com indicações de imagem, tom e música. Aprendizagens da produção aparecem na P6. O vídeo não foi visto.",
+                  "evidencias": [
+                    "CENA 2 'Como descobri?' e CENA 5 'Duas ideias' (portal SharePoint e automações no Power Automate)",
+                    "P6: 'principal aprendizado... planejamento e roteirização... identidade visual para o MackGuide'"
+                  ],
+                  "observar": "Se o vídeo corresponde ao roteiro e se o estudante explica escolhas concretas (identidade visual, imagens e música geradas por IA) e o que mudaria."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "A P3 articula público, objetivo, conteúdos, metodologias, tecnologias e avaliação, e traz quadro de dinâmica com espaços, atividades, durações (1h30, 1h, 30 min) e papéis de participantes e coordenador. Reconhece o formato 'aproxima-se do ensino híbrido'. Pontos menores a perguntar: o momento síncrono do coordenador não tem tempo próprio, e TOTVS RM, Moodle e Canvas são citados sem explicar a integração.",
+                  "evidencias": [
+                    "'Trilha formativa digital autoinstrucional... com mediação institucional do coordenador'",
+                    "'Simulação prática com dados fictícios: localização de materiais, organização ou compartilhamento de um documento e identificação do canal institucional adequado'",
+                    "Avaliação formativa com Forms, checklists e indicadores como acesso aos tutoriais e redução de erros recorrentes"
+                  ],
+                  "observar": "Como o híbrido se manifesta na prática, por que orientadores e não estudantes ou coordenação são o público da formação e quem produziria os tutoriais e vídeos previstos."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 1,
+                  "justificativa": "Estilo definido (formativo, dialógico, microaprendizagem), roteiro cronometrado com situação-problema, três práticas, microdesafio e checklist, contribuição esperada e relato franco da produção e das dificuldades de edição. O áudio não foi ouvido.",
+                  "evidencias": [
+                    "'Episódio: Orientação de TCC sem ruídos: 3 práticas para organizar o acompanhamento'",
+                    "'Optei por preservar uma edição mais simples e funcional, priorizando a clareza da voz'"
+                  ],
+                  "observar": "Como o estudante escolheu o formato e o tom para o público orientador, e se o áudio cumpre o que o roteiro promete (efeitos discretos, sincronia)."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 1,
+                  "justificativa": "Demanda específica e delimitada (orientação inicial e planejamento de TCC I e II), público, instruções detalhadas (papel, fontes com prioridade, rótulos 'Conforme o PPC', 'Sugestão', 'Confirmação necessária'), base de conhecimento com função de cada fonte e limites claros. A síntese de testes e ajustes não pôde ser lida aqui e deve ser confirmada. O link funcional do Gem não foi confirmado.",
+                  "evidencias": [
+                    "'Não é um canal oficial da Universidade, da coordenação ou dos orientadores'",
+                    "'Não invente prazos nem procedimentos... Nunca fabrique citações, páginas, datas de consulta, links'",
+                    "P6: 'identifiquei oportunidades de melhoria na objetividade das respostas, na atualização das informações e na adequação da linguagem'"
+                  ],
+                  "observar": "Se o Gem abre para a banca, quais testes foram feitos (perguntas, erros, ajustes), como o agente responde sobre prazos sem edital e se funciona com as duas modalidades."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "Relato articula as seis etapas, explica a evolução do desafio ('a essência foi mantida, porém as possibilidades de solução foram ampliadas'), dificuldades por P, competências TEDPRO com autoavaliação honesta (precisa ampliar o planejamento de cursos a distância e a mediação), limites ('ainda não são suficientes para solucioná-lo integralmente'), próximos passos e declaração de IA minuciosa. Reconhece que não fez pesquisa bibliográfica. Há trechos pouco evidenciados, como o compartilhamento com coordenação e professores.",
+                  "evidencias": [
+                    "'Considero que os recursos produzidos representam um avanço importante... mas ainda não são suficientes'",
+                    "'Como complemento, desenvolveria um portal centralizado no SharePoint, fluxos automatizados no Power Automate e painéis de acompanhamento'",
+                    "'retirar referências teóricas que não fizeram parte da minha pesquisa'"
+                  ],
+                  "observar": "Se ele consegue dizer o que mudaria concretamente nas produções iniciais e que retorno obteve ao compartilhar com a coordenação e os professores."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "Escrita consistente nas seis peças, com justificativas claras no papel, o que sugere boa base para a fala."
+                  ],
+                  "observar": "Se justifica por que as peças miram públicos diferentes, se domina o conteúdo técnico das ferramentas Microsoft e se fala dos limites do agente e dos recursos sem apoio no texto."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Desafio autêntico, ligado à rotina profissional do estudante e à observação junto à coordenação, com tecnologia pertinente (Microsoft 365 já usado pela instituição). Vocabulário e problema permanecem do início ao fim.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Agente de IA bem delimitado e eticamente cuidadoso: fontes hierarquizadas (PPC, resolução, edital, página do CEFT), rótulos de grau de certeza, proibição de inventar prazos e terminologia RA/TIA. Mostra que o estudante entende o limite de um agente.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Podcast curto, com situação-problema reconhecível, três práticas aplicáveis, microdesafio final e relato sincero das dificuldades de edição. Boa tradução da proposta formativa em microaprendizagem.",
+                  "ps": [
+                    "P4",
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Proposta formativa completa, com avaliação formativa em Forms, evidência de aprendizagem por simulação com dados fictícios e quadro de dinâmica com espaços, tempos e papéis.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Relato reflexivo e honesto: reconhece limites, ausência de pesquisa bibliográfica inicial, competências ainda frágeis e o que faltaria (portal, fluxos, painéis, novos testes). Declaração de IA detalhada, com validação humana.",
+                  "ps": [
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "A solução central do desafio (portal SharePoint como trilha e automações Power Automate para bancas, atas e lembretes) não foi construída nem prototipada. Há apenas menções e um mockup previsto no vídeo. P3 e P4 falam de um ambiente que não existe, e os recursos de IA e áudio ficam sem uma 'casa' concreta.",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O público-foco oscila: P1 e P2 miram estudantes, orientadores e coordenação; P3 e P4 miram orientadores; P5 mira estudantes. A dor mais forte da P1 (insegurança do TCC 1 e carga administrativa da coordenação) é atendida só em parte pelo recorte formativo dos orientadores. Falta explicar essa escolha.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A gestão administrativa e a automação (bancas, atas, certificados), parte explícita da pergunta no PDF da P1 e da P5, desaparecem como produto nas P3 a P5. Duas versões da pergunta-desafio convivem sem justificativa.",
+                  "ps": [
+                    "P1",
+                    "P5"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Seção de resultados da P6 fala em 'compartilhei com a coordenação e alguns professores' e 'opinião do público-alvo' sem descrever quem viu o quê nem qual retorno obteve. O texto também afirma resultados 'significativos' de forma genérica. A coordenação não exige aplicação, mas a afirmação precisa de detalhe.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Link do Gem ausente ou genérico: a banca pode não conseguir abrir o agente. Os testes de P5 só podem ser conferidos no PDF e devem ser apresentados com exemplos concretos.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "P3 lista TOTVS RM, Moodle e AVA/Canvas e Power Automate sem detalhar integração ou permissões. Não há menção a dados pessoais de estudantes e LGPD ao falar de automações e agente de IA.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Palavras-chave da P6 genéricas ('Tecnologias digitais', 'Gestão educacional') e título do Padlet diferente do título da P6.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "Duas redações da pergunta-desafio: a do PDF da P1 e da P5 ('otimizar a jornada... sites estruturados e automações... sanar dúvidas... gestão administrativa') difere da usada em P1 (post), P2, P3, P4 e P6 ('centralizar a comunicação e otimizar a jornada... ferramentas estruturadas do ecossistema Microsoft').",
+                  "ps": [
+                    "P1",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Público do recurso muda de peça para peça: P3 e P4 dirigem-se a professores orientadores, enquanto a P5 dirige-se a estudantes. A P6 afirma que todos servem ao mesmo desafio sem explicar a divisão.",
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Quadro de ferramentas da P6 cita Canva e YouTube para a P2, mas a declaração de IA da P2 menciona apenas ChatGPT e ferramentas do ecossistema Google. Podcast: roteiro anuncia 'aprox. 4min15s' e termina em 4:28.",
+                  "ps": [
+                    "P2",
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Título do Padlet ('Transformação Digital na Gestão Acadêmica do TCC') difere do título da P6 ('centralização da comunicação e otimização da jornada... por meio de ferramentas do ecossistema Microsoft').",
+                  "ps": [
+                    "P6"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "O portal SharePoint e as automações do Power Automate são o coração da sua pergunta-desafio, mas não aparecem construídos no portfólio. Se você tivesse uma semana para montar apenas um protótipo mínimo desse portal, o que ele teria, e como o podcast, a trilha da P3 e o Gem seriam encaixados nele?",
+                  "porque": "É a fragilidade essencial: a solução central permanece como proposta e os recursos produzidos orbitam algo que ainda não existe. A pergunta testa integração do portfólio e senso de viabilidade, sem exigir aplicação.",
+                  "boa_resposta": "Descreve um recorte realista (página inicial, cronograma, modelos, link para o podcast e para o Gem, canal no Teams), diz quem o manteria, como o validaria com a coordenação e reconhece o que dependeria da TI da instituição.",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P6"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "A P1 mostra que as dores maiores estão na insegurança dos estudantes de TCC 1 e na carga administrativa da coordenação. Por que, na P3 e na P4, você escolheu os professores orientadores como público da formação, e como isso se relaciona com o Gem, que fala diretamente com os estudantes?",
+                  "porque": "Há oscilação de público entre as peças. Convém entender se foi escolha deliberada de intervenção indireta ou deslocamento de foco.",
+                  "boa_resposta": "Justifica o orientador como multiplicador (o combinado de canal e versões depende dele), reconhece que o estudante e a coordenação ficaram em outros recursos, e explica que o Gem e a trilha se complementam. Admite o risco de lacunas, por exemplo na gestão administrativa.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "Nos testes do Gem MackGuide, que perguntas você fez, em que momentos ele errou, extrapolou ou foi vago (por exemplo sobre prazos, banca ou diferenças entre presencial e semipresencial) e que ajuste você fez nas instruções ou na base de conhecimento por causa disso?",
+                  "porque": "A rubrica valoriza a síntese de testes, ajustes e limites, e os testes do próprio estudante contam. Os resultados não foram legíveis no Padlet, e o link do Gem pode não abrir.",
+                  "boa_resposta": "Dá 2 ou 3 exemplos concretos de pergunta e resposta, identifica uma falha real (por exemplo, afirmar um prazo sem edital) e mostra o ajuste. Reconhece que a base trata de excertos de PPC e que a atualização depende de pessoas.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "A P1 incluía a gestão administrativa (bancas, atas, certificados) e a pergunta-desafio usada depois a retirou. Qual versão da pergunta você considera a definitiva e o que se perde, ou se mantém como horizonte, ao deixar a automação fora das produções?",
+                  "porque": "Existem duas redações e a P6 diz que a essência foi mantida. Ajuda a esclarecer o escopo real do trabalho.",
+                  "boa_resposta": "Escolhe uma versão, explica que o recorte de comunicação e orientação foi priorizado por viabilidade e que a automação permanece como próximo passo, com um exemplo de fluxo (lembrete de prazo, agendamento de banca).",
+                  "ps": [
+                    "P1",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "No podcast, você diz que o objetivo não é 'criar mais um lugar para consultar'. Como você saberia, depois de alguns meses, se os orientadores passaram a usar um único ponto de referência? Que sinal concreto observaria?",
+                  "porque": "Liga o podcast à avaliação e ao desafio (centralizar). Permite avaliar maturidade de indicadores sem exigir aplicação já realizada.",
+                  "boa_resposta": "Cita indicadores simples (acesso ao portal, redução de mensagens duplicadas, dúvidas sobre versão, uso do Forms) e uma forma de coleta, e reconhece a dificuldade de mudar hábitos.",
+                  "ps": [
+                    "P3",
+                    "P4"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Ao automatizar lembretes e usar um agente de IA com estudantes, que cuidados com dados pessoais, privacidade e autorização institucional você tomaria no Mackenzie, e que parte da proposta dependeria de decisão da coordenação ou da área de TI?",
+                  "porque": "O projeto mexe com dados de estudantes e orientadores em Microsoft 365, TOTVS RM e IA. A P3 e a P5 não detalham esses limites além do aviso de que o agente não é canal oficial.",
+                  "boa_resposta": "Reconhece o Gem como protótipo sem dados pessoais, menciona LGPD, ambientes aprovados pela instituição, perfil de acesso no SharePoint, e indica quem precisa autorizar o quê.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Na P6 você diz que compartilhou ferramentas com a coordenação e alguns professores, e que algumas produções iniciais poderiam ser diferentes. O que você compartilhou, que retorno recebeu e qual produção você refaria primeiro, e como?",
+                  "porque": "A afirmação de resultados e a autoavaliação são pouco evidenciadas no texto. Um exemplo concreto mostra profundidade reflexiva e distingue a experiência real da síntese gerada com apoio de IA.",
+                  "boa_resposta": "Dá um exemplo específico (por exemplo, mostrou o Gem à coordenação e ouviu uma ressalva), escolhe uma produção (vídeo, trilha, podcast) e descreve a mudança com justificativa.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Jorge, parabéns pelo percurso. Seu desafio nasce de uma dor real que você conhece por dentro, e isso aparece do início ao fim do portfólio.",
+                "ponto_essencial": "A solução que dá nome ao projeto, o portal SharePoint com as automações, ainda não aparece construída; os recursos giram em torno dele. Além disso, a formação e o podcast miram os orientadores, enquanto o Gem fala com os estudantes.",
+                "pergunta": "Se você pudesse montar só um protótipo mínimo do portal, o que ele teria e como o podcast, a trilha e o Gem se encaixariam nele?",
+                "texto": "Jorge, quero começar parabenizando você pelo percurso. Seu desafio nasce de uma dor real que você conhece por dentro, a dispersão da comunicação do TCC em Pedagogia, e isso se mantém do início ao fim. Gostei especialmente do cuidado com o agente: você definiu fontes, deixou claro que ele não é um canal oficial, proibiu invenção de prazos e separou o que é regra, sugestão e o que precisa de confirmação. O podcast também é enxuto e prático, com a pergunta 'qual é mesmo o arquivo correto?'. E o relato final é honesto sobre limites e próximos passos. O ponto que eu levaria como essencial é este: o portal SharePoint e as automações, que dão nome ao projeto, ainda são proposta, e os recursos giram em torno de algo que não existe. Também vi que a formação e o podcast miram os orientadores, enquanto o Gem fala com os estudantes. Por isso, minha pergunta: se você pudesse montar só um protótipo mínimo desse portal, o que ele teria, e como o podcast, a trilha e o Gem se encaixariam nele?"
+              },
+              "p6_biblioteca": {
+                "titulo": "MackGuide: centralização da comunicação e otimização da jornada de desenvolvimento do TCC 1 e TCC 2 no curso de Pedagogia da Universidade Presbiteriana Mackenzie por meio de ferramentas do ecossistema Microsoft",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "Título, resumo (233 palavras) e palavras-chave presentes. Sugere-se alinhar o título do Padlet ao da P6 e considerar palavras-chave mais específicas (por exemplo TCC, Microsoft 365, inteligência artificial), já que 'Tecnologias digitais' é genérica. O título é longo, mas descreve bem o trabalho. Não há abstract; confirmar com a coordenação se é exigido para o depósito."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "O link do Gem (agente da P5) não foi identificado: o post traz apenas https://gemini.google.com/ e um anexo com identificador não lido. Confirmar se o agente está acessível à banca (compartilhamento público) ou se haverá demonstração.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "O título do Padlet ('MackGuide - Transformação Digital na Gestão Acadêmica do TCC') difere do título da P6, que irá para a Biblioteca. Sugere-se confirmar qual é o título oficial.",
+                  "contatar": "orientador"
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (não assistido; conferir correspondência com o roteiro, mockup SharePoint e matriz 'Antes e Depois')",
+                "Podcast da P4 no Spotify (não ouvido; conferir duração real, sincronia dos efeitos e clareza da locução)",
+                "Link funcional do Gem da P5 e o agente em operação",
+                "Trecho final do PDF da P5 (síntese de testes, resultados e ajustes; o texto disponibilizado termina na seção 3.5)",
+                "Imagem anexa da P1 (Gemini_Generated_Image) e imagem anexa da P6 (captura de tela)"
+              ]
+            },
+            "em": "2026-12-09T00:28:57.710Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "ab152cfbb9c6c23b"
+          },
           "leitura": {
             "extras": {
               "sobre": "Jorge Luiz Romero Monteiro · Atualmente, atuo como auxiliar administrativo na Universidade Presbiteriana Mackenzie, acompanhando de perto os processos acadêmicos e os desafios presentes no ambiente educacional.\n \n\n Sou formado em Análise e Desenvolvimento de Sistemas, pós-graduado em Inteligência Artificial e Análise de Dados e estudante da Especialização em Tecnologias para Educação Profissional (TEDPRO) do Instituto Federal de Santa Catarina (IFSC).\n \n\n Sou carioca, resido atualmente em São Paulo, sou casado e pai de dois filhos.\n \n\n Tenho grande interesse por tecnologia, inovação, transformação digital e pela aplicação desses conhecimentos no aprimoramento dos processos acadêmicos e educacionais.\n \n\n Minha trajetória profissional e acadêmica motivou o desenvolvimento do projeto MackGuide, que busca aproximar as possibilidades oferecidas pela tecnologia das necessidades reais da comunidade acadêmica.",
@@ -4234,8 +4672,8 @@
           "ordem": 6,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-09T00:27:41.427Z"
+            "desde": "2026-12-09T00:27:41.427Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
