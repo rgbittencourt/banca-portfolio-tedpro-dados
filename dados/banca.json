@@ -210,8 +210,8 @@
           "ordem": 1,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-09T00:18:15.921Z"
+            "desde": "2026-12-09T00:18:15.921Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
@@ -645,8 +645,8 @@
           "ordem": 2,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:17:54.438Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-09T00:18:17.032Z"
           },
           "analise": null,
           "leitura": {
