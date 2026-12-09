@@ -2891,7 +2891,501 @@
             "desde": "2026-12-09T00:22:51.829Z",
             "etapa": "analisando o portfólio"
           },
-          "analise": null,
+          "analise": {
+            "conteudo": {
+              "estudante": {
+                "nome": "Bruno Pairet Chagas Duarte",
+                "titulo_tcc": "Transformação da complexidade técnica do software de programação de PLC da Rockwell em uma jornada de aprendizado digital intuitiva em ambientes de linha de produção",
+                "orientador_citado": "Rogério Gonçalves Bittencourt"
+              },
+              "desafio": {
+                "pergunta": "Como transformar a complexidade técnica do software de programação de PLC (Programmable Logic Controller da Rockwell) em uma jornada de aprendizado digital intuitiva, por meio de ferramentas digitais estruturadas que promovam o desenvolvimento de competências para programação com precisão, confiabilidade e segurança em ambientes de linha de produção?",
+                "publico": "Colegas do setor de manutenção industrial do complexo automotivo GM Gravataí (RS).",
+                "contexto": "Educação não-formal, dentro da empresa (setor de manutenção), com o autor atuando há mais de 20 anos em automação como programador de robôs e PLCs.",
+                "transformacao": "Reduzir a curva de aprendizado dos colegas, padronizar boas práticas de programação em PLC Rockwell e aumentar a autonomia no diagnóstico, para diminuir paradas de linha e aumentar a disponibilidade dos equipamentos.",
+                "solucoes": "Duas ideias na P2: videoaulas e encontros semanais. Na P3, minicurso de 18h em sala de aula invertida (12h de videoaulas e apostilas em casa, 6h práticas individuais na workstation, 8 participantes) com estudo de caso. Recursos complementares: podcast 'Café com Automação' (P4) e o agente Gem 'Ladderzito' sobre lógica de programação (P5)."
+              },
+              "sintese": "Bruno entregou as seis etapas, com um desafio nascido da sua prática de mais de 20 anos em automação na GM Gravataí. A P1 é clara e a P3 tem uma dinâmica bem tabelada (espaços, tempos, papéis). A P5 traz um Gem bem documentado, com instruções integrais, módulos, fontes e um teste de limite de escopo. O ponto central a discutir é o encaixe entre as peças: o desafio trata da complexidade do software Rockwell, mas podcast e agente focam em fundamentos de lógica e de PLC, e a P3 não menciona nem o agente nem o podcast. O relato (P6) é organizado e traz próximos passos concretos. Porém afirma impactos (menos paradas, feedback de colegas) sem evidência, e a reflexão sobre dificuldades e competências é pouco aprofundada.",
+              "veredito": {
+                "situacao": "adequado",
+                "frase": "Portfólio completo, com proposta formativa consistente e agente bem configurado, mas com integração frouxa entre as peças, desvio entre o desafio (software Rockwell) e o foco de podcast e agente (lógica geral) e resultados afirmados além do que foi evidenciado."
+              },
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento com três desejos, três desafios criativos, escolha de um e pergunta-desafio ('Como transformar a complexidade técnica do software de programação de PLC...'), justificativa pela experiência de 20+ anos e resultados pretendidos.",
+                  "relacao_desafio": "Define bem público (manutenção GM Gravataí), contexto não-formal e relação com tecnologias digitais. Falta justificar o 'não-formal' (campo 'pois:' vazio) e indicar como medir a redução de paradas.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro em cinco cenas (desafio, como descobri, contexto, público, duas ideias) e link de vídeo no YouTube (não verificado). O arquivo se chama 'Não Ajustado'.",
+                  "relacao_desafio": "Apresenta desafio, GM Gravataí, técnicos de manutenção e as duas ideias (videoaulas e encontros semanais). Falas curtas, cena 'Como descobri?' sem descoberta real, colunas de imagens quase vazias, resíduos do modelo ('Ex: Câmera...') e orientador divergente no cabeçalho.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Minicurso técnico de 18h, sala de aula invertida mais estudo de caso, 8 participantes, objetivo, lista longa de conteúdos de Ladder, recursos (videoaulas, apostilas, simuladores Rockwell, WhatsApp), avaliação e tabela de dinâmica (casa do aluno 12h, workstation 6h, papéis).",
+                  "relacao_desafio": "Responde diretamente ao desafio e ao público. Fragilidades: avaliação limitada a 'entrega dos trabalhos do estudo de caso', conteúdo extenso para 18h, ausência de ambiente virtual e de menção ao agente e ao podcast, 12h de estudo 'em casa' sem tratar a disponibilidade do trabalhador.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Roteiro do episódio 'Café com Automação. PLC o cérebro da automação' (explica PLC, sensores, CPU, Ladder), diretrizes de estilo informal, reflexão sobre a produção (ouvir a própria voz) e link do Spotify dentro do PDF (áudio não verificado).",
+                  "relacao_desafio": "Desmistifica o PLC por analogias, mas é introdutório (esteira de garrafas) para técnicos de manutenção que já convivem com PLCs. Não chega ao software Rockwell. O campo de diretrizes mantém o texto-modelo do enunciado e o roteiro parece transcrição da fala.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P5",
+                  "entregou": "Gem 'Ladderzito' com instruções integrais (identidade, metodologia, 8 módulos, formato de aula, regras de exercícios, avaliação), quatro fontes (apostilas de treinamento, SENAI, IFSP e guia de António César de Andrade), citações ativadas, link do Gem no PDF e dois testes (pedido fora do escopo e conteúdo de operadores lógicos).",
+                  "relacao_desafio": "Atende a uma demanda específica (tutor de lógica de programação antes do Ladder), mas o desafio trata do software Rockwell. As fontes são apostilas genéricas de CLP, sem manuais do software. Os testes são poucos, e o ajuste citado na P6 (nível dos exercícios) não aparece documentado na parte lida. O PDF lido foi cortado após o teste 2.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato com título, resumo (202 palavras), palavras-chave, narrativa por etapa (aprendizado e dificuldade de cada P), quadro de autoavaliação de competências, resultados, três próximos passos e declaração de uso de IA (NotebookLM).",
+                  "relacao_desafio": "Retoma o desafio e articula as etapas. Afirma que a experiência 'evidenciou' redução de curva de aprendizado e de tempo de parada, mas nada foi aplicado. Cita feedback de colegas sem identificar quem, quando e sobre o quê. Todas as competências são marcadas em todas as etapas.",
+                  "coerencia": "parcial"
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "resultado": "parcial",
+                  "evidencia": "Pergunta-desafio mantida entre as Ps, mas o meio muda: P1 'ferramenta de aprendizagem', P3 e P5 'ferramentas digitais estruturadas', P4 'vídeo aulas estruturadas', P6 'ferramentas digitais/vídeo aulas'. A P6 reconhece o refinamento da estratégia."
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "resultado": "sim",
+                  "evidencia": "Público consistente em todas as Ps: colegas do setor de manutenção industrial da GM Gravataí (P1, P3, P4, P5, P6). A P3 adiciona 8 participantes."
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "resultado": "parcial",
+                  "evidencia": "A P3 responde ao desafio com objetivo e conteúdos de Ladder e Rockwell, mas o conteúdo é extenso para 18h (cerca de 40 tópicos) e inclui TP, de padrão IEC, em curso sobre Rockwell (conferir)."
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "resultado": "nao",
+                  "evidencia": "Integração das peças: a P3 lista videoaulas, apostilas, simuladores e WhatsApp, mas não cita o Ladderzito nem o podcast. A P6 diz que o agente 'resolve a etapa inicial', etapa (lógica de programação básica) que a P3 não prevê."
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "resultado": "nao_verificavel",
+                  "evidencia": "Podcast: o link do Spotify está no texto do PDF da P4 e não como anexo ou link no Padlet (alerta automático). O áudio não foi ouvido."
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "resultado": "nao_verificavel",
+                  "evidencia": "Gem: o link está no PDF da P5 (quebrado em duas linhas) e não como link no Padlet. Não foi possível confirmar se o acesso é público."
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "resultado": "parcial",
+                  "evidencia": "Dois testes com objetivo e resultado esperado: fuga de escopo (receita de bolo) e conteúdo de operadores lógicos. Não há teste com erro do aluno, dica, avaliação de módulo, nem evidência dos ajustes mencionados na P6. Prints não lidos."
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "resultado": "parcial",
+                  "evidencia": "P6 tem título (seção 1), resumo e 3 palavras-chave (Automação Industrial; Controlador Lógico Programável; Educação Profissional). Falta o 'TÍTULO:' no cabeçalho, não há abstract e a seção de referências não aparece na leitura (só o link do manual Rockwell, sem https)."
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "resultado": "parcial",
+                  "evidencia": "IA declarada em todas as Ps. Divergências: P1, P3, P4 citam Prof Edu e Copilot; P6 diz que também usou ChatGPT e Gemini; a declaração final da P6 cita só o NotebookLM, e a P2 declara o Gemini para imagens."
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "resultado": "parcial",
+                  "evidencia": "Orientador: Rogério Gonçalves Bittencourt na P1, P3, P4, P5 e P6. Na P2 consta 'Prof. Luís Henrique Lindner'."
+                }
+              ],
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Só avaliável ao vivo.",
+                  "evidencias": [
+                    "Sem evidência no Padlet."
+                  ],
+                  "observar": "Se cumpre os 10 minutos com sequência P1 a P6 usando o Padlet, e se distribui o tempo entre as etapas ou gasta demais na P3 e na P5."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, motivos da escolha, relação com tecnologias digitais e transformação pretendida (reduzir curva de aprendizado, padronizar práticas, reduzir paradas).",
+                  "evidencias": [
+                    "'Como transformar a complexidade técnica do software de programação de PLC...'",
+                    "'Funcionários do setor de manutenção industrial do complexo automotivo GM Gravataí'",
+                    "'Trabalho a mais de 20 Anos na indústria'"
+                  ],
+                  "observar": "Se justifica o contexto não-formal (campo vazio na P1) e esclarece o que é a 'complexidade' do software Rockwell que pretende reduzir."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 0.5,
+                  "justificativa": "O roteiro cobre as cinco informações, mas de forma breve e com a cena 'Como descobri?' sem descoberta. Há resíduos do modelo e o arquivo se chama 'Não Ajustado'. O vídeo não foi visto. A P6 traz aprendizado e dificuldade, em termos gerais.",
+                  "evidencias": [
+                    "Cena 2: 'Esse desafio é importante porque gera engajamento e motivação aos colegas e diminui o tempo de produção parada.'",
+                    "Cena 5: 'vídeo aulas a outra solução seria encontros semanais'",
+                    "P6: 'sintetizar um problema complexo de automação em uma mensagem direta'"
+                  ],
+                  "observar": "Se explica escolhas concretas (cenas, imagens do Gemini, narração) e como descobriu o desafio. Pode subir a 1 com boa explicação oral e vídeo coerente."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "Proposta coerente com o desafio, com público, objetivo, conteúdos, metodologias (sala de aula invertida e estudo de caso), tecnologias, avaliação e tabela de dinâmica com espaços, durações e papéis. Pontos frágeis: avaliação pouco especificada e ausência do agente e do podcast na proposta.",
+                  "evidencias": [
+                    "'Minicurso técnico... 18h'",
+                    "Casa do aluno 12h, empresa na workstation 6h",
+                    "Avaliação: 'Entrega dos trabalhos propostos no estudo de caso.'"
+                  ],
+                  "observar": "Se justifica como avalia (critérios, diagnóstico) e como o curso cabe em 18h. Se esses pontos ficarem vagos, a nota pode cair para 1."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 0.5,
+                  "justificativa": "Estilo bem descrito e roteiro presente, com aprendizagem de produção (ouvir a própria voz, roteiro prévio). Adequação ao público e contribuição para o desafio são rasas: o conteúdo é introdutório para técnicos de manutenção e a 'contribuição' fala de satisfação com o resultado. Áudio não verificado.",
+                  "evidencias": [
+                    "'estilo informal, descontraído e bem humorado'",
+                    "'Imagine uma esteira que transporta garrafas...'",
+                    "'me acostumar a ouvir minha própria voz'"
+                  ],
+                  "observar": "Se explica por que o conteúdo 'o que é PLC' serve a técnicos que já usam PLC e como o episódio se liga ao software Rockwell. Pode chegar a 1 se mostrar planejamento e função do episódio no minicurso."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 0.5,
+                  "justificativa": "Demanda, público, instruções completas e fontes estão bem descritos. A síntese de testes, resultados e ajustes está incompleta na parte lida: dois testes, limites pouco discutidos, ajustes só previstos na P6. O PDF lido foi cortado após o teste 2, então pode haver mais conteúdo.",
+                  "evidencias": [
+                    "Gem 'Ladderzito', 8 módulos, fontes SENAI, IFSP e António César de Andrade",
+                    "Teste 1: receita de bolo, o agente pediu contato com o professor",
+                    "P6: 'necessidade de ajustar o nível de complexidade dos exercícios e expandir os exemplos'"
+                  ],
+                  "observar": "Se mostra o Gem funcionando, explica o que testou além do escopo e que ajustes fez ou fará. Pode subir a 1 se apresentar resultados, limites e ajustes com clareza."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 1,
+                  "justificativa": "O relato percorre as seis etapas com aprendizado e dificuldade em cada uma, traz o quadro de competências e três próximos passos concretos. A análise é superficial: dificuldades genéricas ('gestão do tempo', 'autoavaliação crítica'), autoavaliação com X em todas as competências e etapas, limites pouco explorados e afirmações de impacto sem evidência. Feedback de colegas sem identificação.",
+                  "evidencias": [
+                    "'A experiência evidenciou que a integração de metodologias ativas... contribui significativamente para reduzir a curva de aprendizado...'",
+                    "Quadro de competências com X em quase todas as células",
+                    "Próximos passos: gravar videoaulas, refinar o Ladderzito, executar o minicurso piloto"
+                  ],
+                  "observar": "Se demonstra reflexão própria (o que mudou do 'ferramenta de aprendizagem' para videoaulas e agente), reconhece limites e distingue o que é resultado de produção do que é impacto hipotético."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Só avaliável ao vivo.",
+                  "evidencias": [
+                    "Sem evidência no Padlet."
+                  ],
+                  "observar": "Se domina a relação entre desafio, público, minicurso, podcast e agente; se justifica por que o agente ensina lógica geral enquanto o desafio fala do software Rockwell; se diferencia o que foi planejado do que foi realizado."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Desafio ancorado em experiência real e longa (20+ anos em automação na GM Gravataí), com público e contexto bem delimitados e viáveis para o autor.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Proposta formativa com dinâmica bem desenhada: espaços (casa, workstation), tempos (12h e 6h), papéis de aluno e professor e uso de sala de aula invertida com estudo de caso, adequada à rotina de quem trabalha em turnos.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Agente Ladderzito com configuração transparente: instruções integralmente registradas, 8 módulos progressivos, estrutura de aula, regras para exercícios (uma questão por vez, dicas antes da resposta), fontes com função declarada e teste de limite de escopo.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Podcast com linguagem acessível, analogias do cotidiano (PLC como 'chefe da fábrica') e reflexão honesta sobre a dificuldade de ouvir a própria voz.",
+                  "ps": [
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "Transparência no uso de IA em todas as etapas e relato com próximos passos concretos (gravar videoaulas, refinar o Gem, aplicar o piloto com 8 técnicos).",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "Desvio entre o desafio e o que foi produzido: o desafio é reduzir a complexidade do software Rockwell, mas o agente e o podcast tratam de lógica de programação geral e do que é um PLC, e as fontes do Gem são apostilas genéricas. Falta mostrar como o software Rockwell em si (ambiente, tags, comissionamento) vira aprendizagem.",
+                  "ps": [
+                    "P1",
+                    "P4",
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Integração fraca entre os recursos: a P3 não prevê o Ladderzito nem o podcast, e a etapa de lógica de programação que o agente ensina não está no minicurso. A P6 apresenta 'jornada completa' sem mostrar a sequência de uso.",
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Resultados afirmados sem evidência: 'evidenciou... diminuir o tempo de parada' e citação de feedback de colegas sem identificar quem, quando ou sobre qual recurso, embora nada tenha sido aplicado. P1 promete 'redução significativa' sem indicador.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Avaliação da aprendizagem frágil na P3 ('entrega dos trabalhos do estudo de caso'), sem critérios, diagnóstico inicial ou ligação com as avaliações por módulo do agente. Segurança, parte da pergunta-desafio, não aparece como conteúdo, apesar de a P3 prever 'forçamento de entradas/saídas'.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Testes do agente limitados (dois testes documentados). O teste 2 já usa Ladder (contatos em série e paralelo) no módulo de operadores lógicos, embora a instrução diga para não começar por Ladder. A P6 cita ajustes (nível dos exercícios) que não aparecem na P5 lida.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Roteiro da P2 raso, com resíduos do modelo ('Ex: Câmera...'), cena 'Como descobri?' sem descoberta e arquivo 'Não Ajustado'. O vídeo não foi visto.",
+                  "ps": [
+                    "P2"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "P4: o campo de diretrizes mantém o texto-modelo do enunciado, o roteiro parece transcrição da fala e a contribuição ao desafio é genérica. O conteúdo é básico para técnicos que já lidam com PLC.",
+                  "ps": [
+                    "P4"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "P6: autoavaliação com X em todas as competências e etapas, dificuldades genéricas, URL do manual Rockwell sem https, referências não localizadas na leitura, sem abstract e frase 'foi realizamos'. O resumo conta 'cinco recursos' incluindo o próprio relato.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Viabilidade operacional pouco discutida: 8 alunos com atendimento individual de 2h semanais e 12h de estudo 'em casa' para trabalhadores de turno, sem plataforma, só WhatsApp. Escolha do software 'Free' em casa não especificada.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "Orientador: P2 cita 'Prof. Luís Henrique Lindner'; as demais Ps citam Rogério Gonçalves Bittencourt.",
+                  "ps": [
+                    "P2",
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Formulação do desafio: o meio varia entre 'ferramenta de aprendizagem' (P1), 'ferramentas digitais estruturadas' (P3, P5), 'vídeo aulas estruturadas' (P4) e 'ferramentas digitais/vídeo aulas' (P6). A P5 pede 'Como podemos...' e o texto usa 'Como transformar...'.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P6 diz que o agente 'resolve a etapa inicial do desafio' (lógica de programação), mas a P3 não inclui essa etapa nem o agente. A P3 só prevê Ladder, Rockwell e simuladores.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Impacto: a P6 diz que a experiência 'evidenciou' redução de paradas, e na própria P6 o minicurso piloto aparece como próximo passo (ainda não executado).",
+                  "ps": [
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Ferramentas de IA: a P6 menciona ChatGPT, Copilot, Gemini e NotebookLM, enquanto as declarações de P1, P3 e P4 citam Prof Edu e Copilot, e a P2 cita o Gemini. A declaração final da P6 só cita o NotebookLM.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Na P1 o autor não escolhe a ideia da IA (opção B) nem diz como ela entraria, mas a P5 produz um agente. A P2 anuncia como duas soluções 'videoaulas' e 'encontros semanais', e o encontro semanal vira atendimento individual na P3.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P5"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "Seu desafio fala em reduzir a complexidade do software Rockwell, mas o Ladderzito e o podcast tratam de lógica de programação e do que é um PLC. Qual é o perfil de entrada dos técnicos de manutenção da GM (já mexem em PLC ou são iniciantes?) e como você chegou a essa conclusão?",
+                  "porque": "Toca a fragilidade essencial: aderência dos recursos (P4, P5) ao desafio e ao público reais.",
+                  "boa_resposta": "Descreve o perfil de entrada com base em observação ou conversa com a equipe, justifica o foco em fundamentos para uma parte do grupo, reconhece que o software Rockwell é tratado na P3 e indica como cada recurso prepara essa etapa.",
+                  "ps": [
+                    "P1",
+                    "P4",
+                    "P5"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "Descreva a jornada de um técnico no minicurso de 18h: em que momento ele usa o podcast, o Ladderzito, as videoaulas e o simulador? Por que a P3 não cita o agente nem o podcast?",
+                  "porque": "A coerência do percurso depende de os recursos formarem uma sequência, e a P3 não os integra.",
+                  "boa_resposta": "Apresenta uma sequência (por exemplo, podcast de sensibilização, agente para fundamentos, videoaulas e prática na workstation), assume a lacuna na P3 e indica como atualizaria o plano.",
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "Que partes concretas do software Rockwell (ambiente, tags, instruções, forçamento, edição online) são mais difíceis para os colegas e como o minicurso as aborda? Com qual software eles praticam em casa e na workstation?",
+                  "porque": "O desafio é sobre o software Rockwell, e a P3 menciona 'software Free' e 'simuladores integrados ao Rockwell' sem especificar.",
+                  "boa_resposta": "Nomeia dificuldades reais, relaciona-as a conteúdos e atividades da P3, identifica as ferramentas (versão, simulador, emulador) e explica como o aluno transfere o aprendizado para o equipamento real.",
+                  "ps": [
+                    "P3",
+                    "P1"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Como você saberá se o minicurso atingiu os objetivos e que indicador usaria para sustentar a afirmação de menos tempo de parada? Que evidência já existe hoje além da sua experiência?",
+                  "porque": "A P1 e a P6 prometem redução de curva de aprendizado e de paradas, mas a P3 avalia apenas por 'entrega de trabalhos' e nada foi aplicado.",
+                  "boa_resposta": "Distingue o que as produções permitem afirmar do impacto hipotético, propõe critérios e instrumentos de avaliação (rubrica do estudo de caso, diagnóstico inicial e final) e indicadores como tempo de diagnóstico, e reformula a frase da P6.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "O que os testes mostraram sobre o Ladderzito? Quais ajustes você fez ou fará (por exemplo, o agente já introduzir Ladder no módulo de operadores lógicos, tabela-verdade, exercícios) e como testou o comportamento diante de uma resposta errada do aluno?",
+                  "porque": "A P5 documenta dois testes e a P6 cita ajustes não evidenciados. Permite avaliar limites e pensamento crítico (C6).",
+                  "boa_resposta": "Relata testes concretos, identifica falhas (Ladder cedo, nível dos exercícios, dependência da base de dados), indica o ajuste de instrução e como validaria com um colega ou iniciante.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "A pergunta-desafio fala em segurança em linha de produção. Como o minicurso e o agente tratam riscos de forçar entradas e saídas ou alterar lógica em equipamento em operação?",
+                  "porque": "Segurança é parte do desafio, mas aparece na P3 apenas como item de lógica e intertravamentos, sem tratamento de riscos.",
+                  "boa_resposta": "Indica conteúdos e regras (procedimentos da planta, bloqueio e etiquetagem, trabalho em simulador antes da linha real), mostra onde estão no plano e como o agente reforça esses limites.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Na P6 você cita um feedback elogioso de colegas. Quem avaliou, quando, qual recurso viu e que sugestões deram? O que mudaria a partir dele?",
+                  "porque": "Sem aplicação formal, essa é a única evidência de recepção. Precisa de identificação e de uso real na revisão das produções.",
+                  "boa_resposta": "Informa quem e como (por exemplo, dois colegas viram o vídeo, o podcast e o Gem), traz críticas e sugestões além do elogio e relaciona-as aos próximos passos.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Como o minicurso caberia na rotina da planta: 8 técnicos com 2h semanais individuais e 12h de estudo em casa? Quem libera o tempo, o que acontece com quem não consegue estudar e por que não usar um ambiente virtual em vez de WhatsApp?",
+                  "porque": "Testa a viabilidade e a visão de ensino híbrido da proposta (C4).",
+                  "boa_resposta": "Discute carga docente, negociação com a chefia, flexibilidade de ritmo, alternativas (momentos coletivos, AVA, trilha do Gem) e riscos de evasão.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Reconheço a experiência de mais de 20 anos em automação, que dá credibilidade ao desafio, e o cuidado em registrar de modo transparente as instruções, as fontes e o teste de limite do Ladderzito.",
+                "ponto_essencial": "O desafio fala em reduzir a complexidade do software Rockwell, mas o agente e o podcast tratam de lógica e fundamentos, e a P3 não os inclui na jornada.",
+                "pergunta": "Em que momento do minicurso o técnico usa o Ladderzito e o podcast, e como cada um o prepara para o software Rockwell?",
+                "texto": "Bruno, parabéns pelo percurso. Seu desafio nasce de mais de 20 anos de chão de fábrica na GM Gravataí, e isso aparece com clareza no trabalho. Gostei muito da proposta formativa, com a dinâmica bem organizada entre estudo em casa e prática na workstation, e do Ladderzito, em que você registrou instruções, módulos, fontes e até testou o limite de escopo com a receita de bolo. Vejo um ponto essencial para pensarmos juntos. Seu desafio é reduzir a complexidade do software Rockwell, mas o agente e o podcast trabalham fundamentos de lógica e o que é um PLC, e o plano do minicurso não menciona nenhum dos dois. Ficou a impressão de peças boas que ainda não formam uma única jornada. Então pergunto: em que momento do minicurso o técnico usa o Ladderzito e o podcast, e como cada um o prepara para usar o software Rockwell?"
+              },
+              "p6_biblioteca": {
+                "titulo": "Transformação da complexidade técnica do software de programação de PLC da Rockwell em uma jornada de aprendizado digital intuitiva em ambientes de linha de produção",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "O título está na seção 1, mas falta o 'TÍTULO:' no cabeçalho (alerta automático). Corrigir antes do depósito, de preferência com um título que diga ser um relato sobre a proposta formativa. O resumo (202 palavras) afirma que a experiência 'evidenciou' redução de paradas, sem aplicação, e conta como 'cinco recursos' o próprio relato; convém reformular como potencial contribuição. As 3 palavras-chave são adequadas (incluir, por exemplo, 'Agente de IA' ou 'Sala de aula invertida'). Não há abstract. Na leitura não apareceu a seção de referências (SENAI, IFSP e António César de Andrade são citados só no texto). O link do manual Rockwell está sem 'https:'."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "P2 traz 'Orientador(a): Prof. Luís Henrique Lindner', diferente do orientador das demais Ps (Rogério Gonçalves Bittencourt). Confirmar se é erro de preenchimento ou troca de orientação.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "Link do podcast (Spotify) e link do Gem só aparecem dentro dos PDFs da P4 e P5, não como link ou anexo no Padlet (alertas automáticos), e estão quebrados em duas linhas no texto. Confirmar se ambos abrem e se o Gem está com compartilhamento público, para poder avaliá-los na banca.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "No cabeçalho da P6 falta o 'TÍTULO:'. O título está na seção 1 do relato. Avisar antes do depósito, pois só o PDF da P6 vai para a Biblioteca.",
+                  "contatar": "orientador"
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (YouTube ZheODAUKCnc): não foi assistido. Conferir se cobre as cinco informações e se cumpre o roteiro.",
+                "Podcast da P4 (Spotify): áudio não ouvido, conferir duração, estilo e se corresponde ao roteiro (que parece uma transcrição).",
+                "Gem 'Ladderzito' (link no PDF da P5): acesso não confirmado. Testar ao vivo ou antes da banca.",
+                "Imagens P3.png, P4.png, P5.png e P6.png do Padlet e as capturas de tela dos testes na P5: não lidas.",
+                "O PDF da P5 (19 p.) foi lido apenas até o teste 2 (o texto termina em 'Pense um pouquinho sobre a situação e me responda para […]'): possíveis seções finais de análise, limites e ajustes não foram vistas.",
+                "Feedback de colegas citado na P6: origem, data e recurso avaliado não identificados.",
+                "Título do trabalho: o campo automático não o encontrou no cabeçalho, e o título usado aqui vem da seção 1 do relato."
+              ]
+            },
+            "em": "2026-12-09T00:27:26.366Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "af394a1a1f176602"
+          },
           "leitura": {
             "extras": {
               "sobre": "Meu nome é Bruno Pairet Chagas Duarte. Sou casado e pai de uma menina de 5 meses, e busco equilibrar minha vida familiar com o crescimento pessoal e profissional.\n Tenho formação técnica em Eletrônica e Mecânica, além de ser graduado em Licenciatura em Computação pela Universidade Federal de Santa Maria (UFSM). \n Atualmente, estou cursando Bacharelado em Engenharia Eletrônica pelo IFRS e também uma pós-graduação em Tecnologias para Educação Profissional pelo IFSC.\n Atuo profissionalmente na área de automação industrial como programador de robôs e PLCs, trabalhando na General Motors uma montadora de automóveis em Gravataí (RS).",
@@ -3315,8 +3809,8 @@
           "ordem": 5,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-09T00:27:05.728Z"
+            "desde": "2026-12-09T00:27:05.728Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
