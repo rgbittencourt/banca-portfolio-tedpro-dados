@@ -6889,455 +6889,462 @@
           },
           "ordem": 2,
           "aoVivo": null,
-          "status": {
-            "desde": "2026-12-09T00:03:28.726Z",
-            "etapa": "analisando o portfólio"
-          },
+          "status": null,
           "analise": {
+            "em": "2026-12-09T00:05:17.826Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
-              "estudante": {
-                "nome": "Deidilene Ferreira dos Santos Costa",
-                "titulo_tcc": "Uso de recursos gamificados e tecnologias assistivas para potencializar o aprendizado das operações matemáticas básicas de alunos neurodivergentes do 6º ao 8º ano da Escola Diante do Aprender",
-                "orientador_citado": "Rogério Gonçalves Bittencourt"
-              },
-              "desafio": {
-                "pergunta": "Como podemos utilizar recursos gamificados e tecnologias assistivas para potencializar o aprendizado das operações matemáticas básicas de alunos neurodivergentes do 6º, 7º e 8º ano da Escola Diante do Aprender, respeitando seus ritmos individuais?",
-                "publico": "Quatro estudantes neurodivergentes (TEA, TDAH e Síndrome de Down) do 6º ao 8º ano; nas P4 e P5, também pais, responsáveis, cuidadores e professores de apoio.",
-                "contexto": "Educação formal, escola da rede privada em São Luís/MA, aulas de Matemática da própria autora. Métodos tradicionais (folhas, ábaco, material dourado) não bastam para esses alunos, que se engajam com tecnologias digitais.",
-                "transformacao": "Tornar o ensino das quatro operações mais inclusivo, motivador e significativo, com avanço de cada aluno no próprio ritmo, desde contagem e reconhecimento numérico até multiplicação e divisão.",
-                "solucoes": "Ideia 1: jogos digitais gamificados (Matific, Wordwall em tablets). Ideia 2: tecnologias assistivas adaptadas, com estímulos visuais e sonoros passo a passo. A proposta formativa une as duas em 3 encontros semanais de 20 minutos, com rotação entre Sala Comum (concreto) e Sala de Exatas (digital)."
-              },
-              "sintese": "O portfólio parte de uma inquietação autêntica da professora: alunos neurodivergentes de Matemática que não avançam com métodos tradicionais, mas se engajam com telas. O percurso é bem encadeado: desafio (P1), roteiro de vídeo (P2), plano de 3 encontros de 20 minutos com DUA e rotação por salas (P3), podcast para famílias (P4), Gem MultiplicaInclusivo para mediadores adultos (P5) e relato final (P6). As ferramentas e a linguagem se repetem com boa coerência (Matific, Wordwall, fones com cancelamento de ruído, material concreto, 20 minutos). A personalização por hiperfoco de cada aluno é o ponto mais original. As fragilidades estão na P5 (testes pouco documentados, campos em branco), em links ausentes no Padlet (vídeo) e em afirmações de resultados na P6 que o portfólio não sustenta. Há ainda pequenas divergências de série e de quantidade de alunos entre as Ps, e uma questão de privacidade dos alunos no Gem.",
-              "veredito": {
-                "situacao": "adequado",
-                "frase": "Percurso coerente, sensível e bem contextualizado, mas com P5 inacabada, mídias não localizáveis no Padlet e resultados da P6 afirmados sem base nas produções."
-              },
               "fio": [
                 {
                   "p": "P1",
                   "entregou": "Documento com duas propostas de desafio, justificativa pessoal e profissional, objetivo e declaração de IA (Gemini 'Prof. Edu' e ChatGPT).",
-                  "relacao_desafio": "Define a pergunta, o público (TEA, TDAH, Síndrome de Down), o contexto (escola privada, São Luís) e a relação com tecnologias. Há oscilação entre 6º e 7º ano e 6º ao 8º ano.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Define a pergunta, o público (TEA, TDAH, Síndrome de Down), o contexto (escola privada, São Luís) e a relação com tecnologias. Há oscilação entre 6º e 7º ano e 6º ao 8º ano."
                 },
                 {
                   "p": "P2",
                   "entregou": "Roteiro técnico em 5 cenas (desafio, descoberta, contexto, público, duas ideias), com voz, imagens e observação sobre desfocar rostos. O vídeo não foi localizado no Padlet.",
-                  "relacao_desafio": "Cobre as informações pedidas e comunica o desafio de forma humanizada, com as duas ideias de solução.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Cobre as informações pedidas e comunica o desafio de forma humanizada, com as duas ideias de solução."
                 },
                 {
                   "p": "P3",
                   "entregou": "Plano de 60 min em 3 encontros de 20 min, com DUA e rotação por salas. Tabela com espaços, atividades, tempos e papéis de aluno e professor. Recursos: tablets, Matific, Wordwall, fones, ábaco, material dourado.",
-                  "relacao_desafio": "Operacionaliza as duas ideias do desafio, respeita ritmos individuais e prevê avaliação processual sem notas ou rankings. O objetivo é muito amplo para 60 minutos.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Operacionaliza as duas ideias do desafio, respeita ritmos individuais e prevê avaliação processual sem notas ou rankings. O objetivo é muito amplo para 60 minutos."
                 },
                 {
                   "p": "P4",
                   "entregou": "Template com estilo, roteiro de 3:35 em blocos, contribuição esperada e relato da produção (Adobe Podcast, Spotify). Link do Spotify no PDF; áudio não ouvido.",
-                  "relacao_desafio": "Dirige-se às famílias e professores de apoio, estendendo a proposta para além da sala. O caso mais forte (cartaz de rotina do 'Gustavo') trata de rotina, não de Matemática.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Dirige-se às famílias e professores de apoio, estendendo a proposta para além da sala. O caso mais forte (cartaz de rotina do 'Gustavo') trata de rotina, não de Matemática."
                 },
                 {
                   "p": "P5",
                   "entregou": "Gem MultiplicaInclusivo com demanda, público, instruções completas, base de conhecimento (P3 e P4), cinco testes planejados, análise, ajustes e limites. Link do Gem no PDF, não no post.",
-                  "relacao_desafio": "Apoia o mediador adulto no co-planejamento de microatividades de 20 min por perfil e hiperfoco. Testes 3 a 5 sem resposta registrada, captura de tela em branco e fonte 3 como 'ESCREVA AQUI'.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Apoia o mediador adulto no co-planejamento de microatividades de 20 min por perfil e hiperfoco. Testes 3 a 5 sem resposta registrada, captura de tela em branco e fonte 3 como 'ESCREVA AQUI'."
                 },
                 {
                   "p": "P6",
                   "entregou": "Relato com título, resumo (203 palavras), 3 palavras-chave, descrição de cada P com aprendizado e dificuldade, quadro de competências, resultados, melhorias, próximos passos e declaração de IA.",
-                  "relacao_desafio": "Articula as seis etapas e retoma o desafio. Os resultados (avanços, acolhimento das famílias) vão além do que as Ps documentam.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Articula as seis etapas e retoma o desafio. Os resultados (avanços, acolhimento das famílias) vão além do que as Ps documentam."
                 }
               ],
-              "verificacoes": [
-                {
-                  "id": "V1",
-                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "resultado": "parcial",
-                  "evidencia": "Pergunta-desafio igual nas Ps, mas o PDF da P1 diz '6º e 7º ano' (seção 1 e pergunta escolhida), enquanto P2 a P6 dizem 6º ao 8º ano. O post da P1 já cita 6º, 7º e 8º."
-                },
-                {
-                  "id": "V2",
-                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "resultado": "parcial",
-                  "evidencia": "Público da P1 a P3 são alunos; em P4 e P5 são adultos mediadores (decisão defensável). A P1 cita 'dois alunos com Síndrome de Down', mas P3, P5 e P6 falam de 4 alunos, com apenas um com Síndrome de Down (J. E.)."
-                },
-                {
-                  "id": "V3",
-                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "resultado": "sim",
-                  "evidencia": "Seções P1 a P6 presentes, cada uma com 1 post e documento lido."
-                },
-                {
-                  "id": "V4",
-                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "resultado": "parcial",
-                  "evidencia": "Vídeo da P2 não localizado no Padlet. Link do Spotify (P4) e do Gem (P5) existem só dentro dos PDFs, não no post. Nada foi aberto ou ouvido."
-                },
-                {
-                  "id": "V5",
-                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "resultado": "sim",
-                  "evidencia": "P6 tem título, resumo (203 palavras) e 3 palavras-chave (Tecnologias Assistivas; Gamificação Matemática; Neurodivergência). A conferência automática leu o título como 'Nome completo', mas o título correto está no PDF. Sem abstract nem referências."
-                },
-                {
-                  "id": "V6",
-                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "resultado": "sim",
-                  "evidencia": "P3 usa as ferramentas e ideias da P1 e P2 (gamificação e tecnologia assistiva) com público, objetivos, estratégias, recursos, avaliação e dinâmica preenchidos."
-                },
-                {
-                  "id": "V7",
-                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "resultado": "sim",
-                  "evidencia": "P4 e P5 repetem Matific, Wordwall, fones, material concreto, limite de 20 min e avaliação sem rankings. O Gem usa P3 e P4 como base de conhecimento."
-                },
-                {
-                  "id": "V8",
-                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "resultado": "parcial",
-                  "evidencia": "Só os testes 1 e 2 trazem texto de resposta, rotulado como esperado. Testes 3 a 5 têm só objetivo e resultado esperado. Captura de tela em branco ('COLE AQUI'). Ajustes citados (identificação do mediador, imagens, acompanhamento processual) não aparecem nas instruções copiadas."
-                },
-                {
-                  "id": "V9",
-                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "resultado": "sim",
-                  "evidencia": "Declaração de uso de IA em P1 a P6, com ferramentas e finalidades (Gemini, ChatGPT, NotebookLM)."
-                },
-                {
-                  "id": "V10",
-                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "resultado": "parcial",
-                  "evidencia": "P6 fala em 'aplicação prática' com 'avanços expressivos', foco sustentado e 'acolhimento positivo das famílias' ao podcast e ao agente. As Ps mostram plano, roteiro e testes planejados, sem registros de aplicação ou de opinião das famílias. A coordenação não exige essa comprovação, mas as afirmações precisam de base."
-                }
-              ],
+              "fala": {
+                "texto": "Deidilene, parabéns pelo trabalho. O que mais me tocou foi a autenticidade do seu desafio: você parte de alunos reais, com TEA, TDAH e Síndrome de Down, e percebe que eles brilham com tecnologia. O percurso é muito coerente. O plano de estações de 20 minutos, o podcast para as famílias e o Gem que reconhece cada aluno pelo nome e pelo hiperfoco mostram que você pensou na rede de apoio e não só na aula. Sua reflexão sobre superar a autocobrança e o alcance da tecnologia aliada à empatia ficou muito bonita. O ponto que eu destacaria como essencial é a documentação do agente. Na P5, os testes aparecem em boa parte como resultado esperado, e os ajustes que você descreve não estão todos nas instruções copiadas. Mostrar o que o Gem realmente respondeu, o que falhou e o que você mudou fortalece muito a sua proposta. Na P6, vale distinguir o que foi planejado e testado do que foi observado em sala. Minha pergunta é esta: quais respostas reais o MultiplicaInclusivo deu nos seus testes, o que ele errou e como isso mudou as instruções da versão final?",
+                "pergunta": "Quais respostas reais o MultiplicaInclusivo deu nos seus testes, o que ele errou e como isso mudou as instruções da versão final?",
+                "reconhecimento": "Reconheço o cuidado e a autenticidade do seu percurso: você partiu de alunos reais, enxergou o interesse deles por tecnologia e construiu um caminho coerente do desafio até o relato, com o Gem personalizado por hiperfoco e o podcast pensado para as famílias.",
+                "ponto_essencial": "Em um portfólio tão ligado a pessoas, o ponto essencial é mostrar com evidência o que o Gem de fato respondeu nos testes e o que mudou na configuração, e deixar claro o que é planejado e o que foi observado."
+              },
+              "desafio": {
+                "publico": "Quatro estudantes neurodivergentes (TEA, TDAH e Síndrome de Down) do 6º ao 8º ano; nas P4 e P5, também pais, responsáveis, cuidadores e professores de apoio.",
+                "contexto": "Educação formal, escola da rede privada em São Luís/MA, aulas de Matemática da própria autora. Métodos tradicionais (folhas, ábaco, material dourado) não bastam para esses alunos, que se engajam com tecnologias digitais.",
+                "pergunta": "Como podemos utilizar recursos gamificados e tecnologias assistivas para potencializar o aprendizado das operações matemáticas básicas de alunos neurodivergentes do 6º, 7º e 8º ano da Escola Diante do Aprender, respeitando seus ritmos individuais?",
+                "solucoes": "Ideia 1: jogos digitais gamificados (Matific, Wordwall em tablets). Ideia 2: tecnologias assistivas adaptadas, com estímulos visuais e sonoros passo a passo. A proposta formativa une as duas em 3 encontros semanais de 20 minutos, com rotação entre Sala Comum (concreto) e Sala de Exatas (digital).",
+                "transformacao": "Tornar o ensino das quatro operações mais inclusivo, motivador e significativo, com avanço de cada aluno no próprio ritmo, desde contagem e reconhecimento numérico até multiplicação e divisão."
+              },
               "rubrica": [
                 {
                   "id": "C1",
+                  "observar": "Se cumpre os 10 minutos, se usa o Padlet para situar as etapas e se dá peso equilibrado às seis entregas, sem gastar o tempo todo em P3 ou P5.",
                   "sugestao": null,
-                  "justificativa": "Critério só ao vivo.",
                   "evidencias": [
                     "Padlet com 6 seções claras e uma entrega por seção."
                   ],
-                  "observar": "Se cumpre os 10 minutos, se usa o Padlet para situar as etapas e se dá peso equilibrado às seis entregas, sem gastar o tempo todo em P3 ou P5."
+                  "justificativa": "Critério só ao vivo."
                 },
                 {
                   "id": "C2",
+                  "observar": "Que a estudante esclareça a abrangência de séries e quantos alunos com Síndrome de Down existem, e diga com clareza a transformação pretendida.",
                   "sugestao": 1,
-                  "justificativa": "P1 traz pergunta-desafio, público, contexto, motivos pessoais e profissionais, relação com tecnologias e o que pretende alcançar. A oscilação entre 6º/7º e 8º ano é pequena.",
                   "evidencias": [
                     "'tenho alunos neurodivergentes com diagnóstico de TEA, TDAH e dois alunos com Síndrome de Down'",
                     "'ábaco e material dourado... não têm sido suficientes e nem atraentes'",
                     "'Proposta 1' (gamificação) e 'Proposta 2' (tecnologias assistivas)"
                   ],
-                  "observar": "Que a estudante esclareça a abrangência de séries e quantos alunos com Síndrome de Down existem, e diga com clareza a transformação pretendida."
+                  "justificativa": "P1 traz pergunta-desafio, público, contexto, motivos pessoais e profissionais, relação com tecnologias e o que pretende alcançar. A oscilação entre 6º/7º e 8º ano é pequena."
                 },
                 {
                   "id": "C3",
+                  "observar": "Se o vídeo existe e está acessível, se seguiu o roteiro e o que a estudante mudou na gravação. Se o vídeo não existir, tratar como falha de entrega e não de competência.",
                   "sugestao": 1,
-                  "justificativa": "O roteiro tem 5 cenas que cobrem desafio, descoberta, contexto, público e duas ideias. Escolhas de comunicação e cuidado com o direito de imagem aparecem no roteiro, e a P6 relata aprendizados e dificuldades (edição e sincronização). O vídeo não foi verificado.",
                   "evidencias": [
                     "CENA 1 a CENA 5 (O desafio, Como descobri?, Contexto, Público, Duas ideias)",
                     "'rosto dos alunos desfocados (direito de imagens)'",
                     "P6: 'A principal dificuldade residiu na edição e sincronização'"
                   ],
-                  "observar": "Se o vídeo existe e está acessível, se seguiu o roteiro e o que a estudante mudou na gravação. Se o vídeo não existir, tratar como falha de entrega e não de competência."
+                  "justificativa": "O roteiro tem 5 cenas que cobrem desafio, descoberta, contexto, público e duas ideias. Escolhas de comunicação e cuidado com o direito de imagem aparecem no roteiro, e a P6 relata aprendizados e dificuldades (edição e sincronização). O vídeo não foi verificado."
                 },
                 {
                   "id": "C4",
+                  "observar": "Como os quatro perfis circulam entre as estações, como o plano responde à diversidade de níveis, e o que seria 'avanço' observável para cada aluno.",
                   "sugestao": 2,
-                  "justificativa": "Plano coerente com o desafio: público, objetivo, conteúdos, metodologias, recursos, avaliação e tabela de dinâmica com espaço, tempo e papéis. Pontos a discutir: objetivo muito amplo para 60 min e perfis distintos, e rotação em que cada dia é uma estação (o rodízio não é simultâneo).",
                   "evidencias": [
                     "'3 encontros semanais de 20 minutos... com o 3º encontro dedicado ao reforço individualizado'",
                     "Tabela: 'Papel do aluno' e 'Papel do professor' por estação",
                     "Avaliação por observação, registro de avanços e relatórios do Matific, 'sem notas ou rankings'"
                   ],
-                  "observar": "Como os quatro perfis circulam entre as estações, como o plano responde à diversidade de níveis, e o que seria 'avanço' observável para cada aluno."
+                  "justificativa": "Plano coerente com o desafio: público, objetivo, conteúdos, metodologias, recursos, avaliação e tabela de dinâmica com espaço, tempo e papéis. Pontos a discutir: objetivo muito amplo para 60 min e perfis distintos, e rotação em que cada dia é uma estação (o rodízio não é simultâneo)."
                 },
                 {
                   "id": "C5",
+                  "observar": "Se a estudante explica a escolha de falar para famílias e não para os alunos, se o áudio condiz com o roteiro e como o relato do cartaz de rotina se liga à Matemática.",
                   "sugestao": 1,
-                  "justificativa": "P4 explica público, estilo acolhedor, roteiro cronometrado, contribuição esperada e experiência de produção com dificuldade técnica real. O áudio não foi ouvido.",
                   "evidencias": [
                     "'tom acolhedor, humanizado e acessível, evitando jargões'",
                     "Roteiro em 4 blocos, 'Tempo final gravado: 03:35'",
                     "'não conseguia ouvir a prévia do áudio enquanto editava'"
                   ],
-                  "observar": "Se a estudante explica a escolha de falar para famílias e não para os alunos, se o áudio condiz com o roteiro e como o relato do cartaz de rotina se liga à Matemática."
+                  "justificativa": "P4 explica público, estilo acolhedor, roteiro cronometrado, contribuição esperada e experiência de produção com dificuldade técnica real. O áudio não foi ouvido."
                 },
                 {
                   "id": "C6",
+                  "observar": "Se mostra o Gem funcionando ao vivo ou imagens das conversas, quais respostas reais foram boas ou falhas e quais ajustes entraram na versão final. Pode subir para 1 se os testes forem apresentados com evidência.",
                   "sugestao": 0.5,
-                  "justificativa": "Demanda, público, instruções e fontes bem explicados, e os limites reconhecidos. Faltam a síntese real dos testes: só dois têm resposta registrada (rotulada 'esperada'), três só têm objetivo, não há capturas, uma fonte está em branco e a versão do modelo é genérica.",
                   "evidencias": [
                     "Instruções completas com perfis e hiperfocos de 4 alunos",
                     "'COLE AQUI A(S) CAPTURA(S) DE TELA DO TESTE'",
                     "Fonte 3: 'ESCREVA AQUI'",
                     "'1.5 Flash ou Advanced, dependendo do seu painel'"
                   ],
-                  "observar": "Se mostra o Gem funcionando ao vivo ou imagens das conversas, quais respostas reais foram boas ou falhas e quais ajustes entraram na versão final. Pode subir para 1 se os testes forem apresentados com evidência."
+                  "justificativa": "Demanda, público, instruções e fontes bem explicados, e os limites reconhecidos. Faltam a síntese real dos testes: só dois têm resposta registrada (rotulada 'esperada'), três só têm objetivo, não há capturas, uma fonte está em branco e a versão do modelo é genérica."
                 },
                 {
                   "id": "C7",
+                  "observar": "Que diferencie o que foi planejado e testado do que foi observado em sala, e dê um exemplo concreto de dificuldade pedagógica, não só técnica.",
                   "sugestao": 2,
-                  "justificativa": "P6 articula as etapas, as escolhas e pesquisas, aprendizados e dificuldades por entrega, quadro de competências com consolidação e avanços, limites e melhorias concretas (banco de jogos no Wordwall, voz de tutora no podcast) e próximos passos. A seção de resultados afirma mais do que as Ps mostram e as dificuldades são em parte técnicas.",
                   "evidencias": [
                     "Descrição de P2 a P6 com 'principal aprendizado' e 'principal dificuldade'",
                     "'os recursos... não esgotam o desafio por completo'",
                     "Próximos passos: novos episódios, relatórios do Matific, compartilhar o Gem com a equipe"
                   ],
-                  "observar": "Que diferencie o que foi planejado e testado do que foi observado em sala, e dê um exemplo concreto de dificuldade pedagógica, não só técnica."
+                  "justificativa": "P6 articula as etapas, as escolhas e pesquisas, aprendizados e dificuldades por entrega, quadro de competências com consolidação e avanços, limites e melhorias concretas (banco de jogos no Wordwall, voz de tutora no podcast) e próximos passos. A seção de resultados afirma mais do que as Ps mostram e as dificuldades são em parte técnicas."
                 },
                 {
                   "id": "C8",
+                  "observar": "Domínio de DUA, rotação por salas e gamificação, e se justifica as escolhas por perfil de aluno sem repetir apenas o texto dos PDFs. Atenção a termos como 'pico de dopamina' e 'tempo biológico'.",
                   "sugestao": null,
-                  "justificativa": "Critério só ao vivo.",
                   "evidencias": [
                     "Texto autoral, com voz pessoal forte e vocabulário do desafio em 52% a 73% das Ps."
                   ],
-                  "observar": "Domínio de DUA, rotação por salas e gamificação, e se justifica as escolhas por perfil de aluno sem repetir apenas o texto dos PDFs. Atenção a termos como 'pico de dopamina' e 'tempo biológico'."
+                  "justificativa": "Critério só ao vivo."
                 }
               ],
-              "pontos_fortes": [
+              "sintese": "O portfólio parte de uma inquietação autêntica da professora: alunos neurodivergentes de Matemática que não avançam com métodos tradicionais, mas se engajam com telas. O percurso é bem encadeado: desafio (P1), roteiro de vídeo (P2), plano de 3 encontros de 20 minutos com DUA e rotação por salas (P3), podcast para famílias (P4), Gem MultiplicaInclusivo para mediadores adultos (P5) e relato final (P6). As ferramentas e a linguagem se repetem com boa coerência (Matific, Wordwall, fones com cancelamento de ruído, material concreto, 20 minutos). A personalização por hiperfoco de cada aluno é o ponto mais original. As fragilidades estão na P5 (testes pouco documentados, campos em branco), em links ausentes no Padlet (vídeo) e em afirmações de resultados na P6 que o portfólio não sustenta. Há ainda pequenas divergências de série e de quantidade de alunos entre as Ps, e uma questão de privacidade dos alunos no Gem.",
+              "veredito": {
+                "frase": "Percurso coerente, sensível e bem contextualizado, mas com P5 inacabada, mídias não localizáveis no Padlet e resultados da P6 afirmados sem base nas produções.",
+                "situacao": "adequado"
+              },
+              "estudante": {
+                "nome": "Deidilene Ferreira dos Santos Costa",
+                "titulo_tcc": "Uso de recursos gamificados e tecnologias assistivas para potencializar o aprendizado das operações matemáticas básicas de alunos neurodivergentes do 6º ao 8º ano da Escola Diante do Aprender",
+                "orientador_citado": "Rogério Gonçalves Bittencourt"
+              },
+              "perguntas": [
                 {
-                  "texto": "Desafio autêntico, com público e contexto bem descritos, escrito com sensibilidade e vínculo profissional e pessoal.",
-                  "ps": [
-                    "P1",
-                    "P2"
-                  ]
-                },
-                {
-                  "texto": "Proposta formativa completa e viável: tempos curtos (20 min), articulação de concreto e digital, papéis claros e avaliação processual sem rankings.",
-                  "ps": [
-                    "P3"
-                  ]
-                },
-                {
-                  "texto": "Personalização por hiperfoco e perfil de cada aluno no Gem, com regras de tom, tamanho de resposta e orientações por diagnóstico.",
-                  "ps": [
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "Podcast com linguagem acessível para famílias, que estende o apoio para fora da escola e traz um caso concreto de tecnologia assistiva de baixo custo.",
-                  "ps": [
-                    "P4"
-                  ]
-                },
-                {
-                  "texto": "Coerência de ferramentas e ideias entre as seis Ps, e declaração de uso de IA em todas.",
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P3",
-                    "P4",
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Relato final articulado: aprendizado e dificuldade por entrega, quadro de competências, melhorias específicas e próximos passos.",
-                  "ps": [
-                    "P6"
-                  ]
-                }
-              ],
-              "fragilidades": [
-                {
-                  "texto": "Testes do Gem pouco documentados: só dois com resposta (como 'esperada'), três só com objetivo, capturas de tela em branco, fonte 3 vazia e versão do modelo imprecisa. Os ajustes citados não aparecem nas instruções copiadas.",
                   "ps": [
                     "P5"
                   ],
-                  "peso": "essencial"
+                  "porque": "Na P5 só os testes 1 e 2 têm resposta e como 'esperada'; testes 3 a 5 sem resultado; capturas em branco; ajustes que não aparecem nas instruções copiadas.",
+                  "pergunta": "Quais respostas reais o MultiplicaInclusivo deu nos seus testes, o que ele errou e como isso mudou as instruções da versão final?",
+                  "prioridade": 1,
+                  "boa_resposta": "Descreve uma ou duas respostas reais, aponta um erro concreto (pergunta demais, imagem errada, mediador não identificado), mostra o trecho de instrução alterado e a diferença no novo teste."
                 },
                 {
-                  "texto": "A P6 afirma avanços expressivos, foco sustentado e acolhimento das famílias ao podcast e ao agente sem registro nas Ps. O resumo diz que 'os resultados demonstram avanços significativos'. Convém reformular para o que as produções permitem afirmar.",
                   "ps": [
                     "P6",
-                    "P4",
-                    "P5"
+                    "P3",
+                    "P4"
                   ],
-                  "peso": "essencial"
+                  "porque": "A P6 afirma avanços e acolhimento ao podcast e ao agente, mas as Ps mostram plano, roteiro e testes planejados. A coordenação aceita resultados sobre produções e aprendizagens.",
+                  "pergunta": "Como você diferencia, na P6, o que foi planejado e testado do que você observou em sala? Que evidência sustenta 'avanços expressivos' e 'acolhimento das famílias'?",
+                  "prioridade": 2,
+                  "boa_resposta": "Separa observação (ex.: cartaz de rotina do Gustavo) de expectativa de uso, reformula os resultados em termos de aprendizagens e produções e diz como registraria os avanços dos alunos."
                 },
                 {
-                  "texto": "Dados de menores no Gem: nomes de alunos, diagnósticos e hiperfocos nas instruções, com link compartilhado. A P4 chama 'Gustavo' de nome fictício, enquanto a P5 diz que os perfis são reais. A P6 usa iniciais para três alunos.",
                   "ps": [
                     "P5",
                     "P4",
                     "P6"
                   ],
-                  "peso": "essencial"
+                  "porque": "P4 chama Gustavo de nome fictício, P5 usa nomes reais, P6 usa iniciais. Dados sensíveis de menores num agente com link público.",
+                  "pergunta": "Como você protegeu a identidade e os dados dos alunos, já que o Gem tem nomes, diagnósticos e hiperfocos e o link é compartilhado? Qual versão do agente você pretende compartilhar com famílias?",
+                  "prioridade": 3,
+                  "boa_resposta": "Reconhece o risco, explica autorização e anonimização, propõe perfis genéricos por hiperfoco ou versão restrita e diz como o Gem cuida do sigilo."
                 },
                 {
-                  "texto": "O caso mais forte do podcast (cartaz de rotina do Gustavo) trata de autorregulação e rotina, não de operações matemáticas. A ligação com o desafio fica tênue.",
-                  "ps": [
-                    "P4",
-                    "P6"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Objetivo da P3 muito amplo (reconhecimento numérico até multiplicação e divisão, quatro perfis, 60 min). A rotação por salas ocorre em dias diferentes e a avaliação pouco detalha como medir o avanço de cada aluno. A adequação do Matific ao 8º ano não é discutida.",
                   "ps": [
                     "P3"
                   ],
-                  "peso": "menor"
+                  "porque": "O objetivo da P3 vai da contagem à divisão, cada dia é uma estação diferente e a avaliação é por observação e relatórios do Matific. A rotação não é simultânea.",
+                  "pergunta": "Como o plano de 60 minutos permite que um aluno com Síndrome de Down no nível base e um aluno com TDAH na multiplicação progridam no mesmo período? Como você saberia que avançaram?",
+                  "prioridade": 3,
+                  "boa_resposta": "Explica quem faz o quê em cada encontro, indicadores simples por aluno (ex.: associa numeral à quantidade, resolve X microfases), como os relatórios do Matific entram e ajustes possíveis do objetivo."
                 },
                 {
-                  "texto": "Vídeo (P2) não localizado e links do Spotify e do Gem só dentro dos PDFs, não nos posts. P6 sem referências, com afirmações como 'pico de dopamina' e 'tempo biológico' sem fonte.",
                   "ps": [
-                    "P2",
                     "P4",
-                    "P5",
+                    "P3",
                     "P6"
                   ],
-                  "peso": "menor"
+                  "porque": "O exemplo central do podcast é a rotina, não a Matemática, e o público muda dos alunos (P3) para os adultos (P4 e P5).",
+                  "pergunta": "O caso do cartaz de rotina do Gustavo é sobre autorregulação. Como ele se liga ao aprendizado das operações e por que dirigir o podcast às famílias em vez dos alunos?",
+                  "prioridade": 3,
+                  "boa_resposta": "Mostra que a rotina previsível é condição para a aprendizagem matemática, liga o cartaz às estações de 20 minutos e justifica o público pela rede de apoio e pelo tempo que famílias passam com os alunos."
+                },
+                {
+                  "ps": [
+                    "P5",
+                    "P3"
+                  ],
+                  "porque": "A P5 admite que J. E. não tem autonomia total e a P3 prevê mediação intensiva, mas o Gem foca só na sugestão de atividades.",
+                  "pergunta": "Quando o aluno com Síndrome de Down usa o Matific ou o Wordwall, o que faz o adulto mediador? Como o Gem apoia esse momento sem substituir a mediação física?",
+                  "prioridade": 3,
+                  "boa_resposta": "Descreve o papel do mediador (apoio físico, ritmo, comemorar pequenos acertos), dá um exemplo de resposta do Gem para esse perfil e reconhece que a IA não substitui o mediador."
+                },
+                {
+                  "ps": [
+                    "P2",
+                    "P6"
+                  ],
+                  "porque": "O vídeo não foi localizado no Padlet e a P6 diz que foi gravado. O roteiro cita rostos desfocados e imagens geradas por IA.",
+                  "pergunta": "O vídeo da P2 ficou disponível? Que escolhas de roteiro você mudou na gravação e o que aprendeu sobre comunicar um desafio de inclusão sem expor os alunos?",
+                  "prioridade": 3,
+                  "boa_resposta": "Localiza o vídeo, descreve mudanças entre roteiro e edição (ordem das cenas, imagens, narração em off) e explica como protegeu a imagem dos alunos."
+                },
+                {
+                  "ps": [
+                    "P6",
+                    "P3"
+                  ],
+                  "porque": "A P6 não traz referências, os termos 'pico de dopamina' e 'tempo biológico' aparecem sem fonte e a coerência entre escolhas e teoria sustenta a competência C7.",
+                  "pergunta": "Se você refizesse o portfólio, que parte seria mais urgente melhorar antes de aplicar com os alunos, e quais referências usaria para sustentar a escolha por estações de 20 minutos e por jogos digitais?",
+                  "prioridade": 3,
+                  "boa_resposta": "Escolhe uma prioridade realista (por exemplo, documentar testes do Gem ou piloto da estação com um aluno), cita fontes de DUA, ensino híbrido e gamificação do curso e reconhece o limite de afirmar sem evidência."
                 }
               ],
               "contradicoes": [
                 {
-                  "texto": "Série: P1 (seção 1 e pergunta escolhida) fala em 6º e 7º ano; P2, P3, P4, P5 e P6 falam em 6º ao 8º ano.",
                   "ps": [
                     "P1",
                     "P3",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Série: P1 (seção 1 e pergunta escolhida) fala em 6º e 7º ano; P2, P3, P4, P5 e P6 falam em 6º ao 8º ano."
                 },
                 {
-                  "texto": "Alunos com Síndrome de Down: P1 cita 'dois alunos', mas P3, P5 e P6 descrevem 4 alunos no total, com apenas um com Síndrome de Down (J. E.).",
                   "ps": [
                     "P1",
                     "P5",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Alunos com Síndrome de Down: P1 cita 'dois alunos', mas P3, P5 e P6 descrevem 4 alunos no total, com apenas um com Síndrome de Down (J. E.)."
                 },
                 {
-                  "texto": "Nome do aluno: P4 diz que 'Gustavo' é nome fictício; P5 usa Gustavo, João Emanoel, Davi Pacheco e Lucas Nunes como nomes reais; P6 abrevia J. E., D. P. e L. N.",
                   "ps": [
                     "P4",
                     "P5",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Nome do aluno: P4 diz que 'Gustavo' é nome fictício; P5 usa Gustavo, João Emanoel, Davi Pacheco e Lucas Nunes como nomes reais; P6 abrevia J. E., D. P. e L. N."
                 },
                 {
-                  "texto": "Ajustes: P5 diz ter incluído regras de identificação do mediador e de acompanhamento processual, mas as instruções copiadas na seção 3.3 não as trazem.",
-                  "ps": [
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "Aplicação: P3 e P5 tratam o uso como plano e testes planejados; P6 fala em aplicação com avanços e acolhimento das famílias, sem registro nas Ps.",
-                  "ps": [
-                    "P3",
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "P6 diz que o vídeo foi gravado, mas ele não está no Padlet.",
-                  "ps": [
-                    "P2",
-                    "P6"
-                  ]
-                }
-              ],
-              "perguntas": [
-                {
-                  "pergunta": "Quais respostas reais o MultiplicaInclusivo deu nos seus testes, o que ele errou e como isso mudou as instruções da versão final?",
-                  "porque": "Na P5 só os testes 1 e 2 têm resposta e como 'esperada'; testes 3 a 5 sem resultado; capturas em branco; ajustes que não aparecem nas instruções copiadas.",
-                  "boa_resposta": "Descreve uma ou duas respostas reais, aponta um erro concreto (pergunta demais, imagem errada, mediador não identificado), mostra o trecho de instrução alterado e a diferença no novo teste.",
                   "ps": [
                     "P5"
                   ],
-                  "prioridade": 1
+                  "texto": "Ajustes: P5 diz ter incluído regras de identificação do mediador e de acompanhamento processual, mas as instruções copiadas na seção 3.3 não as trazem."
                 },
                 {
-                  "pergunta": "Como você diferencia, na P6, o que foi planejado e testado do que você observou em sala? Que evidência sustenta 'avanços expressivos' e 'acolhimento das famílias'?",
-                  "porque": "A P6 afirma avanços e acolhimento ao podcast e ao agente, mas as Ps mostram plano, roteiro e testes planejados. A coordenação aceita resultados sobre produções e aprendizagens.",
-                  "boa_resposta": "Separa observação (ex.: cartaz de rotina do Gustavo) de expectativa de uso, reformula os resultados em termos de aprendizagens e produções e diz como registraria os avanços dos alunos.",
                   "ps": [
-                    "P6",
                     "P3",
-                    "P4"
-                  ],
-                  "prioridade": 2
-                },
-                {
-                  "pergunta": "Como você protegeu a identidade e os dados dos alunos, já que o Gem tem nomes, diagnósticos e hiperfocos e o link é compartilhado? Qual versão do agente você pretende compartilhar com famílias?",
-                  "porque": "P4 chama Gustavo de nome fictício, P5 usa nomes reais, P6 usa iniciais. Dados sensíveis de menores num agente com link público.",
-                  "boa_resposta": "Reconhece o risco, explica autorização e anonimização, propõe perfis genéricos por hiperfoco ou versão restrita e diz como o Gem cuida do sigilo.",
-                  "ps": [
                     "P5",
-                    "P4",
                     "P6"
                   ],
-                  "prioridade": 3
+                  "texto": "Aplicação: P3 e P5 tratam o uso como plano e testes planejados; P6 fala em aplicação com avanços e acolhimento das famílias, sem registro nas Ps."
                 },
                 {
-                  "pergunta": "Como o plano de 60 minutos permite que um aluno com Síndrome de Down no nível base e um aluno com TDAH na multiplicação progridam no mesmo período? Como você saberia que avançaram?",
-                  "porque": "O objetivo da P3 vai da contagem à divisão, cada dia é uma estação diferente e a avaliação é por observação e relatórios do Matific. A rotação não é simultânea.",
-                  "boa_resposta": "Explica quem faz o quê em cada encontro, indicadores simples por aluno (ex.: associa numeral à quantidade, resolve X microfases), como os relatórios do Matific entram e ajustes possíveis do objetivo.",
-                  "ps": [
-                    "P3"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "O caso do cartaz de rotina do Gustavo é sobre autorregulação. Como ele se liga ao aprendizado das operações e por que dirigir o podcast às famílias em vez dos alunos?",
-                  "porque": "O exemplo central do podcast é a rotina, não a Matemática, e o público muda dos alunos (P3) para os adultos (P4 e P5).",
-                  "boa_resposta": "Mostra que a rotina previsível é condição para a aprendizagem matemática, liga o cartaz às estações de 20 minutos e justifica o público pela rede de apoio e pelo tempo que famílias passam com os alunos.",
-                  "ps": [
-                    "P4",
-                    "P3",
-                    "P6"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Quando o aluno com Síndrome de Down usa o Matific ou o Wordwall, o que faz o adulto mediador? Como o Gem apoia esse momento sem substituir a mediação física?",
-                  "porque": "A P5 admite que J. E. não tem autonomia total e a P3 prevê mediação intensiva, mas o Gem foca só na sugestão de atividades.",
-                  "boa_resposta": "Descreve o papel do mediador (apoio físico, ritmo, comemorar pequenos acertos), dá um exemplo de resposta do Gem para esse perfil e reconhece que a IA não substitui o mediador.",
-                  "ps": [
-                    "P5",
-                    "P3"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "O vídeo da P2 ficou disponível? Que escolhas de roteiro você mudou na gravação e o que aprendeu sobre comunicar um desafio de inclusão sem expor os alunos?",
-                  "porque": "O vídeo não foi localizado no Padlet e a P6 diz que foi gravado. O roteiro cita rostos desfocados e imagens geradas por IA.",
-                  "boa_resposta": "Localiza o vídeo, descreve mudanças entre roteiro e edição (ordem das cenas, imagens, narração em off) e explica como protegeu a imagem dos alunos.",
                   "ps": [
                     "P2",
                     "P6"
                   ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Se você refizesse o portfólio, que parte seria mais urgente melhorar antes de aplicar com os alunos, e quais referências usaria para sustentar a escolha por estações de 20 minutos e por jogos digitais?",
-                  "porque": "A P6 não traz referências, os termos 'pico de dopamina' e 'tempo biológico' aparecem sem fonte e a coerência entre escolhas e teoria sustenta a competência C7.",
-                  "boa_resposta": "Escolhe uma prioridade realista (por exemplo, documentar testes do Gem ou piloto da estação com um aluno), cita fontes de DUA, ensino híbrido e gamificação do curso e reconhece o limite de afirmar sem evidência.",
-                  "ps": [
-                    "P6",
-                    "P3"
-                  ],
-                  "prioridade": 3
+                  "texto": "P6 diz que o vídeo foi gravado, mas ele não está no Padlet."
                 }
               ],
-              "fala": {
-                "reconhecimento": "Reconheço o cuidado e a autenticidade do seu percurso: você partiu de alunos reais, enxergou o interesse deles por tecnologia e construiu um caminho coerente do desafio até o relato, com o Gem personalizado por hiperfoco e o podcast pensado para as famílias.",
-                "ponto_essencial": "Em um portfólio tão ligado a pessoas, o ponto essencial é mostrar com evidência o que o Gem de fato respondeu nos testes e o que mudou na configuração, e deixar claro o que é planejado e o que foi observado.",
-                "pergunta": "Quais respostas reais o MultiplicaInclusivo deu nos seus testes, o que ele errou e como isso mudou as instruções da versão final?",
-                "texto": "Deidilene, parabéns pelo trabalho. O que mais me tocou foi a autenticidade do seu desafio: você parte de alunos reais, com TEA, TDAH e Síndrome de Down, e percebe que eles brilham com tecnologia. O percurso é muito coerente. O plano de estações de 20 minutos, o podcast para as famílias e o Gem que reconhece cada aluno pelo nome e pelo hiperfoco mostram que você pensou na rede de apoio e não só na aula. Sua reflexão sobre superar a autocobrança e o alcance da tecnologia aliada à empatia ficou muito bonita. O ponto que eu destacaria como essencial é a documentação do agente. Na P5, os testes aparecem em boa parte como resultado esperado, e os ajustes que você descreve não estão todos nas instruções copiadas. Mostrar o que o Gem realmente respondeu, o que falhou e o que você mudou fortalece muito a sua proposta. Na P6, vale distinguir o que foi planejado e testado do que foi observado em sala. Minha pergunta é esta: quais respostas reais o MultiplicaInclusivo deu nos seus testes, o que ele errou e como isso mudou as instruções da versão final?"
-              },
+              "fragilidades": [
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Testes do Gem pouco documentados: só dois com resposta (como 'esperada'), três só com objetivo, capturas de tela em branco, fonte 3 vazia e versão do modelo imprecisa. Os ajustes citados não aparecem nas instruções copiadas."
+                },
+                {
+                  "ps": [
+                    "P6",
+                    "P4",
+                    "P5"
+                  ],
+                  "peso": "essencial",
+                  "texto": "A P6 afirma avanços expressivos, foco sustentado e acolhimento das famílias ao podcast e ao agente sem registro nas Ps. O resumo diz que 'os resultados demonstram avanços significativos'. Convém reformular para o que as produções permitem afirmar."
+                },
+                {
+                  "ps": [
+                    "P5",
+                    "P4",
+                    "P6"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Dados de menores no Gem: nomes de alunos, diagnósticos e hiperfocos nas instruções, com link compartilhado. A P4 chama 'Gustavo' de nome fictício, enquanto a P5 diz que os perfis são reais. A P6 usa iniciais para três alunos."
+                },
+                {
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "O caso mais forte do podcast (cartaz de rotina do Gustavo) trata de autorregulação e rotina, não de operações matemáticas. A ligação com o desafio fica tênue."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "menor",
+                  "texto": "Objetivo da P3 muito amplo (reconhecimento numérico até multiplicação e divisão, quatro perfis, 60 min). A rotação por salas ocorre em dias diferentes e a avaliação pouco detalha como medir o avanço de cada aluno. A adequação do Matific ao 8º ano não é discutida."
+                },
+                {
+                  "ps": [
+                    "P2",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "Vídeo (P2) não localizado e links do Spotify e do Gem só dentro dos PDFs, não nos posts. P6 sem referências, com afirmações como 'pico de dopamina' e 'tempo biológico' sem fonte."
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "evidencia": "Pergunta-desafio igual nas Ps, mas o PDF da P1 diz '6º e 7º ano' (seção 1 e pergunta escolhida), enquanto P2 a P6 dizem 6º ao 8º ano. O post da P1 já cita 6º, 7º e 8º.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "evidencia": "Público da P1 a P3 são alunos; em P4 e P5 são adultos mediadores (decisão defensável). A P1 cita 'dois alunos com Síndrome de Down', mas P3, P5 e P6 falam de 4 alunos, com apenas um com Síndrome de Down (J. E.).",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "evidencia": "Seções P1 a P6 presentes, cada uma com 1 post e documento lido.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "evidencia": "Vídeo da P2 não localizado no Padlet. Link do Spotify (P4) e do Gem (P5) existem só dentro dos PDFs, não no post. Nada foi aberto ou ouvido.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "evidencia": "P6 tem título, resumo (203 palavras) e 3 palavras-chave (Tecnologias Assistivas; Gamificação Matemática; Neurodivergência). A conferência automática leu o título como 'Nome completo', mas o título correto está no PDF. Sem abstract nem referências.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "evidencia": "P3 usa as ferramentas e ideias da P1 e P2 (gamificação e tecnologia assistiva) com público, objetivos, estratégias, recursos, avaliação e dinâmica preenchidos.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "evidencia": "P4 e P5 repetem Matific, Wordwall, fones, material concreto, limite de 20 min e avaliação sem rankings. O Gem usa P3 e P4 como base de conhecimento.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "evidencia": "Só os testes 1 e 2 trazem texto de resposta, rotulado como esperado. Testes 3 a 5 têm só objetivo e resultado esperado. Captura de tela em branco ('COLE AQUI'). Ajustes citados (identificação do mediador, imagens, acompanhamento processual) não aparecem nas instruções copiadas.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "evidencia": "Declaração de uso de IA em P1 a P6, com ferramentas e finalidades (Gemini, ChatGPT, NotebookLM).",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "evidencia": "P6 fala em 'aplicação prática' com 'avanços expressivos', foco sustentado e 'acolhimento positivo das famílias' ao podcast e ao agente. As Ps mostram plano, roteiro e testes planejados, sem registros de aplicação ou de opinião das famílias. A coordenação não exige essa comprovação, mas as afirmações precisam de base.",
+                  "resultado": "parcial"
+                }
+              ],
               "p6_biblioteca": {
                 "titulo": "Uso de recursos gamificados e tecnologias assistivas para potencializar o aprendizado das operações matemáticas básicas de alunos neurodivergentes do 6º ao 8º ano da Escola Diante do Aprender",
-                "titulo_ok": true,
                 "resumo_ok": true,
-                "palavras_chave_ok": true,
-                "comentario": "Título, resumo (203 palavras) e 3 palavras-chave estão presentes. Ajustes sugeridos: (1) conferir o limite de palavras do resumo e se o modelo exige abstract; (2) o resumo diz que 'os resultados demonstram avanços significativos', o que o portfólio não comprova, então reformular para produções, aprendizagens e competências; (3) o título do Padlet ('Portifólio educacional com Padlet') difere do título da P6; (4) a conferência automática leu 'Nome completo' como título, então confirmar a formatação do cabeçalho do PDF; (5) avaliar se o texto da P6 deve ter referências, pois menciona DUA e ensino híbrido; (6) manter só iniciais ou nomes fictícios no PDF público."
+                "titulo_ok": true,
+                "comentario": "Título, resumo (203 palavras) e 3 palavras-chave estão presentes. Ajustes sugeridos: (1) conferir o limite de palavras do resumo e se o modelo exige abstract; (2) o resumo diz que 'os resultados demonstram avanços significativos', o que o portfólio não comprova, então reformular para produções, aprendizagens e competências; (3) o título do Padlet ('Portifólio educacional com Padlet') difere do título da P6; (4) a conferência automática leu 'Nome completo' como título, então confirmar a formatação do cabeçalho do PDF; (5) avaliar se o texto da P6 deve ter referências, pois menciona DUA e ensino híbrido; (6) manter só iniciais ou nomes fictícios no PDF público.",
+                "palavras_chave_ok": true
               },
+              "pontos_fortes": [
+                {
+                  "ps": [
+                    "P1",
+                    "P2"
+                  ],
+                  "texto": "Desafio autêntico, com público e contexto bem descritos, escrito com sensibilidade e vínculo profissional e pessoal."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "texto": "Proposta formativa completa e viável: tempos curtos (20 min), articulação de concreto e digital, papéis claros e avaliação processual sem rankings."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "texto": "Personalização por hiperfoco e perfil de cada aluno no Gem, com regras de tom, tamanho de resposta e orientações por diagnóstico."
+                },
+                {
+                  "ps": [
+                    "P4"
+                  ],
+                  "texto": "Podcast com linguagem acessível para famílias, que estende o apoio para fora da escola e traz um caso concreto de tecnologia assistiva de baixo custo."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Coerência de ferramentas e ideias entre as seis Ps, e declaração de uso de IA em todas."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "texto": "Relato final articulado: aprendizado e dificuldade por entrega, quadro de competências, melhorias específicas e próximos passos."
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (não localizado no Padlet)",
+                "Áudio do podcast no Spotify (P4)",
+                "Funcionamento e acesso público do Gem MultiplicaInclusivo (link na P5)",
+                "Capturas de tela dos testes do Gem (campo em branco no PDF)",
+                "Se a PDF da P5 completo traz algo após a seção 7 (texto truncado)",
+                "Imagens do Padlet e fotos de alunos citadas no roteiro"
+              ],
               "alertas_pre_banca": [
                 {
                   "texto": "O vídeo da P2 não foi localizado no Padlet, embora a P6 diga que foi gravado. Confirmar se existe, está acessível e pode ser mostrado, ou tratar como falha de entrega e não de competência.",
@@ -7355,18 +7362,8 @@
                   "texto": "Links do podcast e do Gem só aparecem dentro dos PDFs, não nos posts, e o título do Padlet difere do título da P6. Conferir se o Padlet final está completo para a banca.",
                   "contatar": "orientador"
                 }
-              ],
-              "nao_verificado": [
-                "Vídeo da P2 (não localizado no Padlet)",
-                "Áudio do podcast no Spotify (P4)",
-                "Funcionamento e acesso público do Gem MultiplicaInclusivo (link na P5)",
-                "Capturas de tela dos testes do Gem (campo em branco no PDF)",
-                "Se a PDF da P5 completo traz algo após a seção 7 (texto truncado)",
-                "Imagens do Padlet e fotos de alunos citadas no roteiro"
               ]
             },
-            "em": "2026-12-09T00:05:17.826Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "hashLeitura": "d8a4012ad46df5b4"
           },
           "leitura": {
