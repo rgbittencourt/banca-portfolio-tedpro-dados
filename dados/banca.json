@@ -6345,7 +6345,188 @@
           "url": "https://padlet.com/joaocms26/tcc-pos-tedpro-joao-carlos-miranda-severiano-6ly2gbfg24ssy67g",
           "nome": "",
           "bloco": 1,
-          "fatos": null,
+          "fatos": {
+            "identificacao": {
+              "nome": "João Carlos Miranda Severiano",
+              "nomeDe": "P6",
+              "matricula": "20261400267",
+              "orientador": "Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "titulo": "Modelo de Design Instrucional Macro com protocolo de diagnóstico organizacional para capacitação EaD em implantações de Sistemas de ERP",
+              "tituloDe": "P6",
+              "tituloPadlet": "TCC Pós TEDPRO — João Carlos Miranda Severiano"
+            },
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 8294,
+                "itens": [
+                  {
+                    "item": "Documento do desafio legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-12-04T02:58:03.092Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 5425,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": false
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-12-04T03:00:58.756Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 16595,
+                "itens": [
+                  {
+                    "item": "Plano de formação legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-12-04T03:01:22.807Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 10314,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Podcast (link ou áudio)",
+                    "ok": false
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-12-04T03:24:20.236Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 18987,
+                "itens": [
+                  {
+                    "item": "Link do agente (Gem)",
+                    "ok": false
+                  },
+                  {
+                    "item": "Documento do agente legível",
+                    "ok": true
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-12-04T03:21:17.277Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 17230,
+                "itens": [
+                  {
+                    "item": "PDF do relato legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-12-04T03:02:14.608Z"
+              }
+            ],
+            "completas": 3,
+            "presentes": 6,
+            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
+            "coerenciaLexical": {
+              "P2": 53,
+              "P3": 61,
+              "P4": 58,
+              "P5": 67,
+              "P6": 64
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "Nome completo: João Carlos Miranda Severiano",
+              "resumo": true,
+              "palavrasResumo": 191,
+              "palavrasChave": [
+                "Design Instrucional Macro",
+                "Sistemas de ERP",
+                "Learning Analytics"
+              ],
+              "abstract": false,
+              "referencias": false
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": false,
+            "alertas": [
+              {
+                "nivel": "medio",
+                "texto": "P2: falta vídeo (link ou arquivo)."
+              },
+              {
+                "nivel": "medio",
+                "texto": "P4: falta podcast (link ou áudio)."
+              },
+              {
+                "nivel": "medio",
+                "texto": "P5: falta link do agente (gem)."
+              },
+              {
+                "nivel": "baixo",
+                "texto": "O título do Padlet (\"TCC Pós TEDPRO — João Carlos Miranda Severiano\") é diferente do título da P6 (\"Modelo de Design Instrucional Macro com protocolo de diagnóstico organizacional \")."
+              }
+            ],
+            "versaoIdent": 3
+          },
           "ordem": 1,
           "aoVivo": null,
           "status": {
@@ -6353,12 +6534,171 @@
             "etapa": "lendo o Padlet e os documentos"
           },
           "analise": null,
-          "leitura": null,
+          "leitura": {
+            "titulo": "TCC Pós TEDPRO — João Carlos Miranda Severiano",
+            "descricao": "Design Instrucional Macro com protocolo de diagnóstico organizacional para capacitação EaD em implantações de Sistemas de ERP\nDiscente: João Carlos Miranda Severiano | Orientador: Prof. Rogério Gonçalves Bittencourt | IFSC Câmpus Florianópolis-Continente",
+            "secoes": [
+              {
+                "titulo": "Sobre mim",
+                "p": "",
+                "extra": "sobre"
+              },
+              {
+                "titulo": "P1",
+                "p": "P1",
+                "extra": ""
+              },
+              {
+                "titulo": "P2",
+                "p": "P2",
+                "extra": ""
+              },
+              {
+                "titulo": "P3",
+                "p": "P3",
+                "extra": ""
+              },
+              {
+                "titulo": "P4",
+                "p": "P4",
+                "extra": ""
+              },
+              {
+                "titulo": "P5",
+                "p": "P5",
+                "extra": ""
+              },
+              {
+                "titulo": "P6",
+                "p": "P6",
+                "extra": ""
+              }
+            ],
+            "totalPosts": 8,
+            "conteudo": {
+              "P1": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P1___Meu_desafio_Joao_Severiano.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 3,
+                    "caracteres": 7997,
+                    "publicadoEm": "2026-12-04T02:58:03.092Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-04T02:58:03.092Z"
+                ],
+                "caracteres": 8294
+              },
+              "P2": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P2___Roteiro_do_video_do_desafio_JOAO_SEVERIANO.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 3,
+                    "caracteres": 5367,
+                    "publicadoEm": "2026-12-04T03:00:58.756Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-04T03:00:58.756Z"
+                ],
+                "caracteres": 5425
+              },
+              "P3": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P3___Modelo_da_proposta_formativa_para_o_seu_desafio_JOAO_SEVERIANO.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 8,
+                    "caracteres": 16517,
+                    "publicadoEm": "2026-12-04T03:01:22.807Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-04T03:01:22.807Z"
+                ],
+                "caracteres": 16595
+              },
+              "P4": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P4_PODCAST_TEDPRO_JOAO_SEVERIANO1.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 6,
+                    "caracteres": 10270,
+                    "publicadoEm": "2026-12-04T03:24:20.236Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-04T03:24:20.236Z"
+                ],
+                "caracteres": 10314
+              },
+              "P5": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P5___Intera__o_com_Agente_de_IA_JOAO_SEVERIANO.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 8,
+                    "caracteres": 18930,
+                    "publicadoEm": "2026-12-04T03:21:17.277Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-04T03:21:17.277Z"
+                ],
+                "caracteres": 18987
+              },
+              "P6": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P6___Modelo_relato_de_experi_ncia_Tedpro_JOAO_SEVERIANO.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 7,
+                    "caracteres": 17164,
+                    "publicadoEm": "2026-12-04T03:02:14.608Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-12-04T03:02:14.608Z"
+                ],
+                "caracteres": 17230
+              }
+            },
+            "extras": {
+              "sobre": "Tecnologo em Informatica para gestão de negocios\nMeu nome é João Carlos Miranda Severiano, atuo profissionalmente como consultor de implantação de sistemas de gestão integrada (ERP) e ingressei na Especialização em Tecnologias para Educação Profissional e Tecnológica (TEDPRO) do Instituto Federal de Santa Catarina (IFSC — Câmpus Florianópolis-Continente). \n Minha principal motivação para realizar esta formação foi a necessidade de superar abordagens meramente instrumentalistas na capacitação corporativa, integrando o Design Instrucional e as tecnologias digitais como dispositivos pedagógicos de mediação e gestão da mudança",
+              "finalizacao": "",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-09T00:03:19.720Z",
+            "origem": "padlet-publico"
+          },
           "criadoEm": "2026-12-09T00:02:57.646Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false
+          "nomeDigitado": false,
+          "erroLeitura": ""
         },
         {
           "id": "52cc5c8ec8",
@@ -6369,8 +6709,8 @@
           "ordem": 2,
           "aoVivo": null,
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-09T00:03:00.822Z"
+            "desde": "2026-12-09T00:03:00.822Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": null,
           "leitura": null,
