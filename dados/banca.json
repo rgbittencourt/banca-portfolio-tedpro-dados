@@ -1836,181 +1836,159 @@
           "nome": "",
           "bloco": 1,
           "fatos": {
-            "identificacao": {
-              "nome": "Denise Carlos de Oliveira",
-              "nomeDe": "P6",
-              "matricula": "20251601181",
-              "orientador": "Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "titulo": "Transformação do curso de pregadores voluntários da Igreja Evangélica Casa de Oração Boanerges em modalidade online",
-              "tituloDe": "P6",
-              "tituloPadlet": "Criação de Curso Online para Pregadores"
-            },
-            "ps": [
-              {
-                "p": "P1",
-                "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 6375,
-                "itens": [
-                  {
-                    "item": "Documento do desafio legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-04T13:04:02.641Z"
-              },
-              {
-                "p": "P2",
-                "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 1,
-                "lidos": 0,
-                "naoLidos": [
-                  {
-                    "nome": "P2.mp4",
-                    "tipo": "vídeo",
-                    "lido": false,
-                    "publicadoEm": "2026-12-04T13:00:39.221Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 102,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": false
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": true
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-04T13:00:39.221Z"
-              },
-              {
-                "p": "P3",
-                "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 7182,
-                "itens": [
-                  {
-                    "item": "Plano de formação legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-04T13:02:32.074Z"
-              },
-              {
-                "p": "P4",
-                "nome": "Podcast",
-                "presente": true,
-                "posts": 1,
-                "lidos": 0,
-                "naoLidos": [
-                  {
-                    "nome": "P4_TEDPRO.mp3",
-                    "tipo": "áudio",
-                    "lido": false,
-                    "publicadoEm": "2026-12-04T13:03:15.545Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 73,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": false
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": true
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-04T13:03:15.545Z"
-              },
-              {
-                "p": "P5",
-                "nome": "Agente de IA",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 22004,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": false
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-04T13:05:15.699Z"
-              },
-              {
-                "p": "P6",
-                "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 16915,
-                "itens": [
-                  {
-                    "item": "PDF do relato legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-06T14:54:09.293Z"
-              }
-            ],
-            "completas": 3,
-            "presentes": 6,
-            "pergunta": "Como podemos transformar um curso presencial para Pregadores Voluntários de uma Igreja Evangélica de São Paulo chamada Casa de Oração Boanerges em um curso online utilizando recursos digitais e um ambiente virtual de aprendizagem?",
-            "coerenciaLexical": {
-              "P2": 0,
-              "P3": 49,
-              "P4": 1,
-              "P5": 61,
-              "P6": 58
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
             },
             "p6": {
-              "temTexto": true,
-              "titulo": "Nome completo: DENISE CARLOS DE OLIVEIRA",
               "resumo": true,
-              "palavrasResumo": 211,
+              "titulo": "Nome completo: DENISE CARLOS DE OLIVEIRA",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": false,
               "palavrasChave": [
                 "Pregadores Voluntários",
                 "Educação Online",
                 "Tecnologias Educacionais"
               ],
-              "abstract": false,
-              "referencias": false
+              "palavrasResumo": 211
             },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": false,
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Documento do desafio legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 6375,
+                "ultimaData": "2026-12-04T13:04:02.641Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
+                "lidos": 0,
+                "links": [],
+                "posts": 1,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "P2.mp4",
+                    "tipo": "vídeo",
+                    "publicadoEm": "2026-12-04T13:00:39.221Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 102,
+                "ultimaData": "2026-12-04T13:00:39.221Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 7182,
+                "ultimaData": "2026-12-04T13:02:32.074Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Podcast (link ou áudio)"
+                  }
+                ],
+                "lidos": 0,
+                "links": [],
+                "posts": 1,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "P4_TEDPRO.mp3",
+                    "tipo": "áudio",
+                    "publicadoEm": "2026-12-04T13:03:15.545Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 73,
+                "ultimaData": "2026-12-04T13:03:15.545Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": false,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 22004,
+                "ultimaData": "2026-12-04T13:05:15.699Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "PDF do relato legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 16915,
+                "ultimaData": "2026-12-06T14:54:09.293Z"
+              }
+            ],
             "alertas": [
               {
                 "nivel": "medio",
@@ -2029,176 +2007,198 @@
                 "texto": "O título do Padlet (\"Criação de Curso Online para Pregadores\") é diferente do título da P6 (\"Transformação do curso de pregadores voluntários da Igreja Evangélica Casa de Or\")."
               }
             ],
-            "versaoIdent": 3
+            "pergunta": "Como podemos transformar um curso presencial para Pregadores Voluntários de uma Igreja Evangélica de São Paulo chamada Casa de Oração Boanerges em um curso online utilizando recursos digitais e um ambiente virtual de aprendizagem?",
+            "completas": 3,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Denise Carlos de Oliveira",
+              "nomeDe": "P6",
+              "titulo": "Transformação do curso de pregadores voluntários da Igreja Evangélica Casa de Oração Boanerges em modalidade online",
+              "tituloDe": "P6",
+              "matricula": "20251601181",
+              "orientador": "Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Criação de Curso Online para Pregadores"
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 0,
+              "P3": 49,
+              "P4": 1,
+              "P5": 61,
+              "P6": 58
+            }
           },
           "ordem": 3,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-09T00:22:19.423Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-09T00:22:38.324Z"
           },
           "analise": null,
           "leitura": {
-            "titulo": "Criação de Curso Online para Pregadores",
-            "descricao": "TCC do Curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "extras": {
+              "sobre": "Você já se perguntou por que alguém escolheria ser “quase” alguma coisa? Pois é, essa pergunta me acompanha há anos: Por que não mudei meu perfil de Quase Teóloga para simplesmente Teóloga? A resposta é mais profunda do que parece.\n\nMeu nome é Denise Carlos de Oliveira. Sou publicitária, atuo há mais de 20 anos com Trade Marketing, Marketing e Merchandising. Mas isso é só uma parte da minha história.\n\nSou mãe da Rebeca (18) e do Pedrinho (7), esposa do presbítero e teólogo Pedro, filha do presbítero João Carlos e da irmã Raquel. Minha caminhada de fé começou na Igreja Presbiteriana Renovada da Vila Campestre, onde permaneci por 29 anos. Depois, passei pela IPB e hoje estou em uma igreja pentecostal clássica chamada Casa de Oração Boanerges, em São Paulo. Lá, sirvo como diaconisa, professora auxiliar na EBD, tesoureira e apoio em tudo que for necessário — jovens, eventos e muito mais.\n\nO nome Quase Teóloga nasceu na faculdade, quando iniciei um blog para compartilhar meus estudos enquanto cursava Teologia na Universidade Presbiteriana Mackenzie. Daí vieram o canal no YouTube e o podcast. Foram oito anos para concluir um curso que deveria durar três — e essa é outra história.\n\nMas por que continuo sendo Quase Teóloga? Porque isso é mais do que um nome: é um propósito. A teologia não tem ponto final. É uma jornada que só termina quando partirmos ou quando Cristo voltar. Nunca existirá um teólogo “100%”, porque a teologia é viva, cheia de nuances, vertentes e desafios. Ela precisa dialogar com o tempo, com a cultura, com as mudanças — e isso exige aprendizado constante.\n\nEntão, sim, eu já sou teóloga. Mas escolhi permanecer Quase Teóloga para lembrar que sempre há mais a aprender.",
+              "semLugar": "",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-09T00:22:37.025Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Sobre mim",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Sobre mim"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               }
             ],
-            "totalPosts": 7,
+            "titulo": "Criação de Curso Online para Pregadores",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-12-04T13:04:02.641Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P1___Meu_desafio__Denise_Carlos_de_Oliveira__docx.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 3,
                     "caracteres": 6036,
                     "publicadoEm": "2026-12-04T13:04:02.641Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-04T13:04:02.641Z"
-                ],
                 "caracteres": 6375
               },
               "P2": {
+                "datas": [
+                  "2026-12-04T13:00:39.221Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "P2.mp4",
                     "tipo": "vídeo",
-                    "lido": false,
                     "publicadoEm": "2026-12-04T13:00:39.221Z"
                   }
-                ],
-                "links": [],
-                "datas": [
-                  "2026-12-04T13:00:39.221Z"
                 ],
                 "caracteres": 102
               },
               "P3": {
+                "datas": [
+                  "2026-12-04T13:02:32.074Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P3___Modelo_da_proposta_formativa_para_o_seu_desafio__1_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 5,
                     "caracteres": 7074,
                     "publicadoEm": "2026-12-04T13:02:32.074Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-04T13:02:32.074Z"
-                ],
                 "caracteres": 7182
               },
               "P4": {
+                "datas": [
+                  "2026-12-04T13:03:15.545Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "P4_TEDPRO.mp3",
                     "tipo": "áudio",
-                    "lido": false,
                     "publicadoEm": "2026-12-04T13:03:15.545Z"
                   }
-                ],
-                "links": [],
-                "datas": [
-                  "2026-12-04T13:03:15.545Z"
                 ],
                 "caracteres": 73
               },
               "P5": {
+                "datas": [
+                  "2026-12-04T13:05:15.699Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P5___DENISE_CARLOS_DE_OLIVEIRA.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 27,
                     "caracteres": 34164,
                     "publicadoEm": "2026-12-04T13:05:15.699Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-04T13:05:15.699Z"
-                ],
                 "caracteres": 22004
               },
               "P6": {
+                "datas": [
+                  "2026-12-06T14:54:09.293Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P6___Relato_de_experi_ncia_Tedpro_Denise_Carlos_de_Oliveira.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 7,
                     "caracteres": 16760,
                     "publicadoEm": "2026-12-06T14:54:09.293Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-06T14:54:09.293Z"
-                ],
                 "caracteres": 16915
               }
             },
-            "extras": {
-              "sobre": "Você já se perguntou por que alguém escolheria ser “quase” alguma coisa? Pois é, essa pergunta me acompanha há anos: Por que não mudei meu perfil de Quase Teóloga para simplesmente Teóloga? A resposta é mais profunda do que parece.\n\nMeu nome é Denise Carlos de Oliveira. Sou publicitária, atuo há mais de 20 anos com Trade Marketing, Marketing e Merchandising. Mas isso é só uma parte da minha história.\n\nSou mãe da Rebeca (18) e do Pedrinho (7), esposa do presbítero e teólogo Pedro, filha do presbítero João Carlos e da irmã Raquel. Minha caminhada de fé começou na Igreja Presbiteriana Renovada da Vila Campestre, onde permaneci por 29 anos. Depois, passei pela IPB e hoje estou em uma igreja pentecostal clássica chamada Casa de Oração Boanerges, em São Paulo. Lá, sirvo como diaconisa, professora auxiliar na EBD, tesoureira e apoio em tudo que for necessário — jovens, eventos e muito mais.\n\nO nome Quase Teóloga nasceu na faculdade, quando iniciei um blog para compartilhar meus estudos enquanto cursava Teologia na Universidade Presbiteriana Mackenzie. Daí vieram o canal no YouTube e o podcast. Foram oito anos para concluir um curso que deveria durar três — e essa é outra história.\n\nMas por que continuo sendo Quase Teóloga? Porque isso é mais do que um nome: é um propósito. A teologia não tem ponto final. É uma jornada que só termina quando partirmos ou quando Cristo voltar. Nunca existirá um teólogo “100%”, porque a teologia é viva, cheia de nuances, vertentes e desafios. Ela precisa dialogar com o tempo, com a cultura, com as mudanças — e isso exige aprendizado constante.\n\nEntão, sim, eu já sou teóloga. Mas escolhi permanecer Quase Teóloga para lembrar que sempre há mais a aprender.",
-              "finalizacao": "",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-09T00:22:37.025Z",
-            "origem": "padlet-publico"
+            "descricao": "TCC do Curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "totalPosts": 7
           },
           "criadoEm": "2026-12-09T00:17:48.577Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "nomeDigitado": false
         },
         {
           "id": "1ac7f5156c",
