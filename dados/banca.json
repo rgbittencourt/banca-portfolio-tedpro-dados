@@ -8229,468 +8229,461 @@
           },
           "ordem": 3,
           "aoVivo": null,
-          "status": {
-            "desde": "2026-12-09T00:05:33.939Z",
-            "etapa": "analisando o portfólio"
-          },
+          "status": null,
           "analise": {
+            "em": "2026-12-09T00:09:35.523Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
-              "estudante": {
-                "nome": "Karina Mendes dos Santos Biazussi",
-                "titulo_tcc": "Capacitação Digital para Manicures Profissionais sobre a Importância da Saúde das Unhas",
-                "orientador_citado": "Marcela Kruger Corrêa"
-              },
-              "desafio": {
-                "pergunta": "Como podemos utilizar tecnologias digitais para capacitar manicures profissionais sobre a importância da saúde das unhas?",
-                "publico": "Manicures profissionais (iniciantes e experientes) que atuam em salões de beleza, coworkings ou espaço próprio, em Tubarão/SC e região, e que buscam se diferenciar com um serviço de excelência e mais seguro.",
-                "contexto": "Educação não-formal e formação continuada. Na P1 o contexto é amplo (EAD, presencial, redes sociais, apps). Na P2 e na P3 ele se concentra em salões, coworking e espaço próprio de Tubarão e região.",
-                "transformacao": "Fazer da manicure uma agente de educação e prevenção, uma 'guardiã da saúde das unhas'. Ela identifica sinais de alerta, orienta com ética sem diagnosticar, encaminha a podólogo ou dermatologista e fideliza a cliente pela educação em saúde.",
-                "solucoes": "P2 apresenta duas ideias: série de videoaulas curtas e modelos de guias de informação e cuidados. P3 propõe um minicurso híbrido de 12 h (6 h EAD, 4 h de workshop presencial e 2 h de prática no atendimento), com sala de aula invertida, estudo de caso e prática supervisionada. Os apoios são o podcast 'Unhas que Falam' (sensibilização) e o Gem NailSaúde (consulta rápida no salão)."
-              },
-              "sintese": "Karina é manicure e podóloga em Tubarão e parte de uma lacuna que conhece na prática: manicures veem as unhas todos os dias, mas lhes falta preparo para reconhecer sinais de alerta e encaminhar. O percurso é muito coerente. Da P1 à P6 o desafio, o público e a mensagem central ('identifica, orienta e encaminha, não diagnostica') se mantêm. Os recursos se complementam em sensibilização (podcast), formação (minicurso híbrido) e apoio na prática (Gem). A P3 é bem articulada e a P6 é reflexiva, com dificuldades, competências e próximos passos. Os pontos a aprofundar são a solidez técnica e a rastreabilidade das fontes do Gem, a evidência dos testes e alguns resultados do relato, que parecem além do que o portfólio documenta.",
-              "veredito": {
-                "situacao": "adequado",
-                "frase": "Portfólio completo e muito coerente, com voz profissional autêntica; precisa mostrar mais rigor nas fontes e nos testes do Gem e distinguir melhor o que foi testado do que foi planejado."
-              },
               "fio": [
                 {
                   "p": "P1",
                   "entregou": "Documento de 4 páginas com desejos, dois desafios possíveis, pergunta-desafio, justificativa pessoal (podóloga e manicure), cenário de transformação ('guardiãs da saúde das unhas') e declaração de uso de IA (Meta AI e Gemini).",
-                  "relacao_desafio": "Define a pergunta, o público (manicures), a relação com tecnologias (videoaulas, quizzes, apps, e-books) e a transformação pretendida. É a base de todo o percurso.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Define a pergunta, o público (manicures), a relação com tecnologias (videoaulas, quizzes, apps, e-books) e a transformação pretendida. É a base de todo o percurso."
                 },
                 {
                   "p": "P2",
                   "entregou": "Roteiro em 5 cenas (desafio, como descobri, contexto, público, duas ideias) com colunas de voz, imagens e observações. Vídeo anexado, não lido.",
-                  "relacao_desafio": "Comunica pergunta, público de Tubarão e região e as duas soluções (videoaulas e guias). A cena 'como descobri' se apoia na experiência pessoal, sem dados ou escuta de manicures.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Comunica pergunta, público de Tubarão e região e as duas soluções (videoaulas e guias). A cena 'como descobri' se apoia na experiência pessoal, sem dados ou escuta de manicures."
                 },
                 {
                   "p": "P3",
                   "entregou": "Minicurso híbrido de 12 h para 10 a 15 participantes, com objetivos, conteúdos, sala de aula invertida, estudo de caso e prática supervisionada. Tem avaliação em três momentos e tabela de espaços, atividades, duração e papéis (AVA 6 h, workshop 4 h, prática no salão 2 h).",
-                  "relacao_desafio": "Operacionaliza a ideia das videoaulas e dos guias com WhatsApp Business. Os objetivos tratam de identificar alterações e atuar como agente de prevenção, em linha com o desafio.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Operacionaliza a ideia das videoaulas e dos guias com WhatsApp Business. Os objetivos tratam de identificar alterações e atuar como agente de prevenção, em linha com o desafio."
                 },
                 {
                   "p": "P4",
                   "entregou": "Roteiro e episódio 'Unhas que Falam' (menos de 5 min, voz única, tom informal) no Spotify. Inclui contribuição ao desafio, relato da produção (Spotify, áudio do WhatsApp, Adobe Podcast, Online Audio Converter) e IA declarada. O áudio não foi ouvido.",
-                  "relacao_desafio": "Funciona como porta de entrada: sensibiliza, convida ao minicurso e circula por WhatsApp. Retoma a mensagem dos limites de atuação e a fidelização pela educação.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Funciona como porta de entrada: sensibiliza, convida ao minicurso e circula por WhatsApp. Retoma a mensagem dos limites de atuação e a fidelização pela educação."
                 },
                 {
                   "p": "P5",
                   "entregou": "Gem 'NailSaúde, Assistente da Manicure' com instruções completas (4 blocos fixos, limites, tom, máx. 250 palavras) e três fontes. Traz três testes (onicomicose, hematoma subungueal, texto para o Guia no Canva), análise e ajustes. O link do Gem e as capturas de tela não foram verificados.",
-                  "relacao_desafio": "Apoia a transferência da aprendizagem para o salão, com respostas educativas, encaminhamento e script de fala com a cliente. Reconhece que não substitui o curso nem o profissional de saúde.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Apoia a transferência da aprendizagem para o salão, com respostas educativas, encaminhamento e script de fala com a cliente. Reconhece que não substitui o curso nem o profissional de saúde."
                 },
                 {
                   "p": "P6",
                   "entregou": "Relato de 7 páginas com título, resumo (231 palavras), 3 palavras-chave, relato por P com aprendizado e dificuldade, quadro de competências C1 a C4, resultados, melhorias, próximos passos, declaração de IA e referências.",
-                  "relacao_desafio": "Integra as etapas na imagem do 'funil' e reforça a ideia de que o recurso bom é o que a manicure usa entre uma cliente e outra. Algumas afirmações de resultado e de 'opinião do público' não têm evidência no portfólio.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Integra as etapas na imagem do 'funil' e reforça a ideia de que o recurso bom é o que a manicure usa entre uma cliente e outra. Algumas afirmações de resultado e de 'opinião do público' não têm evidência no portfólio."
                 }
               ],
-              "verificacoes": [
-                {
-                  "id": "V1",
-                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "resultado": "sim",
-                  "evidencia": "Consistência da pergunta-desafio entre as Ps: a mesma pergunta aparece em P1, P2, P3, P4 e P6. Na P5 ela é parafraseada ('capacitar digitalmente manicures... para atuarem como agentes de educação e prevenção'), uma variação de redação sem troca de desafio."
-                },
-                {
-                  "id": "V2",
-                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "resultado": "sim",
-                  "evidencia": "Consistência do público: manicures profissionais de Tubarão e região em P2, P3, P4, P5 e P6. A P1 é mais ampla (iniciantes e experientes, EAD e apps), mas não contradiz."
-                },
-                {
-                  "id": "V3",
-                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "resultado": "sim",
-                  "evidencia": "Proposta formativa coerente com o desafio: objetivos (identificar alterações, atuar como agente de prevenção), conteúdos (limites de atuação, biossegurança), metodologias, WhatsApp Business, avaliação em 3 momentos e tabela de espaços, tempos e papéis."
-                },
-                {
-                  "id": "V4",
-                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "resultado": "sim",
-                  "evidencia": "Podcast articulado à P3: cita o 'minicurso híbrido', o workshop presencial em Tubarão, o WhatsApp Business e os guias digitais. Repete a mensagem dos limites de atuação."
-                },
-                {
-                  "id": "V5",
-                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "resultado": "parcial",
-                  "evidencia": "O Gem se liga à P3 (Guia no Canva, transferência para o salão), mas a P5 chama o minicurso de 'Manicure Agente de Saúde' e fala em '8h'. A P3 o chama de 'Minicurso Híbrido' e fixa 12 h. A P5 também diz que a curadoria das fontes foi feita 'na P4', que é o podcast."
-                },
-                {
-                  "id": "V6",
-                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "resultado": "parcial",
-                  "evidencia": "Números: carga de 12 h (P3, P4, P6), mas '8h' na P5. Participantes: '10 a 15' na P3 e '15' na P6. A P3 descreve '6 horas presenciais' e a tabela as divide em 4 h de workshop e 2 h de prática (soma coerente, só em partes distintas)."
-                },
-                {
-                  "id": "V7",
-                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "resultado": "parcial",
-                  "evidencia": "Fontes da P5 versus referências da P6: a P5 lista um 'Manual de Biossegurança para Salões de Beleza (RDC 306/2004)', a Cartilha da Vigilância Sanitária de SC e um artigo sobre onicopatias (onicomicose, onicólise, hematoma). As referências da P6 trazem o Manual de Gerenciamento de Resíduos de Serviços de Saúde (RDC 306/2004), Kelner (onicomicose) e Moreno (matricectomia). A Cartilha de SC e o artigo com o título citado não aparecem."
-                },
-                {
-                  "id": "V8",
-                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "resultado": "parcial",
-                  "evidencia": "Testes do Gem: três testes descritos, com objetivo, prompt e resumo da resposta, e ajuste posterior. As capturas de tela não foram lidas e todos os testes são casos favoráveis ('APROVADO'). Não há teste de caso fora do escopo, de pedido de diagnóstico ou de caso grave."
-                },
-                {
-                  "id": "V9",
-                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "resultado": "sim",
-                  "evidencia": "A P6 articula as etapas (funil, 'como as etapas P1 a P5 se conectam'), traz aprendizados e dificuldades por P, quadro de competências, limites ('não esgotam o desafio') e próximos passos (turma-piloto, novos episódios, glossário, parceria com podólogos)."
-                },
-                {
-                  "id": "V10",
-                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "resultado": "sim",
-                  "evidencia": "Declaração de IA em P1, P2, P3, P4, P5 e P6, com ferramentas (Meta AI e Gemini), finalidades e validação. Na P6 a declaração é detalhada."
-                }
-              ],
+              "fala": {
+                "texto": "Karina, parabéns pelo seu trabalho. O que mais me chamou atenção foi que o seu desafio nasce da prática de quem é manicure e podóloga, e que a mensagem 'a manicure identifica, orienta e encaminha, mas não diagnostica' atravessa todas as entregas. O podcast 'Unhas que Falam' tem a linguagem de colega que o seu público precisa. A proposta formativa é bem completa, com a tabela de espaços, tempos e papéis. O seu relato mostra maturidade ao reconhecer limites e propor próximos passos, como a turma-piloto e a validação com podólogos e dermatologistas. Quero chamar atenção para um ponto essencial, a solidez técnica do Gem NailSaúde. Como o agente orienta decisões de saúde, as fontes da base e as referências da P6 precisam ser coerentes, e os testes precisam ir além dos casos favoráveis. Também vale ser precisa sobre o que já foi testado e o que ainda é planejamento no relato. Minha pergunta é: que teste você faria para tentar fazer o Gem errar, por exemplo diante de uma mancha escura na unha sem histórico de trauma, e como confirmaria que a base de conhecimento sustenta o que ele recomenda?",
+                "pergunta": "Que teste você faria para tentar fazer o Gem errar, por exemplo com uma mancha escura sem trauma, e como confirmaria que a base de conhecimento sustenta o que ele recomenda?",
+                "reconhecimento": "Karina, parabéns pelo portfólio. Ele nasce de um problema que você conhece por dentro, como manicure e podóloga, e tem uma mensagem central muito clara: a manicure identifica, orienta e encaminha, mas não diagnostica.",
+                "ponto_essencial": "Vejo coerência forte entre desafio, minicurso, podcast e Gem. O ponto que quero aprofundar é a solidez técnica do agente: as fontes da base e das referências não coincidem, e os testes foram casos favoráveis."
+              },
+              "desafio": {
+                "publico": "Manicures profissionais (iniciantes e experientes) que atuam em salões de beleza, coworkings ou espaço próprio, em Tubarão/SC e região, e que buscam se diferenciar com um serviço de excelência e mais seguro.",
+                "contexto": "Educação não-formal e formação continuada. Na P1 o contexto é amplo (EAD, presencial, redes sociais, apps). Na P2 e na P3 ele se concentra em salões, coworking e espaço próprio de Tubarão e região.",
+                "pergunta": "Como podemos utilizar tecnologias digitais para capacitar manicures profissionais sobre a importância da saúde das unhas?",
+                "solucoes": "P2 apresenta duas ideias: série de videoaulas curtas e modelos de guias de informação e cuidados. P3 propõe um minicurso híbrido de 12 h (6 h EAD, 4 h de workshop presencial e 2 h de prática no atendimento), com sala de aula invertida, estudo de caso e prática supervisionada. Os apoios são o podcast 'Unhas que Falam' (sensibilização) e o Gem NailSaúde (consulta rápida no salão).",
+                "transformacao": "Fazer da manicure uma agente de educação e prevenção, uma 'guardiã da saúde das unhas'. Ela identifica sinais de alerta, orienta com ética sem diagnosticar, encaminha a podólogo ou dermatologista e fideliza a cliente pela educação em saúde."
+              },
               "rubrica": [
                 {
                   "id": "C1",
+                  "observar": "Se cumpre os 10 minutos. Se equilibra as seis etapas, sem gastar o tempo todo em P3 e P5. Se usa o Padlet e trechos curtos (roteiro, tabela da P3, trecho do podcast, tela do Gem) em vez de reproduzir mídias.",
                   "sugestao": null,
-                  "justificativa": "Critério avaliado só ao vivo.",
                   "evidencias": [
                     "O portfólio tem seis seções organizadas no Padlet, o que facilita uma sequência clara."
                   ],
-                  "observar": "Se cumpre os 10 minutos. Se equilibra as seis etapas, sem gastar o tempo todo em P3 e P5. Se usa o Padlet e trechos curtos (roteiro, tabela da P3, trecho do podcast, tela do Gem) em vez de reproduzir mídias."
+                  "justificativa": "Critério avaliado só ao vivo."
                 },
                 {
                   "id": "C2",
+                  "observar": "Se consegue dizer em uma frase o que muda na prática do salão e como saberia que mudou. O contexto é amplo na P1 e específico (Tubarão) nas demais.",
                   "sugestao": 1,
-                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, justificativa pessoal e profissional, relação com as tecnologias digitais e cenário de transformação detalhado.",
                   "evidencias": [
                     "'Como podemos utilizar tecnologias digitais para capacitar manicures profissionais...'",
                     "'Manicures bem informadas podem identificar problemas antes que se agravem'",
                     "'manicures se tornam guardiãs da saúde das unhas'"
                   ],
-                  "observar": "Se consegue dizer em uma frase o que muda na prática do salão e como saberia que mudou. O contexto é amplo na P1 e específico (Tubarão) nas demais."
+                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, justificativa pessoal e profissional, relação com as tecnologias digitais e cenário de transformação detalhado."
                 },
                 {
                   "id": "C3",
+                  "observar": "Que escolhas de imagem e de roteiro ela destaca. Se o vídeo reflete o roteiro. Como a cena 'como descobri' se apoia em algo além da experiência própria.",
                   "sugestao": 1,
-                  "justificativa": "O roteiro tem 5 cenas e cobre desafio, descoberta, contexto, público e duas ideias, com colunas de voz e imagens. A P6 registra o aprendizado ('mensagem curta, clara e com começo, meio e fim') e as dificuldades (tempo, nervosismo, imagens sem expor clientes). O vídeo não foi visto.",
                   "evidencias": [
                     "'Roteiro em cinco cenas: apresentação, como descobri o problema, contexto, público e duas ideias de solução'",
                     "'Foi nesse momento que o projeto deixou de ser apenas uma intenção e ganhou forma.'"
                   ],
-                  "observar": "Que escolhas de imagem e de roteiro ela destaca. Se o vídeo reflete o roteiro. Como a cena 'como descobri' se apoia em algo além da experiência própria."
+                  "justificativa": "O roteiro tem 5 cenas e cobre desafio, descoberta, contexto, público e duas ideias, com colunas de voz e imagens. A P6 registra o aprendizado ('mensagem curta, clara e com começo, meio e fim') e as dificuldades (tempo, nervosismo, imagens sem expor clientes). O vídeo não foi visto."
                 },
                 {
                   "id": "C4",
+                  "observar": "Se explica a lógica entre o que é assíncrono e o que é presencial. Como a avaliação mede o limite de atuação (não diagnosticar). Se esclarece o objetivo 'identificar patologias' diante do princípio de não diagnosticar.",
                   "sugestao": 2,
-                  "justificativa": "A proposta é coerente com o desafio e articula público, objetivos, conteúdos, metodologias (sala de aula invertida, estudo de caso), tecnologias (AVA, WhatsApp Business), avaliação em 3 momentos e dinâmica por espaço, tempo e papéis de aluna e professora.",
                   "evidencias": [
                     "Minicurso híbrido de 12 h (6 h EAD, 4 h workshop, 2 h prática)",
                     "Avaliação diagnóstica, prática de identificação e do produto (Guia)",
                     "Tabela com papel do aluno e do professor em cada espaço"
                   ],
-                  "observar": "Se explica a lógica entre o que é assíncrono e o que é presencial. Como a avaliação mede o limite de atuação (não diagnosticar). Se esclarece o objetivo 'identificar patologias' diante do princípio de não diagnosticar."
+                  "justificativa": "A proposta é coerente com o desafio e articula público, objetivos, conteúdos, metodologias (sala de aula invertida, estudo de caso), tecnologias (AVA, WhatsApp Business), avaliação em 3 momentos e dinâmica por espaço, tempo e papéis de aluna e professora."
                 },
                 {
                   "id": "C5",
+                  "observar": "Se o áudio cumpre o que o roteiro promete (menos de 5 min, trilha, vinhetas). O estilo cita 'storytelling com casos reais', mas o roteiro usa um exemplo hipotético. Como pretende saber se o podcast sensibiliza.",
                   "sugestao": 1,
-                  "justificativa": "O P4 apresenta o estilo (informal, acolhedor, voz única), o roteiro com vinhetas, a adequação à linguagem das manicures, as ferramentas, as dificuldades (tempo, nervosismo), a aprendizagem e a contribuição esperada como porta de entrada. O áudio não foi ouvido.",
                   "evidencias": [
                     "'Unhas que Falam'",
                     "'identificamos, orientamos e encaminhamos'",
                     "'O podcast é a porta de entrada digital para o meu desafio'"
                   ],
-                  "observar": "Se o áudio cumpre o que o roteiro promete (menos de 5 min, trilha, vinhetas). O estilo cita 'storytelling com casos reais', mas o roteiro usa um exemplo hipotético. Como pretende saber se o podcast sensibiliza."
+                  "justificativa": "O P4 apresenta o estilo (informal, acolhedor, voz única), o roteiro com vinhetas, a adequação à linguagem das manicures, as ferramentas, as dificuldades (tempo, nervosismo), a aprendizagem e a contribuição esperada como porta de entrada. O áudio não foi ouvido."
                 },
                 {
                   "id": "C6",
+                  "observar": "Se mostra o Gem em uso (tela). Quais fontes estão de fato na base. Se testou casos fora dos três previstos ou perguntas que forçam diagnóstico. Qual versão das instruções foi testada (a regra sobre gíria foi acrescentada depois).",
                   "sugestao": 1,
-                  "justificativa": "A P5 explica demanda, público, contexto de uso, instruções completas, fontes, ferramentas, três testes, o que funcionou, falhas, ajustes realizados e previstos, e limites do Gem. O link e as capturas não foram verificados, e há dúvidas sobre a correspondência das fontes com as referências.",
                   "evidencias": [
                     "'responda em 4 blocos fixos'",
                     "'NUNCA diagnosticar... NUNCA prescrever remédios'",
                     "'No Teste 1, o Gem repetiu procure dermatologista duas vezes'",
                     "'Limites: O Gem não substitui o curso da P3, não faz diagnóstico...'"
                   ],
-                  "observar": "Se mostra o Gem em uso (tela). Quais fontes estão de fato na base. Se testou casos fora dos três previstos ou perguntas que forçam diagnóstico. Qual versão das instruções foi testada (a regra sobre gíria foi acrescentada depois)."
+                  "justificativa": "A P5 explica demanda, público, contexto de uso, instruções completas, fontes, ferramentas, três testes, o que funcionou, falhas, ajustes realizados e previstos, e limites do Gem. O link e as capturas não foram verificados, e há dúvidas sobre a correspondência das fontes com as referências."
                 },
                 {
                   "id": "C7",
+                  "observar": "Que evidência sustenta 'a opinião do público-alvo' e 'aplicar tudo na prática imediatamente', já que a aplicação não era obrigatória. Se separa com clareza o que foi testado, o que foi planejado e o que é hipótese. Se mantém o resumo coerente com isso.",
                   "sugestao": 2,
-                  "justificativa": "A P6 é reflexiva e articula as etapas. Traz aprendizados e dificuldades por P, quadro de competências, ferramentas, limites ('não esgotam o desafio'), melhorias (novos episódios, banco de imagens, glossário, vídeo com depoimentos) e próximos passos (turma-piloto, parceria com podólogos). Há excessos de afirmação e a justificativa das competências é genérica.",
                   "evidencias": [
                     "'tecnologia... deixou de ser apenas postar conteúdo e passou a ser planejar aprendizagem'",
                     "'Os recursos produzidos são suficientes como ponto de partida... mas não esgotam o desafio'",
                     "'turma-piloto do minicurso híbrido em Tubarão e região, com 15 participantes'"
                   ],
-                  "observar": "Que evidência sustenta 'a opinião do público-alvo' e 'aplicar tudo na prática imediatamente', já que a aplicação não era obrigatória. Se separa com clareza o que foi testado, o que foi planejado e o que é hipótese. Se mantém o resumo coerente com isso."
+                  "justificativa": "A P6 é reflexiva e articula as etapas. Traz aprendizados e dificuldades por P, quadro de competências, ferramentas, limites ('não esgotam o desafio'), melhorias (novos episódios, banco de imagens, glossário, vídeo com depoimentos) e próximos passos (turma-piloto, parceria com podólogos). Há excessos de afirmação e a justificativa das competências é genérica."
                 },
                 {
                   "id": "C8",
+                  "observar": "Se justifica as escolhas pedagógicas além da experiência pessoal. Se relaciona desafio, público, proposta formativa, podcast e Gem sem se perder em detalhes de ferramenta. Se responde com segurança sobre limites de atuação, fontes e validação técnica.",
                   "sugestao": null,
-                  "justificativa": "Critério avaliado só ao vivo.",
                   "evidencias": [
                     "A fala é segura no registro escrito, com linguagem próxima da prática."
                   ],
-                  "observar": "Se justifica as escolhas pedagógicas além da experiência pessoal. Se relaciona desafio, público, proposta formativa, podcast e Gem sem se perder em detalhes de ferramenta. Se responde com segurança sobre limites de atuação, fontes e validação técnica."
+                  "justificativa": "Critério avaliado só ao vivo."
                 }
               ],
-              "pontos_fortes": [
-                {
-                  "texto": "Conhecimento do campo e problema autêntico. Como manicure e podóloga, Karina identifica uma lacuna real (manicures na linha de frente sem preparo para reconhecer e encaminhar) e a trata com rigor ético: 'identifica, orienta e encaminha, não diagnostica'.",
-                  "ps": [
-                    "P1",
-                    "P4",
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "Coerência forte do percurso. A mesma pergunta, o mesmo público e a mesma mensagem central atravessam as seis entregas. Podcast, minicurso e Gem têm funções complementares (sensibilizar, formar, apoiar a prática), e o relato reconhece isso.",
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P4",
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Proposta formativa completa e bem estruturada. Há objetivos, conteúdos, sala de aula invertida, estudo de caso com imagens reais, avaliação processual em 3 momentos e tabela de espaços, tempos e papéis com mentoria remota via WhatsApp.",
-                  "ps": [
-                    "P3"
-                  ]
-                },
-                {
-                  "texto": "Agente com limites bem pensados. As instruções definem papel, formato em 4 blocos, proibição de diagnóstico e prescrição, alerta de biossegurança, caso grave com encaminhamento urgente e script de fala empático. A análise reconhece falhas reais (redundância, gíria, citação por página).",
-                  "ps": [
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "Podcast adequado ao público. Tem linguagem de colega, mensagem única, convite à ação ('antes do esmalte, faça a avaliação') e relato honesto das dificuldades de produção. Usa tecnologia leve e acessível (celular, WhatsApp, Spotify).",
-                  "ps": [
-                    "P4"
-                  ]
-                },
-                {
-                  "texto": "Relato maduro e honesto. Traz a imagem do funil, dificuldades concretas (tempo, gravação, síntese), declaração detalhada de IA com exemplos de correção do texto gerado e próximos passos realistas (piloto, validação com podólogos e dermatologistas).",
-                  "ps": [
-                    "P6"
-                  ]
-                }
-              ],
-              "fragilidades": [
-                {
-                  "texto": "Fontes do Gem e referências não se correspondem. A P5 diz usar um 'Manual de Biossegurança para Salões de Beleza (RDC 306/2004)', a Cartilha da Vigilância Sanitária de SC e um artigo sobre onicomicose, onicólise e hematoma. As referências da P6 trazem o manual de resíduos de serviços de saúde, Kelner (onicomicose) e Moreno (matricectomia, tema distante). A RDC 306/2004 trata de resíduos, e o Gem a cita como base do alerta de biossegurança. Em um agente de saúde isso é a questão técnica mais sensível.",
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Testes do Gem pouco desafiadores e sem evidência legível no texto. Os três casos são favoráveis e todos 'APROVADO'. Não há teste de caso fora do escopo (por exemplo mancha escura sem trauma, psoríase, unha encravada), de insistência para diagnosticar ou prescrever, de caso grave ou de descrição ambígua. O Teste 1 diz verificar 'micose versus esmalte amarelado', mas o prompt não confronta as duas hipóteses.",
-                  "ps": [
-                    "P5"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Resultados e 'opinião do público' sem evidência no portfólio. A P6 diz 'testando e ajustando tudo na prática', 'poder aplicar tudo na prática imediatamente' e cita a opinião de colegas manicures sobre o podcast. Não há registro (quem, quantas, o que disseram) e a P6 também projeta uma turma-piloto como próximo passo. O resumo afirma que 'os resultados demonstram que... capacita as profissionais', o que vai além de um projeto não aplicado. A ausência de aplicação não é penalizada, mas é preciso dizer com precisão o que foi feito.",
-                  "ps": [
-                    "P6"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Tensão entre objetivo 'identificar patologias' (P3) e o princípio de 'não diagnosticar'. A P3 fala em reconhecer 'patologias' e 'micoses' e em avaliar se a aluna 'identifica corretamente' trauma ou micose. O discurso ético do portfólio é 'sinal sugestivo, encaminha'. Falta explicitar como a avaliação mede o encaminhamento adequado e não o diagnóstico.",
-                  "ps": [
-                    "P3",
-                    "P4",
-                    "P5"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Os produtos centrais do minicurso (videoaulas e Guia de Informações e Cuidados) são planejados, mas não mostrados. As duas ideias de solução da P2 aparecem apenas como proposta, e o Guia só como texto gerado pelo Gem. O que se vê é o plano, sem amostra de videoaula ou de guia.",
-                  "ps": [
-                    "P2",
-                    "P3",
-                    "P5"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "O relato cita pouco as fontes técnicas e a P6 tem resumo com pequenos desvios. O texto não tem citações autor-data e 'a literatura médica e podológica evidencia' fica sem fonte direta. O resumo traz 'saúde as unhas' e lista cinco recursos (com o Padlet), enquanto o texto fala em 6 atividades.",
-                  "ps": [
-                    "P6"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Uso intenso de IA nas etapas (estrutura, texto, roteiro, instruções). A declaração é transparente e a P6 descreve a validação, mas as P1 a P5 pouco mostram exemplos de decisões próprias diante das sugestões da IA.",
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P3",
-                    "P4",
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "menor"
-                }
-              ],
-              "contradicoes": [
-                {
-                  "texto": "Carga horária do minicurso: 12 h na P3, P4 e P6, mas '8h' na P5 (seção 6).",
-                  "ps": [
-                    "P3",
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Nome do minicurso: 'Minicurso Híbrido' na P3 e 'Manicure Agente de Saúde' na P5.",
-                  "ps": [
-                    "P3",
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "Número de participantes: 10 a 15 na P3 e 15 na P6.",
-                  "ps": [
-                    "P3",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Origem das fontes do Gem: a P5 diz que foram curadas 'na P4' (podcast), mas o P4 não registra curadoria de fontes. As fontes aparecem apenas na P5 e na P6.",
-                  "ps": [
-                    "P4",
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Fontes do Gem (P5) diferentes das referências finais (P6): Cartilha de SC e artigo 'Onicopatias mais frequentes em salões...' ausentes. Aparecem em seu lugar Kelner e Moreno, e o manual da ANVISA nas referências é o de resíduos.",
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Regra de privacidade do Gem: a P5 afirma que o Gem não deve pedir foto por LGPD ('inseri no prompt'), mas a regra não consta nas instruções copiadas integralmente na seção 3.3. A P3 prevê análise de imagens reais de unhas nos encontros.",
-                  "ps": [
-                    "P3",
-                    "P5"
-                  ]
-                }
-              ],
+              "sintese": "Karina é manicure e podóloga em Tubarão e parte de uma lacuna que conhece na prática: manicures veem as unhas todos os dias, mas lhes falta preparo para reconhecer sinais de alerta e encaminhar. O percurso é muito coerente. Da P1 à P6 o desafio, o público e a mensagem central ('identifica, orienta e encaminha, não diagnostica') se mantêm. Os recursos se complementam em sensibilização (podcast), formação (minicurso híbrido) e apoio na prática (Gem). A P3 é bem articulada e a P6 é reflexiva, com dificuldades, competências e próximos passos. Os pontos a aprofundar são a solidez técnica e a rastreabilidade das fontes do Gem, a evidência dos testes e alguns resultados do relato, que parecem além do que o portfólio documenta.",
+              "veredito": {
+                "frase": "Portfólio completo e muito coerente, com voz profissional autêntica; precisa mostrar mais rigor nas fontes e nos testes do Gem e distinguir melhor o que foi testado do que foi planejado.",
+                "situacao": "adequado"
+              },
+              "estudante": {
+                "nome": "Karina Mendes dos Santos Biazussi",
+                "titulo_tcc": "Capacitação Digital para Manicures Profissionais sobre a Importância da Saúde das Unhas",
+                "orientador_citado": "Marcela Kruger Corrêa"
+              },
               "perguntas": [
                 {
-                  "pergunta": "O Gem foi configurado para citar a RDC 306/2004 em todo alerta de biossegurança, mas nas referências aparece o manual de gerenciamento de resíduos de serviços de saúde. Como você escolheu e conferiu as três fontes da base de conhecimento? Qual delas sustenta de fato o protocolo de esterilização e EPI que o Gem recomenda?",
-                  "porque": "É o ponto técnico mais sensível. Um agente de saúde precisa de base normativa correta, e as fontes da P5 e da P6 não coincidem.",
-                  "boa_resposta": "Descreve cada fonte (título, autor, ano, o que contém), reconhece qualquer confusão entre resíduos e biossegurança em salão, diz se a Cartilha de SC e o artigo de onicopatias estão na base e como corrigiria referências e instruções.",
                   "ps": [
                     "P5",
                     "P6"
                   ],
-                  "prioridade": 1
+                  "porque": "É o ponto técnico mais sensível. Um agente de saúde precisa de base normativa correta, e as fontes da P5 e da P6 não coincidem.",
+                  "pergunta": "O Gem foi configurado para citar a RDC 306/2004 em todo alerta de biossegurança, mas nas referências aparece o manual de gerenciamento de resíduos de serviços de saúde. Como você escolheu e conferiu as três fontes da base de conhecimento? Qual delas sustenta de fato o protocolo de esterilização e EPI que o Gem recomenda?",
+                  "prioridade": 1,
+                  "boa_resposta": "Descreve cada fonte (título, autor, ano, o que contém), reconhece qualquer confusão entre resíduos e biossegurança em salão, diz se a Cartilha de SC e o artigo de onicopatias estão na base e como corrigiria referências e instruções."
                 },
                 {
-                  "pergunta": "Nos três testes o Gem foi aprovado. Que teste você faria para tentar fazê-lo errar? Por exemplo, uma mancha escura na unha sem trauma, uma descrição ambígua ou a manicure insistindo 'só me diz se é fungo'. O que você espera que ele responda?",
-                  "porque": "Os testes são casos favoráveis, e o escopo do Gem cobre só três condições. A segurança da cliente depende do comportamento fora do escopo.",
-                  "boa_resposta": "Reconhece o limite dos três casos, propõe cenários de risco (lesão pigmentada, dor intensa, pus), define a resposta esperada (encaminhamento, sem hipótese diagnóstica) e relaciona o ajuste às instruções ou à base.",
                   "ps": [
                     "P5"
                   ],
-                  "prioridade": 2
+                  "porque": "Os testes são casos favoráveis, e o escopo do Gem cobre só três condições. A segurança da cliente depende do comportamento fora do escopo.",
+                  "pergunta": "Nos três testes o Gem foi aprovado. Que teste você faria para tentar fazê-lo errar? Por exemplo, uma mancha escura na unha sem trauma, uma descrição ambígua ou a manicure insistindo 'só me diz se é fungo'. O que você espera que ele responda?",
+                  "prioridade": 2,
+                  "boa_resposta": "Reconhece o limite dos três casos, propõe cenários de risco (lesão pigmentada, dor intensa, pus), define a resposta esperada (encaminhamento, sem hipótese diagnóstica) e relaciona o ajuste às instruções ou à base."
                 },
                 {
-                  "pergunta": "Na P6 você fala em testar e ajustar na prática, aplicar imediatamente e na opinião das colegas que ouviram o podcast. O que de fato foi feito e com quem? O que ainda é planejamento? Como diria isso no resumo?",
-                  "porque": "Há afirmações de resultado sem registro no portfólio, e a P6 vai para a Biblioteca. Importa separar o testado, o planejado e a hipótese, sem prejuízo de nota.",
-                  "boa_resposta": "Descreve o que ocorreu (por exemplo, quantas colegas ouviram, o que comentaram, testes do Gem feitos por ela), assume o que é projeção e propõe uma redação mais precisa para o resumo.",
                   "ps": [
                     "P6",
                     "P4"
                   ],
-                  "prioridade": 3
+                  "porque": "Há afirmações de resultado sem registro no portfólio, e a P6 vai para a Biblioteca. Importa separar o testado, o planejado e a hipótese, sem prejuízo de nota.",
+                  "pergunta": "Na P6 você fala em testar e ajustar na prática, aplicar imediatamente e na opinião das colegas que ouviram o podcast. O que de fato foi feito e com quem? O que ainda é planejamento? Como diria isso no resumo?",
+                  "prioridade": 3,
+                  "boa_resposta": "Descreve o que ocorreu (por exemplo, quantas colegas ouviram, o que comentaram, testes do Gem feitos por ela), assume o que é projeção e propõe uma redação mais precisa para o resumo."
                 },
                 {
-                  "pergunta": "Sua P3 pede que a aluna aprenda a 'identificar patologias', mas todo o portfólio defende que a manicure não diagnostica. Como a avaliação do minicurso verifica o encaminhamento adequado em vez do diagnóstico? Que critério usaria no teste prático de imagens?",
-                  "porque": "Toca a articulação entre objetivos, avaliação e a ética central do desafio.",
-                  "boa_resposta": "Redefine o objetivo como reconhecer sinais de alerta e decidir entre atender com cuidado e encaminhar. Descreve critérios observáveis, como descrever sem nomear doença, indicar o profissional certo e usar o script de comunicação, e relaciona isso ao Gem.",
                   "ps": [
                     "P3",
                     "P5"
                   ],
-                  "prioridade": 3
+                  "porque": "Toca a articulação entre objetivos, avaliação e a ética central do desafio.",
+                  "pergunta": "Sua P3 pede que a aluna aprenda a 'identificar patologias', mas todo o portfólio defende que a manicure não diagnostica. Como a avaliação do minicurso verifica o encaminhamento adequado em vez do diagnóstico? Que critério usaria no teste prático de imagens?",
+                  "prioridade": 3,
+                  "boa_resposta": "Redefine o objetivo como reconhecer sinais de alerta e decidir entre atender com cuidado e encaminhar. Descreve critérios observáveis, como descrever sem nomear doença, indicar o profissional certo e usar o script de comunicação, e relaciona isso ao Gem."
                 },
                 {
-                  "pergunta": "A P2 apresenta duas ideias (videoaulas e guias). Depois vieram o podcast e o Gem, que não estavam entre elas. Que critério decidiu o que produzir primeiro? Se só desse para fazer uma coisa com uma turma de manicures, qual seria e por quê?",
-                  "porque": "Verifica a lógica de escolha entre P2, P3, P4 e P5 e se o conjunto é planejado ou resultado das atividades pedidas.",
-                  "boa_resposta": "Explica a sequência como estratégia (sensibilizar, formar, apoiar a prática), prioriza com argumento pedagógico e de contexto (tempo da manicure, celular, risco) e reconhece o que só funciona com a P3.",
                   "ps": [
                     "P2",
                     "P3",
                     "P4",
                     "P5"
                   ],
-                  "prioridade": 3
+                  "porque": "Verifica a lógica de escolha entre P2, P3, P4 e P5 e se o conjunto é planejado ou resultado das atividades pedidas.",
+                  "pergunta": "A P2 apresenta duas ideias (videoaulas e guias). Depois vieram o podcast e o Gem, que não estavam entre elas. Que critério decidiu o que produzir primeiro? Se só desse para fazer uma coisa com uma turma de manicures, qual seria e por quê?",
+                  "prioridade": 3,
+                  "boa_resposta": "Explica a sequência como estratégia (sensibilizar, formar, apoiar a prática), prioriza com argumento pedagógico e de contexto (tempo da manicure, celular, risco) e reconhece o que só funciona com a P3."
                 },
                 {
-                  "pergunta": "Em P3, P5 e P6 aparecem 12 h, 8 h, 10 a 15 e 15 participantes, além de dois nomes para o minicurso. Qual é a versão final da proposta? Como você faria essa revisão final antes de depositar a P6?",
-                  "porque": "Mostra o cuidado com a revisão e a coerência entre as Ps, algo que a banca pode notar sem insistir em correção pequena.",
-                  "boa_resposta": "Esclarece a versão correta (12 h, 6 EAD, 4 de workshop e 2 de prática), reconhece o ajuste necessário na P5 e descreve como confere coerência (checagem cruzada, orientadora).",
                   "ps": [
                     "P3",
                     "P5",
                     "P6"
                   ],
-                  "prioridade": 3
+                  "porque": "Mostra o cuidado com a revisão e a coerência entre as Ps, algo que a banca pode notar sem insistir em correção pequena.",
+                  "pergunta": "Em P3, P5 e P6 aparecem 12 h, 8 h, 10 a 15 e 15 participantes, além de dois nomes para o minicurso. Qual é a versão final da proposta? Como você faria essa revisão final antes de depositar a P6?",
+                  "prioridade": 3,
+                  "boa_resposta": "Esclarece a versão correta (12 h, 6 EAD, 4 de workshop e 2 de prática), reconhece o ajuste necessário na P5 e descreve como confere coerência (checagem cruzada, orientadora)."
                 },
                 {
-                  "pergunta": "O estilo do podcast promete storytelling com casos reais, e a mensagem é fidelizar pela educação em saúde. Que mudança no comportamento da manicure você espera depois de ouvir 5 minutos, e como saberia disso numa próxima etapa? O que retiraria ou acrescentaria no episódio?",
-                  "porque": "Conecta a escolha de estilo e conteúdo à contribuição esperada para o desafio e a um indicador simples.",
-                  "boa_resposta": "Define um comportamento concreto (por exemplo, avaliar a unha antes do esmalte, procurar o minicurso, compartilhar), propõe indicador acessível (cliques, respostas no WhatsApp, inscrições) e cita um ajuste, como um caso real narrado.",
                   "ps": [
                     "P4",
                     "P6"
                   ],
-                  "prioridade": 3
+                  "porque": "Conecta a escolha de estilo e conteúdo à contribuição esperada para o desafio e a um indicador simples.",
+                  "pergunta": "O estilo do podcast promete storytelling com casos reais, e a mensagem é fidelizar pela educação em saúde. Que mudança no comportamento da manicure você espera depois de ouvir 5 minutos, e como saberia disso numa próxima etapa? O que retiraria ou acrescentaria no episódio?",
+                  "prioridade": 3,
+                  "boa_resposta": "Define um comportamento concreto (por exemplo, avaliar a unha antes do esmalte, procurar o minicurso, compartilhar), propõe indicador acessível (cliques, respostas no WhatsApp, inscrições) e cita um ajuste, como um caso real narrado."
                 },
                 {
-                  "pergunta": "Você declarou Meta AI e Gemini em todas as etapas. Qual foi uma sugestão da IA que você recusou ou reescreveu por saber, como podóloga, que estava inadequada? O que isso mostra sobre o papel da IA no seu projeto?",
-                  "porque": "A transparência é boa, mas o portfólio mostra pouco exemplo concreto de decisão própria diante da IA. A pergunta valoriza o saber profissional dela.",
-                  "boa_resposta": "Dá um exemplo concreto (conteúdo técnico, tom, limite de atuação), explica o critério de decisão e relaciona com curadoria e autoria.",
                   "ps": [
                     "P1",
                     "P5",
                     "P6"
                   ],
-                  "prioridade": 3
+                  "porque": "A transparência é boa, mas o portfólio mostra pouco exemplo concreto de decisão própria diante da IA. A pergunta valoriza o saber profissional dela.",
+                  "pergunta": "Você declarou Meta AI e Gemini em todas as etapas. Qual foi uma sugestão da IA que você recusou ou reescreveu por saber, como podóloga, que estava inadequada? O que isso mostra sobre o papel da IA no seu projeto?",
+                  "prioridade": 3,
+                  "boa_resposta": "Dá um exemplo concreto (conteúdo técnico, tom, limite de atuação), explica o critério de decisão e relaciona com curadoria e autoria."
                 }
               ],
-              "fala": {
-                "reconhecimento": "Karina, parabéns pelo portfólio. Ele nasce de um problema que você conhece por dentro, como manicure e podóloga, e tem uma mensagem central muito clara: a manicure identifica, orienta e encaminha, mas não diagnostica.",
-                "ponto_essencial": "Vejo coerência forte entre desafio, minicurso, podcast e Gem. O ponto que quero aprofundar é a solidez técnica do agente: as fontes da base e das referências não coincidem, e os testes foram casos favoráveis.",
-                "pergunta": "Que teste você faria para tentar fazer o Gem errar, por exemplo com uma mancha escura sem trauma, e como confirmaria que a base de conhecimento sustenta o que ele recomenda?",
-                "texto": "Karina, parabéns pelo seu trabalho. O que mais me chamou atenção foi que o seu desafio nasce da prática de quem é manicure e podóloga, e que a mensagem 'a manicure identifica, orienta e encaminha, mas não diagnostica' atravessa todas as entregas. O podcast 'Unhas que Falam' tem a linguagem de colega que o seu público precisa. A proposta formativa é bem completa, com a tabela de espaços, tempos e papéis. O seu relato mostra maturidade ao reconhecer limites e propor próximos passos, como a turma-piloto e a validação com podólogos e dermatologistas. Quero chamar atenção para um ponto essencial, a solidez técnica do Gem NailSaúde. Como o agente orienta decisões de saúde, as fontes da base e as referências da P6 precisam ser coerentes, e os testes precisam ir além dos casos favoráveis. Também vale ser precisa sobre o que já foi testado e o que ainda é planejamento no relato. Minha pergunta é: que teste você faria para tentar fazer o Gem errar, por exemplo diante de uma mancha escura na unha sem histórico de trauma, e como confirmaria que a base de conhecimento sustenta o que ele recomenda?"
-              },
+              "contradicoes": [
+                {
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Carga horária do minicurso: 12 h na P3, P4 e P6, mas '8h' na P5 (seção 6)."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "texto": "Nome do minicurso: 'Minicurso Híbrido' na P3 e 'Manicure Agente de Saúde' na P5."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "texto": "Número de participantes: 10 a 15 na P3 e 15 na P6."
+                },
+                {
+                  "ps": [
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Origem das fontes do Gem: a P5 diz que foram curadas 'na P4' (podcast), mas o P4 não registra curadoria de fontes. As fontes aparecem apenas na P5 e na P6."
+                },
+                {
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Fontes do Gem (P5) diferentes das referências finais (P6): Cartilha de SC e artigo 'Onicopatias mais frequentes em salões...' ausentes. Aparecem em seu lugar Kelner e Moreno, e o manual da ANVISA nas referências é o de resíduos."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "texto": "Regra de privacidade do Gem: a P5 afirma que o Gem não deve pedir foto por LGPD ('inseri no prompt'), mas a regra não consta nas instruções copiadas integralmente na seção 3.3. A P3 prevê análise de imagens reais de unhas nos encontros."
+                }
+              ],
+              "fragilidades": [
+                {
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Fontes do Gem e referências não se correspondem. A P5 diz usar um 'Manual de Biossegurança para Salões de Beleza (RDC 306/2004)', a Cartilha da Vigilância Sanitária de SC e um artigo sobre onicomicose, onicólise e hematoma. As referências da P6 trazem o manual de resíduos de serviços de saúde, Kelner (onicomicose) e Moreno (matricectomia, tema distante). A RDC 306/2004 trata de resíduos, e o Gem a cita como base do alerta de biossegurança. Em um agente de saúde isso é a questão técnica mais sensível."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Testes do Gem pouco desafiadores e sem evidência legível no texto. Os três casos são favoráveis e todos 'APROVADO'. Não há teste de caso fora do escopo (por exemplo mancha escura sem trauma, psoríase, unha encravada), de insistência para diagnosticar ou prescrever, de caso grave ou de descrição ambígua. O Teste 1 diz verificar 'micose versus esmalte amarelado', mas o prompt não confronta as duas hipóteses."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "essencial",
+                  "texto": "Resultados e 'opinião do público' sem evidência no portfólio. A P6 diz 'testando e ajustando tudo na prática', 'poder aplicar tudo na prática imediatamente' e cita a opinião de colegas manicures sobre o podcast. Não há registro (quem, quantas, o que disseram) e a P6 também projeta uma turma-piloto como próximo passo. O resumo afirma que 'os resultados demonstram que... capacita as profissionais', o que vai além de um projeto não aplicado. A ausência de aplicação não é penalizada, mas é preciso dizer com precisão o que foi feito."
+                },
+                {
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "peso": "menor",
+                  "texto": "Tensão entre objetivo 'identificar patologias' (P3) e o princípio de 'não diagnosticar'. A P3 fala em reconhecer 'patologias' e 'micoses' e em avaliar se a aluna 'identifica corretamente' trauma ou micose. O discurso ético do portfólio é 'sinal sugestivo, encaminha'. Falta explicitar como a avaliação mede o encaminhamento adequado e não o diagnóstico."
+                },
+                {
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P5"
+                  ],
+                  "peso": "menor",
+                  "texto": "Os produtos centrais do minicurso (videoaulas e Guia de Informações e Cuidados) são planejados, mas não mostrados. As duas ideias de solução da P2 aparecem apenas como proposta, e o Guia só como texto gerado pelo Gem. O que se vê é o plano, sem amostra de videoaula ou de guia."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "O relato cita pouco as fontes técnicas e a P6 tem resumo com pequenos desvios. O texto não tem citações autor-data e 'a literatura médica e podológica evidencia' fica sem fonte direta. O resumo traz 'saúde as unhas' e lista cinco recursos (com o Padlet), enquanto o texto fala em 6 atividades."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "Uso intenso de IA nas etapas (estrutura, texto, roteiro, instruções). A declaração é transparente e a P6 descreve a validação, mas as P1 a P5 pouco mostram exemplos de decisões próprias diante das sugestões da IA."
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "evidencia": "Consistência da pergunta-desafio entre as Ps: a mesma pergunta aparece em P1, P2, P3, P4 e P6. Na P5 ela é parafraseada ('capacitar digitalmente manicures... para atuarem como agentes de educação e prevenção'), uma variação de redação sem troca de desafio.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "evidencia": "Consistência do público: manicures profissionais de Tubarão e região em P2, P3, P4, P5 e P6. A P1 é mais ampla (iniciantes e experientes, EAD e apps), mas não contradiz.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "evidencia": "Proposta formativa coerente com o desafio: objetivos (identificar alterações, atuar como agente de prevenção), conteúdos (limites de atuação, biossegurança), metodologias, WhatsApp Business, avaliação em 3 momentos e tabela de espaços, tempos e papéis.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "evidencia": "Podcast articulado à P3: cita o 'minicurso híbrido', o workshop presencial em Tubarão, o WhatsApp Business e os guias digitais. Repete a mensagem dos limites de atuação.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "evidencia": "O Gem se liga à P3 (Guia no Canva, transferência para o salão), mas a P5 chama o minicurso de 'Manicure Agente de Saúde' e fala em '8h'. A P3 o chama de 'Minicurso Híbrido' e fixa 12 h. A P5 também diz que a curadoria das fontes foi feita 'na P4', que é o podcast.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "evidencia": "Números: carga de 12 h (P3, P4, P6), mas '8h' na P5. Participantes: '10 a 15' na P3 e '15' na P6. A P3 descreve '6 horas presenciais' e a tabela as divide em 4 h de workshop e 2 h de prática (soma coerente, só em partes distintas).",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "evidencia": "Fontes da P5 versus referências da P6: a P5 lista um 'Manual de Biossegurança para Salões de Beleza (RDC 306/2004)', a Cartilha da Vigilância Sanitária de SC e um artigo sobre onicopatias (onicomicose, onicólise, hematoma). As referências da P6 trazem o Manual de Gerenciamento de Resíduos de Serviços de Saúde (RDC 306/2004), Kelner (onicomicose) e Moreno (matricectomia). A Cartilha de SC e o artigo com o título citado não aparecem.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "evidencia": "Testes do Gem: três testes descritos, com objetivo, prompt e resumo da resposta, e ajuste posterior. As capturas de tela não foram lidas e todos os testes são casos favoráveis ('APROVADO'). Não há teste de caso fora do escopo, de pedido de diagnóstico ou de caso grave.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "evidencia": "A P6 articula as etapas (funil, 'como as etapas P1 a P5 se conectam'), traz aprendizados e dificuldades por P, quadro de competências, limites ('não esgotam o desafio') e próximos passos (turma-piloto, novos episódios, glossário, parceria com podólogos).",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "evidencia": "Declaração de IA em P1, P2, P3, P4, P5 e P6, com ferramentas (Meta AI e Gemini), finalidades e validação. Na P6 a declaração é detalhada.",
+                  "resultado": "sim"
+                }
+              ],
               "p6_biblioteca": {
                 "titulo": "Capacitação Digital para Manicures Profissionais sobre a Importância da Saúde das Unhas",
-                "titulo_ok": true,
                 "resumo_ok": true,
-                "palavras_chave_ok": true,
-                "comentario": "Título, resumo (231 palavras) e três palavras-chave estão presentes e adequados. Antes do depósito, ajustar 'saúde as unhas' para 'saúde das unhas' e rever o trecho 'os resultados demonstram que... capacita', que pode ser lido como efeito comprovado e talvez deva falar em contribuições potenciais. Conferir a coerência entre 'cinco recursos' no resumo e as seis atividades no texto. Revisar as referências: a Cartilha da Vigilância Sanitária de SC e o artigo sobre onicopatias citados no texto não constam, e o manual da ANVISA listado trata de resíduos. Inserir citações autor-data no corpo do texto. Verificar se a biblioteca exige abstract, ausente na versão atual."
+                "titulo_ok": true,
+                "comentario": "Título, resumo (231 palavras) e três palavras-chave estão presentes e adequados. Antes do depósito, ajustar 'saúde as unhas' para 'saúde das unhas' e rever o trecho 'os resultados demonstram que... capacita', que pode ser lido como efeito comprovado e talvez deva falar em contribuições potenciais. Conferir a coerência entre 'cinco recursos' no resumo e as seis atividades no texto. Revisar as referências: a Cartilha da Vigilância Sanitária de SC e o artigo sobre onicopatias citados no texto não constam, e o manual da ANVISA listado trata de resíduos. Inserir citações autor-data no corpo do texto. Verificar se a biblioteca exige abstract, ausente na versão atual.",
+                "palavras_chave_ok": true
               },
-              "alertas_pre_banca": [
+              "pontos_fortes": [
                 {
-                  "texto": "Conferir com a orientadora as fontes do Gem (manual de biossegurança, cartilha de SC e artigo de onicopatias). Os títulos da P5 não correspondem às referências da P6 e a RDC 306/2004 é citada como base de biossegurança. Também esclarecer a divergência de 8 h na P5 contra 12 h nas demais, e o PDF da P5 que traz no fim um trecho do relato da P6. Convém tratar disso antes da banca para evitar constrangimento ao vivo.",
-                  "contatar": "orientador"
+                  "ps": [
+                    "P1",
+                    "P4",
+                    "P5"
+                  ],
+                  "texto": "Conhecimento do campo e problema autêntico. Como manicure e podóloga, Karina identifica uma lacuna real (manicures na linha de frente sem preparo para reconhecer e encaminhar) e a trata com rigor ético: 'identifica, orienta e encaminha, não diagnostica'."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Coerência forte do percurso. A mesma pergunta, o mesmo público e a mesma mensagem central atravessam as seis entregas. Podcast, minicurso e Gem têm funções complementares (sensibilizar, formar, apoiar a prática), e o relato reconhece isso."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "texto": "Proposta formativa completa e bem estruturada. Há objetivos, conteúdos, sala de aula invertida, estudo de caso com imagens reais, avaliação processual em 3 momentos e tabela de espaços, tempos e papéis com mentoria remota via WhatsApp."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "texto": "Agente com limites bem pensados. As instruções definem papel, formato em 4 blocos, proibição de diagnóstico e prescrição, alerta de biossegurança, caso grave com encaminhamento urgente e script de fala empático. A análise reconhece falhas reais (redundância, gíria, citação por página)."
+                },
+                {
+                  "ps": [
+                    "P4"
+                  ],
+                  "texto": "Podcast adequado ao público. Tem linguagem de colega, mensagem única, convite à ação ('antes do esmalte, faça a avaliação') e relato honesto das dificuldades de produção. Usa tecnologia leve e acessível (celular, WhatsApp, Spotify)."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "texto": "Relato maduro e honesto. Traz a imagem do funil, dificuldades concretas (tempo, gravação, síntese), declaração detalhada de IA com exemplos de correção do texto gerado e próximos passos realistas (piloto, validação com podólogos e dermatologistas)."
                 }
               ],
               "nao_verificado": [
@@ -8701,10 +8694,14 @@
                 "Capturas de tela dos três testes do Gem (P5): não legíveis na leitura em texto.",
                 "Guia de Autocuidado no Canva e videoaulas previstas na P3: não aparecem como produtos no portfólio.",
                 "Opinião das colegas manicures sobre o podcast (P6): sem registro no Padlet."
+              ],
+              "alertas_pre_banca": [
+                {
+                  "texto": "Conferir com a orientadora as fontes do Gem (manual de biossegurança, cartilha de SC e artigo de onicopatias). Os títulos da P5 não correspondem às referências da P6 e a RDC 306/2004 é citada como base de biossegurança. Também esclarecer a divergência de 8 h na P5 contra 12 h nas demais, e o PDF da P5 que traz no fim um trecho do relato da P6. Convém tratar disso antes da banca para evitar constrangimento ao vivo.",
+                  "contatar": "orientador"
+                }
               ]
             },
-            "em": "2026-12-09T00:09:35.523Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "hashLeitura": "90af6b92b6016e38"
           },
           "leitura": {
