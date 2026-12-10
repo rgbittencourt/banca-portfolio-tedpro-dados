@@ -8574,8 +8574,8 @@
           "ordem": 4,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-10T18:26:31.929Z",
-            "etapa": "na fila"
+            "etapa": "lendo o Padlet e os documentos",
+            "desde": "2026-12-10T18:34:25.937Z"
           },
           "analise": null,
           "leitura": null,
