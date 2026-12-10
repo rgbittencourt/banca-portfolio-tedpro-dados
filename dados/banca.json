@@ -9216,7 +9216,449 @@
             "desde": "2026-12-10T18:34:39.428Z",
             "etapa": "analisando o portfólio"
           },
-          "analise": null,
+          "analise": {
+            "conteudo": {
+              "estudante": {
+                "nome": "Adelita Cristina Gesser",
+                "titulo_tcc": "Facilitação do uso do Sisplan e dos processos digitais no faturamento para profissionais com 45 anos ou mais",
+                "orientador_citado": "Prof. Rogério Gonçalves Bittencourt"
+              },
+              "desafio": {
+                "pergunta": "Como podemos facilitar o uso do Sisplan pela equipe de faturamento de uma empresa de confecção, especialmente pelos profissionais com 45 anos ou mais, nas etapas de lançamento e conferência de notas fiscais, utilizando tecnologias educacionais com fonte maior e linguagem familiar ao setor?",
+                "publico": "Profissionais do setor de faturamento com 45 anos ou mais. Turma-piloto de até 15 pessoas que usam o Sisplan para localizar, lançar ou conferir notas e vencimentos.",
+                "contexto": "Setor de faturamento de uma empresa de confecção. Educação não formal, no próprio trabalho. A dúvida aparece depois do treinamento, quando a pessoa precisa lançar a nota sozinha.",
+                "transformacao": "Que os profissionais localizem a área de notas fiscais, lancem uma nota simulada, registrem o vencimento e confiram os dados com mais autonomia, menos pedidos de ajuda e menos erros.",
+                "solucoes": "Oficina prática (3 encontros de 40 min e 2 revisões de 15 min em casa, total 2h30) com lançamentos simulados. Cartilha Aprenda 40+ em PDF com fonte maior. Aplicativo de consulta como possibilidade futura. Podcast de acolhimento. Agente Bartolomeu (Gem) para apoio de consulta."
+              },
+              "sintese": "O portfólio Aprenda 40+ parte de uma dor concreta que a autora vive no faturamento: a dúvida que surge depois do treinamento, na hora de lançar uma nota sozinho. O percurso é coerente. O desafio vira oficina simulada (P3), podcast sobre o receio de perguntar (P4), agente de apoio (P5) e relato final (P6). A autora é honesta ao separar o que foi feito do que ainda é só esperado, e a P6 tem título, resumo e palavras-chave. As fragilidades estão em três pontos. A cartilha, recurso central, não foi produzida. O Gem tem instruções genéricas e fontes pouco aderentes ao Sisplan. A justificativa do desafio se apoia só na experiência pessoal, sem pesquisa com a equipe ou referencial. O uso de IA é declarado em todas as entregas, mas é intenso nas revisões.",
+              "veredito": {
+                "situacao": "adequado",
+                "frase": "Percurso coerente, bem planejado e honesto quanto aos limites, mas com o recurso central (cartilha) apenas descrito e um agente de IA ainda pouco configurado para o Sisplan."
+              },
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento com três desejos, três propostas (orientação no trabalho, prática guiada, material de consulta), pergunta-desafio, quatro dificuldades a verificar, indicadores (autonomia por etapa, pedidos de ajuda, erros) e justificativa pessoal (48 anos).",
+                  "relacao_desafio": "Define o público (45+), o contexto (faturamento de confecção) e a transformação esperada. Admite que a justificativa se baseia na experiência e no teste da P5.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro em 5 cenas e vídeo 'Aprenda 40+' de 2 min 01 s (vídeo não lido). O roteiro foi reconstruído a partir do vídeo já gravado.",
+                  "relacao_desafio": "Apresenta desafio, descoberta, contexto, público e duas ideias (cartilha e aplicativo, com encontro de apoio). Comunica bem o essencial.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Proposta de oficina presencial com objetivo mensurável, conteúdos, metodologia, carga de 2h30, recursos (Sisplan, cartilha, vídeos curtos, WhatsApp) e quadro de dinâmica com espaço, tempo e papéis.",
+                  "relacao_desafio": "Responde diretamente ao desafio: prática simulada, revisão em casa e enquetes. O PDF traz também a versão antiga, com desafio e declaração de IA diferentes.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Podcast 'Eu Sei e Você Também Sabe' publicado no Spotify (áudio não verificado). PDF com roteiro revisado, tom de conversa, aprendizagens com o Adobe Podcast, contribuição e plano de aplicação.",
+                  "relacao_desafio": "Trata do receio de perguntar, um obstáculo real do público. Prepara a oficina da P3. O roteiro revisado difere do episódio gravado, e isso está declarado.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P5",
+                  "entregou": "Gem Bartolomeu com demanda definida (localizar notas fiscais, iniciar lançamento, informar vencimento), instruções, duas fontes, um teste com capturas, análise e ajustes previstos.",
+                  "relacao_desafio": "A demanda é pertinente. A configuração está desalinhada: instruções genéricas ('professor de 40 anos', 'sistemas operacionais'), fonte do Sienge e um teste que não confirmou o caminho dos menus. A autora reconhece o limite.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato de 5 páginas com título, resumo (178 palavras), palavras-chave, percurso P1 a P6, quadro de competências e ferramentas, resultados, próximos passos e declaração de IA.",
+                  "relacao_desafio": "Integra as etapas ('os recursos não são peças isoladas') e distingue resultados observados de esperados. A seção de resultados é breve e não traz evidência de pesquisa ou de aplicação.",
+                  "coerencia": "forte"
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "resultado": "parcial",
+                  "evidencia": "Pergunta-desafio mantida entre as Ps. P1 e P4 usam a versão longa ('com fonte maior e linguagem familiar ao setor'). P2, P3, P5 e P6 usam a versão curta. O núcleo é o mesmo."
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "resultado": "sim",
+                  "evidencia": "Público e contexto consistentes: profissionais do faturamento com 45+ em confecção. 'Aprenda 40+' é o nome do projeto, explicado na P4. Só a P5 mantém a designação 'Gem 40 mais'."
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "resultado": "sim",
+                  "evidencia": "P3 revisada articula público, objetivo, conteúdos, metodologia, carga (2h30), recursos, avaliação e quadro de dinâmica com espaço, tempo e papéis do participante e do professor."
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "resultado": "nao_verificavel",
+                  "evidencia": "A checagem automática não encontrou o link do podcast. O PDF traz o texto 'Ouvir o episódio no Spotify', que pode ser hiperlink. Conferir se abre e se é público."
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "resultado": "parcial",
+                  "evidencia": "A checagem automática não encontrou o link do Gem. O PDF traz 'Abrir o Gem Bartolomeu no Gemini'. Há um teste documentado com capturas, sem resposta da participante nem citação de fonte."
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "resultado": "nao_verificavel",
+                  "evidencia": "O vídeo curso_aprenda_40____1_.mp4 (2 min 01 s) não foi lido. O roteiro foi reconstruído a partir do vídeo, então é preciso ver se o vídeo cumpre o que o roteiro diz."
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "resultado": "sim",
+                  "evidencia": "A P6 tem título, resumo de 178 palavras e três palavras-chave (Inclusão Digital; Faturamento; Tecnologias Educacionais). Não tem abstract nem referências. O detector leu 'Nome completo' como título por erro de extração, mas o título correto aparece no PDF."
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "resultado": "parcial",
+                  "evidencia": "Há declaração de uso de IA em todas as Ps, sempre com ChatGPT para revisar. O mesmo PDF da P3 traz a versão original com 'Sim ( ) Não (x)', contradizendo a versão revisada."
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "resultado": "sim",
+                  "evidencia": "A P6 diz: 'distingui as atividades realizadas dos resultados que ainda precisam ser observados'. A P5 e a P1 reconhecem que o teste não confirma a exatidão operacional. Não há alegação de impacto não comprovado."
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "resultado": "parcial",
+                  "evidencia": "Recursos úteis ao desafio e ao público, mas a cartilha Aprenda 40+ é citada em P2, P3, P4, P5 e P6 sem ser entregue. Os vídeos curtos de revisão e o aplicativo também não existem. O recurso mais coerente com a dor declarada (consulta com fonte maior) fica só no plano."
+                }
+              ],
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "Padlet com seções Sobre mim, P1 a P6, organizado e facilmente navegável."
+                  ],
+                  "observar": "Se cumpre os 10 minutos, segue a sequência P1 a P6 usando o Padlet para situar cada etapa e dá peso equilibrado às seis entregas, sem gastar o tempo só no agente ou no podcast."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, motivos da escolha, relação com tecnologias digitais, transformação pretendida e indicadores. A justificativa vem da experiência pessoal, o que a própria autora declara.",
+                  "evidencias": [
+                    "'Tenho 48 anos e escolhi esse desafio a partir da minha experiência no faturamento'",
+                    "Indicadores: autonomia por etapa, dúvidas durante a tarefa, erros de preenchimento",
+                    "'Até aqui, a justificativa se baseia na minha experiência e no teste documentado da P5'"
+                  ],
+                  "observar": "Se explica com segurança por que 45+ e como confirmará as dificuldades com a equipe antes da aplicação."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro tem introdução, desenvolvimento e conclusão, e cobre desafio, descoberta, contexto, público e as duas ideias. As aprendizagens da produção estão na P6. Vídeo não verificado.",
+                  "evidencias": [
+                    "Cenas: O desafio, Como descobri?, Contexto, Público, Duas ideias (cartilha e aplicativo)",
+                    "'Roteiro elaborado a partir do vídeo já gravado'",
+                    "P6: 'transformar um tema técnico em uma fala breve e natural'"
+                  ],
+                  "observar": "Se o vídeo corresponde ao roteiro, que escolhas fez na gravação e na edição no Canva e por que o roteiro veio depois do vídeo."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "A versão revisada da P3 é coerente com o desafio e articula público, objetivo mensurável, conteúdos, metodologia, tecnologias e avaliação. O quadro de dinâmica detalha espaços, tempos e papéis. A dimensão híbrida é modesta (presencial mais revisão em casa e WhatsApp).",
+                  "evidencias": [
+                    "3 encontros de 40 min (10 retomada, 20 prática, 10 dúvidas) e 2 revisões de 15 min, total 2h30",
+                    "Quadro com espaço, atividade, duração, papel do participante e papel do professor",
+                    "Avaliação: 'verifica se cada participante localiza a área correta, preenche os campos da nota simulada e confere os dados'"
+                  ],
+                  "observar": "Como justifica o caráter híbrido, como os indicadores da P1 aparecem na avaliação e onde entram podcast e agente na sequência. Pedir que deixe claro qual versão da P3 vale."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 1,
+                  "justificativa": "O documento explica a proposta, o estilo (conversa, linguagem do dia a dia), o roteiro (abertura, desenvolvimento, fechamento), a aprendizagem com o Adobe Podcast e a contribuição esperada para o desafio. Áudio não verificado.",
+                  "evidencias": [
+                    "'Escolhi um tom de conversa, com linguagem do dia a dia e exemplos do faturamento'",
+                    "'Eu ainda não conhecia o Adobe Podcast'",
+                    "'Prepara a conversa para a experiência prática planejada na P3'"
+                  ],
+                  "observar": "Se o episódio publicado confirma o tom descrito e como o roteiro revisado difere da gravação. Que lugar o podcast ocupa nos encontros."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 1,
+                  "justificativa": "A P5 explica demanda, público, instruções, fontes, teste, resultados observados, ajustes previstos e limites. A configuração é frágil, mas a análise é honesta e o rubrica avalia a explicação.",
+                  "evidencias": [
+                    "Demanda: 'localizar a área de notas fiscais no Sisplan, iniciar um lançamento e identificar onde informar o vencimento'",
+                    "Instruções copiadas: 'professor de média 40 anos', sem citar Sisplan, nem limites, nem formato",
+                    "'O agente sugeriu nomes alternativos para os menus. Como o caminho não foi conferido... deixa em aberto a exatidão operacional'"
+                  ],
+                  "observar": "Se justifica as fontes (Sienge e blog Sisplan) e explica como reescreveria as instruções. Confirmar se o link do Gem abre. Observar se admite que um teste não basta."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "A P6 articula as etapas, descreve dificuldades por entrega, tem quadro de competências com C1 a C4, reconhece limites e traz próximos passos concretos. A seção de resultados é curta e as 'pesquisas' do percurso são pouco visíveis.",
+                  "evidencias": [
+                    "'os recursos não são peças isoladas: o vídeo apresenta o problema, a oficina propõe a prática, o podcast acolhe e o agente oferece apoio às dúvidas'",
+                    "'Se eu fosse começar de novo, testaria primeiro uma única rotina com um grupo pequeno'",
+                    "'Quero avançar nessa competência, sobretudo na avaliação do que cada pessoa consegue fazer sozinha'"
+                  ],
+                  "observar": "Se aprofunda dificuldades e limites ao vivo, além do que está escrito. Verificar se sustenta a nota 2 ou se a reflexão fica descritiva."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "Textos muito organizados e polidos, com uso declarado de ChatGPT na revisão de todas as Ps."
+                  ],
+                  "observar": "Se explica com as próprias palavras as escolhas (oficina simulada, cartilha antes do aplicativo, tom do podcast) e relaciona desafio, público, proposta e recursos. Observar o domínio do que foi decidido por ela e do que veio da revisão com IA."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Desafio ancorado em experiência real e bem delimitado: uma rotina (lançamento e conferência de notas, vencimento), um público (45+), um contexto e indicadores de melhora (autonomia por etapa, pedidos de ajuda, erros).",
+                  "ps": [
+                    "P1"
+                  ]
+                },
+                {
+                  "texto": "Proposta formativa concreta e realista: 2h30 em três encontros, prática com lançamentos simulados, revisões em casa, quadro de papéis de participante e professor e objetivo observável.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Podcast bem escolhido para o público: aborda o receio de perguntar e o direito à dúvida, com plano de aplicação que protege o participante (anotar dúvida sem se identificar, corrigir individualmente).",
+                  "ps": [
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "Honestidade intelectual sobre limites. Separa o que foi feito do que é só esperado, admite que o Gem sugeriu nomes de menu não conferidos e que o aplicativo depende de apoio técnico e da empresa.",
+                  "ps": [
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Integração do percurso na P6 com síntese clara do papel de cada produção, quadro de competências e próximos passos concretos (um grupo pequeno, vídeos curtos, ajuste da cartilha e do Bartolomeu).",
+                  "ps": [
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "A cartilha Aprenda 40+ em PDF, recurso central e mais adequado à dor declarada, não foi produzida nem mostrada. Aparece em P2, P3, P4, P5 e P6 apenas como planejada. O mesmo vale para os vídeos curtos e o aplicativo.",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O Gem Bartolomeu está pouco configurado para o desafio. A descrição fala de 'sistemas operacionais', as instruções não citam Sisplan, faturamento, limites nem formato de resposta, a persona é um 'professor de 40 anos' e a fonte principal é do Sienge, outro sistema. Só há um teste, sem resposta da participante e com menus não conferidos.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A justificativa do desafio é só a experiência pessoal. Não há consulta à equipe nem referencial sobre aprendizagem de adultos ou inclusão digital, e não há referências na P6. As dificuldades continuam 'a verificar'. A P1 usa o teste da P5, posterior, como evidência.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "As avaliações previstas na P3 (verificação final e enquetes) não reproduzem o desenho da P1, com exercício diagnóstico e equivalente final e três indicadores. A dimensão híbrida é fraca e não está claro onde podcast e Bartolomeu entram na sequência dos encontros.",
+                  "ps": [
+                    "P1",
+                    "P3"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O roteiro de P2 foi reconstruído a partir de um vídeo já gravado, com a coluna Voz refeita com ChatGPT. O roteiro do podcast na P4 é revisado e difere do episódio publicado. Isso reduz o valor do planejamento prévio e dificulta a conferência.",
+                  "ps": [
+                    "P2",
+                    "P4"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O PDF da P3 contém a versão revisada e a original, com desafio reformulado e declaração de IA 'Não'. O quadro de competências da P6 marca C4 (cursos a distância) para uma proposta presencial. A P6 tem poucas palavras-chave e não tem abstract nem referências.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "O PDF da P3 traz a versão revisada (declaração de IA 'Sim', desafio sobre notas fiscais e Sisplan) e uma versão original (desafio 'sistema de lançamento de notas fiscais, financeiro', declaração de IA 'Não').",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "A pergunta-desafio aparece em duas formulações: a longa, com 'fonte maior e linguagem familiar ao setor' (P1, P4), e a curta (P2, P3, P5, P6).",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "O público da P1 é 45+ em notas fiscais e Sisplan. A configuração do Gem diz 'professor de 40 anos', 'pessoas de 40 mais', 'sistemas operacionais', 'boletos' e cita fonte do Sienge. A própria P5 admite que a designação 'Gem 40 mais' é original.",
+                  "ps": [
+                    "P1",
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "O roteiro revisado do podcast não corresponde ao episódio gravado, como a P4 reconhece. As ideias de cartilha, encontros e aplicativo são descritas no PDF, não necessariamente no áudio.",
+                  "ps": [
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "A P6 marca C4 (planejar cursos a distância e mediar) para a oficina, que é presencial com revisão em casa, e a P3 não organiza um ambiente a distância.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "As instruções copiadas do Bartolomeu falam em 'professor de média 40 anos' e 'sistemas operacionais', sem citar o Sisplan, e uma das fontes é do Sienge. Como você reescreveria as instruções e as fontes para que o agente não invente nem confunda o caminho dos menus numa tarefa em que um erro afeta uma nota fiscal real?",
+                  "porque": "É a fragilidade essencial da P5. O teste mostrou nomes de menu alternativos e não foi conferido. A autora reconhece o problema, mas as instruções não refletem os ajustes que descreve.",
+                  "boa_resposta": "Cita ajustes específicos: papel e público (45+, faturamento), limites ('não sei, confirme no sistema'), citar a fonte, pedir mais informações quando o menu não for confirmado, base de conhecimento com telas e rotinas simuladas da empresa. Propõe um teste novo, com a resposta de um participante, e define o que o agente não deve fazer.",
+                  "ps": [
+                    "P5",
+                    "P1"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "A cartilha Aprenda 40+ é citada em quase todas as etapas, mas não está no portfólio. Como seria uma página dela, que decisões de fonte, linguagem e ordem das etapas você tomaria e como decidiria o que entra?",
+                  "porque": "É o recurso mais ligado à dor declarada (consulta com fonte maior), e fica só no plano. A banca precisa saber se há critério claro para produzi-lo.",
+                  "boa_resposta": "Descreve tamanho da fonte, termos do setor, passos numerados, destaques nas etapas de atenção (vencimento, conferência), exemplo simulado e formato de uso no setor ou em casa. Liga o conteúdo às quatro dificuldades da P1 e diz como testaria a legibilidade com 2 ou 3 colegas.",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P6"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "Sua justificativa se apoia na sua experiência de 48 anos no faturamento. Que evidência ou pesquisa o grupo 45+ da sua equipe realmente precisa dessas medidas? O que fará antes da oficina para confirmar as quatro dificuldades listadas na P1 e evitar que o recorte etário vire estigma?",
+                  "porque": "A P1 admite que a justificativa se baseia na experiência e no teste da P5. Não há consulta à equipe nem referencial. A idade como critério exige cuidado ético.",
+                  "boa_resposta": "Propõe um levantamento rápido (conversa, enquete) com a equipe, cita ao menos uma referência sobre aprendizagem de adultos ou inclusão digital e explica o recorte 45+ como ponto de partida. Reconhece o risco de rotular e indica como a oficina protege os participantes (dúvida anônima, correção individual, abertura a qualquer idade).",
+                  "ps": [
+                    "P1",
+                    "P4",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Sua proposta é presencial com revisão em casa e WhatsApp. Em que sentido ela é de ensino híbrido, e em que momento dos três encontros entram o podcast, a cartilha e o Bartolomeu?",
+                  "porque": "A P3 é a entrega mais pesada na rubrica. Os recursos das P4 e P5 não aparecem no quadro de dinâmica, o que enfraquece a integração do portfólio.",
+                  "boa_resposta": "Explica a combinação entre presencial e atividade em casa (revisão, enquetes) como um híbrido simples. Indica quando o podcast é ouvido (antes do encontro 1, por exemplo), quando o Bartolomeu é usado na revisão e como a cartilha apoia o exercício. Admite o que ficaria de fora.",
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Na P1 você propôs um exercício diagnóstico e outro equivalente no fim, com três indicadores. Na P3 a avaliação é uma verificação final e enquetes. Como juntaria os dois desenhos e o que concluiria se os resultados melhorassem: foi a oficina, a cartilha ou o agente?",
+                  "porque": "Cruza P1 e P3 e testa a clareza sobre como medir a transformação pretendida, que a P6 diz querer aprofundar.",
+                  "boa_resposta": "Fala de um diagnóstico no encontro 1 com o mesmo exercício do encontro 3, registro por etapa de ajuda, erros e vencimento, e as enquetes como apoio. Reconhece que não separa o efeito de cada recurso, só orienta ajustes, e prevê uma observação qualitativa.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você declarou uso de ChatGPT em todas as etapas, incluindo a reconstrução da fala do roteiro da P2 e as revisões a partir do retorno do orientador. O que foi decisão sua e o que a IA sugeriu? Dê um exemplo de algo que você recusou ou corrigiu.",
+                  "porque": "Verifica autoria e domínio do trabalho (C8). Os textos são muito polidos e o uso é declarado, o que é positivo, mas pede evidência de julgamento próprio.",
+                  "boa_resposta": "Cita decisões próprias (tom acolhedor, oficina simulada, cartilha antes do aplicativo, delimitação a uma rotina) e um exemplo concreto de sugestão da IA que ajustou ou descartou. Mostra que revisa o resultado, como fez com o Bartolomeu.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "O roteiro da P2 foi montado depois do vídeo. Se fosse começar de novo, o que faria diferente no planejamento do vídeo e por que escolheu cartilha e aplicativo como as duas ideias de solução, e não outras?",
+                  "porque": "Toca a aprendizagem da produção (C3) e a coerência entre as duas ideias do vídeo e o que foi desenvolvido (cartilha, mas aplicativo só como possibilidade).",
+                  "boa_resposta": "Reconhece que o roteiro deveria vir antes, descreve o que o roteiro prévio teria melhorado e explica a escolha das duas ideias (consulta rápida, no ritmo próprio) e por que o aplicativo ficou para depois (viabilidade, apoio técnico).",
+                  "ps": [
+                    "P2",
+                    "P4",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Reconheço a escolha de um desafio que nasce da vida real da Adelita no faturamento, a oficina de 2h30 bem pensada, com prática simulada e papéis claros, o podcast sobre o receio de perguntar e a honestidade em separar o que foi feito do que ainda é esperado.",
+                "ponto_essencial": "O ponto que mais merece atenção é o Bartolomeu: as instruções ainda não falam de Sisplan nem de limites, e o teste não confirmou o caminho dos menus. A cartilha, recurso central, também ainda não está no portfólio.",
+                "pergunta": "Que mudanças você faria primeiro nas instruções e nas fontes do Bartolomeu para que ele não indique um caminho errado no lançamento de uma nota?",
+                "texto": "Adelita, parabéns pelo percurso. Gostei muito de ver um desafio que nasce da sua experiência no faturamento e se transforma numa oficina de 2h30 com lançamentos simulados e papéis bem definidos. O podcast sobre o receio de perguntar toca num ponto sensível e muito real, e admiro que você separe com clareza o que já foi feito do que ainda é só esperado. É um cuidado que dá credibilidade ao seu relato. Um ponto que me chamou a atenção está no Bartolomeu. As instruções que você configurou ainda não mencionam o Sisplan nem os limites do agente, e o seu próprio teste mostrou nomes de menu diferentes, sem conferência. A cartilha, que é o coração da solução, também ainda não aparece no portfólio. Minha pergunta é: que mudanças você faria primeiro nas instruções e nas fontes do Bartolomeu para que ele não indique um caminho errado quando alguém for lançar uma nota fiscal de verdade? Obrigado."
+              },
+              "p6_biblioteca": {
+                "titulo": "Facilitação do uso do Sisplan e dos processos digitais no faturamento para profissionais com 45 anos ou mais",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "Título, resumo (178 palavras) e três palavras-chave estão presentes e coerentes com o trabalho. Antes do depósito, conferir os metadados do PDF e o campo de título no repositório, pois o detector automático leu 'Nome completo' como título. Considerar incluir 'Educação Profissional' ou 'Sisplan' nas palavras-chave, rever o título longo e acrescentar abstract e referências se o repositório exigir. O título do Padlet é do curso e não precisa ser igual ao da P6."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "O PDF da P3 contém duas versões: a revisada (declaração de IA 'Sim') e a original, com desafio diferente e declaração de IA 'Não'. Confirmar qual versão vale e se a duplicidade foi intencional.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "A checagem automática não encontrou os links do podcast (P4) e do Gem (P5). O PDF mostra os textos 'Ouvir o episódio no Spotify' e 'Abrir o Gem Bartolomeu no Gemini'. Confirmar se os hiperlinks abrem e são públicos, para que a banca possa verificá-los.",
+                  "contatar": "orientador"
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo 'curso_aprenda_40____1_.mp4' da P2 (2 min 01 s): não foi lido. Ver se corresponde ao roteiro e como foi editado no Canva.",
+                "Podcast 'Eu Sei e Você Também Sabe' no Spotify (P4): áudio não ouvido. Ouvir e comparar com o roteiro revisado.",
+                "Gem Bartolomeu (P5): link não verificado. As capturas do teste são imagens e não puderam ser lidas, só o resumo da autora. Conferir se o link é público e abrir a conversa.",
+                "Capa da cartilha e protótipo de aplicativo mostrados no vídeo: não verificáveis.",
+                "Hiperlinks dentro dos PDFs de P4 e P5: confirmar acesso."
+              ]
+            },
+            "em": "2026-12-10T18:38:49.231Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "5424f08129318bd9"
+          },
           "leitura": {
             "extras": {
               "sobre": "Formada em Processos Gerenciais | Corretora & Despachante Imobiliária Especialista em Faturamento e Processos Imobiliários 🧠 Futura Psicopedagoga em formação 🚀 Unindo gestão estratégica e olhar humano para transformar processos.",
@@ -9622,8 +10064,8 @@
           "ordem": 5,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-10T18:37:49.929Z"
+            "desde": "2026-12-10T18:37:49.929Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
