@@ -8368,7 +8368,10 @@
             "concluida": false,
             "perguntasFeitas": []
           },
-          "status": null,
+          "status": {
+            "etapa": "lendo o Padlet e os documentos",
+            "desde": "2026-12-10T18:23:37.239Z"
+          },
           "analise": {
             "em": "2026-12-10T18:23:33.931Z",
             "modelo": "Anthropic · claude-sonnet-5-5",
