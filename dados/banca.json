@@ -7444,7 +7444,10 @@
             "concluida": false,
             "perguntasFeitas": []
           },
-          "status": null,
+          "status": {
+            "etapa": "na fila",
+            "desde": "2026-12-10T16:59:26.375Z"
+          },
           "analise": {
             "em": "2026-12-08T19:55:12.241Z",
             "modelo": "Anthropic · claude-sonnet-5-5",
@@ -8126,7 +8129,7 @@
             "totalPosts": 16
           },
           "criadoEm": "2026-12-08T19:46:53.379Z",
-          "erroProc": "Interrompido porque o servidor reiniciou. Clique em ↻ para refazer.",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
           "erroLeitura": ""
