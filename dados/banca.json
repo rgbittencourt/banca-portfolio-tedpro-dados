@@ -8128,209 +8128,187 @@
           "nome": "",
           "bloco": 1,
           "fatos": {
-            "identificacao": {
-              "nome": "Fernanda Silva Mota",
-              "nomeDe": "P6",
-              "matricula": "20261400071",
-              "orientador": "Prof. Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "titulo": "Capacitação de professores da EJA no complexo penitenciário de Rio Branco para o uso de ferramentas de inteligência artificial na criação de materiais didáticos personalizados e dinâmicos",
-              "tituloDe": "P6",
-              "tituloPadlet": "Criação de portfólios educacionais com Padlet"
-            },
-            "ps": [
-              {
-                "p": "P1",
-                "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "P1__Descobrindo_meu_desafio_na_EJA.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-11T16:42:17.638Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 22004,
-                "itens": [
-                  {
-                    "item": "Documento do desafio legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-11-23T20:22:09.311Z"
-              },
-              {
-                "p": "P2",
-                "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "P2__Apresentando_Meu_Desafio.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-11T17:24:12.419Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 14928,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": false
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-11-22T19:33:10.492Z"
-              },
-              {
-                "p": "P3",
-                "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 3,
-                "lidos": 2,
-                "naoLidos": [
-                  {
-                    "nome": "Meu_Desafio__IA_na_EJA.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-11T17:24:40.778Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 16466,
-                "itens": [
-                  {
-                    "item": "Plano de formação legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-11-27T20:13:19.474Z"
-              },
-              {
-                "p": "P4",
-                "nome": "Podcast",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "Podcast_P4__IA_na_EJA.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-11T17:24:59.949Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 12067,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": false
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-11-22T19:11:54.913Z"
-              },
-              {
-                "p": "P5",
-                "nome": "Agente de IA",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "Media__o_com_IA_na_EJA_Prisional.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-11T17:25:14.868Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 22004,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": false
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-11-27T15:01:05.308Z"
-              },
-              {
-                "p": "P6",
-                "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "P6___Relato_de_Experi_ncia_na_EJA.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-11T17:25:42.985Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 27083,
-                "itens": [
-                  {
-                    "item": "PDF do relato legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-11-27T14:15:07.242Z"
-              }
-            ],
-            "completas": 3,
-            "presentes": 6,
-            "pergunta": "O que você gostaria de melhorar ou resolver no seu entorno (especialmente profissional) e que está ao seu alcance?",
-            "coerenciaLexical": {
-              "P2": 77,
-              "P3": 77,
-              "P4": 74,
-              "P5": 77,
-              "P6": 76
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
             },
             "p6": {
-              "temTexto": true,
-              "titulo": "Nome completo: FERNANDA SILVA MOTA",
               "resumo": true,
-              "palavrasResumo": 207,
+              "titulo": "Nome completo: FERNANDA SILVA MOTA",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": true,
               "palavrasChave": [
                 "Educação de Jovens e Adultos",
                 "Inteligência Artificial",
                 "Educação em contexto"
               ],
-              "abstract": false,
-              "referencias": true
+              "palavrasResumo": 207
             },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": false,
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Documento do desafio legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "P1__Descobrindo_meu_desafio_na_EJA.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-11T16:42:17.638Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 22004,
+                "ultimaData": "2026-11-23T20:22:09.311Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": false,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "P2__Apresentando_Meu_Desafio.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-11T17:24:12.419Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 14928,
+                "ultimaData": "2026-11-22T19:33:10.492Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
+                "lidos": 2,
+                "links": [],
+                "posts": 3,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "Meu_Desafio__IA_na_EJA.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-11T17:24:40.778Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 16466,
+                "ultimaData": "2026-11-27T20:13:19.474Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": false,
+                    "item": "Podcast (link ou áudio)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "Podcast_P4__IA_na_EJA.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-11T17:24:59.949Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 12067,
+                "ultimaData": "2026-11-22T19:11:54.913Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "Media__o_com_IA_na_EJA_Prisional.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-11T17:25:14.868Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 22004,
+                "ultimaData": "2026-11-27T15:01:05.308Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "PDF do relato legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "P6___Relato_de_Experi_ncia_na_EJA.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-11T17:25:42.985Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 27083,
+                "ultimaData": "2026-11-27T14:15:07.242Z"
+              }
+            ],
             "alertas": [
               {
                 "nivel": "medio",
@@ -8349,7 +8327,29 @@
                 "texto": "O título do Padlet (\"Criação de portfólios educacionais com Padlet\") é diferente do título da P6 (\"Capacitação de professores da EJA no complexo penitenciário de Rio Branco para o\")."
               }
             ],
-            "versaoIdent": 3
+            "pergunta": "O que você gostaria de melhorar ou resolver no seu entorno (especialmente profissional) e que está ao seu alcance?",
+            "completas": 3,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Fernanda Silva Mota",
+              "nomeDe": "P6",
+              "titulo": "Capacitação de professores da EJA no complexo penitenciário de Rio Branco para o uso de ferramentas de inteligência artificial na criação de materiais didáticos personalizados e dinâmicos",
+              "tituloDe": "P6",
+              "matricula": "20261400071",
+              "orientador": "Prof. Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Criação de portfólios educacionais com Padlet"
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 77,
+              "P3": 77,
+              "P4": 74,
+              "P5": 77,
+              "P6": 76
+            }
           },
           "ordem": 3,
           "aoVivo": {
@@ -8852,219 +8852,219 @@
             "hashLeitura": "f926b404e802853f"
           },
           "leitura": {
-            "titulo": "Criação de portfólios educacionais com Padlet",
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "extras": {
+              "sobre": "Me chamo Fernanda Silva Mota , moro em Rio Branco, Acre , sou funcionária pública e sou formada em Análise e Desenvolvimento de Sistemas .",
+              "semLugar": "",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-10T18:24:04.229Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Sobre mim",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Sobre mim"
               },
               {
-                "titulo": "Apresentação",
                 "p": "",
-                "extra": ""
+                "extra": "",
+                "titulo": "Apresentação"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               }
             ],
-            "totalPosts": 15,
+            "titulo": "Criação de portfólios educacionais com Padlet",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-11-11T16:42:17.638Z",
+                  "2026-11-23T20:22:09.311Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "P1__Descobrindo_meu_desafio_na_EJA.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-11-11T16:42:17.638Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P1___Meu_desafio_FERNANDA_SILVA_MOTA.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 8,
                     "caracteres": 21559,
                     "publicadoEm": "2026-11-23T20:22:09.311Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-11T16:42:17.638Z",
-                  "2026-11-23T20:22:09.311Z"
-                ],
                 "caracteres": 22004
               },
               "P2": {
+                "datas": [
+                  "2026-11-11T17:24:12.419Z",
+                  "2026-11-22T19:33:10.492Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "P2__Apresentando_Meu_Desafio.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-11-11T17:24:12.419Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P2___Roteiro_do_video_do_desafio_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 9,
                     "caracteres": 14240,
                     "publicadoEm": "2026-11-22T19:33:10.492Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-11T17:24:12.419Z",
-                  "2026-11-22T19:33:10.492Z"
-                ],
                 "caracteres": 14928
               },
               "P3": {
-                "posts": 3,
-                "fontes": [
-                  {
-                    "nome": "Meu_Desafio__IA_na_EJA.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-11-11T17:24:40.778Z"
-                  },
-                  {
-                    "nome": "P3___Modelo_da_proposta_formativa_para_o_seu_desafio.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 5,
-                    "caracteres": 10018,
-                    "publicadoEm": "2026-11-23T21:11:28.428Z"
-                  },
-                  {
-                    "nome": "Guia_R_pido_de_Apoio_ao_Docente___EJA_Prisional__1_.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 3,
-                    "caracteres": 5623,
-                    "publicadoEm": "2026-11-27T20:13:19.474Z"
-                  }
-                ],
-                "links": [],
                 "datas": [
                   "2026-11-11T17:24:40.778Z",
                   "2026-11-23T21:11:28.428Z",
                   "2026-11-27T20:13:19.474Z"
                 ],
+                "links": [],
+                "posts": 3,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "Meu_Desafio__IA_na_EJA.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-11T17:24:40.778Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P3___Modelo_da_proposta_formativa_para_o_seu_desafio.pdf",
+                    "tipo": "PDF",
+                    "paginas": 5,
+                    "caracteres": 10018,
+                    "publicadoEm": "2026-11-23T21:11:28.428Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "Guia_R_pido_de_Apoio_ao_Docente___EJA_Prisional__1_.pdf",
+                    "tipo": "PDF",
+                    "paginas": 3,
+                    "caracteres": 5623,
+                    "publicadoEm": "2026-11-27T20:13:19.474Z"
+                  }
+                ],
                 "caracteres": 16466
               },
               "P4": {
+                "datas": [
+                  "2026-11-11T17:24:59.949Z",
+                  "2026-11-22T19:11:54.913Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "Podcast_P4__IA_na_EJA.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-11-11T17:24:59.949Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P4_TEMPLATE_PODCAST_TEDPRO.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 5,
                     "caracteres": 11312,
                     "publicadoEm": "2026-11-22T19:11:54.913Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-11T17:24:59.949Z",
-                  "2026-11-22T19:11:54.913Z"
-                ],
                 "caracteres": 12067
               },
               "P5": {
+                "datas": [
+                  "2026-11-11T17:25:14.868Z",
+                  "2026-11-27T15:01:05.308Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "Media__o_com_IA_na_EJA_Prisional.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-11-11T17:25:14.868Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P5___Intera__o_com_Agente_de_IA__1__fernanda.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 13,
                     "caracteres": 20958,
                     "publicadoEm": "2026-11-27T15:01:05.308Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-11T17:25:14.868Z",
-                  "2026-11-27T15:01:05.308Z"
-                ],
                 "caracteres": 22004
               },
               "P6": {
+                "datas": [
+                  "2026-11-11T17:25:42.985Z",
+                  "2026-11-27T14:15:07.242Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "P6___Relato_de_Experi_ncia_na_EJA.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-11-11T17:25:42.985Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P6___Modelo_relato_de_experi_ncia_Tedpro_fernanda_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 11,
                     "caracteres": 25961,
                     "publicadoEm": "2026-11-27T14:15:07.242Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-11-11T17:25:42.985Z",
-                  "2026-11-27T14:15:07.242Z"
-                ],
                 "caracteres": 27083
               }
             },
-            "extras": {
-              "sobre": "Me chamo Fernanda Silva Mota , moro em Rio Branco, Acre , sou funcionária pública e sou formada em Análise e Desenvolvimento de Sistemas .",
-              "finalizacao": "",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-10T18:24:04.229Z",
-            "origem": "padlet-publico"
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "totalPosts": 15
           },
           "criadoEm": "2026-12-08T19:46:53.379Z",
           "erroProc": "",
@@ -9078,152 +9078,174 @@
           "nome": "",
           "bloco": 1,
           "fatos": {
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "p6": {
-              "resumo": true,
-              "titulo": "Nome completo: Adelita Cristina Gesser",
-              "abstract": false,
-              "temTexto": true,
-              "referencias": false,
-              "palavrasChave": [
-                "Inclusão Digital",
-                "Faturamento",
-                "Tecnologias Educacionais"
-              ],
-              "palavrasResumo": 178
+            "identificacao": {
+              "nome": "Adelita Cristina Gesser",
+              "nomeDe": "P6",
+              "matricula": "20261400048",
+              "orientador": "Prof. Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "titulo": "Facilitação do uso do Sisplan e dos processos digitais no faturamento para profissionais com 45 anos ou mais",
+              "tituloDe": "P6",
+              "tituloPadlet": "TECNOLOGIAS PARA EDUCAÇÃO PROFISSIONAL"
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 5668,
                 "itens": [
                   {
-                    "ok": true,
-                    "item": "Documento do desafio legível"
+                    "item": "Documento do desafio legível",
+                    "ok": true
                   }
                 ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
                 "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 5668,
                 "ultimaData": "2026-11-23T17:51:51.074Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Vídeo (link ou arquivo)"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
+                "presente": true,
                 "posts": 2,
-                "completo": true,
+                "lidos": 1,
                 "naoLidos": [
                   {
-                    "lido": false,
                     "nome": "curso_aprenda_40____1_.mp4",
                     "tipo": "vídeo",
+                    "lido": false,
                     "publicadoEm": "2026-11-22T16:07:51.164Z"
                   }
                 ],
-                "presente": true,
+                "links": [],
                 "caracteres": 3643,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
                 "ultimaData": "2026-11-22T16:07:51.164Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 6632,
                 "itens": [
                   {
-                    "ok": true,
-                    "item": "Plano de formação legível"
+                    "item": "Plano de formação legível",
+                    "ok": true
                   }
                 ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
                 "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 6632,
                 "ultimaData": "2026-11-22T16:14:40.992Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 5824,
                 "itens": [
                   {
-                    "ok": true,
-                    "item": "Roteiro legível"
+                    "item": "Roteiro legível",
+                    "ok": true
                   },
                   {
-                    "ok": false,
-                    "item": "Podcast (link ou áudio)"
+                    "item": "Podcast (link ou áudio)",
+                    "ok": false
                   }
                 ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
                 "completo": false,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 5824,
                 "ultimaData": "2026-11-23T17:52:05.928Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 10054,
                 "itens": [
                   {
-                    "ok": false,
-                    "item": "Link do agente (Gem)"
+                    "item": "Link do agente (Gem)",
+                    "ok": false
                   },
                   {
-                    "ok": true,
-                    "item": "Documento do agente legível"
+                    "item": "Documento do agente legível",
+                    "ok": true
                   }
                 ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
                 "completo": false,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 10054,
                 "ultimaData": "2026-11-22T16:30:17.929Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 11423,
                 "itens": [
                   {
-                    "ok": true,
-                    "item": "PDF do relato legível"
+                    "item": "PDF do relato legível",
+                    "ok": true
                   }
                 ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
                 "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 11423,
                 "ultimaData": "2026-11-23T17:22:12.298Z"
               }
             ],
+            "completas": 4,
+            "presentes": 6,
+            "pergunta": "Como podemos facilitar o uso do Sisplan pela equipe de faturamento de uma empresa de confecção, especialmente pelos profissionais com 45 anos ou mais, nas etapas de lançamento e conferência de notas fiscais, utilizando tecnologias educacionais com fonte maior e linguagem familiar ao setor?",
+            "coerenciaLexical": {
+              "P2": 42,
+              "P3": 56,
+              "P4": 63,
+              "P5": 61,
+              "P6": 64
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "Nome completo: Adelita Cristina Gesser",
+              "resumo": true,
+              "palavrasResumo": 178,
+              "palavrasChave": [
+                "Inclusão Digital",
+                "Faturamento",
+                "Tecnologias Educacionais"
+              ],
+              "abstract": false,
+              "referencias": false
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": false,
             "alertas": [
               {
                 "nivel": "medio",
@@ -9238,29 +9260,7 @@
                 "texto": "O título do Padlet (\"TECNOLOGIAS PARA EDUCAÇÃO PROFISSIONAL\") é diferente do título da P6 (\"Facilitação do uso do Sisplan e dos processos digitais no faturamento para profi\")."
               }
             ],
-            "pergunta": "Como podemos facilitar o uso do Sisplan pela equipe de faturamento de uma empresa de confecção, especialmente pelos profissionais com 45 anos ou mais, nas etapas de lançamento e conferência de notas fiscais, utilizando tecnologias educacionais com fonte maior e linguagem familiar ao setor?",
-            "completas": 4,
-            "presentes": 6,
-            "temSobreMim": true,
-            "versaoIdent": 3,
-            "identificacao": {
-              "nome": "Adelita Cristina Gesser",
-              "nomeDe": "P6",
-              "titulo": "Facilitação do uso do Sisplan e dos processos digitais no faturamento para profissionais com 45 anos ou mais",
-              "tituloDe": "P6",
-              "matricula": "20261400048",
-              "orientador": "Prof. Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "tituloPadlet": "TECNOLOGIAS PARA EDUCAÇÃO PROFISSIONAL"
-            },
-            "temFinalizacao": false,
-            "coerenciaLexical": {
-              "P2": 42,
-              "P3": 56,
-              "P4": 63,
-              "P5": 61,
-              "P6": 64
-            }
+            "versaoIdent": 3
           },
           "ordem": 4,
           "aoVivo": {
@@ -9755,170 +9755,170 @@
             "hashLeitura": "c6c865a9c3ab9fab"
           },
           "leitura": {
-            "extras": {
-              "sobre": "Formada em Processos Gerenciais | Corretora & Despachante Imobiliária Especialista em Faturamento e Processos Imobiliários 🧠 Futura Psicopedagoga em formação 🚀 Unindo gestão estratégica e olhar humano para transformar processos.",
-              "semLugar": "",
-              "finalizacao": ""
-            },
-            "lidoEm": "2026-12-08T20:32:36.029Z",
-            "origem": "padlet-publico",
+            "titulo": "TECNOLOGIAS PARA EDUCAÇÃO PROFISSIONAL",
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
             "secoes": [
               {
+                "titulo": "Sobre mim",
                 "p": "",
-                "extra": "sobre",
-                "titulo": "Sobre mim"
+                "extra": "sobre"
               },
               {
+                "titulo": "P1",
                 "p": "P1",
-                "extra": "",
-                "titulo": "P1"
+                "extra": ""
               },
               {
+                "titulo": "P2",
                 "p": "P2",
-                "extra": "",
-                "titulo": "P2"
+                "extra": ""
               },
               {
+                "titulo": "P3",
                 "p": "P3",
-                "extra": "",
-                "titulo": "P3"
+                "extra": ""
               },
               {
+                "titulo": "P4",
                 "p": "P4",
-                "extra": "",
-                "titulo": "P4"
+                "extra": ""
               },
               {
+                "titulo": "P5",
                 "p": "P5",
-                "extra": "",
-                "titulo": "P5"
+                "extra": ""
               },
               {
+                "titulo": "P6",
                 "p": "P6",
-                "extra": "",
-                "titulo": "P6"
+                "extra": ""
               }
             ],
-            "titulo": "TECNOLOGIAS PARA EDUCAÇÃO PROFISSIONAL",
+            "totalPosts": 8,
             "conteudo": {
               "P1": {
-                "datas": [
-                  "2026-11-23T17:51:51.074Z"
-                ],
-                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "P1_Descobrindo_Meu_Desafio_Atualizado.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 3,
                     "caracteres": 5620,
                     "publicadoEm": "2026-11-23T17:51:51.074Z"
                   }
                 ],
+                "links": [],
+                "datas": [
+                  "2026-11-23T17:51:51.074Z"
+                ],
                 "caracteres": 5668
               },
               "P2": {
-                "datas": [
-                  "2026-11-22T16:07:03.258Z",
-                  "2026-11-22T16:07:51.164Z"
-                ],
-                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "P2_Roteiro_do_Desafio_revisado_2___.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 2,
                     "caracteres": 3597,
                     "publicadoEm": "2026-11-22T16:07:03.258Z"
                   },
                   {
-                    "lido": false,
                     "nome": "curso_aprenda_40____1_.mp4",
                     "tipo": "vídeo",
+                    "lido": false,
                     "publicadoEm": "2026-11-22T16:07:51.164Z"
                   }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-22T16:07:03.258Z",
+                  "2026-11-22T16:07:51.164Z"
                 ],
                 "caracteres": 3643
               },
               "P3": {
-                "datas": [
-                  "2026-11-22T16:14:40.992Z"
-                ],
-                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "P3_Proposta_Formativa_Revisada___.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 2,
                     "caracteres": 6588,
                     "publicadoEm": "2026-11-22T16:14:40.992Z"
                   }
                 ],
+                "links": [],
+                "datas": [
+                  "2026-11-22T16:14:40.992Z"
+                ],
                 "caracteres": 6632
               },
               "P4": {
-                "datas": [
-                  "2026-11-23T17:52:05.928Z"
-                ],
-                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "P4_Podcast_Aprenda_40mais_Revisado.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 3,
                     "caracteres": 5779,
                     "publicadoEm": "2026-11-23T17:52:05.928Z"
                   }
                 ],
+                "links": [],
+                "datas": [
+                  "2026-11-23T17:52:05.928Z"
+                ],
                 "caracteres": 5824
               },
               "P5": {
-                "datas": [
-                  "2026-11-22T16:30:17.929Z"
-                ],
-                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "P5_Bartolomeu____.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 7,
                     "caracteres": 10026,
                     "publicadoEm": "2026-11-22T16:30:17.929Z"
                   }
                 ],
+                "links": [],
+                "datas": [
+                  "2026-11-22T16:30:17.929Z"
+                ],
                 "caracteres": 10054
               },
               "P6": {
-                "datas": [
-                  "2026-11-23T17:22:12.298Z"
-                ],
-                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "Relato_de_Experiencia_Aprenda_40mais_Revisado.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 5,
                     "caracteres": 11367,
                     "publicadoEm": "2026-11-23T17:22:12.298Z"
                   }
                 ],
+                "links": [],
+                "datas": [
+                  "2026-11-23T17:22:12.298Z"
+                ],
                 "caracteres": 11423
               }
             },
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
-            "totalPosts": 8
+            "extras": {
+              "sobre": "Formada em Processos Gerenciais | Corretora & Despachante Imobiliária Especialista em Faturamento e Processos Imobiliários 🧠 Futura Psicopedagoga em formação 🚀 Unindo gestão estratégica e olhar humano para transformar processos.",
+              "finalizacao": "",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-10T18:24:07.140Z",
+            "origem": "padlet-publico"
           },
           "criadoEm": "2026-12-08T19:46:53.379Z",
           "erroProc": "",
