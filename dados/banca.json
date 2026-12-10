@@ -9396,471 +9396,471 @@
           "nome": "",
           "bloco": 2,
           "fatos": {
-            "identificacao": {
-              "nome": "Bruna Geremias",
-              "nomeDe": "P6",
-              "matricula": "20261400050",
-              "orientador": "Prof. Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "titulo": "Ampliação dos conhecimentos em marketing digital orientado por dados para estudantes da Faculdade Municipal de Palhoça",
-              "tituloDe": "P6",
-              "tituloPadlet": "Do Conhecimento à Prática: Marketing Digital que Transforma Ideias em Oportunidades"
-            },
-            "ps": [
-              {
-                "p": "P1",
-                "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "01_P1_Desafio.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:34:21.455Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 7457,
-                "itens": [
-                  {
-                    "item": "Documento do desafio legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-08T14:59:44.056Z"
-              },
-              {
-                "p": "P2",
-                "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 3,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "02_P2_Video.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:34:50.936Z"
-                  },
-                  {
-                    "nome": "Apresenta__o_Portif_lio_Atividade_2__2_.mp4",
-                    "tipo": "vídeo",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:11:41.704Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 2356,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-07T17:34:50.936Z"
-              },
-              {
-                "p": "P3",
-                "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "03_P3_Proposta_Formativa.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:35:18.523Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 12211,
-                "itens": [
-                  {
-                    "item": "Plano de formação legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-07T17:35:18.523Z"
-              },
-              {
-                "p": "P4",
-                "nome": "Podcast",
-                "presente": true,
-                "posts": 3,
-                "lidos": 2,
-                "naoLidos": [
-                  {
-                    "nome": "04_P4_Podcast.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:35:59.131Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 10930,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": false
-                  }
-                ],
-                "completo": false,
-                "ultimaData": "2026-12-07T17:35:59.131Z"
-              },
-              {
-                "p": "P5",
-                "nome": "Agente de IA",
-                "presente": true,
-                "posts": 3,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "05_P5_Agente_de_IA.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:36:23.307Z"
-                  },
-                  {
-                    "nome": "ae3d0043dcf5",
-                    "tipo": "agente (Gem)",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T15:33:58.635Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 22004,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": true
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-07T17:36:23.307Z"
-              },
-              {
-                "p": "P6",
-                "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
-                  {
-                    "nome": "06_P6_Relato_de_Experiencia.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:36:52.641Z"
-                  }
-                ],
-                "links": [],
-                "caracteres": 22634,
-                "itens": [
-                  {
-                    "item": "PDF do relato legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
-                "ultimaData": "2026-12-08T21:01:22.499Z"
-              }
-            ],
-            "completas": 5,
-            "presentes": 6,
-            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
-            "coerenciaLexical": {
-              "P2": 20,
-              "P3": 51,
-              "P4": 57,
-              "P5": 58,
-              "P6": 64
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
             },
             "p6": {
-              "temTexto": true,
-              "titulo": "Relato de Experiência",
               "resumo": true,
-              "palavrasResumo": 184,
+              "titulo": "Relato de Experiência",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": true,
               "palavrasChave": [
                 "Marketing Digital",
                 "Tecnologias Educacionais",
                 "Educação Profissional"
               ],
-              "abstract": false,
-              "referencias": true
+              "palavrasResumo": 184
             },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": false,
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Documento do desafio legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "01_P1_Desafio.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T17:34:21.455Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 7457,
+                "ultimaData": "2026-12-08T14:59:44.056Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 3,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "02_P2_Video.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T17:34:50.936Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "Apresenta__o_Portif_lio_Atividade_2__2_.mp4",
+                    "tipo": "vídeo",
+                    "publicadoEm": "2026-12-07T17:11:41.704Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 2356,
+                "ultimaData": "2026-12-07T17:34:50.936Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "03_P3_Proposta_Formativa.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T17:35:18.523Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 12211,
+                "ultimaData": "2026-12-07T17:35:18.523Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": false,
+                    "item": "Podcast (link ou áudio)"
+                  }
+                ],
+                "lidos": 2,
+                "links": [],
+                "posts": 3,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "04_P4_Podcast.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T17:35:59.131Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 10930,
+                "ultimaData": "2026-12-07T17:35:59.131Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 3,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "05_P5_Agente_de_IA.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T17:36:23.307Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "ae3d0043dcf5",
+                    "tipo": "agente (Gem)",
+                    "publicadoEm": "2026-12-07T15:33:58.635Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 22004,
+                "ultimaData": "2026-12-07T17:36:23.307Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "PDF do relato legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "06_P6_Relato_de_Experiencia.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T17:36:52.641Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 22634,
+                "ultimaData": "2026-12-08T21:01:22.499Z"
+              }
+            ],
             "alertas": [
               {
                 "nivel": "medio",
                 "texto": "P4: falta podcast (link ou áudio)."
               }
             ],
-            "versaoIdent": 3
+            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
+            "completas": 5,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Bruna Geremias",
+              "nomeDe": "P6",
+              "titulo": "Ampliação dos conhecimentos em marketing digital orientado por dados para estudantes da Faculdade Municipal de Palhoça",
+              "tituloDe": "P6",
+              "matricula": "20261400050",
+              "orientador": "Prof. Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Do Conhecimento à Prática: Marketing Digital que Transforma Ideias em Oportunidades"
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 20,
+              "P3": 51,
+              "P4": 57,
+              "P5": 58,
+              "P6": 64
+            }
           },
           "ordem": 5,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-10T18:37:31.830Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-10T18:37:49.929Z"
           },
           "analise": null,
           "leitura": {
-            "titulo": "Do Conhecimento à Prática: Marketing Digital que Transforma Ideias em Oportunidades",
-            "descricao": "TCC - para o curso de Tecnologia para Educação Profissional - 2026",
+            "extras": {
+              "sobre": "Bruna Geremias · Muito prazer, eu sou a Bruna Geremias, formada em Jornalismo, especialista em Inbound Marketing e Escrita Persuasiva, com 15 anos de experiência em comunicação estratégica. Finalizei essa semana o curso de Análise e Desenvolvimento de Sistemas pela Faculdade Municipal de Palhoça e curso a pós em Tecnologia para Educação Profissional.",
+              "semLugar": "Foi um privilégio trilhar esse caminho com vocês!",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-10T18:37:48.729Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Sobre mim",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Sobre mim"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               },
               {
-                "titulo": "Chegamos ao final",
                 "p": "",
-                "extra": ""
+                "extra": "",
+                "titulo": "Chegamos ao final"
               }
             ],
-            "totalPosts": 18,
+            "titulo": "Do Conhecimento à Prática: Marketing Digital que Transforma Ideias em Oportunidades",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-12-07T17:34:21.455Z",
+                  "2026-12-08T14:59:44.056Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "01_P1_Desafio.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T17:34:21.455Z"
                   },
                   {
+                    "lido": true,
                     "nome": "_Meu_desafio__Bruna_Geremias__6_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 4,
                     "caracteres": 7176,
                     "publicadoEm": "2026-12-08T14:59:44.056Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-07T17:34:21.455Z",
-                  "2026-12-08T14:59:44.056Z"
-                ],
                 "caracteres": 7457
               },
               "P2": {
-                "posts": 3,
-                "fontes": [
-                  {
-                    "nome": "02_P2_Video.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:34:50.936Z"
-                  },
-                  {
-                    "nome": "Apresenta__o_Portif_lio_Atividade_2__2_.mp4",
-                    "tipo": "vídeo",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:11:41.704Z"
-                  },
-                  {
-                    "nome": "Roteiro_Atividade_2___3_.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 2,
-                    "caracteres": 2264,
-                    "publicadoEm": "2026-12-07T15:14:43.591Z"
-                  }
-                ],
-                "links": [],
                 "datas": [
                   "2026-12-07T15:14:43.591Z",
                   "2026-12-07T17:11:41.704Z",
                   "2026-12-07T17:34:50.936Z"
                 ],
+                "links": [],
+                "posts": 3,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "02_P2_Video.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T17:34:50.936Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "Apresenta__o_Portif_lio_Atividade_2__2_.mp4",
+                    "tipo": "vídeo",
+                    "publicadoEm": "2026-12-07T17:11:41.704Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "Roteiro_Atividade_2___3_.pdf",
+                    "tipo": "PDF",
+                    "paginas": 2,
+                    "caracteres": 2264,
+                    "publicadoEm": "2026-12-07T15:14:43.591Z"
+                  }
+                ],
                 "caracteres": 2356
               },
               "P3": {
+                "datas": [
+                  "2026-12-07T17:11:48.424Z",
+                  "2026-12-07T17:35:18.523Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "03_P3_Proposta_Formativa.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T17:35:18.523Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P3___PORTF_LIO__2_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 11,
                     "caracteres": 12146,
                     "publicadoEm": "2026-12-07T17:11:48.424Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-07T17:11:48.424Z",
-                  "2026-12-07T17:35:18.523Z"
-                ],
                 "caracteres": 12211
               },
               "P4": {
-                "posts": 3,
-                "fontes": [
-                  {
-                    "nome": "04_P4_Podcast.png",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:35:59.131Z"
-                  },
-                  {
-                    "nome": "P4_atualizada__BRUNA_GEREMIAS_docx__1_.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 10,
-                    "caracteres": 10653,
-                    "publicadoEm": "2026-12-07T17:11:53.651Z"
-                  },
-                  {
-                    "nome": "P4___Link_do_Podcast__.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 1,
-                    "caracteres": 135,
-                    "publicadoEm": "2026-12-07T15:22:26.431Z"
-                  }
-                ],
-                "links": [],
                 "datas": [
                   "2026-12-07T15:22:26.431Z",
                   "2026-12-07T17:11:53.651Z",
                   "2026-12-07T17:35:59.131Z"
                 ],
-                "caracteres": 10930
-              },
-              "P5": {
+                "links": [],
                 "posts": 3,
                 "fontes": [
                   {
-                    "nome": "05_P5_Agente_de_IA.png",
+                    "lido": false,
+                    "nome": "04_P4_Podcast.png",
                     "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T17:36:23.307Z"
+                    "publicadoEm": "2026-12-07T17:35:59.131Z"
                   },
                   {
-                    "nome": "P2___Intera__o_com_Agente_de_IA__1___2_.pdf",
-                    "tipo": "PDF",
                     "lido": true,
-                    "paginas": 21,
-                    "caracteres": 32290,
-                    "publicadoEm": "2026-12-07T17:12:01.225Z"
+                    "nome": "P4_atualizada__BRUNA_GEREMIAS_docx__1_.pdf",
+                    "tipo": "PDF",
+                    "paginas": 10,
+                    "caracteres": 10653,
+                    "publicadoEm": "2026-12-07T17:11:53.651Z"
                   },
                   {
-                    "nome": "ae3d0043dcf5",
-                    "tipo": "agente (Gem)",
-                    "lido": false,
-                    "publicadoEm": "2026-12-07T15:33:58.635Z"
+                    "lido": true,
+                    "nome": "P4___Link_do_Podcast__.pdf",
+                    "tipo": "PDF",
+                    "paginas": 1,
+                    "caracteres": 135,
+                    "publicadoEm": "2026-12-07T15:22:26.431Z"
                   }
                 ],
-                "links": [],
+                "caracteres": 10930
+              },
+              "P5": {
                 "datas": [
                   "2026-12-07T15:33:58.635Z",
                   "2026-12-07T17:12:01.225Z",
                   "2026-12-07T17:36:23.307Z"
                 ],
+                "links": [],
+                "posts": 3,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "05_P5_Agente_de_IA.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T17:36:23.307Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P2___Intera__o_com_Agente_de_IA__1___2_.pdf",
+                    "tipo": "PDF",
+                    "paginas": 21,
+                    "caracteres": 32290,
+                    "publicadoEm": "2026-12-07T17:12:01.225Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "ae3d0043dcf5",
+                    "tipo": "agente (Gem)",
+                    "publicadoEm": "2026-12-07T15:33:58.635Z"
+                  }
+                ],
                 "caracteres": 22004
               },
               "P6": {
+                "datas": [
+                  "2026-12-07T17:36:52.641Z",
+                  "2026-12-08T21:01:22.499Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "06_P6_Relato_de_Experiencia.png",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-07T17:36:52.641Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P6_Relato_de_Experiencia_com_Referencias_logo_original__1__docx.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 11,
                     "caracteres": 22521,
                     "publicadoEm": "2026-12-08T21:01:22.499Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-07T17:36:52.641Z",
-                  "2026-12-08T21:01:22.499Z"
-                ],
                 "caracteres": 22634
               }
             },
-            "extras": {
-              "sobre": "Bruna Geremias · Muito prazer, eu sou a Bruna Geremias, formada em Jornalismo, especialista em Inbound Marketing e Escrita Persuasiva, com 15 anos de experiência em comunicação estratégica. Finalizei essa semana o curso de Análise e Desenvolvimento de Sistemas pela Faculdade Municipal de Palhoça e curso a pós em Tecnologia para Educação Profissional.",
-              "finalizacao": "",
-              "semLugar": "Foi um privilégio trilhar esse caminho com vocês!"
-            },
-            "lidoEm": "2026-12-10T18:37:48.729Z",
-            "origem": "padlet-publico"
+            "descricao": "TCC - para o curso de Tecnologia para Educação Profissional - 2026",
+            "totalPosts": 18
           },
           "criadoEm": "2026-12-10T18:26:28.922Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "nomeDigitado": false
         },
         {
           "id": "7908baccb3",
