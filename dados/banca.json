@@ -8570,20 +8570,370 @@
           "url": "https://padlet.com/adelitagesser78/tecnologias-para-educacao-profissional-2920ualldm54uem0",
           "nome": "",
           "bloco": 2,
-          "fatos": null,
+          "fatos": {
+            "identificacao": {
+              "nome": "Adelita Cristina Gesser",
+              "nomeDe": "P6",
+              "matricula": "20261400048",
+              "orientador": "Prof. Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "titulo": "Facilitação do uso do Sisplan e dos processos digitais no faturamento para profissionais com 45 anos ou mais",
+              "tituloDe": "P6",
+              "tituloPadlet": "TECNOLOGIAS PARA EDUCAÇÃO PROFISSIONAL"
+            },
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 5668,
+                "itens": [
+                  {
+                    "item": "Documento do desafio legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-23T17:51:51.074Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
+                  {
+                    "nome": "curso_aprenda_40____1_.mp4",
+                    "tipo": "vídeo",
+                    "lido": false,
+                    "publicadoEm": "2026-11-22T16:07:51.164Z"
+                  }
+                ],
+                "links": [],
+                "caracteres": 3643,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-22T16:07:51.164Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 6632,
+                "itens": [
+                  {
+                    "item": "Plano de formação legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-22T16:14:40.992Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 5824,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Podcast (link ou áudio)",
+                    "ok": false
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-11-23T17:52:05.928Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 10054,
+                "itens": [
+                  {
+                    "item": "Link do agente (Gem)",
+                    "ok": false
+                  },
+                  {
+                    "item": "Documento do agente legível",
+                    "ok": true
+                  }
+                ],
+                "completo": false,
+                "ultimaData": "2026-11-22T16:30:17.929Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 11423,
+                "itens": [
+                  {
+                    "item": "PDF do relato legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
+                "ultimaData": "2026-11-23T17:22:12.298Z"
+              }
+            ],
+            "completas": 4,
+            "presentes": 6,
+            "pergunta": "Como podemos facilitar o uso do Sisplan pela equipe de faturamento de uma empresa de confecção, especialmente pelos profissionais com 45 anos ou mais, nas etapas de lançamento e conferência de notas fiscais, utilizando tecnologias educacionais com fonte maior e linguagem familiar ao setor?",
+            "coerenciaLexical": {
+              "P2": 42,
+              "P3": 56,
+              "P4": 63,
+              "P5": 61,
+              "P6": 64
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "Nome completo: Adelita Cristina Gesser",
+              "resumo": true,
+              "palavrasResumo": 178,
+              "palavrasChave": [
+                "Inclusão Digital",
+                "Faturamento",
+                "Tecnologias Educacionais"
+              ],
+              "abstract": false,
+              "referencias": false
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": false,
+            "alertas": [
+              {
+                "nivel": "medio",
+                "texto": "P4: falta podcast (link ou áudio)."
+              },
+              {
+                "nivel": "medio",
+                "texto": "P5: falta link do agente (gem)."
+              },
+              {
+                "nivel": "baixo",
+                "texto": "O título do Padlet (\"TECNOLOGIAS PARA EDUCAÇÃO PROFISSIONAL\") é diferente do título da P6 (\"Facilitação do uso do Sisplan e dos processos digitais no faturamento para profi\")."
+              }
+            ],
+            "versaoIdent": 3
+          },
           "ordem": 4,
           "aoVivo": null,
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-10T18:34:25.937Z"
+            "desde": "2026-12-10T18:34:25.937Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": null,
-          "leitura": null,
+          "leitura": {
+            "titulo": "TECNOLOGIAS PARA EDUCAÇÃO PROFISSIONAL",
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "secoes": [
+              {
+                "titulo": "Sobre mim",
+                "p": "",
+                "extra": "sobre"
+              },
+              {
+                "titulo": "P1",
+                "p": "P1",
+                "extra": ""
+              },
+              {
+                "titulo": "P2",
+                "p": "P2",
+                "extra": ""
+              },
+              {
+                "titulo": "P3",
+                "p": "P3",
+                "extra": ""
+              },
+              {
+                "titulo": "P4",
+                "p": "P4",
+                "extra": ""
+              },
+              {
+                "titulo": "P5",
+                "p": "P5",
+                "extra": ""
+              },
+              {
+                "titulo": "P6",
+                "p": "P6",
+                "extra": ""
+              }
+            ],
+            "totalPosts": 8,
+            "conteudo": {
+              "P1": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P1_Descobrindo_Meu_Desafio_Atualizado.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 3,
+                    "caracteres": 5620,
+                    "publicadoEm": "2026-11-23T17:51:51.074Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-23T17:51:51.074Z"
+                ],
+                "caracteres": 5668
+              },
+              "P2": {
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P2_Roteiro_do_Desafio_revisado_2___.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 2,
+                    "caracteres": 3597,
+                    "publicadoEm": "2026-11-22T16:07:03.258Z"
+                  },
+                  {
+                    "nome": "curso_aprenda_40____1_.mp4",
+                    "tipo": "vídeo",
+                    "lido": false,
+                    "publicadoEm": "2026-11-22T16:07:51.164Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-22T16:07:03.258Z",
+                  "2026-11-22T16:07:51.164Z"
+                ],
+                "caracteres": 3643
+              },
+              "P3": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P3_Proposta_Formativa_Revisada___.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 2,
+                    "caracteres": 6588,
+                    "publicadoEm": "2026-11-22T16:14:40.992Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-22T16:14:40.992Z"
+                ],
+                "caracteres": 6632
+              },
+              "P4": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P4_Podcast_Aprenda_40mais_Revisado.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 3,
+                    "caracteres": 5779,
+                    "publicadoEm": "2026-11-23T17:52:05.928Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-23T17:52:05.928Z"
+                ],
+                "caracteres": 5824
+              },
+              "P5": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P5_Bartolomeu____.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 7,
+                    "caracteres": 10026,
+                    "publicadoEm": "2026-11-22T16:30:17.929Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-22T16:30:17.929Z"
+                ],
+                "caracteres": 10054
+              },
+              "P6": {
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "Relato_de_Experiencia_Aprenda_40mais_Revisado.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 5,
+                    "caracteres": 11367,
+                    "publicadoEm": "2026-11-23T17:22:12.298Z"
+                  }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-23T17:22:12.298Z"
+                ],
+                "caracteres": 11423
+              }
+            },
+            "extras": {
+              "sobre": "Formada em Processos Gerenciais | Corretora & Despachante Imobiliária Especialista em Faturamento e Processos Imobiliários 🧠 Futura Psicopedagoga em formação 🚀 Unindo gestão estratégica e olhar humano para transformar processos.",
+              "finalizacao": "",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-10T18:34:37.332Z",
+            "origem": "padlet-publico"
+          },
           "criadoEm": "2026-12-10T18:26:28.922Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false
+          "nomeDigitado": false,
+          "erroLeitura": ""
         },
         {
           "id": "b9f78eee91",
