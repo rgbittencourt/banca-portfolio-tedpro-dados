@@ -8368,6 +8368,10 @@
             "concluida": false,
             "perguntasFeitas": []
           },
+          "status": {
+            "etapa": "lendo o Padlet e os documentos",
+            "desde": "2026-12-10T18:17:48.629Z"
+          },
           "analise": {
             "em": "2026-12-08T20:00:17.096Z",
             "modelo": "Anthropic · claude-sonnet-5-5",
@@ -9084,14 +9088,10 @@
             "totalPosts": 15
           },
           "criadoEm": "2026-12-08T19:46:53.379Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "erroLeitura": "",
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-10T18:17:47.036Z"
-          },
-          "erroProc": ""
+          "erroLeitura": ""
         },
         {
           "id": "6de1777e45",
