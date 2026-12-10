@@ -6483,8 +6483,8 @@
           "ordem": 1,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-10T18:28:37.242Z"
+            "desde": "2026-12-10T18:28:37.242Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
