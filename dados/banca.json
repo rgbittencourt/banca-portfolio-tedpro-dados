@@ -11762,193 +11762,193 @@
           "nome": "",
           "bloco": 2,
           "fatos": {
-            "identificacao": {
-              "nome": "Déborah Duarte Pessoa de Faria",
-              "nomeDe": "P6",
-              "matricula": "20261400052",
-              "orientador": "Prof. Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "titulo": "Utilização de animações interativas baseadas na Teoria da Complexidade para transformar o ensino da gramática inglesa em uma experiência sistêmica e lúdica para profissionais brasileiros, superando barreiras linguísticas preestabelecidas",
-              "tituloDe": "P6",
-              "tituloPadlet": "Decomplex English |"
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "p6": {
+              "resumo": true,
+              "titulo": "Síntese e Reflexão Final (P6) · Título: P6 | Relato de Experiência e Conclusões",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": false,
+              "palavrasChave": [
+                "Teoria da Complexidade",
+                "Ensino de Língua Inglesa",
+                "Tecnologias Educacionais"
+              ],
+              "palavrasResumo": 216
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 2,
-                "lidos": 2,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 13840,
                 "itens": [
                   {
-                    "item": "Documento do desafio legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "Documento do desafio legível"
                   }
                 ],
+                "lidos": 2,
+                "links": [],
+                "posts": 2,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 13840,
                 "ultimaData": "2026-12-10T00:46:10.479Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 3,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 3,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "video1485711006.mp4",
                     "tipo": "vídeo",
-                    "lido": false,
                     "publicadoEm": "2026-12-10T00:38:23.718Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 4810,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-12-10T00:39:07.645Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 6910,
                 "itens": [
                   {
-                    "item": "Plano de formação legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "Plano de formação legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 6910,
                 "ultimaData": "2026-12-06T20:23:23.398Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Podcast (link ou áudio)"
+                  }
+                ],
                 "lidos": 0,
+                "links": [],
+                "posts": 2,
+                "completo": false,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "4z5rFvkVRcYAs062WW2M5z",
                     "tipo": "podcast",
-                    "lido": false,
                     "publicadoEm": "2026-12-10T00:39:55.722Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 605,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": false
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": true
-                  }
-                ],
-                "completo": false,
                 "ultimaData": "2026-12-10T00:39:55.722Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
-                "presente": true,
-                "posts": 1,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
                 "lidos": 1,
-                "naoLidos": [],
                 "links": [
                   {
                     "url": "https://gemini.google.com/gems/mentor-corporativo-sistemico](https://gemini.google.com/gems/mentor-corporativo-sistemico",
                     "tipo": "agente (Gem)"
                   }
                 ],
-                "caracteres": 12351,
-                "itens": [
-                  {
-                    "item": "Link do agente (Gem)",
-                    "ok": true
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
-                  }
-                ],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 12351,
                 "ultimaData": "2026-12-06T20:26:58.589Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 1,
-                "lidos": 1,
-                "naoLidos": [],
-                "links": [],
-                "caracteres": 20039,
                 "itens": [
                   {
-                    "item": "PDF do relato legível",
-                    "ok": true
+                    "ok": true,
+                    "item": "PDF do relato legível"
                   }
                 ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
                 "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 20039,
                 "ultimaData": "2026-12-06T20:35:00.347Z"
               }
             ],
-            "completas": 5,
-            "presentes": 6,
-            "pergunta": "Como podemos utilizar animações interativas baseadas na Teoria da Complexidade para transformar o ensino da gramática inglesa em uma experiência sistêmica e lúdica para profissionais brasileiros, superando barreiras linguísticas preestabelecidas?",
-            "coerenciaLexical": {
-              "P2": 70,
-              "P3": 65,
-              "P4": 12,
-              "P5": 68,
-              "P6": 69
-            },
-            "p6": {
-              "temTexto": true,
-              "titulo": "Síntese e Reflexão Final (P6) · Título: P6 | Relato de Experiência e Conclusões",
-              "resumo": true,
-              "palavrasResumo": 216,
-              "palavrasChave": [
-                "Teoria da Complexidade",
-                "Ensino de Língua Inglesa",
-                "Tecnologias Educacionais"
-              ],
-              "abstract": false,
-              "referencias": false
-            },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": false,
             "alertas": [
               {
                 "nivel": "medio",
                 "texto": "P4: falta roteiro legível."
               }
             ],
-            "versaoIdent": 3
+            "pergunta": "Como podemos utilizar animações interativas baseadas na Teoria da Complexidade para transformar o ensino da gramática inglesa em uma experiência sistêmica e lúdica para profissionais brasileiros, superando barreiras linguísticas preestabelecidas?",
+            "completas": 5,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Déborah Duarte Pessoa de Faria",
+              "nomeDe": "P6",
+              "titulo": "Utilização de animações interativas baseadas na Teoria da Complexidade para transformar o ensino da gramática inglesa em uma experiência sistêmica e lúdica para profissionais brasileiros, superando barreiras linguísticas preestabelecidas",
+              "tituloDe": "P6",
+              "matricula": "20261400052",
+              "orientador": "Prof. Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Decomplex English |"
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 70,
+              "P3": 65,
+              "P4": 12,
+              "P5": 68,
+              "P6": 69
+            }
           },
           "ordem": 7,
           "aoVivo": {
@@ -11968,8 +11968,8 @@
             "perguntasFeitas": []
           },
           "status": {
-            "desde": "2026-12-10T17:00:02.275Z",
-            "etapa": "na fila"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-10T17:00:18.475Z"
           },
           "analise": {
             "em": "2026-12-08T20:13:15.469Z",
@@ -12433,151 +12433,148 @@
             "hashLeitura": "5c976a10053f93a3"
           },
           "leitura": {
-            "titulo": "Decomplex English |",
-            "descricao": "Decomplex English | Inglês Corporativo sob a Ótica da Complexidade TCC do curso de Especializaçao em Tecnologias para Educaçao Profissional - 2026",
+            "extras": {
+              "sobre": "Born in Belo Horizonte, Brazil, I am an English teacher certified by Oxford Seminars (USA) for over 14 years, with a degree in Pedagogy and a background in Design. In my practice, I seek to create sensitive and meaningful learning experiences, integrating language, learning, and play through the PYP approach, allowing knowledge to emerge from curiosity and a sense of wonder about the world.",
+              "semLugar": "",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-10T17:00:16.576Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Sobre mim",
                 "p": "",
-                "extra": "sobre"
+                "extra": "sobre",
+                "titulo": "Sobre mim"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               },
               {
-                "titulo": "Gemini LM",
                 "p": "",
-                "extra": ""
+                "extra": "",
+                "titulo": "Gemini LM"
               }
             ],
-            "totalPosts": 13,
+            "titulo": "Decomplex English |",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-12-06T20:16:25.639Z",
+                  "2026-12-10T00:46:10.479Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "Meu_desafio_D_borah_Duarte_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 4,
                     "caracteres": 6380,
                     "publicadoEm": "2026-12-06T20:16:25.639Z"
                   },
                   {
+                    "lido": true,
                     "nome": "Meu_desafio_De_borah_Duarte___1_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 4,
                     "caracteres": 6380,
                     "publicadoEm": "2026-12-10T00:46:10.479Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-06T20:16:25.639Z",
-                  "2026-12-10T00:46:10.479Z"
-                ],
                 "caracteres": 13840
               },
               "P2": {
-                "posts": 3,
-                "fontes": [
-                  {
-                    "nome": "video1485711006.mp4",
-                    "tipo": "vídeo",
-                    "lido": false,
-                    "publicadoEm": "2026-12-10T00:38:23.718Z"
-                  },
-                  {
-                    "nome": "P2___Roteiro_do_video_do_desafio__De_borah_Duarte_Pessoa_de_Faria__V2.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 4,
-                    "caracteres": 4258,
-                    "publicadoEm": "2026-12-10T00:39:07.645Z"
-                  }
-                ],
-                "links": [],
                 "datas": [
                   "2026-12-06T20:21:58.017Z",
                   "2026-12-10T00:38:23.718Z",
                   "2026-12-10T00:39:07.645Z"
                 ],
+                "links": [],
+                "posts": 3,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "video1485711006.mp4",
+                    "tipo": "vídeo",
+                    "publicadoEm": "2026-12-10T00:38:23.718Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P2___Roteiro_do_video_do_desafio__De_borah_Duarte_Pessoa_de_Faria__V2.pdf",
+                    "tipo": "PDF",
+                    "paginas": 4,
+                    "caracteres": 4258,
+                    "publicadoEm": "2026-12-10T00:39:07.645Z"
+                  }
+                ],
                 "caracteres": 4810
               },
               "P3": {
+                "datas": [
+                  "2026-12-06T20:23:23.398Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P3___Proposta_formativa_para_o_seu_desafio__D_borah_Duarte_Pessoa_de_Faria_.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 5,
                     "caracteres": 6218,
                     "publicadoEm": "2026-12-06T20:23:23.398Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-06T20:23:23.398Z"
-                ],
                 "caracteres": 6910
               },
               "P4": {
-                "posts": 2,
-                "fontes": [
-                  {
-                    "nome": "4z5rFvkVRcYAs062WW2M5z",
-                    "tipo": "podcast",
-                    "lido": false,
-                    "publicadoEm": "2026-12-10T00:39:55.722Z"
-                  }
-                ],
-                "links": [],
                 "datas": [
                   "2026-12-06T20:25:26.525Z",
                   "2026-12-10T00:39:55.722Z"
                 ],
+                "links": [],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "4z5rFvkVRcYAs062WW2M5z",
+                    "tipo": "podcast",
+                    "publicadoEm": "2026-12-10T00:39:55.722Z"
+                  }
+                ],
                 "caracteres": 605
               },
               "P5": {
-                "posts": 1,
-                "fontes": [
-                  {
-                    "nome": "D_borah_Duarte____P5___Intera__o_com_Agente_de_IA__2_.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 6,
-                    "caracteres": 11556,
-                    "publicadoEm": "2026-12-06T20:26:58.589Z"
-                  }
+                "datas": [
+                  "2026-12-06T20:26:58.589Z"
                 ],
                 "links": [
                   {
@@ -12585,37 +12582,40 @@
                     "tipo": "agente (Gem)"
                   }
                 ],
-                "datas": [
-                  "2026-12-06T20:26:58.589Z"
+                "posts": 1,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "D_borah_Duarte____P5___Intera__o_com_Agente_de_IA__2_.pdf",
+                    "tipo": "PDF",
+                    "paginas": 6,
+                    "caracteres": 11556,
+                    "publicadoEm": "2026-12-06T20:26:58.589Z"
+                  }
                 ],
                 "caracteres": 12351
               },
               "P6": {
+                "datas": [
+                  "2026-12-06T20:35:00.347Z"
+                ],
+                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
+                    "lido": true,
                     "nome": "P6_Relato_de_Experiencia_Deborah_Duarte.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 7,
                     "caracteres": 19615,
                     "publicadoEm": "2026-12-06T20:35:00.347Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-06T20:35:00.347Z"
-                ],
                 "caracteres": 20039
               }
             },
-            "extras": {
-              "sobre": "Born in Belo Horizonte, Brazil, I am an English teacher certified by Oxford Seminars (USA) for over 14 years, with a degree in Pedagogy and a background in Design. In my practice, I seek to create sensitive and meaningful learning experiences, integrating language, learning, and play through the PYP approach, allowing knowledge to emerge from curiosity and a sense of wonder about the world.",
-              "finalizacao": "",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-10T17:00:16.576Z",
-            "origem": "padlet-publico"
+            "descricao": "Decomplex English | Inglês Corporativo sob a Ótica da Complexidade TCC do curso de Especializaçao em Tecnologias para Educaçao Profissional - 2026",
+            "totalPosts": 13
           },
           "criadoEm": "2026-12-08T19:46:53.379Z",
           "erroProc": "",
