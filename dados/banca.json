@@ -7445,8 +7445,8 @@
             "perguntasFeitas": []
           },
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-10T16:59:51.782Z"
+            "desde": "2026-12-10T16:59:51.782Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": {
             "em": "2026-12-08T19:55:12.241Z",
@@ -12575,7 +12575,12 @@
           "criadoEm": "2026-12-08T19:46:53.379Z",
           "tituloTcc": "",
           "orientador": "",
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "status": {
+            "etapa": "na fila",
+            "desde": "2026-12-10T16:59:56.975Z"
+          },
+          "erroProc": ""
         }
       ]
     },
