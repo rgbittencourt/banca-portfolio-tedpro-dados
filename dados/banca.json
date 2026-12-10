@@ -8369,509 +8369,489 @@
             "perguntasFeitas": []
           },
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-10T18:23:37.239Z"
+            "desde": "2026-12-10T18:23:37.239Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": {
-            "em": "2026-12-10T18:23:33.931Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
-              "fio": [
-                {
-                  "p": "P1",
-                  "entregou": "Documento de 8 p. com três propostas (A formação docente em IA, B engajamento, C materiais acessíveis), escolha da A, pergunta-desafio, diagnóstico previsto, mudança observável e indicadores, justificativa com dados (5.590 pessoas privadas de liberdade, 620 vagas, matrículas 662 para 801) e base legal.",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Define a pergunta, o público (professores), o local e a transformação pretendida. A pergunta é longa e acumula vários objetivos (IA, metodologias inovadoras, dinâmica, participação, engajamento)."
-                },
-                {
-                  "p": "P2",
-                  "entregou": "Roteiro em 5 cenas (desafio, como descobri, contexto e diagnóstico, público e necessidades, duas soluções) com cuidados de não expor estudantes, mais detalhamento de 4 oficinas e de um guia. O vídeo não estava anexado na postagem; o link do YouTube aparece só no PDF da P6.",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Comunica desafio, contexto, público e as duas ideias de solução (oficinas e guia), com adaptações para falta de internet e de equipamentos."
-                },
-                {
-                  "p": "P3",
-                  "entregou": "Oficina de 8 h para 15 a 20 professores: objetivos, conteúdos, metodologias (projetos, oficinas, estudo de caso, análise crítica), recursos (ChatGPT, Canva, projetor), avaliação contínua e quadro de dinâmica (sala presencial 2h, sala dos professores 3h, AVA 1h, sala presencial 2h) com papéis. Anexo adicional: Guia Rápido de Apoio ao Docente (3 p.) com prompts e checklist.",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Articula público, objetivos, conteúdos, metodologia, tecnologia e avaliação com o desafio. O componente híbrido é pequeno (1 h em AVA, condicionada a acesso institucional)."
-                },
-                {
-                  "p": "P4",
-                  "entregou": "Roteiro de podcast de cerca de 4min35s, com narradora única, tom acolhedor e trilha baixa. Traz exemplos externos (Edo State, Nigéria/UNESCO; centros de adultos na Itália), uso prático, limites e uso crítico. Publicado no SoundCloud (áudio não verificado).",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Dirigido aos professores da EJA prisional; amplia repertório e reforça revisão docente e privacidade. Declara que os exemplos não ocorreram na escola. Não registra avaliação com ouvintes."
-                },
-                {
-                  "p": "P5",
-                  "entregou": "Gem 'Assistente IA na EJA Prisional' com demanda, público, instruções por blocos, sem base de conhecimento e sem ferramentas externas. Dois testes (atividade com adaptações; duas versões por nível de leitura sobre cidadania), análise do que funcionou, ajustes previstos, e dados da formação de 3 h (média 4,72).",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Atende uma parte específica do desafio: apoio ao planejamento do professor, com saída impressa e gabarito separado. Reconhece que não comprova engajamento."
-                },
-                {
-                  "p": "P6",
-                  "entregou": "Relato de 11 p. com resumo de 207 palavras, palavras-chave, contexto com referências (Onofre et al., Torres et al., Miao e Holmes/UNESCO), síntese de cada P com links, tabela de ferramentas, autoavaliação das competências C1 a C4, resultados da formação, próximos passos, considerações finais e declaração de IA.",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Integra o percurso e distingue o planejado (8 h) do realizado (3 h). Assume que o efeito sobre o engajamento dos estudantes não foi medido."
-                }
-              ],
-              "fala": {
-                "texto": "Fernanda, parabéns pelo percurso. O que mais me chamou a atenção foi o cuidado com o contexto: você partiu de uma realidade que conhece por dentro e manteve em todas as produções o respeito à dignidade dos estudantes e às regras da unidade, com material impresso, sem dados pessoais e com gabarito separado. Gostei também de você ter chegado a aplicar uma formação de três horas e a avaliá-la com 20 fichas, e de ter sido tão honesta no relato ao dizer que isso mostra boa aceitação dos professores, mas não prova mais engajamento dos alunos. O guia rápido e as instruções do Gem são produtos concretos e úteis. Meu ponto principal é justamente essa ponte entre a formação docente e o engajamento dos estudantes: hoje ela é uma hipótese bem formulada, e o seu plano de acompanhar três ou quatro professores é o caminho certo. Para fechar, uma pergunta. Dos limites que você mesma apontou, qual atacaria primeiro, e como o diagnóstico da escola e o guia que você já elaborou entram nesse próximo passo? Obrigado.",
-                "pergunta": "Dos limites que você apontou, qual atacaria primeiro, e como o diagnóstico e o guia entram nesse caminho?",
-                "reconhecimento": "Reconheço o cuidado de partir de uma realidade que você conhece de dentro, e o respeito à dignidade dos estudantes e às regras da unidade em todas as produções.",
-                "ponto_essencial": "O ponto essencial é a ligação entre a formação dos professores e o engajamento dos estudantes: os dados mostram boa aceitação docente, mas o efeito nos alunos ainda é hipótese."
-              },
-              "desafio": {
-                "publico": "Público principal: professores da EJA que atuam no sistema prisional de Rio Branco (Fundamental I, Fundamental II e Médio). Beneficiários indiretos: estudantes privados de liberdade.",
-                "contexto": "Educação formal na Escola Estadual Fábrica de Asas, no Complexo Penitenciário Francisco d'Oliveira Conde, em Rio Branco (AC). Há restrições de segurança, internet e dispositivos. O planejamento é feito na sala dos professores, com notebooks autorizados, e os materiais são impressos para uso em aula.",
-                "pergunta": "Como podemos capacitar os professores da Educação de Jovens e Adultos da Escola Estadual Fábrica de Asas, no sistema prisional de Rio Branco, considerando os recursos tecnológicos disponíveis e as necessidades dos estudantes, para utilizar ferramentas de Inteligência Artificial e metodologias pedagógicas inovadoras que tornem as aulas mais dinâmicas, ampliem a participação e fortaleçam o engajamento dos alunos privados de liberdade? (nas P3, P4 e P5 aparece em versão mais curta)",
-                "solucoes": "P2: (1) oficinas práticas de capacitação em IA e (2) guia simples com prompts, revisão e alternativas impressas. P3: oficina de 8 h (presencial, sala dos professores e AVA). P5: Gem 'Assistente IA na EJA Prisional'. Ação realizada: formação presencial de 3 h com 20 fichas de avaliação recebidas.",
-                "transformacao": "Que os professores usem IA no planejamento para produzir materiais mais acessíveis e graduados por nível de leitura, substituam parte das aulas expositivas por atividades problematizadoras e, assim, favoreçam a participação e a conclusão das tarefas pelos estudantes (efeito indireto, não comprovado)."
-              },
-              "rubrica": [
-                {
-                  "id": "C1",
-                  "observar": "Se cumpre os 10 minutos, se usa o Padlet para situar P1 a P6 e se equilibra as etapas, sem gastar tempo demais em P1 e P6 nem apressar P2, P4 e P5.",
-                  "sugestao": null,
-                  "evidencias": [
-                    "Há 6 produções e dados de uma formação realizada, o que pode estourar os 10 minutos se tudo for narrado."
-                  ],
-                  "justificativa": "Critério só avaliável ao vivo."
-                },
-                {
-                  "id": "C2",
-                  "observar": "Se resume a pergunta de forma objetiva e explica o caminho indireto entre formar professores e engajar estudantes.",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "Escola Estadual Fábrica de Asas, Complexo Penitenciário Francisco d'Oliveira Conde",
-                    "5.590 pessoas privadas de liberdade e 620 vagas na educação formal",
-                    "'Como a capacitação poderá transformar a prática pedagógica?' com 4 etapas"
-                  ],
-                  "justificativa": "A P1 traz a pergunta-desafio, o público, o local, a justificativa com dados e legislação, a relação com tecnologias digitais e a transformação pretendida com indicadores de verificação."
-                },
-                {
-                  "id": "C3",
-                  "observar": "Ver o vídeo (YouTube) ou trechos. Pedir uma escolha que ela mudaria e o que aprendeu ao produzi-lo. Se só descrever o roteiro sem aprendizagens, cabe 0,5.",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "Cenas 1 a 5 com colunas de voz, imagens e observações",
-                    "Duas soluções: oficinas e guia",
-                    "P6: 'Aprendi a organizar uma narrativa em cenas'"
-                  ],
-                  "justificativa": "O roteiro em cenas organiza desafio, descoberta, contexto, público e as duas soluções, com escolhas explícitas (não expor estudantes, 'Diagnóstico a realizar', alternativas sem internet). A P6 registra a aprendizagem de organizar narrativa em cenas. O vídeo não foi verificado."
-                },
-                {
-                  "id": "C4",
-                  "observar": "Como justifica chamar de híbrido uma proposta com 1 h em AVA condicionada a acesso, e como a avaliação da oficina se conecta ao indicador de engajamento. Verificar se sintetiza a dinâmica em poucos minutos.",
-                  "sugestao": 2,
-                  "evidencias": [
-                    "Sala presencial 2h, sala dos professores 3h, AVA 1h, sala presencial 2h",
-                    "Avaliação centrada na coerência pedagógica da produção final e na mudança observável esperada",
-                    "Guia Rápido com 4 prompts e checklist de 5 itens"
-                  ],
-                  "justificativa": "A proposta articula público, objetivo, conteúdos, metodologias, recursos e avaliação, com quadro de espaços, atividades, duração e papéis de participantes e formador, totalizando 8 h. É coerente com o desafio e com a realidade da escola."
-                },
-                {
-                  "id": "C5",
-                  "observar": "Ouvir um trecho e checar o equilíbrio de música e voz. Perguntar como verificou os exemplos de Nigéria e Itália, indicados por ChatGPT, e como o podcast entraria na formação.",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "Narradora única, tom 'formal, acolhedor, claro e acessível'",
-                    "Roteiro de cerca de 4min30s",
-                    "'Esses exemplos não são experiências realizadas na Escola Fábrica de Asas'"
-                  ],
-                  "justificativa": "O roteiro cronometrado mostra estilo definido, linguagem adequada aos professores, exemplos externos com ressalvas, limites da IA e contribuição esperada. Registra dificuldade (volume da trilha) e reconhece que não houve avaliação com ouvintes. O áudio não foi verificado."
-                },
-                {
-                  "id": "C6",
-                  "observar": "Qual link do Gem vale (P5/P3 ou P6). Que erro ou inadequação real o Gem produziu nos testes. Por que planeja incluir regra sobre atividades em grupo, se as instruções já a trazem.",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "Instruções: Papel e Público, Tarefas, Adaptação, Restrições, Tom, Ética",
-                    "Teste 2: 'Respeito e Convivência' e 'Cidadania na Prática' com gabarito separado",
-                    "'o Gem não resolve sozinho o desafio nem comprova aumento do engajamento'"
-                  ],
-                  "justificativa": "A demanda, o público, as instruções por blocos, a ausência de base de conhecimento (justificada) e dois testes com resultados observados estão explicados. Há ajustes previstos e limites reconhecidos (não é fonte documental, não comprova engajamento). O link e as capturas não foram verificados."
-                },
-                {
-                  "id": "C7",
-                  "observar": "Se explica as aprendizagens em suas palavras. Esclarecer o papel dela na formação de 3 h e por que o guia aparece como futuro, se já existe na P3.",
-                  "sugestao": 2,
-                  "evidencias": [
-                    "'Não considero que todas as competências tenham sido desenvolvidas no mesmo nível'",
-                    "Distingue oficina de 8 h e formação de 3 h",
-                    "Próximos passos: 3 ou 4 professores, indicador de proporção de estudantes que concluem a tarefa, guia impresso"
-                  ],
-                  "justificativa": "A P6 articula as etapas do Padlet, descreve aprendizagens com cada ferramenta, dificuldades, autoavaliação diferenciada das competências C1 a C4 (C4 como a menos desenvolvida), resultados da formação com limites explícitos e próximos passos viáveis. Há pequenos desajustes de redação e a ausência de relato do diagnóstico."
-                },
-                {
-                  "id": "C8",
-                  "observar": "Se explica com as próprias palavras as escolhas (por que A e não B ou C, por que Gem sem base de conhecimento, por que 3 h), se relaciona desafio, público, formação e recursos e se sustenta os limites sem recuar.",
-                  "sugestao": null,
-                  "evidencias": [
-                    "O portfólio sugere domínio do contexto, mas o texto tem marcas de apoio de IA (declarado)."
-                  ],
-                  "justificativa": "Critério só avaliável ao vivo."
-                }
-              ],
-              "sintese": "A Fernanda parte de uma vivência real, o apoio administrativo na escola do complexo penitenciário, para formular um desafio contextualizado e bem fundamentado em dados do Acre, na LEP e na Resolução CNE/CEB 2/2010. O percurso é coerente: roteiro com duas soluções (P2), oficina planejada com espaços, tempos e papéis (P3), podcast para os docentes (P4), Gem com instruções e dois testes (P5) e um relato maduro (P6). O diferencial é a formação de 3 h efetivamente realizada, com 20 fichas de avaliação e dados sobre o conhecimento declarado antes e depois. A P6 reconhece com honestidade que não há evidência de engajamento dos estudantes e de que a competência C4 é a menos desenvolvida. As fragilidades são pontuais: links divergentes ou ausentes nas postagens, o guia tratado como próximo passo embora já exista na P3, o pouco peso do componente híbrido e a ausência de relato do diagnóstico prometido. A qualidade geral é alta para uma banca de especialização.",
-              "veredito": {
-                "frase": "Portfólio coerente, contextualizado e honesto sobre limites, com formação realizada e avaliada; os pontos a conferir são os links dos produtos e a articulação entre guia, diagnóstico e ação de 3 h.",
-                "situacao": "solido"
-              },
               "estudante": {
                 "nome": "Fernanda Silva Mota",
                 "titulo_tcc": "Capacitação de professores da EJA no complexo penitenciário de Rio Branco para o uso de ferramentas de inteligência artificial na criação de materiais didáticos personalizados e dinâmicos",
                 "orientador_citado": "Prof. Rogério Gonçalves Bittencourt"
               },
-              "perguntas": [
+              "desafio": {
+                "pergunta": "Como podemos capacitar os professores da EJA no complexo penitenciário de Rio Branco a utilizarem ferramentas de Inteligência Artificial para criar materiais didáticos personalizados e dinâmicos, aumentando o engajamento dos alunos privados de liberdade?",
+                "publico": "Professores da EJA (Fundamental I, II e Médio) que atuam no sistema prisional de Rio Branco. Os estudantes privados de liberdade são beneficiários indiretos.",
+                "contexto": "Escola Estadual Fábrica de Asas, no Complexo Penitenciário Francisco d'Oliveira Conde, Rio Branco (AC). A estudante trabalha como Apoio Administrativo na secretaria da escola. As restrições são de internet, dispositivos e segurança. O planejamento ocorre na sala dos professores, em notebooks autorizados, e os materiais são impressos.",
+                "transformacao": "Professores capazes de produzir materiais acessíveis e graduados por nível de leitura e de trocar aulas só expositivas por atividades problematizadoras. A mudança observável esperada é maior participação e conclusão das tarefas pelos estudantes.",
+                "solucoes": "Duas ideias na P2: oficinas práticas de IA e um guia simples com comandos e orientações de revisão. Depois vieram uma oficina de 8h (P3), um podcast (P4), o Gem 'Assistente IA na EJA Prisional' (P5) e uma formação presencial de 3h com 20 fichas de avaliação (P5 e P6)."
+              },
+              "sintese": "O portfólio parte de um contexto real e específico, a EJA prisional em Rio Branco, onde a estudante atua. A pergunta-desafio se mantém estável do início ao fim. Cada produto (roteiro, oficina, podcast, Gem, relato) volta ao mesmo público docente e às mesmas restrições institucionais. O ponto mais forte é o rigor com os limites: a estudante afirma que a formação foi bem avaliada, mas que o efeito sobre o engajamento dos estudantes não foi medido. A formação de 3h realizada e avaliada (média cerca de 4,7/5) dá substância à P5 e à P6. As fragilidades estão na verificabilidade (links divergentes do Gem, vídeo e podcast sem link nos posts, evidências dos testes em imagem) e em detalhes de consistência entre as Ps.",
+              "veredito": {
+                "situacao": "solido",
+                "frase": "Percurso coerente, contextualizado e honesto quanto aos limites, com fragilidades concentradas na verificabilidade dos links e na profundidade crítica dos testes do Gem."
+              },
+              "fio": [
                 {
-                  "ps": [
-                    "P3",
-                    "P5",
-                    "P6"
-                  ],
-                  "porque": "É a única evidência de aplicação e sustenta os resultados da P6. O texto diz 'participar da realização da formação', e a P3 não foi atualizada para a versão curta.",
-                  "pergunta": "Na formação de 3 h, o que exatamente foi feito e produzido, e o que ficou de fora em relação às 8 h da P3? Qual foi o seu papel, considerando que você atua no apoio administrativo?",
-                  "prioridade": 1,
-                  "boa_resposta": "Descreve a sequência da formação (conteúdos, uso do Gem ou do ChatGPT, materiais que os professores produziram), quem conduziu e como ela foi autorizada. Explica o que foi cortado das 8 h (híbrido, AVA, revisão entre pares) e por quê, e o que isso muda na avaliação."
+                  "p": "P1",
+                  "entregou": "Documento de 8 páginas com 3 propostas (A formação docente em IA, B engajamento, C materiais acessíveis), pergunta-desafio, diagnóstico planejado, indicadores de participação, justificativa com dados (5.590 pessoas privadas de liberdade, 620 vagas no Acre) e a legislação (LEP, Res. CNE/CEB 2/2010).",
+                  "relacao_desafio": "Define a pergunta, o público (professores da EJA prisional), o local (Escola Fábrica de Asas) e a transformação esperada, com a ressalva de que o caminho até o engajamento é indireto.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P1",
-                    "P6"
-                  ],
-                  "porque": "É a fragilidade central, reconhecida pela autora. A banca quer ver se ela consegue delimitar o que o trabalho de fato demonstra e o que ainda é hipótese.",
-                  "pergunta": "A pergunta-desafio fala em fortalecer o engajamento dos alunos, mas o seu dado é a satisfação dos professores. Como você sustenta a ligação entre uma coisa e outra? E o que seria a primeira evidência aceitável?",
-                  "prioridade": 2,
-                  "boa_resposta": "Diz que o resultado atual é percepção e intenção declarada, descreve o caminho indireto (material adaptado, mais condições de participação, observação) e propõe o piloto com 3 ou 4 professores e o indicador agregado. Reconhece que sem comparação não há causalidade."
+                  "p": "P2",
+                  "entregou": "Roteiro de vídeo em 5 cenas (O desafio, Como descobri, Contexto e diagnóstico, Público e necessidades, Duas soluções) e detalhamento de oficinas (4 oficinas) e guia. Há cuidados éticos com imagens de pessoas privadas de liberdade. O vídeo não está linkado no post do Padlet. O P6 traz o link do YouTube.",
+                  "relacao_desafio": "Comunica o desafio, a descoberta, o contexto, o público e as duas soluções (oficinas e guia), adaptadas a baixa infraestrutura.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P3",
-                    "P6"
-                  ],
-                  "porque": "O diagnóstico era peça de coerência do desenho. O Guia e a P6 afirmam condições da unidade sem relatar como foram levantadas.",
-                  "pergunta": "Na P1 e na P2 você diz que o diagnóstico viria antes da formação. Ele foi feito? Como o que você descobriu aparece na formação de 3 h, no guia e no Gem?",
-                  "prioridade": 3,
-                  "boa_resposta": "Descreve como levantou (conversa com gestão, questionário, observação, conhecimento da rotina) e dá um exemplo de decisão tomada a partir dele (sala dos professores, material impresso). Se não foi formal, admite e diz como faria."
+                  "p": "P3",
+                  "entregou": "Oficina de 8h para 15 a 20 professores, com objetivo, conteúdos, metodologias, recursos (ChatGPT, Canva), avaliação e quadro de dinâmica em 4 momentos (2h presencial, 3h sala dos professores, 1h AVA, 2h presencial). Inclui o Guia Rápido de Apoio ao Docente (3 p.).",
+                  "relacao_desafio": "Articula objetivos, conteúdos e avaliação ao desafio. A avaliação exige que o professor explicite a mudança de participação esperada nos estudantes. O componente AVA é condicionado a acesso institucional.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P3",
-                    "P5",
-                    "P6"
-                  ],
-                  "porque": "Esclarece uma contradição e mostra se ela enxerga seus produtos como um sistema (oficina, guia, agente, podcast) ou como peças separadas.",
-                  "pergunta": "O guia aparece como próximo passo na P6, mas o Guia Rápido já está na P3. Qual é a relação entre o guia, o Gem e a formação, e o que ainda falta?",
-                  "prioridade": 3,
-                  "boa_resposta": "Explica que o Guia Rápido é a versão inicial (prompts, checklist) e diz o que o guia futuro acrescentaria (mais exemplos por área, validação com professores). Situa o Gem como ferramenta e o guia como orientação de uso."
+                  "p": "P4",
+                  "entregou": "Roteiro de podcast de cerca de 4 min 30 s, com narradora única e tom acolhedor. Traz exemplos externos (Nigéria/UNESCO e Itália) com a ressalva de que não são experiências locais, além de limites e uso crítico da IA. Declara dificuldade com o volume da trilha. Publicado no SoundCloud (áudio não verificado).",
+                  "relacao_desafio": "Orienta professores sobre possibilidades e cuidados da IA no planejamento, conforme o desafio. A contribuição é declarada como introdutória e não mensurada.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "porque": "Os testes foram só da autora, em duas tarefas de Língua Portuguesa, e a análise destaca acertos. O ajuste previsto sobre grupos já está nas instruções, e há dois links.",
-                  "pergunta": "Nos testes do Gem, qual foi o erro, a inadequação ou o ponto fraco mais importante que você encontrou, e o que mudou nas instruções? Qual é o link correto do agente?",
-                  "prioridade": 3,
-                  "boa_resposta": "Cita um problema concreto (por exemplo, atividades em grupo, tema sensível como 'novos recomeços', gabarito, nível de leitura) e a mudança na instrução. Esclarece qual Gem é o final e que testaria outras disciplinas e a base de conhecimento."
+                  "p": "P5",
+                  "entregou": "Relatório de 13 p. com o Gem 'Assistente IA na EJA Prisional': demanda, público, instruções em 6 blocos, sem Base de Conhecimento e sem ferramentas externas, dois testes (atividade com adaptações e diferenciação por nível sobre cidadania), análise, ajustes previstos e dados da formação de 3h (20 fichas, média 4,72).",
+                  "relacao_desafio": "Atende uma parte específica do desafio (materiais diferenciados, impressos, com gabarito separado), com limites reconhecidos: não prova engajamento e não é fonte oficial.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P4"
-                  ],
-                  "porque": "O podcast defende a revisão crítica da IA, mas a seleção dos casos também dependeu de IA e de tradução automática. É coerência entre o que prega e o que fez.",
-                  "pergunta": "Os exemplos da Nigéria e da Itália vieram de indicações do ChatGPT. Como você verificou essas fontes e que critério usa para um professor confiar nelas?",
-                  "prioridade": 3,
-                  "boa_resposta": "Diz que abriu os documentos originais (relatório UNESCO, artigo de 2026), conferiu autoria, ano e conclusões e manteve só o que pôde confirmar. Reconhece que é um ponto de risco e como o citaria nas referências."
-                },
-                {
-                  "ps": [
-                    "P3"
-                  ],
-                  "porque": "A coordenação define a P3 como plano baseado em ensino híbrido. O componente online é pequeno e depende de acesso institucional incerto.",
-                  "pergunta": "A P3 foi pensada com base no ensino híbrido, mas só 1 h está em AVA. Que ambiente virtual seria usado, quais papéis ele teria na prática e como a proposta funciona se não houver internet?",
-                  "prioridade": 3,
-                  "boa_resposta": "Nomeia o AVA (por exemplo, Google Classroom), explica o que se faz nele (compartilhar materiais, comentários entre pares) e apresenta alternativa offline e presencial. Reconhece que o híbrido é limitado por segurança e justifica o equilíbrio."
-                }
-              ],
-              "contradicoes": [
-                {
-                  "ps": [
-                    "P3",
-                    "P5",
-                    "P6"
-                  ],
-                  "texto": "O Gem tem dois links de compartilhamento: https://share.gemini.google/25hj4pcw3xM5 (P5 e guia da P3) e https://share.gemini.google/Yl7sN9QJH4Fe (P6). Pode ser outra versão ou um erro."
-                },
-                {
-                  "ps": [
-                    "P3",
-                    "P6"
-                  ],
-                  "texto": "A P6 propõe como próximo passo 'produzir um guia impresso com exemplos de comandos para o Gem', mas o Guia Rápido já foi entregue como anexo da P3 e já cumpre esse papel."
-                },
-                {
-                  "ps": [
-                    "P3",
-                    "P5",
-                    "P6"
-                  ],
-                  "texto": "A P3 planeja 8 h para 15 a 20 professores e a ação realizada teve 3 h e 21 previstos. A P6 explica a diferença, mas a P3 não registra a revisão."
-                },
-                {
-                  "ps": [
-                    "P5"
-                  ],
-                  "texto": "A P5 lista como ajuste a incluir 'diretriz explícita' para não sugerir atividades em grupo sem autorização, mas as instruções já configuradas dizem 'evitar dinâmicas em grupo ou duplas sem ressalvar a necessidade de autorização institucional'."
-                },
-                {
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "texto": "A média geral da formação é 4,72/5 na P5 e 4,71/5 na P6. A tabela da P6 traz '47 (73,5%)' nas notas 5, e o texto diz 147."
-                },
-                {
-                  "ps": [
-                    "P2",
-                    "P3",
-                    "P6"
-                  ],
-                  "texto": "A P2 manda não afirmar o que a escola tem ou não antes do diagnóstico ('Diagnóstico a realizar'), mas o Guia (P3) e a P6 afirmam que os estudantes não usam internet e que não há laboratório, sem relatar o diagnóstico."
-                }
-              ],
-              "fragilidades": [
-                {
-                  "ps": [
-                    "P1",
-                    "P6"
-                  ],
-                  "peso": "essencial",
-                  "texto": "A cadeia 'formar professores → materiais → engajamento dos estudantes' continua sem evidência. A P6 admite isso. A pergunta-desafio ainda promete 'fortalecer o engajamento', e o indicador proposto (proporção que conclui a tarefa) só aparece como projeto."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P3",
-                    "P6"
-                  ],
-                  "peso": "essencial",
-                  "texto": "O diagnóstico do contexto foi apresentado como etapa prévia obrigatória (P1 e P2), mas nenhum documento relata sua realização. O Guia Rápido e a P6 já afirmam condições da unidade ('não há laboratório de informática'; 'os estudantes não utilizam celulares nem acesso à internet')."
-                },
-                {
-                  "ps": [
-                    "P3",
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "essencial",
-                  "texto": "Há ambiguidade sobre o que foi feito na formação de 3 h: quem a conduziu, quais conteúdos, quais materiais os professores produziram, se o Gem foi usado. A P6 diz 'participar da realização', e a P3 não foi atualizada para a versão de 3 h (e 21 participantes, acima de 15 a 20)."
-                },
-                {
-                  "ps": [
-                    "P2",
-                    "P4",
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "essencial",
-                  "texto": "Links dos produtos: o Gem tem dois links diferentes (25hj4pcw3xM5 em P3/P5, Yl7sN9QJH4Fe na P6). O vídeo, o podcast e o Gem não estão como links nas postagens do Padlet. O link do SoundCloud na P6 é do perfil, e o da P4 é de uma faixa 'untitled'. A P5 admite que o acesso público não foi confirmado."
-                },
-                {
-                  "ps": [
-                    "P3",
-                    "P6"
-                  ],
-                  "peso": "menor",
-                  "texto": "O guia aparece como 'outra prioridade' futura na P6, mas o Guia Rápido de Apoio ao Docente já existe na P3 e já traz prompts, orientações de revisão e modelos por nível de leitura. Também falta explicar a relação entre o guia, o Gem e a formação."
-                },
-                {
-                  "ps": [
-                    "P3"
-                  ],
-                  "peso": "menor",
-                  "texto": "O caráter híbrido da proposta é limitado: 1 de 8 horas em AVA, condicionadas a acesso institucional, sem plataforma definida, em contexto com restrições de internet."
-                },
-                {
-                  "ps": [
-                    "P4"
-                  ],
-                  "peso": "menor",
-                  "texto": "Os exemplos internacionais do podcast (Nigéria/UNESCO, Itália 2026) vieram de indicações do ChatGPT e foram lidos com Google Tradutor. A P4 não traz referências completas no documento lido."
-                },
-                {
-                  "ps": [
-                    "P5"
-                  ],
-                  "peso": "menor",
-                  "texto": "Os testes do Gem foram só da autora, com dois prompts na mesma área (Língua Portuguesa). O ajuste previsto sobre atividades em grupo já consta nas instruções, e o texto da P5 mantém trechos de recomendação ('testar o link em janela anônima antes da entrega') que parecem de revisão por IA."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "menor",
-                  "texto": "Detalhes de redação e formatação: título do Padlet diferente do da P6, título longo com ponto final, 'CONTEXTULIZAÇÃO', duas seções com o mesmo título (3 e 4), '47' no lugar de 147, citações quebradas na P1 ('IAPEN, 2025SILVA; GOMIDE, 2026'; 'SISDEPEN ()'), frase repetida na proposta B da P1. Não devem ocupar a fala ao vivo."
+                  "p": "P6",
+                  "entregou": "Relato de 11 p. com título, resumo (207 palavras), palavras-chave e referências. Traz a contextualização com literatura, as Ps, o aprendizado de ferramentas, a autoavaliação em C1 a C4, os resultados da formação de 3h, os próximos passos (3 ou 4 professores, indicador de conclusão) e a declaração de uso de IA.",
+                  "relacao_desafio": "Integra o percurso e distingue com clareza a oficina planejada (8h) da formação realizada (3h). Reconhece que não há dados de engajamento dos estudantes.",
+                  "coerencia": "forte"
                 }
               ],
               "verificacoes": [
                 {
                   "id": "V1",
                   "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "evidencia": "A pergunta-desafio é a mesma em essência em P1, P3, P4, P5 e P6. Na P1 é mais longa (inclui 'metodologias pedagógicas inovadoras'); nas demais, abreviada. Na P6 vira enunciado de 'capacitar'. Vale pedir que a apresentação use uma versão única.",
-                  "resultado": "sim"
+                  "resultado": "sim",
+                  "evidencia": "Pergunta-desafio, público, local, justificativa e relação com tecnologia explícitos na P1 (seções 3 a 5)."
                 },
                 {
                   "id": "V2",
                   "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "evidencia": "Público principal (professores) e beneficiário indireto (estudantes) aparecem de forma consistente. A P6 explicita: 'Os estudantes aparecem como público beneficiário indireto'.",
-                  "resultado": "sim"
+                  "resultado": "sim",
+                  "evidencia": "Vocabulário do desafio em 74% a 77% das Ps. A pergunta aparece praticamente igual em P3, P4 e P5 e é retomada na P6."
                 },
                 {
                   "id": "V3",
                   "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "evidencia": "Seis seções P1 a P6 presentes, cada uma com post, imagem e PDF legível. A seção 'Finalização' não existe.",
-                  "resultado": "sim"
+                  "resultado": "parcial",
+                  "evidencia": "Roteiro da P2 legível. O post não traz o link do vídeo (alerta automático), mas o P6 informa https://youtu.be/GN3c4f_d0ug. Não foi possível assistir."
                 },
                 {
                   "id": "V4",
                   "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "evidencia": "A conferência automática não achou vídeo (P2), podcast (P4) nem link do Gem (P5) nas postagens. Os links existem nos PDFs: YouTube e SoundCloud na P6, Gem na P5/P3/P6. O link do SoundCloud na P6 aponta para o perfil, e o da P4 para uma faixa 'untitled-23-de-agosto-de-2026'. Os dois links do Gem são diferentes.",
-                  "resultado": "parcial"
+                  "resultado": "parcial",
+                  "evidencia": "A P4 traz um link de faixa no SoundCloud. O P6 traz só o perfil (soundcloud.com/fernanda-mota-18005913). O áudio não foi ouvido."
                 },
                 {
                   "id": "V5",
                   "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "evidencia": "A P3 prevê 8 h para 15 a 20 professores. A ação realizada teve 3 h e 21 participantes previstos. A P6 e a P5 explicam a diferença, mas a P3 não foi atualizada nem detalha o que foi cortado.",
-                  "resultado": "parcial"
+                  "resultado": "parcial",
+                  "evidencia": "Dois links diferentes para o Gem: https://share.gemini.google/25hj4pcw3xM5 (P3 Guia e P5) e https://share.gemini.google/Yl7sN9QJH4Fe (P6). O próprio texto da P5 diz que o acesso externo não foi confirmado."
                 },
                 {
                   "id": "V6",
                   "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "evidencia": "A P5 descreve dois testes com objetivo, prompt (teste 2) e resultado observado, e lista acertos e ajustes. As capturas de tela e o arquivo 'Atividade de EJA Prisional - Google Gemini.pdf' não puderam ser lidos. Os testes foram feitos só pela autora, o que a coordenação aceita.",
-                  "resultado": "parcial"
+                  "resultado": "sim",
+                  "evidencia": "A P3 articula público, objetivo, conteúdos, metodologias, tecnologias, avaliação e quadro espaço, atividade, duração e papéis (2h+3h+1h+2h = 8h)."
                 },
                 {
                   "id": "V7",
                   "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "evidencia": "Declaração de uso de IA presente em P1, P2, P3, P4, P5 (início lido) e P6 (tabela com ChatGPT, Gemini e NotebookLM). Os usos declarados são coerentes entre si.",
-                  "resultado": "sim"
+                  "resultado": "parcial",
+                  "evidencia": "Dois testes descritos, com objetivo, prompt (T2) e resultado. As capturas de tela são imagens não lidas. O arquivo 'Atividade de EJA Prisional - Google Gemini.pdf' citado não aparece entre os anexos. A análise destaca só acertos e quase nenhuma falha concreta."
                 },
                 {
                   "id": "V8",
                   "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "evidencia": "O PDF da P6 tem título, resumo (207 palavras) e 4 palavras-chave adequadas. O parser leu o título como 'Nome completo...', então vale conferir os metadados do PDF. Não há abstract em inglês (verificar se é exigido). O título do Padlet difere do título da P6. O título é muito longo e termina em ponto.",
-                  "resultado": "parcial"
+                  "resultado": "sim",
+                  "evidencia": "P6 com título, resumo (207 palavras) e 4 palavras-chave (Educação de Jovens e Adultos; Inteligência Artificial; Educação em contexto prisional; formação docente). O título detectado pela conferência automática foi 'Nome completo: FERNANDA SILVA MOTA', o que sugere problema de extração ou metadado. Não há abstract."
                 },
                 {
                   "id": "V9",
                   "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "evidencia": "Números da formação batem entre P5 e P6 (20/21, 200 marcações, 49 notas 4, 4 notas 3, 4,90 e 4,85, conhecimento antes e depois). A média geral é 4,72 na P5 e 4,71 na P6 (o cálculo dá 4,715). A tabela da P6 mostra '47 (73,5%)' no lugar de 147, e o texto da P5 mostra 147.",
-                  "resultado": "parcial"
+                  "resultado": "sim",
+                  "evidencia": "Declaração de uso de IA em P1, P2, P3, P4, P5 (truncada na leitura) e P6 (seção 8, com tabela de ChatGPT, Gemini e NotebookLM)."
                 },
                 {
                   "id": "V10",
                   "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "evidencia": "A P6 afirma: 'não é possível afirmar que o engajamento dos alunos aumentou'. A P5 e a P4 fazem a mesma ressalva. Há plano de próximos passos com 3 ou 4 professores e indicador agregado.",
-                  "resultado": "sim"
+                  "resultado": "sim",
+                  "evidencia": "P5, P6 e P4 afirmam que não há dados de engajamento dos estudantes e que a avaliação mede a percepção dos professores. A formação de 3h é distinguida da oficina de 8h."
                 }
               ],
-              "p6_biblioteca": {
-                "titulo": "Capacitação de professores da EJA no complexo penitenciário de Rio Branco para o uso de ferramentas de inteligência artificial na criação de materiais didáticos personalizados e dinâmicos",
-                "resumo_ok": true,
-                "titulo_ok": true,
-                "comentario": "O PDF tem título, resumo de 207 palavras e quatro palavras-chave adequadas (EJA; Inteligência Artificial; Educação em contexto prisional; formação docente). A conferência automática leu o título como 'Nome completo: FERNANDA SILVA MOTA' e cortou uma palavra-chave, então vale conferir os metadados do PDF e o cabeçalho. O título é longo e termina em ponto; sugerir revisão se houver limite. Não há abstract em inglês (conferir se a Biblioteca exige). Corrigir 'CONTEXTULIZAÇÃO', o título duplicado das seções 3 e 4, '47' para 147 na tabela, a média (4,71 ou 4,72, como na P5) e o link do podcast, que hoje aponta para o perfil, e o do Gem, que difere do da P5. O título do Padlet também difere, mas só o PDF vai para a Biblioteca.",
-                "palavras_chave_ok": true
-              },
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Só avaliável ao vivo.",
+                  "evidencias": [
+                    "Há 6 entregas e mais dados de formação para caber em 10 minutos."
+                  ],
+                  "observar": "Se cumpre os 10 minutos, se usa o Padlet para situar P1 a P6 e se dá peso equilibrado às etapas, sem gastar tempo demais na P1 e na P5. Se mostra trechos e imagens em vez de reproduzir vídeo e áudio inteiros."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, justificativa com dados e legislação, relação com tecnologias e transformação pretendida, com indicadores.",
+                  "evidencias": [
+                    "Como podemos capacitar os professores da EJA da Escola Estadual Fábrica de Asas...",
+                    "5.590 pessoas privadas de liberdade e 620 vagas (ACRE; SENAPPEN, 2025)",
+                    "Mudança observável e forma de verificação: ficha de observação"
+                  ],
+                  "observar": "Se explica por que escolheu a capacitação docente (e não B ou C) e como o caminho indireto até o engajamento se sustenta."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro organiza 5 cenas, traz as duas soluções (oficinas e guia), os cuidados com imagens e uma ressalva clara de 'Diagnóstico a realizar'. As aprendizagens da produção aparecem no P6 (narrativa em cenas). O vídeo não foi visto.",
+                  "evidencias": [
+                    "CENA 3: 'Não afirmar que a escola possui ou não possui equipamentos...'",
+                    "Cena 5: oficinas e guia simples",
+                    "P6: 'Aprendi a organizar uma narrativa em cenas'"
+                  ],
+                  "observar": "Confirmar que o vídeo existe, abre e segue o roteiro. Ouvir o que ela aprendeu e que escolhas fez (por exemplo, não usar imagens de estudantes)."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "Proposta coerente com o desafio: público, objetivos, conteúdos, metodologias, ferramentas e avaliação. Há quadro de dinâmica com espaços, tempos e papéis. Ressalva: o componente híbrido (AVA, 1h) é condicional, e o diagnóstico prometido não aparece relatado.",
+                  "evidencias": [
+                    "Oficina de 8h, 15 a 20 professores: 2h + 3h + 1h + 2h",
+                    "Critério central: o docente 'explicitar qual mudança observável de participação espera verificar'",
+                    "Guia Rápido com 4 modelos de prompt e checklist de 5 itens"
+                  ],
+                  "observar": "Como o ensino híbrido funcionaria com acesso limitado ao AVA. O que da P3 foi mantido na formação de 3h e o que foi cortado."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 1,
+                  "justificativa": "O PDF explica estilo (narradora única, tom acolhedor, trilha baixa), roteiro minutado, escolha de exemplos externos com ressalva, dificuldade de volume da trilha e contribuição esperada sem exagero. O áudio não foi ouvido.",
+                  "evidencias": [
+                    "Roteiro de 4:35 em 6 blocos",
+                    "Exemplos de Edo State (Nigéria) e centros de adultos na Itália, 'não são experiências realizadas na Escola Fábrica de Asas'",
+                    "Dificuldade de equilibrar música e narração"
+                  ],
+                  "observar": "Se o áudio de fato corresponde ao roteiro e se respeita o limite de 5 minutos. Como conferiu os exemplos internacionais sugeridos pelo ChatGPT."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 1,
+                  "justificativa": "Demanda específica, público, instruções organizadas, ausência declarada de fontes e de Base de Conhecimento, dois testes por ela mesma, ajustes previstos e limites explícitos. A análise é pouco crítica (poucas falhas apontadas). O link e as capturas não foram verificados.",
+                  "evidencias": [
+                    "Instruções em 6 blocos (Papel, Tarefas, Adaptação, Restrições, Tom, Ética)",
+                    "'o Gem não deve ser tratado como fonte documental oficial'",
+                    "Teste 2: versões 'Respeito e Convivência' e 'Cidadania na Prática' com gabarito separado"
+                  ],
+                  "observar": "Que erros ou inadequações o Gem apresentou de fato. Qual link é o oficial. Se o Gem foi usado na formação de 3h ou só nos testes dela."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "Reflexão consistente, que articula as 6 etapas, as ferramentas, as competências (com autoavaliação honesta de C4 como a menos desenvolvida), as dificuldades, os limites da evidência e os próximos passos concretos. Falhas formais: seções 3 e 4 com o mesmo título, tabela de competências desalinhada e o guia tratado como futuro.",
+                  "evidencias": [
+                    "'Não considero que todas as competências tenham sido desenvolvidas no mesmo nível'",
+                    "'não é possível afirmar que o engajamento dos alunos aumentou'",
+                    "Próximos passos: 3 ou 4 professores, indicador de conclusão"
+                  ],
+                  "observar": "Se explica por que o guia aparece como próximo passo quando a P3 já traz um Guia Rápido. Se detalha o aprendizado com a formação real de 3h e o que mudaria nela."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Só avaliável ao vivo.",
+                  "evidencias": [
+                    "O trabalho tem muitas decisões a justificar: 8h para 3h, sem Base de Conhecimento, e o papel dela como apoio administrativo."
+                  ],
+                  "observar": "Clareza ao relacionar desafio, público, proposta, recursos e dados. Domínio do que fez ela mesma e do que foi apoio de IA. Segurança ao falar dos limites."
+                }
+              ],
               "pontos_fortes": [
                 {
-                  "ps": [
-                    "P1"
-                  ],
-                  "texto": "Desafio enraizado na vivência profissional, com delimitação de público e local, dados oficiais conferíveis (5.590 pessoas, 620 vagas, 180+195+245) e base legal (LEP art. 17 e 18-A, Resolução CNE/CEB 2/2010)."
-                },
-                {
-                  "ps": [
-                    "P2",
-                    "P3",
-                    "P5"
-                  ],
-                  "texto": "Sensibilidade ao contexto prisional em todas as produções: nada de dados ou imagens de estudantes, materiais impressos, sem internet em sala, gabarito separado, linguagem não infantilizada, checklist de privacidade e segurança."
-                },
-                {
-                  "ps": [
-                    "P3"
-                  ],
-                  "texto": "Proposta formativa completa, com quadro de espaços, tempos e papéis e avaliação ligada à mudança observável. O Guia Rápido com prompts e checklist de revisão é um produto concreto e reutilizável."
-                },
-                {
-                  "ps": [
-                    "P4"
-                  ],
-                  "texto": "Podcast com posição ética clara: separa exemplos externos da realidade local, informa que um dos estudos não comprova ganhos e lista os limites da IA."
-                },
-                {
-                  "ps": [
-                    "P5"
-                  ],
-                  "texto": "Agente bem delimitado, com instruções por blocos, escolhas justificadas (sem base de conhecimento, sem ferramentas externas, citações desativadas) e testes com resultados analisados."
-                },
-                {
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "texto": "Formação de 3 h efetivamente realizada e avaliada (20 de 21 fichas, 200 marcações, conhecimento antes e depois), apresentada sem exagerar o alcance dos dados."
-                },
-                {
-                  "ps": [
-                    "P6"
-                  ],
-                  "texto": "Honestidade intelectual na P6: separa oficina planejada e ação realizada, reconhece C4 como a competência menos desenvolvida e propõe próximos passos viáveis com indicador agregado."
-                },
-                {
+                  "texto": "Contexto profissional real e delicado (EJA prisional) tratado com respeito, com restrições concretas incorporadas ao desenho: material impresso, uso da IA só no planejamento, sem dados de estudantes e normas de segurança.",
                   "ps": [
                     "P1",
                     "P2",
-                    "P3",
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Rigor e honestidade intelectual: distingue oficina planejada (8h) de formação realizada (3h) e declara que a avaliação mede a percepção dos professores e não o engajamento dos estudantes. Evita presumir infraestrutura sem diagnóstico.",
+                  "ps": [
+                    "P2",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Proposta formativa bem articulada, com quadro de dinâmica (espaços, tempos, papéis), critério de avaliação ligado à mudança observável de participação e Guia Rápido prático com prompts e checklist de revisão de 5 itens.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Aplicação real da formação com dados organizados: 20 de 21 fichas, média 4,7, autoavaliação de conhecimento antes e depois, intenção de uso. Os números são internamente coerentes (147+49+4 = 200).",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Gem com instruções claras e sensíveis ao público (linguagem adulta, sem infantilizar, gabarito separado, sem inventar normas) e decisão consciente de não usar Base de Conhecimento nem ferramentas externas.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Relato de experiência reflexivo, com autoavaliação por competência, aprendizado gradual das ferramentas, declaração de uso de IA em tabela e próximos passos viáveis.",
+                  "ps": [
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "Verificabilidade: dois links diferentes para o Gem (P3 e P5 versus P6). O post da P2 não traz o vídeo, e o P6 traz só o perfil do SoundCloud, não a faixa. O arquivo com as interações integrais do Gem, citado na P5, não aparece entre os anexos.",
+                  "ps": [
+                    "P2",
                     "P4",
                     "P5",
                     "P6"
                   ],
-                  "texto": "Transparência no uso de IA em todas as Ps, com descrição de ferramentas e de como as sugestões foram conferidas."
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Análise dos testes do Gem pouco crítica: só dois testes, ambos em Língua Portuguesa/cidadania. 'O que funcionou' é extenso, mas não registra falhas ou correções concretas. O refinamento listado (restrição de duplas) já consta nas instruções.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O elo entre formação docente e engajamento dos estudantes continua hipotético. Faltam dados de aplicação em sala, e a formação foi avaliada só por satisfação e autoavaliação. A estudante reconhece isso, mas o indicador futuro ainda não tem responsável nem autorização.",
+                  "ps": [
+                    "P1",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O diagnóstico prevê levantar recursos e conhecimentos antes de capacitar, mas não há registro de que foi feito. O Guia Rápido já afirma como realidade da unidade que estudantes não usam internet nem celular.",
+                  "ps": [
+                    "P1",
+                    "P3"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O componente híbrido da P3 (AVA, 1h) depende de acesso institucional que o P6 sugere ser limitado. O conceito de ensino híbrido fica frágil na prática.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O podcast usa exemplos internacionais indicados pelo ChatGPT e lidos em tradução automática, sem citar as fontes no roteiro ou na lista de referências. A origem dos exemplos precisa ser conferida.",
+                  "ps": [
+                    "P4"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Detalhes formais no P6: seções 3 e 4 com o mesmo título, 'CONTEXTULIZAÇÃO', tabela de competências desalinhada, '1 47' na tabela de notas. Na P1 há citações quebradas ('SIS DEPEN ()', 'IAPEN, 2025SILVA; GOMIDE, 2026'). Na P5 há trechos em terceira pessoa que lembram texto de revisão ('recomenda-se testar o link em janela anônima').",
+                  "ps": [
+                    "P1",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "Guia: a P3 já traz o 'Guia Rápido de Apoio ao Docente', e a P2 o apresenta como solução. O P6 trata a produção de um guia impresso como próximo passo e prioridade.",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Link do Gem diferente: 25hj4pcw3xM5 (Guia da P3 e P5) versus Yl7sN9QJH4Fe (P6).",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Média geral da formação: 4,72 na P5 e 4,71 no P6 e no resumo ('aproximadamente'). A conta dá 4,715. A tabela do P6 traz '1 47' notas 5 (leia-se 147).",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Na P5 a estudante diz que vai 'incluir diretriz explícita' para não sugerir atividades em duplas ou grupos sem autorização, mas as instruções do Gem já contêm essa restrição.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "O podcast aponta o link de uma faixa (SoundCloud, nome padrão com 'agosto de 2026'), enquanto o P6 aponta o perfil. Agosto de 2026 é anterior à P1 (nov. 2026) e a faixa não tem título, indicando versão anterior.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Oficina de 8h (P3) versus formação de 3h (P5 e P6). A diferença é explicada no P6, mas a P3 não foi atualizada e a P5 apresenta a formação sem reportar o corte.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "Sua formação foi bem avaliada, mas o desafio fala em engajamento dos estudantes. Entre o professor sair da oficina e o aluno participar mais, o que precisa acontecer? Que sinal concreto você observaria primeiro, e quem faria esse registro?",
+                  "porque": "É o elo mais frágil do portfólio e a própria estudante o reconhece. A banca pode avaliar a clareza da lógica indireta sem exigir aplicação.",
+                  "boa_resposta": "Descreve a cadeia (professor adapta material, aplica, aluno participa), cita um indicador simples (percentual que conclui a tarefa, perguntas feitas), cita condições (autorização, registro agregado) e admite o limite causal. Não promete resultado.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "Nos seus testes do Gem, qual resposta você teve que corrigir ou rejeitar e por quê? Que alteração nas instruções isso gerou ou gerará?",
+                  "porque": "A análise da P5 destaca acertos e quase nenhuma falha. Mostra se houve revisão crítica real e se a estudante entende os limites da IA.",
+                  "boa_resposta": "Cita exemplo concreto (um gabarito impreciso, linguagem infantilizada, atividade em dupla, texto sensível) e a correção feita ou prevista. Relaciona isso ao papel de revisão do professor.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "A oficina planejada tinha 8h, mas a formação realizada teve 3h. O que foi cortado, o que foi mantido, e o Gem e o Guia foram usados com os professores? O que mudaria numa próxima edição?",
+                  "porque": "Liga P3, P5 e P6 e mostra se a proposta formativa foi usada de fato ou é um plano separado.",
+                  "boa_resposta": "Descreve conteúdos mantidos (IA, ética, prática com prompts), o que ficou de fora (AVA, produção completa), como isso afeta a avaliação e o que reorganizaria.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você é apoio administrativo e conduziu uma formação para professores. Como foi esse papel, a relação com a gestão e a segurança, e o diagnóstico previsto na P1 foi feito antes da formação?",
+                  "porque": "O papel da estudante e a legitimidade da formação não ficam claros. O diagnóstico prometido na P1 não aparece relatado, e o Guia afirma fatos sobre a unidade.",
+                  "boa_resposta": "Explica quem autorizou e apoiou, como se posicionou diante dos professores (mediação, parceria), que informações levantou (equipamentos, conhecimento prévio) e como isso moldou a formação.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "No P6 o guia aparece como próximo passo, mas a P3 já tem um Guia Rápido. Qual é a diferença entre os dois? E qual link do Gem é o oficial?",
+                  "porque": "Esclarece uma contradição de consistência e um risco de verificabilidade, o que ajuda a banca a entender o estado real dos produtos.",
+                  "boa_resposta": "Diz que o Guia Rápido é a versão inicial e o próximo guia será ampliado (com modelos, testes e exemplos por área), ou reconhece o engano. Indica o link correto e confirma o acesso externo.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Os exemplos da Nigéria e da Itália no podcast vieram de indicação do ChatGPT. Como você conferiu essas fontes e por que escolheu esse estilo para professores com pouco acesso à internet?",
+                  "porque": "Verifica rigor na checagem de referências geradas por IA e a adequação do formato ao público e ao contexto.",
+                  "boa_resposta": "Relata que abriu o relatório da UNESCO e o artigo, leu e conferiu os dados (ganho de leitura no piloto, sem prova de melhora na Itália). Explica o uso do áudio (ouvir antes da formação, no planejamento).",
+                  "ps": [
+                    "P4"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Os textos que o Gem produziu falam de 'novos recomeços' e cidadania para pessoas privadas de liberdade. Como o professor evita que a IA produza conteúdo sensível, estigmatizante ou ingênuo? Isso apareceu na formação?",
+                  "porque": "Toca a sensibilidade do contexto, ponto central da ética e da qualidade das instruções do Gem e do checklist.",
+                  "boa_resposta": "Cita o item de checklist 'Linguagem e Sensibilidade', exemplos de ajuste, a decisão do professor e a possibilidade de incluir mais critérios nas instruções. Reconhece que a revisão humana é indispensável.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você diz que C4 (planejar e mediar cursos híbridos ou a distância) foi a competência menos desenvolvida. Como seria o componente AVA da oficina em uma escola com acesso limitado? Que primeiro passo concreto dará depois da especialização?",
+                  "porque": "Liga a autoavaliação do P6 à P3 e testa a viabilidade do hibridismo. Também avalia a clareza dos próximos passos.",
+                  "boa_resposta": "Admite as limitações do AVA, propõe alternativas (materiais impressos, encontros presenciais, uso restrito), define um passo viável (3 ou 4 professores, um indicador simples) e cita aprendizado necessário.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Fernanda, parabéns por um trabalho que nasce da sua realidade na Escola Fábrica de Asas e que levou a ideia até uma formação real, com 20 fichas e média perto de 4,7. Chamou minha atenção a sua honestidade: você deixa claro que a formação foi bem avaliada, mas que o engajamento dos estudantes ainda não foi medido. O Guia Rápido e as instruções do Gem também mostram muito cuidado com ética, privacidade e respeito ao estudante adulto.",
+                "ponto_essencial": "Meu ponto principal está na análise dos testes do Gem. Você descreve bem o que funcionou, mas vi pouco sobre o que ele errou ou o que você teve de corrigir. Num contexto tão sensível, essa revisão crítica é o que o professor mais precisa aprender.",
+                "pergunta": "Nos seus testes, ou na formação, qual resposta do Gem você ou os professores tiveram de corrigir ou rejeitar, e o que isso mudou nas instruções ou no Guia?",
+                "texto": "Fernanda, parabéns por um trabalho que nasce da sua realidade na Escola Fábrica de Asas e que levou a ideia até uma formação real, com 20 fichas de avaliação e média perto de 4,7. Chamou minha atenção a sua honestidade: você deixa claro que a formação foi bem avaliada, mas que o engajamento dos estudantes ainda não foi medido, e isso dá credibilidade ao relato. O Guia Rápido e as instruções do Gem também mostram muito cuidado com ética, privacidade e respeito ao estudante adulto. Meu ponto principal está na análise dos testes do Gem: você descreve bem o que funcionou, mas vi pouco sobre o que ele errou ou o que você precisou corrigir. Num contexto tão sensível, essa revisão crítica é justamente o que o professor mais precisa aprender. Então pergunto: nos seus testes, ou na formação, qual resposta do Gem você ou os professores tiveram de corrigir ou rejeitar, e o que isso mudou nas instruções ou no Guia?"
+              },
+              "p6_biblioteca": {
+                "titulo": "Capacitação de professores da EJA no complexo penitenciário de Rio Branco para o uso de ferramentas de inteligência artificial na criação de materiais didáticos personalizados e dinâmicos",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "Título, resumo (207 palavras) e 4 palavras-chave estão presentes e coerentes com o conteúdo. Antes do depósito: (1) conferir o título nos metadados do PDF, porque a conferência automática leu 'Nome completo: FERNANDA SILVA MOTA' como título; (2) retirar o ponto final do título; (3) padronizar a média (4,71 ou 4,72) e a tabela com '1 47'; (4) corrigir 'CONTEXTULIZAÇÃO' e a seção 4, que repete o título da 3; (5) revisar os links do Gem e do podcast; (6) verificar se há exigência de abstract. O título do Padlet é diferente, o que deve ser normal, mas vale a coordenação confirmar."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "Há dois links diferentes para o Gem: 25hj4pcw3xM5 (P3 e P5) e Yl7sN9QJH4Fe (P6). O próprio texto da P5 diz que o acesso público não foi confirmado. Vale pedir ao orientador que confirme qual é o link válido e se abre sem login.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "Os posts de P2 e P4 e o post de P5 não trazem o link do vídeo, do podcast e do Gem (alertas automáticos). O P6 informa o link do YouTube e só o perfil do SoundCloud. Confirmar se vídeo e áudio estão acessíveis para a banca e se o arquivo 'Atividade de EJA Prisional - Google Gemini.pdf' deveria estar no Padlet.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "A conferência automática detectou como título da P6 'Nome completo: FERNANDA SILVA MOTA' e o título do Padlet difere do da P6. Verificar o cabeçalho e os metadados do PDF que irá para a Biblioteca antes do depósito.",
+                  "contatar": "coordenação"
                 }
               ],
               "nao_verificado": [
-                "Todas as imagens dos posts (P1 a P6) não foram lidas.",
-                "Vídeo da P2 (YouTube youtu.be/GN3c4f_d0ug): não visto.",
-                "Podcast da P4 no SoundCloud: não ouvido; não se sabe se a duração real ficou abaixo de 5 minutos nem como ficou o equilíbrio entre música e voz.",
-                "Gem 'Assistente IA na EJA Prisional': acesso e comportamento não testados (dois links diferentes).",
-                "Capturas de tela dos testes 1 e 2 da P5 e o arquivo 'Atividade de EJA Prisional - Google Gemini.pdf' não foram lidos.",
-                "Fichas de avaliação originais da formação de 3 h e o material usado nela: não foram apresentados.",
-                "A lista de referências da P1 e a declaração final de IA da P5 vieram truncadas no texto lido.",
-                "Se houve diagnóstico do contexto da escola e como foi feito."
-              ],
-              "alertas_pre_banca": [
-                {
-                  "texto": "O Gem tem dois links diferentes: https://share.gemini.google/25hj4pcw3xM5 (P5 e Guia da P3) e https://share.gemini.google/Yl7sN9QJH4Fe (P6). Pedir que confirme qual é o oficial e se está acessível a quem não é o autor, já que a P5 diz que o acesso público não foi confirmado.",
-                  "contatar": "orientador"
-                },
-                {
-                  "texto": "A conferência automática não encontrou vídeo (P2), podcast (P4) nem link do Gem (P5) nas postagens do Padlet. Os links existem apenas nos PDFs (YouTube e SoundCloud na P6). O link do SoundCloud na P6 aponta para o perfil, e o da P4 para uma faixa 'untitled-23-de-agosto-de-2026'. Confirmar que os produtos estarão acessíveis na banca.",
-                  "contatar": "orientador"
-                },
-                {
-                  "texto": "O título do Padlet ('Criação de portfólios educacionais com Padlet') difere do título da P6. Confirmar se isso é aceitável ou se deve ser alinhado, lembrando que só o PDF da P6 vai para a Biblioteca.",
-                  "contatar": "coordenação"
-                }
+                "Vídeo da P2 (https://youtu.be/GN3c4f_d0ug, citado só no P6)",
+                "Áudio do podcast da P4 (SoundCloud)",
+                "Acesso ao Gem (dois links divergentes) e seu comportamento real",
+                "Imagens de todas as Ps (P1 a P6) e capturas de tela dos testes do Gem na P5",
+                "Arquivo 'Atividade de EJA Prisional - Google Gemini.pdf' com as interações integrais",
+                "Fichas de avaliação e dados brutos da formação de 3h (só há a síntese)",
+                "Referências finais da P1 e parte final do texto da P5 (truncados na leitura)",
+                "Seção 'Apresentação' do Padlet (não lida)",
+                "Autorizações institucionais para a formação e uso das fichas",
+                "Fontes dos exemplos do podcast (Nigéria/UNESCO e Itália)"
               ]
             },
+            "em": "2026-12-10T18:23:39.730Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
             "hashLeitura": "f926b404e802853f"
           },
           "leitura": {
