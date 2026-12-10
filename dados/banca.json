@@ -9086,7 +9086,12 @@
           "criadoEm": "2026-12-08T19:46:53.379Z",
           "tituloTcc": "",
           "orientador": "",
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "status": {
+            "etapa": "na fila",
+            "desde": "2026-12-10T18:17:47.036Z"
+          },
+          "erroProc": ""
         },
         {
           "id": "6de1777e45",
