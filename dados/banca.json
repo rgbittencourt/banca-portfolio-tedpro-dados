@@ -6256,17 +6256,17 @@
           "fatos": null,
           "ordem": 1,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-10T18:26:31.929Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-10T18:26:28.922Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-10T18:26:31.929Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "f7dcf5c782",
@@ -6276,17 +6276,17 @@
           "fatos": null,
           "ordem": 2,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-10T18:26:31.929Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-10T18:26:28.922Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-10T18:26:31.929Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "e2e2106216",
@@ -6296,17 +6296,17 @@
           "fatos": null,
           "ordem": 3,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-10T18:26:31.929Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-10T18:26:28.922Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-10T18:26:31.929Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "5c3e2ac65a",
@@ -6316,17 +6316,17 @@
           "fatos": null,
           "ordem": 4,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-10T18:26:31.929Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-10T18:26:28.922Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-10T18:26:31.929Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "b9f78eee91",
@@ -6336,17 +6336,17 @@
           "fatos": null,
           "ordem": 5,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-10T18:26:31.929Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-10T18:26:28.922Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-10T18:26:31.929Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "7908baccb3",
@@ -6356,17 +6356,17 @@
           "fatos": null,
           "ordem": 6,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-10T18:26:31.929Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-10T18:26:28.922Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-10T18:26:31.929Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         }
       ]
     },
