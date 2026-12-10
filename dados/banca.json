@@ -6254,231 +6254,231 @@
           "nome": "",
           "bloco": 1,
           "fatos": {
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "p6": {
-              "resumo": true,
-              "titulo": "Nome completo: DENISE BOTELHO LAGE",
-              "abstract": false,
-              "temTexto": true,
-              "referencias": false,
-              "palavrasChave": [
-                "Ferramentas Digitais",
-                "Formação Docente",
-                "Planejamento Colaborativo"
-              ],
-              "palavrasResumo": 168
+            "identificacao": {
+              "nome": "Denise Botelho Lage",
+              "nomeDe": "P6",
+              "matricula": "20261400054",
+              "orientador": "Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "titulo": "Uso de ferramentas digitais para formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos em uma escola municipal de Florianópolis/SC",
+              "tituloDe": "P6",
+              "tituloPadlet": "Educação Inovadora"
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Documento do desafio legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
+                "presente": true,
                 "posts": 2,
-                "completo": true,
+                "lidos": 1,
                 "naoLidos": [
                   {
-                    "lido": false,
                     "nome": "P1___Meu_Desafio_na_Educa__o.png",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-23T16:05:25.980Z"
                   }
                 ],
-                "presente": true,
+                "links": [],
                 "caracteres": 14084,
+                "itens": [
+                  {
+                    "item": "Documento do desafio legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
                 "ultimaData": "2026-11-23T17:59:28.217Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "itens": [
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
                   {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": false,
-                    "item": "Vídeo (link ou arquivo)"
+                    "nome": "Desafio_em_V_deo__Educa__o_Conectada_1.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-25T22:33:32.575Z"
                   }
                 ],
-                "lidos": 1,
                 "links": [
                   {
                     "url": "https://canva.link/7jaf7xuf9vtwimb",
                     "tipo": "Canva"
                   }
                 ],
-                "posts": 2,
-                "completo": false,
-                "naoLidos": [
+                "caracteres": 4746,
+                "itens": [
                   {
-                    "lido": false,
-                    "nome": "Desafio_em_V_deo__Educa__o_Conectada_1.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-25T22:33:32.575Z"
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": false
                   }
                 ],
-                "presente": true,
-                "caracteres": 4746,
+                "completo": false,
                 "ultimaData": "2026-11-25T22:33:32.575Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Plano de formação legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
+                "presente": true,
                 "posts": 2,
-                "completo": true,
+                "lidos": 1,
                 "naoLidos": [
                   {
-                    "lido": false,
                     "nome": "P3__Proposta_Formativa_Inovadora_5.png",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-26T13:11:00.047Z"
                   }
                 ],
-                "presente": true,
+                "links": [],
                 "caracteres": 8754,
+                "itens": [
+                  {
+                    "item": "Plano de formação legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
                 "ultimaData": "2026-11-26T13:11:00.047Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
-                "itens": [
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
                   {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Podcast (link ou áudio)"
+                    "nome": "P4_Podcast__Conectando_Saberes_1.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-27T13:43:47.999Z"
                   }
                 ],
-                "lidos": 1,
                 "links": [
                   {
                     "url": "https://open.spotify.com/episode/6kpuzRs6qzzbL3rp6FAR1D?si=OoI8BRwWRb-TqabRBzVcvQ&utm_source=copy-link",
                     "tipo": "podcast"
                   }
                 ],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
+                "caracteres": 20960,
+                "itens": [
                   {
-                    "lido": false,
-                    "nome": "P4_Podcast__Conectando_Saberes_1.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-27T13:43:47.999Z"
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Podcast (link ou áudio)",
+                    "ok": true
                   }
                 ],
-                "presente": true,
-                "caracteres": 20960,
+                "completo": true,
                 "ultimaData": "2026-11-27T13:43:47.999Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
-                "itens": [
+                "presente": true,
+                "posts": 2,
+                "lidos": 1,
+                "naoLidos": [
                   {
-                    "ok": true,
-                    "item": "Link do agente (Gem)"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Documento do agente legível"
+                    "nome": "Media__o_com_Agente_de_IA_para_Educa__o_Humana.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-30T14:54:09.201Z"
                   }
                 ],
-                "lidos": 1,
                 "links": [
                   {
                     "url": "https://gemini.google.com/gem/1YiXnsBrsk8lwb6BT6Nkb5lSqqTRa72RU?usp=sharing",
                     "tipo": "agente (Gem)"
                   }
                 ],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
+                "caracteres": 14130,
+                "itens": [
                   {
-                    "lido": false,
-                    "nome": "Media__o_com_Agente_de_IA_para_Educa__o_Humana.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-30T14:54:09.201Z"
+                    "item": "Link do agente (Gem)",
+                    "ok": true
+                  },
+                  {
+                    "item": "Documento do agente legível",
+                    "ok": true
                   }
                 ],
-                "presente": true,
-                "caracteres": 14130,
+                "completo": true,
                 "ultimaData": "2026-11-30T14:54:09.201Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "PDF do relato legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
+                "presente": true,
                 "posts": 2,
-                "completo": true,
+                "lidos": 1,
                 "naoLidos": [
                   {
-                    "lido": false,
                     "nome": "P6__Educa__o_e_Tecnologia_com_Prop_sito.png",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-30T15:00:07.827Z"
                   }
                 ],
-                "presente": true,
+                "links": [],
                 "caracteres": 15129,
+                "itens": [
+                  {
+                    "item": "PDF do relato legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
                 "ultimaData": "2026-11-30T15:00:07.827Z"
               }
             ],
-            "alertas": [
-              {
-                "nivel": "medio",
-                "texto": "P2: falta vídeo (link ou arquivo)."
-              }
-            ],
-            "pergunta": "Como podemos usar ferramentas digitais para formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos, em uma Escola Municipal da Cidade de Florianópolis/SC?",
             "completas": 5,
             "presentes": 6,
-            "temSobreMim": true,
-            "versaoIdent": 3,
-            "identificacao": {
-              "nome": "Denise Botelho Lage",
-              "nomeDe": "P6",
-              "titulo": "Uso de ferramentas digitais para formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos em uma escola municipal de Florianópolis/SC",
-              "tituloDe": "P6",
-              "matricula": "20261400054",
-              "orientador": "Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "tituloPadlet": "Educação Inovadora"
-            },
-            "temFinalizacao": true,
+            "pergunta": "Como podemos usar ferramentas digitais para formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos, em uma Escola Municipal da Cidade de Florianópolis/SC?",
             "coerenciaLexical": {
               "P2": 57,
               "P3": 61,
               "P4": 77,
               "P5": 68,
               "P6": 64
-            }
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "Nome completo: DENISE BOTELHO LAGE",
+              "resumo": true,
+              "palavrasResumo": 168,
+              "palavrasChave": [
+                "Ferramentas Digitais",
+                "Formação Docente",
+                "Planejamento Colaborativo"
+              ],
+              "abstract": false,
+              "referencias": false
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": true,
+            "alertas": [
+              {
+                "nivel": "medio",
+                "texto": "P2: falta vídeo (link ou arquivo)."
+              }
+            ],
+            "versaoIdent": 3
           },
           "ordem": 1,
           "aoVivo": {
@@ -6498,8 +6498,8 @@
             "perguntasFeitas": []
           },
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-10T17:09:36.276Z"
+            "desde": "2026-12-10T17:09:36.276Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": {
             "em": "2026-12-08T19:51:22.812Z",
@@ -6980,86 +6980,94 @@
             "hashLeitura": "da32b6b81dcea9b9"
           },
           "leitura": {
-            "extras": {
-              "sobre": "Sou Denise, de Florianópolis/SC, formada em Pedagogia e Servidora Pública. Atuo como Supervisora Escolar em uma escola Municipal.\nGosto muito das tecnologias e gostaria de ampliar minha atuação profissional, quem sabe buscar outra área que não seja somente dentro da escola.\nAcredito que EAD e home office facilitam muito a vida da gente e ampliam nossos horizontes rsrsrs, mas claro, sem nunca deixar as relações interpessoais para trás.\nTenho muitas expectativas com o curso para ampliar minhas possibilidades! Gosto muito de música e audiolivros.\n Contato: mailto:denisebotelho0808@gmail.com denisebotelho0808@gmail.com e Instagram: @denisebotelho08",
-              "semLugar": "",
-              "finalizacao": "Um resumo de toda experiência vivida nessa Pós graduação TEDPRO - IFSC. Agradeço todo aprendizado."
-            },
-            "lidoEm": "2026-12-08T19:47:08.149Z",
-            "origem": "padlet-publico",
+            "titulo": "Educação Inovadora",
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional e Tecnológica (TEDPRO - IFSC) - 2026",
             "secoes": [
               {
+                "titulo": "Sobre mim",
                 "p": "",
-                "extra": "sobre",
-                "titulo": "Sobre mim"
+                "extra": "sobre"
               },
               {
+                "titulo": "P1 - Seu desafio",
                 "p": "P1",
-                "extra": "",
-                "titulo": "P1 - Seu desafio"
+                "extra": ""
               },
               {
+                "titulo": "P2 - Seu desafio em vídeo",
                 "p": "P2",
-                "extra": "",
-                "titulo": "P2 - Seu desafio em vídeo"
+                "extra": ""
               },
               {
+                "titulo": "P3 - Proposta Formativa",
                 "p": "P3",
-                "extra": "",
-                "titulo": "P3 - Proposta Formativa"
+                "extra": ""
               },
               {
+                "titulo": "P4 - Podcast",
                 "p": "P4",
-                "extra": "",
-                "titulo": "P4 - Podcast"
+                "extra": ""
               },
               {
+                "titulo": "P5 - Mediação com Agente de IA",
                 "p": "P5",
-                "extra": "",
-                "titulo": "P5 - Mediação com Agente de IA"
+                "extra": ""
               },
               {
+                "titulo": "P6 - Relato de experiência",
                 "p": "P6",
-                "extra": "",
-                "titulo": "P6 - Relato de experiência"
+                "extra": ""
               },
               {
+                "titulo": "Finalização",
                 "p": "",
-                "extra": "finalizacao",
-                "titulo": "Finalização"
+                "extra": "finalizacao"
               }
             ],
-            "titulo": "Educação Inovadora",
+            "totalPosts": 14,
             "conteudo": {
               "P1": {
-                "datas": [
-                  "2026-11-23T16:05:25.980Z",
-                  "2026-11-23T17:59:28.217Z"
-                ],
-                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
-                    "lido": false,
                     "nome": "P1___Meu_Desafio_na_Educa__o.png",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-23T16:05:25.980Z"
                   },
                   {
-                    "lido": true,
                     "nome": "P1___Meu_desafio__Denise_Botelho_Lage___1_.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 7,
                     "caracteres": 13796,
                     "publicadoEm": "2026-11-23T17:59:28.217Z"
                   }
                 ],
+                "links": [],
+                "datas": [
+                  "2026-11-23T16:05:25.980Z",
+                  "2026-11-23T17:59:28.217Z"
+                ],
                 "caracteres": 14084
               },
               "P2": {
-                "datas": [
-                  "2026-11-17T17:44:06.809Z",
-                  "2026-11-25T22:33:32.575Z"
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "Desafio_em_V_deo__Educa__o_Conectada_1.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-25T22:33:32.575Z"
+                  },
+                  {
+                    "nome": "P2___Roteiro_do_video_do_desafio__Denise_Botelho_Lage___1_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 3,
+                    "caracteres": 4555,
+                    "publicadoEm": "2026-11-17T17:44:06.809Z"
+                  }
                 ],
                 "links": [
                   {
@@ -7067,54 +7075,54 @@
                     "tipo": "Canva"
                   }
                 ],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": false,
-                    "nome": "Desafio_em_V_deo__Educa__o_Conectada_1.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-25T22:33:32.575Z"
-                  },
-                  {
-                    "lido": true,
-                    "nome": "P2___Roteiro_do_video_do_desafio__Denise_Botelho_Lage___1_.pdf",
-                    "tipo": "PDF",
-                    "paginas": 3,
-                    "caracteres": 4555,
-                    "publicadoEm": "2026-11-17T17:44:06.809Z"
-                  }
+                "datas": [
+                  "2026-11-17T17:44:06.809Z",
+                  "2026-11-25T22:33:32.575Z"
                 ],
                 "caracteres": 4746
               },
               "P3": {
-                "datas": [
-                  "2026-11-17T17:58:47.234Z",
-                  "2026-11-26T13:11:00.047Z"
-                ],
-                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
-                    "lido": false,
                     "nome": "P3__Proposta_Formativa_Inovadora_5.png",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-26T13:11:00.047Z"
                   },
                   {
-                    "lido": true,
                     "nome": "P3___Proposta_Formativa_para_o_seu_desafio___Denise_Botelho_Lage_.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 5,
                     "caracteres": 8678,
                     "publicadoEm": "2026-11-17T17:58:47.234Z"
                   }
                 ],
+                "links": [],
+                "datas": [
+                  "2026-11-17T17:58:47.234Z",
+                  "2026-11-26T13:11:00.047Z"
+                ],
                 "caracteres": 8754
               },
               "P4": {
-                "datas": [
-                  "2026-11-17T23:40:55.892Z",
-                  "2026-11-27T13:43:47.999Z"
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P4_Podcast__Conectando_Saberes_1.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-27T13:43:47.999Z"
+                  },
+                  {
+                    "nome": "P4___TEMPLATE_PODCAST_TEDPRO__Denise_Botelho_Lage___1_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 15,
+                    "caracteres": 20635,
+                    "publicadoEm": "2026-11-17T23:40:55.892Z"
+                  }
                 ],
                 "links": [
                   {
@@ -7122,29 +7130,29 @@
                     "tipo": "podcast"
                   }
                 ],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": false,
-                    "nome": "P4_Podcast__Conectando_Saberes_1.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-27T13:43:47.999Z"
-                  },
-                  {
-                    "lido": true,
-                    "nome": "P4___TEMPLATE_PODCAST_TEDPRO__Denise_Botelho_Lage___1_.pdf",
-                    "tipo": "PDF",
-                    "paginas": 15,
-                    "caracteres": 20635,
-                    "publicadoEm": "2026-11-17T23:40:55.892Z"
-                  }
+                "datas": [
+                  "2026-11-17T23:40:55.892Z",
+                  "2026-11-27T13:43:47.999Z"
                 ],
                 "caracteres": 20960
               },
               "P5": {
-                "datas": [
-                  "2026-11-18T21:45:09.656Z",
-                  "2026-11-30T14:54:09.201Z"
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "Media__o_com_Agente_de_IA_para_Educa__o_Humana.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-30T14:54:09.201Z"
+                  },
+                  {
+                    "nome": "P5___Intera__o_com_Agente_de_IA__Denise_Botelho_Lage___1_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 8,
+                    "caracteres": 13851,
+                    "publicadoEm": "2026-11-18T21:45:09.656Z"
+                  }
                 ],
                 "links": [
                   {
@@ -7152,53 +7160,45 @@
                     "tipo": "agente (Gem)"
                   }
                 ],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": false,
-                    "nome": "Media__o_com_Agente_de_IA_para_Educa__o_Humana.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-30T14:54:09.201Z"
-                  },
-                  {
-                    "lido": true,
-                    "nome": "P5___Intera__o_com_Agente_de_IA__Denise_Botelho_Lage___1_.pdf",
-                    "tipo": "PDF",
-                    "paginas": 8,
-                    "caracteres": 13851,
-                    "publicadoEm": "2026-11-18T21:45:09.656Z"
-                  }
+                "datas": [
+                  "2026-11-18T21:45:09.656Z",
+                  "2026-11-30T14:54:09.201Z"
                 ],
                 "caracteres": 14130
               },
               "P6": {
-                "datas": [
-                  "2026-11-23T18:27:00.105Z",
-                  "2026-11-30T15:00:07.827Z"
-                ],
-                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
-                    "lido": false,
                     "nome": "P6__Educa__o_e_Tecnologia_com_Prop_sito.png",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-30T15:00:07.827Z"
                   },
                   {
-                    "lido": true,
                     "nome": "P6___Relato_de_experi_ncia_Tedpro___Denise_Botelho_Lage___1_.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 6,
                     "caracteres": 15058,
                     "publicadoEm": "2026-11-23T18:27:00.105Z"
                   }
                 ],
+                "links": [],
+                "datas": [
+                  "2026-11-23T18:27:00.105Z",
+                  "2026-11-30T15:00:07.827Z"
+                ],
                 "caracteres": 15129
               }
             },
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional e Tecnológica (TEDPRO - IFSC) - 2026",
-            "totalPosts": 14
+            "extras": {
+              "sobre": "Sou Denise, de Florianópolis/SC, formada em Pedagogia e Servidora Pública. Atuo como Supervisora Escolar em uma escola Municipal.\nGosto muito das tecnologias e gostaria de ampliar minha atuação profissional, quem sabe buscar outra área que não seja somente dentro da escola.\nAcredito que EAD e home office facilitam muito a vida da gente e ampliam nossos horizontes rsrsrs, mas claro, sem nunca deixar as relações interpessoais para trás.\nTenho muitas expectativas com o curso para ampliar minhas possibilidades! Gosto muito de música e audiolivros.\n Contato: mailto:denisebotelho0808@gmail.com denisebotelho0808@gmail.com e Instagram: @denisebotelho08",
+              "finalizacao": "Um resumo de toda experiência vivida nessa Pós graduação TEDPRO - IFSC. Agradeço todo aprendizado.",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-10T17:09:51.784Z",
+            "origem": "padlet-publico"
           },
           "criadoEm": "2026-12-08T19:46:53.379Z",
           "erroProc": "",
