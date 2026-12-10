@@ -7207,151 +7207,144 @@
           "nome": "",
           "bloco": 1,
           "fatos": {
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "p6": {
-              "resumo": true,
-              "titulo": "Número de matrícula: 20261400289",
-              "abstract": false,
-              "temTexto": true,
-              "referencias": true,
-              "palavrasChave": [
-                "Educação do Campo",
-                "Inteligência Artificial",
-                "Inclusão Digital"
-              ],
-              "palavrasResumo": 184
+            "identificacao": {
+              "nome": "Emanoel Obolari Protasio",
+              "nomeDe": "P6",
+              "matricula": "20261400289",
+              "orientador": "Prof. Marcela Corrêa",
+              "orientadorDe": "P6",
+              "titulo": "Uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar",
+              "tituloDe": "P6",
+              "tituloPadlet": "Uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar"
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Documento do desafio legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
+                "presente": true,
                 "posts": 2,
-                "completo": true,
+                "lidos": 1,
                 "naoLidos": [
                   {
-                    "lido": false,
                     "nome": "Turma_ADM_Pronera.jpeg",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-16T18:24:44.115Z"
                   }
                 ],
-                "presente": true,
+                "links": [],
                 "caracteres": 9557,
+                "itens": [
+                  {
+                    "item": "Documento do desafio legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
                 "ultimaData": "2026-11-17T12:04:00.675Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Vídeo (link ou arquivo)"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
+                "presente": true,
                 "posts": 3,
-                "completo": true,
+                "lidos": 1,
                 "naoLidos": [
                   {
-                    "lido": false,
                     "nome": "Portf_lio_II___Especializa__o_em_Tecnologias_para_Educa__o_Profissional_e_Tecnol_gica_Emanoel_Obolari_Protasio_IFSC___TEDPRO___Turma_2026__1_.mp4",
                     "tipo": "vídeo",
+                    "lido": false,
                     "publicadoEm": "2026-11-16T17:33:42.926Z"
                   }
                 ],
-                "presente": true,
+                "links": [],
                 "caracteres": 8045,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
                 "ultimaData": "2026-11-17T12:04:05.126Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Plano de formação legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
+                "presente": true,
                 "posts": 2,
-                "completo": true,
+                "lidos": 1,
                 "naoLidos": [
                   {
-                    "lido": false,
                     "nome": "Minicurso.jpeg",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-16T13:55:59.352Z"
                   }
                 ],
-                "presente": true,
+                "links": [],
                 "caracteres": 9377,
+                "itens": [
+                  {
+                    "item": "Plano de formação legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
                 "ultimaData": "2026-11-17T12:04:11.213Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
-                "itens": [
+                "presente": true,
+                "posts": 3,
+                "lidos": 1,
+                "naoLidos": [
                   {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Podcast (link ou áudio)"
+                    "nome": "Captura_de_tela_2026_11_16_105921.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-16T14:00:55.716Z"
                   }
                 ],
-                "lidos": 1,
                 "links": [
                   {
                     "url": "https://open.spotify.com/episode/3JqwzR7b9pJQhalV9PZAyA?si=SEkRlpmGQJqhIbhYWHNyHg&utm_source=whatsapp",
                     "tipo": "podcast"
                   }
                 ],
-                "posts": 3,
-                "completo": true,
-                "naoLidos": [
+                "caracteres": 15853,
+                "itens": [
                   {
-                    "lido": false,
-                    "nome": "Captura_de_tela_2026_11_16_105921.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-16T14:00:55.716Z"
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Podcast (link ou áudio)",
+                    "ok": true
                   }
                 ],
-                "presente": true,
-                "caracteres": 15853,
+                "completo": true,
                 "ultimaData": "2026-11-17T12:04:36.120Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
-                "itens": [
+                "presente": true,
+                "posts": 2,
+                "lidos": 2,
+                "naoLidos": [
                   {
-                    "ok": true,
-                    "item": "Link do agente (Gem)"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Documento do agente legível"
+                    "nome": "image.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-16T15:29:43.720Z"
                   }
                 ],
-                "lidos": 2,
                 "links": [
                   {
                     "url": "https://gemini.google.com/gem/14Is8WWesa-kAtv1J8zj_861dzrx67tlF?usp=sharing",
@@ -7362,70 +7355,77 @@
                     "tipo": "Google Docs"
                   }
                 ],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
+                "caracteres": 22004,
+                "itens": [
                   {
-                    "lido": false,
-                    "nome": "image.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-16T15:29:43.720Z"
+                    "item": "Link do agente (Gem)",
+                    "ok": true
+                  },
+                  {
+                    "item": "Documento do agente legível",
+                    "ok": true
                   }
                 ],
-                "presente": true,
-                "caracteres": 22004,
+                "completo": true,
                 "ultimaData": "2026-11-17T12:04:42.057Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "PDF do relato legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
+                "presente": true,
                 "posts": 2,
-                "completo": true,
+                "lidos": 1,
                 "naoLidos": [
                   {
-                    "lido": false,
                     "nome": "Captura_de_tela_2026_06_17_211725.png",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-16T14:12:04.781Z"
                   }
                 ],
-                "presente": true,
+                "links": [],
                 "caracteres": 34077,
+                "itens": [
+                  {
+                    "item": "PDF do relato legível",
+                    "ok": true
+                  }
+                ],
+                "completo": true,
                 "ultimaData": "2026-11-25T13:29:34.118Z"
               }
             ],
-            "alertas": [],
-            "pergunta": "Como podemos promover o uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar, considerando os desafios relacionados ao uso de tecnologias educacionais digitais?",
             "completas": 6,
             "presentes": 6,
-            "temSobreMim": true,
-            "versaoIdent": 3,
-            "identificacao": {
-              "nome": "Emanoel Obolari Protasio",
-              "nomeDe": "P6",
-              "titulo": "Uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar",
-              "tituloDe": "P6",
-              "matricula": "20261400289",
-              "orientador": "Prof. Marcela Corrêa",
-              "orientadorDe": "P6",
-              "tituloPadlet": "Uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar"
-            },
-            "temFinalizacao": true,
+            "pergunta": "Como podemos promover o uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar, considerando os desafios relacionados ao uso de tecnologias educacionais digitais?",
             "coerenciaLexical": {
               "P2": 65,
               "P3": 57,
               "P4": 65,
               "P5": 67,
               "P6": 68
-            }
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "Número de matrícula: 20261400289",
+              "resumo": true,
+              "palavrasResumo": 184,
+              "palavrasChave": [
+                "Educação do Campo",
+                "Inteligência Artificial",
+                "Inclusão Digital"
+              ],
+              "abstract": false,
+              "referencias": true
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": true,
+            "alertas": [],
+            "versaoIdent": 3
           },
           "ordem": 2,
           "aoVivo": {
@@ -7445,8 +7445,8 @@
             "perguntasFeitas": []
           },
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-10T16:59:27.677Z"
+            "desde": "2026-12-10T16:59:27.677Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": {
             "em": "2026-12-08T19:55:12.241Z",
@@ -7899,138 +7899,145 @@
             "hashLeitura": "d5275a9c793128fa"
           },
           "leitura": {
-            "extras": {
-              "sobre": "Quem Sou Eu? · Sou Emanoel Obolari Protasio, agricultor familiar, pesquisador e professor de Sociologia na Rede Estadual de Minas Gerais. Sou formado em Ciências Sociais, especialista em Filosofia e Sociologia e pós-graduando em três áreas: Tecnologias Aplicadas à Educação Profissional e Tecnológica (IFSC), Educação Especial e Inclusiva (IFSULDEMINAS) e Educação em Humanidades (IFES).\n Sou filho de assentados, e minha trajetória de vida está vinculada à vivência no Assentamento Padre Jésus, em Espera Feliz/MG, à pesquisa acadêmica e à atuação na gestão de cooperativas e em políticas públicas para o fortalecimento do campo.",
-              "semLugar": "",
-              "finalizacao": "Chegamos ao fim desse ciclo... · Agradeço a todos os professores do TEDPRO/IFSC pelos ensinamentos, pelas experiências compartilhadas e pelas contribuições para minha formação acadêmica e profissional ao longo desta jornada. Levo comigo novos conhecimentos, aprendizados e possibilidades de inovação nas práticas educativas. Agradeço, em especial, à minha professora orientadora, Marcela Corrêa , pela orientação, disponibilidade, atenção e contribuições fundamentais para o desenvolvimento deste trabalho. Minha sincera gratidão a todos que fizeram parte dessa trajetória!"
-            },
-            "lidoEm": "2026-12-08T20:53:19.842Z",
-            "origem": "padlet-publico",
+            "titulo": "Uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar",
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026 - Emanoel Obolari Protasio - 20261400289",
             "secoes": [
               {
+                "titulo": "Sobre mim",
                 "p": "",
-                "extra": "sobre",
-                "titulo": "Sobre mim"
+                "extra": "sobre"
               },
               {
+                "titulo": "P1",
                 "p": "P1",
-                "extra": "",
-                "titulo": "P1"
+                "extra": ""
               },
               {
+                "titulo": "P2",
                 "p": "P2",
-                "extra": "",
-                "titulo": "P2"
+                "extra": ""
               },
               {
+                "titulo": "P3",
                 "p": "P3",
-                "extra": "",
-                "titulo": "P3"
+                "extra": ""
               },
               {
+                "titulo": "P4",
                 "p": "P4",
-                "extra": "",
-                "titulo": "P4"
+                "extra": ""
               },
               {
+                "titulo": "P5",
                 "p": "P5",
-                "extra": "",
-                "titulo": "P5"
+                "extra": ""
               },
               {
+                "titulo": "P6",
                 "p": "P6",
-                "extra": "",
-                "titulo": "P6"
+                "extra": ""
               },
               {
+                "titulo": "Agradecimentos",
                 "p": "",
-                "extra": "finalizacao",
-                "titulo": "Agradecimentos"
+                "extra": "finalizacao"
               }
             ],
-            "titulo": "Uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar",
+            "totalPosts": 16,
             "conteudo": {
               "P1": {
-                "datas": [
-                  "2026-11-16T18:24:44.115Z",
-                  "2026-11-17T12:04:00.675Z"
-                ],
-                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "P1___Meu_desafio_Emanoel_Obolari_docx__1_.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 4,
                     "caracteres": 8951,
                     "publicadoEm": "2026-11-17T12:04:00.675Z"
                   },
                   {
-                    "lido": false,
                     "nome": "Turma_ADM_Pronera.jpeg",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-16T18:24:44.115Z"
                   }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-16T18:24:44.115Z",
+                  "2026-11-17T12:04:00.675Z"
                 ],
                 "caracteres": 9557
               },
               "P2": {
-                "datas": [
-                  "2026-11-16T13:47:56.435Z",
-                  "2026-11-16T17:33:42.926Z",
-                  "2026-11-17T12:04:05.126Z"
-                ],
-                "links": [],
                 "posts": 3,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "P2___Apresentando_Meu_Desafio.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 4,
                     "caracteres": 7223,
                     "publicadoEm": "2026-11-17T12:04:05.126Z"
                   },
                   {
-                    "lido": false,
                     "nome": "Portf_lio_II___Especializa__o_em_Tecnologias_para_Educa__o_Profissional_e_Tecnol_gica_Emanoel_Obolari_Protasio_IFSC___TEDPRO___Turma_2026__1_.mp4",
                     "tipo": "vídeo",
+                    "lido": false,
                     "publicadoEm": "2026-11-16T17:33:42.926Z"
                   }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-16T13:47:56.435Z",
+                  "2026-11-16T17:33:42.926Z",
+                  "2026-11-17T12:04:05.126Z"
                 ],
                 "caracteres": 8045
               },
               "P3": {
-                "datas": [
-                  "2026-11-16T13:55:59.352Z",
-                  "2026-11-17T12:04:11.213Z"
-                ],
-                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "P3___Proposta_Formativa_para_o_Desafio.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 5,
                     "caracteres": 8539,
                     "publicadoEm": "2026-11-17T12:04:11.213Z"
                   },
                   {
-                    "lido": false,
                     "nome": "Minicurso.jpeg",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-16T13:55:59.352Z"
                   }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-16T13:55:59.352Z",
+                  "2026-11-17T12:04:11.213Z"
                 ],
                 "caracteres": 9377
               },
               "P4": {
-                "datas": [
-                  "2026-11-16T14:00:55.716Z",
-                  "2026-11-16T14:05:14.704Z",
-                  "2026-11-17T12:04:36.120Z"
+                "posts": 3,
+                "fontes": [
+                  {
+                    "nome": "P4___Podcast_Relacionado_ao_Desafio.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 11,
+                    "caracteres": 14750,
+                    "publicadoEm": "2026-11-17T12:04:36.120Z"
+                  },
+                  {
+                    "nome": "Captura_de_tela_2026_11_16_105921.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-16T14:00:55.716Z"
+                  }
                 ],
                 "links": [
                   {
@@ -8038,29 +8045,38 @@
                     "tipo": "podcast"
                   }
                 ],
-                "posts": 3,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P4___Podcast_Relacionado_ao_Desafio.pdf",
-                    "tipo": "PDF",
-                    "paginas": 11,
-                    "caracteres": 14750,
-                    "publicadoEm": "2026-11-17T12:04:36.120Z"
-                  },
-                  {
-                    "lido": false,
-                    "nome": "Captura_de_tela_2026_11_16_105921.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-16T14:00:55.716Z"
-                  }
+                "datas": [
+                  "2026-11-16T14:00:55.716Z",
+                  "2026-11-16T14:05:14.704Z",
+                  "2026-11-17T12:04:36.120Z"
                 ],
                 "caracteres": 15853
               },
               "P5": {
-                "datas": [
-                  "2026-11-16T15:29:43.720Z",
-                  "2026-11-17T12:04:42.057Z"
+                "posts": 2,
+                "fontes": [
+                  {
+                    "nome": "P5___Intera__o_com_Agente_de_IA_EMANOEL_docx__3_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 30,
+                    "caracteres": 50404,
+                    "publicadoEm": "2026-11-17T12:04:42.057Z"
+                  },
+                  {
+                    "nome": "image.png",
+                    "tipo": "imagem",
+                    "lido": false,
+                    "publicadoEm": "2026-11-16T15:29:43.720Z"
+                  },
+                  {
+                    "nome": "https://docs.google.com/document/d/1snJsdou_sHIUsV7eM0LjD4_nlzeLgPaK73gw21Yn_I0/edit?usp=sharing",
+                    "tipo": "Google Docs",
+                    "lido": true,
+                    "paginas": null,
+                    "caracteres": 25851,
+                    "publicadoEm": "2026-11-16T15:29:43.720Z"
+                  }
                 ],
                 "links": [
                   {
@@ -8072,61 +8088,45 @@
                     "tipo": "Google Docs"
                   }
                 ],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P5___Intera__o_com_Agente_de_IA_EMANOEL_docx__3_.pdf",
-                    "tipo": "PDF",
-                    "paginas": 30,
-                    "caracteres": 50404,
-                    "publicadoEm": "2026-11-17T12:04:42.057Z"
-                  },
-                  {
-                    "lido": false,
-                    "nome": "image.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-16T15:29:43.720Z"
-                  },
-                  {
-                    "lido": true,
-                    "nome": "https://docs.google.com/document/d/1snJsdou_sHIUsV7eM0LjD4_nlzeLgPaK73gw21Yn_I0/edit?usp=sharing",
-                    "tipo": "Google Docs",
-                    "paginas": null,
-                    "caracteres": 25851,
-                    "publicadoEm": "2026-11-16T15:29:43.720Z"
-                  }
+                "datas": [
+                  "2026-11-16T15:29:43.720Z",
+                  "2026-11-17T12:04:42.057Z"
                 ],
                 "caracteres": 22004
               },
               "P6": {
-                "datas": [
-                  "2026-11-16T14:12:04.781Z",
-                  "2026-11-25T13:29:34.118Z"
-                ],
-                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
-                    "lido": true,
                     "nome": "P6___Relato_de_experi_ncia_Tedpro_Emanoel_Obolari__1_.docx",
                     "tipo": "documento do Office",
+                    "lido": true,
                     "paginas": null,
                     "caracteres": 33151,
                     "publicadoEm": "2026-11-25T13:29:34.118Z"
                   },
                   {
-                    "lido": false,
                     "nome": "Captura_de_tela_2026_06_17_211725.png",
                     "tipo": "imagem",
+                    "lido": false,
                     "publicadoEm": "2026-11-16T14:12:04.781Z"
                   }
+                ],
+                "links": [],
+                "datas": [
+                  "2026-11-16T14:12:04.781Z",
+                  "2026-11-25T13:29:34.118Z"
                 ],
                 "caracteres": 34077
               }
             },
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026 - Emanoel Obolari Protasio - 20261400289",
-            "totalPosts": 16
+            "extras": {
+              "sobre": "Quem Sou Eu? · Sou Emanoel Obolari Protasio, agricultor familiar, pesquisador e professor de Sociologia na Rede Estadual de Minas Gerais. Sou formado em Ciências Sociais, especialista em Filosofia e Sociologia e pós-graduando em três áreas: Tecnologias Aplicadas à Educação Profissional e Tecnológica (IFSC), Educação Especial e Inclusiva (IFSULDEMINAS) e Educação em Humanidades (IFES).\n Sou filho de assentados, e minha trajetória de vida está vinculada à vivência no Assentamento Padre Jésus, em Espera Feliz/MG, à pesquisa acadêmica e à atuação na gestão de cooperativas e em políticas públicas para o fortalecimento do campo.",
+              "finalizacao": "Chegamos ao fim desse ciclo... · Agradeço a todos os professores do TEDPRO/IFSC pelos ensinamentos, pelas experiências compartilhadas e pelas contribuições para minha formação acadêmica e profissional ao longo desta jornada. Levo comigo novos conhecimentos, aprendizados e possibilidades de inovação nas práticas educativas. Agradeço, em especial, à minha professora orientadora, Marcela Corrêa , pela orientação, disponibilidade, atenção e contribuições fundamentais para o desenvolvimento deste trabalho. Minha sincera gratidão a todos que fizeram parte dessa trajetória!",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-10T16:59:50.479Z",
+            "origem": "padlet-publico"
           },
           "criadoEm": "2026-12-08T19:46:53.379Z",
           "erroProc": "",
