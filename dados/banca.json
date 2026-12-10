@@ -10064,7 +10064,479 @@
             "desde": "2026-12-10T18:37:49.929Z",
             "etapa": "analisando o portfólio"
           },
-          "analise": null,
+          "analise": {
+            "conteudo": {
+              "estudante": {
+                "nome": "Bruna Geremias",
+                "titulo_tcc": "Ampliação dos conhecimentos em marketing digital orientado por dados para estudantes da Faculdade Municipal de Palhoça",
+                "orientador_citado": "Prof. Rogério Gonçalves Bittencourt"
+              },
+              "desafio": {
+                "pergunta": "Como podemos ampliar os conhecimentos em marketing digital, voltado a dados, dos estudantes da Faculdade Municipal de Palhoça, para que possam trabalhar a marca pessoal e lançar os próprios projetos ao mercado?",
+                "publico": "Estudantes de Análise e Desenvolvimento de Sistemas e de Processos Gerenciais da Faculdade Municipal de Palhoça (FMP). Em P4 e P5 o público aparece de forma mais ampla ('estudantes da FMP', 'alunos do curso de marketing digital').",
+                "contexto": "Educação não formal na FMP: curso pós-aula com certificado, não diploma. A autora é jornalista, especialista em marketing digital e estudante de ADS. Atuou nos cursos livres da FMP e conversou com a coordenação de ADS (Coradini).",
+                "transformacao": "Que os estudantes passem a divulgar seus conhecimentos e projetos com marketing digital orientado por dados, construam marca pessoal e ampliem as chances no mercado de trabalho. Exemplos: blog ou Instagram com dicas de Python; canal no YouTube sobre logística.",
+                "solucoes": "Curso de extensão de 20h (16h presenciais e 4h online) para 35 estudantes, com 16 aulas, projeto autoral e plano de posicionamento digital como produto final. Recursos de apoio: podcast 'O que você faria?' sobre ética nas vendas e um Gem 'Criador de post blog' que conduz a escrita de artigos com SEO."
+              },
+              "sintese": "O portfólio parte de um desafio que nasce da trajetória profissional da autora e de uma demanda concreta da FMP: marketing digital orientado por dados, para marca pessoal e lançamento de projetos. A P3 é a peça mais robusta, com 16 aulas detalhadas por espaço, tempo e papéis, e o agente da P5 tem instruções muito bem estruturadas. A P6 é honesta ao reconhecer limites, não afirma impacto e aponta próximos passos. As fragilidades estão na integração entre as peças (podcast e Gem não aparecem na dinâmica da P3), no peso do 'orientado por dados' dentro do plano e em afirmações sobre aplicação que divergem entre P4 e P6. A parte híbrida da P3 (4h online) também não está detalhada.",
+              "veredito": {
+                "situacao": "adequado",
+                "frase": "Portfólio completo, coerente no tema e com P3, P5 e P6 consistentes; precisa esclarecer o que de fato foi aplicado e mostrar como podcast e agente se encaixam na proposta formativa."
+              },
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento de 4 páginas com pergunta-desafio, público (ADS e Processos Gerenciais), local (FMP), justificativa pessoal, dados de mercado (7,9% de desemprego entre universitários; 30% de crescimento em trabalhos de criação de conteúdo, FGV) e exemplos do que pretende alcançar.",
+                  "relacao_desafio": "Define o desafio com clareza e liga tecnologia (Trello, RD Station, WordPress, Meta Ads, Power BI) à transformação pretendida. Os dados citados não trazem referência completa.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro de 2 páginas e vídeo: apresenta o desafio, a origem (curso online da pandemia, conversa com o coordenador Coradini), a construção de persona com infográfico no NotebookLM e o planejamento de conteúdo com Semrush.",
+                  "relacao_desafio": "Contextualiza o desafio e mostra dois exemplos práticos de dificuldades dos alunos. Não fica explícito no roteiro o que seriam 'as duas ideias de solução'. O vídeo não foi visto.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Plano de 20h (16 presenciais e 4 online), 35 participantes, ABP, sala de aula invertida e oficinas. Traz 16 aulas de 1h com espaço, atividade, papel do aluno e do professor. Ferramentas: Classroom, Trello, Miro, Canva, NotebookLM, Semrush, WordPress, RD Station, Google Analytics, ChatGPT. Avaliação contínua com plano de posicionamento digital como produto final.",
+                  "relacao_desafio": "Muito alinhada ao desafio (marca pessoal, persona, palavras-chave, conteúdo, métricas). Lacunas: as 4h online não aparecem na tabela de dinâmica, não há instrumentos ou critérios de avaliação detalhados e só a aula 9 trata de métricas. Podcast e Gem não entram na sequência de aulas.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Roteiro técnico do podcast 'O que você faria?' (provocação: vale tudo para aumentar as vendas?), com exemplo da tinta para arranhão, Bauman, conexão com o projeto e pergunta final. Link do Spotify no PDF. Declara uso de ChatGPT para sintetizar o roteiro.",
+                  "relacao_desafio": "Aborda a ética no marketing orientado por dados, que é pertinente. Liga-se menos à marca pessoal e ao lançamento de projetos. O público do roteiro é genérico (o 'profissional que vende'), não o estudante de ADS ou Processos Gerenciais. O texto afirma aplicação em oficina, o que diverge da P6.",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P5",
+                  "entregou": "Gem 'Criador de post blog' com instruções longas: entrevista de uma pergunta por vez em 18 etapas (persona, palavra-chave, objetivo, estilo, gatilhos, CTA, tamanho, subtítulos), confirmação da estratégia, artigo com SEO, aprovação e adaptação para redes sociais. Inclui regra ética de não inventar dados ou tendências. Parte final do PDF e link do Gem não verificados.",
+                  "relacao_desafio": "Atende uma demanda específica e coerente com as aulas 5 a 8 da P3 (palavras-chave, planejamento, blog). A P5 diz que o aluno já teria persona e planejamento, mas o agente também ajuda a criar a persona. Não há fontes ou base de conhecimento declaradas.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato de 11 páginas com título, resumo de 184 palavras, palavras-chave, referências (Glasser, 1998; Crookall, 2010), percurso P1 a P6, dificuldades por etapa, quadro de competências TEDPRO, limites e próximos passos, além de declaração de IA.",
+                  "relacao_desafio": "Articula as etapas, não afirma impacto, reconhece que falta aplicação planejada e avaliação, e propõe materiais de nivelamento e ajustes no Gem. O quadro marca X em todas as competências para todas as Ps, sem diferenciar.",
+                  "coerencia": "forte"
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "resultado": "sim",
+                  "evidencia": "Pergunta-desafio no formato 'Como podemos...' com o quê (ampliar conhecimentos em marketing digital orientado a dados), para quem (estudantes da FMP), onde (FMP) e tecnologia. Mantida igual em P1, P3, P4, P5 e P6."
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "resultado": "parcial",
+                  "evidencia": "Público bem definido na P1 (ADS e Processos Gerenciais), mas P4 fala em 'estudantes da FMP' e P5 em 'alunos do curso de marketing digital'. A P6 diz 'inicialmente delimitado' sem explicar se mudou."
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "resultado": "parcial",
+                  "evidencia": "O fio temático é consistente (marketing, dados, marca pessoal). O podcast e o Gem não aparecem na dinâmica de 16 aulas da P3, e a P1 diz que o curso 'será lançado ainda no primeiro semestre' enquanto a P6 fala em cursos livres entre abril e novembro de 2026."
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "resultado": "parcial",
+                  "evidencia": "P3 articula público, objetivos, conteúdos, metodologias, recursos, avaliação e 16 aulas com papéis. Faltam as 4h online na tabela, critérios de avaliação e atividades de nivelamento, que a P6 diz terem sido contempladas."
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "resultado": "parcial",
+                  "evidencia": "O link do Spotify consta no PDF da P4 e em um PDF próprio, então o alerta automático 'falta podcast' parece falso positivo. O áudio não foi ouvido, e o PDF diz ter sido aplicado em oficina enquanto a P6 diz que falta aplicação planejada."
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "resultado": "parcial",
+                  "evidencia": "Nome, descrição e instruções completas copiadas na P5; demanda e público claros. Os testes e ajustes aparecem na P6 (sequência das perguntas, linguagem, problema com respostas por letra). Na parte lida da P5 não há fontes nem registro dos testes (texto truncado no meio das instruções)."
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "resultado": "sim",
+                  "evidencia": "P6 com título completo na capa, resumo de 184 palavras, palavras-chave (Marketing Digital; Tecnologias Educacionais; Educação Profissional) e referências. O título detectado automaticamente ('Relato de Experiência') é o da seção, não o do trabalho."
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "resultado": "sim",
+                  "evidencia": "P6 liga vídeo, proposta, podcast e agente ('o vídeo apresenta o desafio, a proposta formativa planeja uma possibilidade de intervenção...'), nomeia dificuldades (resumir no vídeo, nivelar a turma, microfone, interpretação de letras no Gem) e próximos passos."
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "resultado": "sim",
+                  "evidencia": "Declaração de IA em P1 (IA do Google para pesquisa), P3 (ChatGPT), P4 (ChatGPT para sintetizar o roteiro) e P6 (ChatGPT e NotebookLM). A P2 não tem declaração, e a P5 não pôde ser conferida na parte lida."
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "resultado": "nao_verificavel",
+                  "evidencia": "Vídeo da P2, áudio da P4, Gem da P5, imagens de todas as seções e parte final do PDF da P5 não foram lidos."
+                }
+              ],
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Só avaliável ao vivo.",
+                  "evidencias": [
+                    "Padlet com seções Sobre mim, P1 a P6 e Chegamos ao final, bem organizado para navegar."
+                  ],
+                  "observar": "Se cumpre os 10 minutos, se distribui o tempo entre as seis etapas (sem gastar tudo em P3) e se usa o Padlet para situar cada produção."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, justificativa pessoal, relação com tecnologias (Trello, RD Station, WordPress, Meta Ads, Power BI) e transformação pretendida com exemplos.",
+                  "evidencias": [
+                    "'Escolhi esse desafio porque tem muito a ver com minha trajetória'",
+                    "'um estudante de análise e desenvolvimento de sistemas pode criar um blog ou um instagram, dando dicas rápidas de como resolver problemas em Python'"
+                  ],
+                  "observar": "Origem dos dados citados (7,9% e 30%) e se o público de ADS e Processos Gerenciais se manteve até o fim."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 0.5,
+                  "justificativa": "O roteiro comunica desafio, origem e dois exemplos de dificuldades (persona e planejamento de conteúdo). Não deixa claras as 'duas ideias de solução', e o vídeo não foi visto. A P6 registra a aprendizagem (síntese, imagem circular no Canva). Pode subir para 1 se ela explicar as escolhas ao vivo.",
+                  "evidencias": [
+                    "'Entre os desafios dos alunos está a construção da persona'",
+                    "P6: 'Minha maior dificuldade foi resumir o conteúdo'"
+                  ],
+                  "observar": "Quais são as duas ideias de solução do vídeo, como organizou a sequência e o que mudaria. Ver trecho do vídeo, se projetado."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "Proposta coerente e detalhada: objetivos observáveis, conteúdos, ABP, sala invertida, oficinas, tecnologias com função, avaliação com produto final e 16 aulas com espaço, tempo e papéis. Ressalvas: 4h online sem detalhamento, avaliação sem critérios e sem nivelamento.",
+                  "evidencias": [
+                    "'Curso de extensão presencial com atividades complementares online. 20 horas, 16 presenciais, 4 online'",
+                    "Aula 13: 'Sala de Aula invertida', alunos chegam com legendas pré-prontas e usam IA em sala"
+                  ],
+                  "observar": "Onde estão as 4h online, como será o nivelamento, como avalia o plano de posicionamento e por que há só uma aula de métricas (aula 9) num curso 'orientado por dados'."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 1,
+                  "justificativa": "Há roteiro com estilo reflexivo e polêmico, dilema concreto, conexão com o projeto, experiência de produção e contribuição esperada. A adequação ao público estudante é pouco explicada. A P4 afirma aplicação em oficina, que precisa ser esclarecida. Áudio não ouvido.",
+                  "evidencias": [
+                    "'O roteiro será polêmico e reflexivo... vale tudo para aumentar às vendas?'",
+                    "'Talvez o profissional de marketing do futuro... saiba perguntar: Eu deveria vender isso?'"
+                  ],
+                  "observar": "Duração e qualidade do áudio, uso previsto na formação (debriefing, aula) e por que a ética foi o tema escolhido. Se o link abre."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 1,
+                  "justificativa": "Demanda específica (escrever post de blog com SEO), público e instruções muito detalhadas. A P6 resume testes e ajustes e reconhece limites (letras como resposta, não substitui compreensão). Fontes não declaradas e a seção de testes da P5 não foi lida; a nota depende do que a P5 mostra sobre testes.",
+                  "evidencias": [
+                    "'REGRA FUNDAMENTAL: UMA PERGUNTA POR VEZ'",
+                    "P6: 'quando as alternativas eram apresentadas por letras, o agente nem sempre interpretava corretamente'"
+                  ],
+                  "observar": "Resultado dos testes, que ajustes fez e quais pretende fazer, fontes ou conhecimento do Gem, e como evita que o aluno delegue a escrita à IA."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "Reflexão consistente: articula P1 a P6, nomeia dificuldades por etapa, usa dois referenciais, discute competências, reconhece que não comprovou impacto e define próximos passos. Pontos a observar: quadro de competências com X em todas as células, sem diferenciar, e afirmações sobre aplicação que variam entre as Ps.",
+                  "evidencias": [
+                    "'Não considero adequado afirmar que esses recursos, por si só, já solucionaram o desafio'",
+                    "'Eu criaria materiais introdutórios para estudantes com pouca familiaridade com o computador'"
+                  ],
+                  "observar": "Coerência da narrativa sobre o que foi aplicado, quais competências mais cresceram e em qual P, e como o nivelamento entraria na P3."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Só avaliável ao vivo.",
+                  "evidencias": [
+                    "Trajetória profissional sólida e relato coerente no escrito."
+                  ],
+                  "observar": "Domínio ao justificar escolhas e ao relacionar desafio, público, plano, podcast e Gem. Clareza ao explicar o que foi aplicado e o que é planejamento."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Desafio autêntico, ancorado em trajetória profissional (jornalismo, marketing, ADS) e em demanda real da FMP, com exemplos concretos de marca pessoal por curso.",
+                  "ps": [
+                    "P1",
+                    "P2"
+                  ]
+                },
+                {
+                  "texto": "Proposta formativa detalhada: 16 aulas com espaços, tempos, atividades e papéis de aluno e professor, projeto autoral progressivo (persona, palavras-chave, calendário, blog, Instagram, landing page) e produto final claro.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Agente com fluxo pedagógico bem pensado: uma pergunta por vez, confirmação da estratégia antes de escrever, aprovação do artigo, regra ética contra dados e tendências inventados e orientação para não prometer primeiro lugar no Google.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Podcast com dilema bem construído (a tinta que não resolve a dor), boa conexão entre dados e responsabilidade e pergunta final que provoca debate.",
+                  "ps": [
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "Relato maduro: separa o que já sabia do que aprendeu (Canva em vídeo, podcast, NotebookLM), reconhece limites sem inflar resultados, cita referenciais e declara o uso de IA com detalhe.",
+                  "ps": [
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Transparência no uso de IA declarada em quase todas as etapas.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "Podcast e Gem não aparecem na dinâmica da P3. Os recursos funcionam como produtos paralelos, não como partes de um desenho pedagógico (em que aula o podcast gera debate? em qual aula o Gem é usado?).",
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O 'orientado por dados' tem pouco peso no plano: análise de dados e métricas aparecem sobretudo na aula 9 e em estudos de caso, enquanto a maior parte do tempo é de produção de conteúdo, SEO e ferramentas. Parte dos projetos de ADS pode não gerar dados para analisar.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Divergência sobre aplicação: a P4 diz 'Eu apliquei esse desafio em uma oficina' e que 'todos gostaram', e que os estudantes 'puderam compreender', enquanto a P6 afirma que falta aplicação planejada e avaliação. A P1 diz que o curso 'será lançado' e a P6 fala em cursos livres entre abril e novembro de 2026.",
+                  "ps": [
+                    "P1",
+                    "P4",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Hibridismo pouco desenvolvido: as 4h online não aparecem na tabela de 16 aulas de 1h, e o Classroom é descrito como repositório. A P3 deveria ser baseada em ensino híbrido.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Nivelamento não aparece no plano, embora a P6 diga que o planejamento passou a contemplar conteúdos básicos e cite alunos que 'não sabiam ligar o computador'. Avaliação sem critérios ou instrumentos explícitos.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Podcast com público e finalidade pouco ajustados ao estudante de ADS e Processos Gerenciais: foco em campanhas e vendas, pouca ligação com marca pessoal ou lançamento de projetos. Áudio não verificado.",
+                  "ps": [
+                    "P4"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Gem: a P5 diz que o aluno já deve ter persona e planejamento, mas o agente também ajuda a criar a persona. Escreve o artigo completo, com risco de delegação da escrita. Sem fontes declaradas. Escopo inclui redes sociais, além do blog da demanda.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Roteiro da P2 não explicita as duas ideias de solução nem o público de forma direta. Dados de mercado da P1 (7,9%, 30%) sem referência completa.",
+                  "ps": [
+                    "P1",
+                    "P2"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Quadro de competências do egresso com X em todas as células, sem diferenciar a intensidade entre as etapas.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "Aplicação: P4 afirma aplicação em oficina com alunos que 'gostaram' e 'puderam compreender'; P6 diz que a contribuição 'ainda precisa ser acompanhada por aplicação planejada e avaliação sistemática' e que testará 'em novas oficinas'.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Linha do tempo: P1 diz que o curso 'será lançado ainda no primeiro semestre'; P6 menciona dois cursos livres já realizados na FMP entre abril e novembro de 2026, e a P1 foi publicada em dezembro.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Público: P1 delimita ADS e Processos Gerenciais; P4 fala em 'estudantes da FMP'; P5 em 'alunos do curso de marketing digital'; P6 diz 'inicialmente delimitado' sem relatar mudança.",
+                  "ps": [
+                    "P1",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Nivelamento: P6 diz que o planejamento passou a contemplar conteúdos básicos, mas a P3 não traz módulo ou atividade de nivelamento além das aulas conceituais iniciais.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Tipo de oferta: P1 fala em educação não formal com certificado; P3 define 'curso de extensão presencial'.",
+                  "ps": [
+                    "P1",
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Pré-requisitos do agente: P5 diz que o aluno já deve ter criado a persona, mas o Gem oferece construir a persona na etapa 1 (opções B e C).",
+                  "ps": [
+                    "P5"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "Na P4 você diz que aplicou o podcast em uma oficina e que os alunos gostaram, e na P6 você afirma que ainda falta aplicação planejada. O que exatamente foi feito, com quem, em qual contexto, e que evidências você tem?",
+                  "porque": "Esclarece a divergência entre peças sem penalizar a ausência de aplicação. Evita que um possível exagero pareça inconsistência.",
+                  "boa_resposta": "Distingue o que foi um uso informal (oficina ou curso livre, número de alunos, o que se observou) do que seria uma aplicação planejada e avaliada. Assume o que não foi comprovado.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "Em qual das 16 aulas da proposta formativa o podcast e o Gem entram, e como você mediaria o uso de cada um para que o estudante aprenda e não apenas receba o texto pronto?",
+                  "porque": "Toca a fragilidade essencial: recursos não integrados à dinâmica da P3 e risco de delegar a escrita ao agente.",
+                  "boa_resposta": "Indica aulas concretas (podcast como disparador de debate com debriefing; Gem após persona, palavras-chave e planejamento, aula 7 ou 13), papel do professor, critérios de uso e verificação do que o aluno compreendeu.",
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "O título fala em marketing 'orientado por dados', mas só a aula 9 trata de métricas. Como os estudantes vão trabalhar com dados reais de seus projetos nas 20 horas?",
+                  "porque": "Testa a coerência entre a proposta central do desafio e o desenho do curso.",
+                  "boa_resposta": "Mostra onde os dados aparecem (persona, palavras-chave, Analytics, estudos de caso), propõe fontes de dados viáveis para quem ainda não tem audiência e admite se rebalancearia a carga horária.",
+                  "ps": [
+                    "P1",
+                    "P3"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Como funcionam as 4 horas online e o modelo híbrido da proposta? Que atividades ficam no Classroom e como elas se conectam às aulas presenciais?",
+                  "porque": "A P3 deveria ser baseada em ensino híbrido, e as 4h online não aparecem na dinâmica detalhada.",
+                  "boa_resposta": "Descreve atividades online específicas (estudo prévio da sala invertida, entrega no Trello, feedback), tempos e a conexão com o presencial.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você relata alunos que não sabiam ligar o computador e outros que programam. Como o plano da P3 acolhe esse grupo heterogêneo, e como cada público (ADS e Processos Gerenciais) faria uso diferente da marca pessoal?",
+                  "porque": "Conecta a dificuldade central do relato ao desenho do plano, que não traz nivelamento nem diferenciação.",
+                  "boa_resposta": "Propõe módulo inicial ou trilhas, monitoria entre pares, tarefas de aprofundamento e exemplos específicos por curso (Python e logística da P1).",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Como você testou o Gem, o que mudou nas instruções depois dos testes e como corrigiria o problema das respostas por letra? Que fontes ou materiais o agente usa além do conhecimento do modelo?",
+                  "porque": "A rubrica pede síntese de testes, ajustes e limites. A parte lida da P5 não mostra os testes nem as fontes.",
+                  "boa_resposta": "Descreve um teste real (persona, palavra-chave, artigo), o erro encontrado, o ajuste (por exemplo, usar número ou pedir confirmação por extenso) e reconhece que o agente não valida SEO nem fatos.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Por que escolher ética nas vendas como tema do podcast para estudantes de ADS e Processos Gerenciais, e como ele ajuda a construir marca pessoal e lançar projetos?",
+                  "porque": "O roteiro fala com um profissional que lança campanhas, não com o estudante. É preciso ver a adequação do tema ao público e ao desafio.",
+                  "boa_resposta": "Relaciona o dilema à reputação da marca pessoal e ao lançamento de projetos próprios, indica perguntas de debate pós-escuta e admite o ajuste necessário no público.",
+                  "ps": [
+                    "P4"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Se pudesse reescrever apenas uma das cinco peças após a experiência, qual seria e por quê? E de onde vêm os dados de mercado da P1 (7,9% e 30%)?",
+                  "porque": "Verifica a capacidade crítica sobre o próprio percurso e o cuidado com fontes, já que a P1 declara que checou as fontes mas não as cita.",
+                  "boa_resposta": "Escolhe uma peça com razão pedagógica e cita as fontes dos números (Ministério do Trabalho, FGV ECMI) ou reconhece que precisa registrá-las.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Reconhecer o desafio autêntico, nascido da trajetória da Bruna, a proposta formativa detalhada em 16 aulas e o relato honesto sobre limites.",
+                "ponto_essencial": "Integração dos recursos: o podcast e o Gem ainda não aparecem na dinâmica da proposta formativa.",
+                "pergunta": "Em qual aula da sua proposta o podcast e o Gem entram, e como você mediaria o uso deles para que o estudante aprenda e não apenas delegue o texto à IA?",
+                "texto": "Bruna, parabéns pelo percurso. Seu desafio nasce da sua história real com jornalismo, marketing e a conversa com a coordenação da FMP, e isso dá muita força ao trabalho. Gostei especialmente da proposta formativa, com 16 aulas detalhadas, projeto autoral progressivo e papéis claros para estudantes e professora. O Gem também está muito bem instruído, com a regra de uma pergunta por vez e a preocupação ética de não inventar dados. E o seu relato é maduro, porque você reconhece os limites e não afirma impacto que ainda não mediu. Meu ponto principal é a integração. O podcast sobre ética e o agente de IA são bons recursos, mas ainda não os vi encaixados na sequência das 16 aulas. Eles parecem peças ao lado do plano, e não parte dele. Então fecho com uma pergunta: em qual aula você usaria o podcast e em qual o Gem, e como mediaria o uso para que o estudante aprenda a construir o artigo e não apenas receba o texto pronto da IA? Obrigado."
+              },
+              "p6_biblioteca": {
+                "titulo": "Ampliação dos conhecimentos em marketing digital orientado por dados para estudantes da Faculdade Municipal de Palhoça",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "Título da capa correto e coerente com a P1. O título detectado pela conferência ('Relato de Experiência') é o da seção, então vale conferir se o cabeçalho e os metadados do PDF depositado usam o título completo. Resumo com 184 palavras, claro e honesto sobre os limites. Palavras-chave corretas, mas genéricas: considerar termos como 'marketing orientado por dados' ou 'marca pessoal' no lugar de 'Tecnologias Educacionais'. A conferência não achou abstract em inglês; confirmar com a coordenação se é exigido. A declaração de IA ocupa o fim do PDF, o que é adequado."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "Divergência entre P4 (diz ter aplicado o podcast em oficina, com alunos que 'gostaram' e 'puderam compreender') e P6 (diz que falta aplicação planejada e avaliação). A P1 também diz que o curso 'será lançado', enquanto a P6 fala em cursos livres já realizados. Vale alinhar com o orientador o que a estudante pode afirmar na apresentação, para evitar constrangimento ao vivo.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "A conferência automática sinalizou 'falta podcast (link ou áudio)', mas o link do Spotify consta no PDF da P4. Confirmar que o link abre publicamente. Se estiver privado ou quebrado, informar a coordenação antes da banca.",
+                  "contatar": "coordenação"
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (Apresenta__o_Portif_lio_Atividade_2): não lido; ver como organiza o desafio, o público e as duas ideias de solução.",
+                "Áudio do podcast da P4 no Spotify: não ouvido; verificar duração, qualidade do microfone e estilo.",
+                "Gem 'Criador de post blog' (P5): não testado; conferir se o link abre e se o comportamento segue as instruções.",
+                "Parte final do PDF da P5 (21 páginas, texto truncado após as instruções): testes, resultados, ajustes e fontes não foram lidos.",
+                "Imagens de capa de todas as seções (01_P1 a 06_P6): não lidas.",
+                "Declaração de IA da P5 e da P2: não localizada na parte lida."
+              ]
+            },
+            "em": "2026-12-10T18:42:11.886Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "be6e61545e969aa8"
+          },
           "leitura": {
             "extras": {
               "sobre": "Bruna Geremias · Muito prazer, eu sou a Bruna Geremias, formada em Jornalismo, especialista em Inbound Marketing e Escrita Persuasiva, com 15 anos de experiência em comunicação estratégica. Finalizei essa semana o curso de Análise e Desenvolvimento de Sistemas pela Faculdade Municipal de Palhoça e curso a pós em Tecnologia para Educação Profissional.",
@@ -10498,8 +10970,8 @@
           "ordem": 6,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-10T18:39:06.831Z"
+            "desde": "2026-12-10T18:39:06.831Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
