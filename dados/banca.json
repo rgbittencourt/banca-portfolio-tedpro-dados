@@ -6498,486 +6498,462 @@
             "perguntasFeitas": []
           },
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-10T17:09:57.675Z"
+            "desde": "2026-12-10T17:09:57.675Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": {
-            "em": "2026-12-08T19:51:22.812Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
-              "fio": [
-                {
-                  "p": "P1",
-                  "entregou": "Documento de 7 páginas com 3 desejos, escolha do desafio, justificativa com BNCC, LDB e TIC Educação 2024 (54%, 70% e 92%), delimitação, objetivo e visão de futuro.",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Define o desafio e o público (professores, equipe pedagógica e direção). Está bem ancorado na função de supervisora. O contexto é classificado como 'não-formal', o que destoa da escola."
-                },
-                {
-                  "p": "P2",
-                  "entregou": "Roteiro de 5 cenas (desafio, como descobri, contexto, público, duas ideias: Google Drive e Padlet) e link do Canva para o vídeo. Usa avatar, voz em off e imagens descritas.",
-                  "coerencia": "parcial",
-                  "relacao_desafio": "Comunica o desafio e as duas soluções. As soluções aparecem só como nomes de ferramentas, sem justificar a escolha. O vídeo não foi verificado."
-                },
-                {
-                  "p": "P3",
-                  "entregou": "Oficina Pedagógica Prática híbrida de 24h (4+8+4+4+4) para 35 participantes. Traz objetivos, conteúdos, ABP, sala invertida, resolução de problemas e aprendizagem colaborativa, avaliação formativa e tabela de espaços, atividades, durações e papéis.",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Responde diretamente ao desafio de formação e planejamento colaborativo, com a supervisão como mediadora. Usa muitas ferramentas (Google, Padlet, Miro, Canva, WhatsApp) e uma carga de 24h, o que tensiona com a falta de tempo e a resistência descritas na P1."
-                },
-                {
-                  "p": "P4",
-                  "entregou": "Podcast 'Conectando Saberes' (Spotify, cerca de 5 min). Entrega roteiro completo, diretrizes de estilo, contribuição para o desafio, estratégias contra barreiras (mentoria entre pares, formação na hora-atividade, gradação), 3 exemplos de uso e relato da produção com Adobe Podcast e Spotify Creators.",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Sensibiliza o público para planejamento coletivo e formação em serviço, com tom acolhedor e reconhecimento de limites ('não se transformar em mais uma tarefa burocrática'). A opinião do público-alvo não aparece no texto lido."
-                },
-                {
-                  "p": "P5",
-                  "entregou": "Gem 'Íris' (link público) com instruções estruturadas por seções, 5 fontes, citações ativadas e modo 'Aprendizado guiado'. Registra um teste e uma análise com ajustes previstos.",
-                  "coerencia": "parcial",
-                  "relacao_desafio": "Apoia a parte técnica do desafio (uso colaborativo do Google Drive e alinhamento curricular). A demanda 2.1 está formulada como pergunta copiada do podcast, o teste é superficial e a contribuição ocupa uma linha."
-                },
-                {
-                  "p": "P6",
-                  "entregou": "Relato de 6 páginas com título, resumo (168 palavras), 3 palavras-chave, percurso P1 a P5, aprendizagens, dificuldades, quadro de competências, ferramentas, próximos passos e declaração de IA.",
-                  "coerencia": "parcial",
-                  "relacao_desafio": "Retoma o desafio e articula as etapas, com próximos passos concretos (implementar a oficina, institucionalizar Padlet e Drive, divulgar a Íris). Superestima os resultados e cita autores sem referências."
-                }
-              ],
-              "fala": {
-                "texto": "Denise, parabéns pelo percurso. Gostei de ver como você partiu da sua própria função de supervisora escolar e manteve a mesma pergunta-desafio da P1 até o relato, com dados do TIC Educação e apoio na BNCC e na LDB. A proposta formativa da P3 me pareceu bem pensada, com as 24 horas distribuídas entre Meet, Sala de Aula, Padlet e escola, e com papéis claros para professores e para a supervisão. Também valorizei a sua honestidade sobre as dificuldades, como a gravação do podcast e o notebook que queimou durante a P5. O ponto que quero destacar está no agente Íris. As instruções estão bem escritas, com limites e tom adequados, mas o registro mostra uma única interação, de saudação, e no relato você afirma que o agente está apto a sanar dúvidas pedagógicas cotidianas. Para sustentar isso, seria importante testar situações reais, como um passo a passo de pasta compartilhada ou um pedido fora do escopo. Minha pergunta é: se você fosse testar a Íris amanhã com uma professora real da sua escola, qual situação levaria, que resposta esperaria e que ajuste faria no Gem se ela falhasse?",
-                "pergunta": "Se você fosse testar a Íris amanhã com uma professora real da sua escola, qual situação levaria, que resposta esperaria e que ajuste faria se ela falhasse?",
-                "reconhecimento": "Reconheço a coerência do percurso, que parte da sua função de supervisora e mantém a mesma pergunta-desafio da P1 à P6, a proposta formativa bem articulada da P3 e a honestidade sobre as dificuldades.",
-                "ponto_essencial": "A testagem do agente Íris está muito reduzida frente ao que o relato afirma sobre o agente estar apto a sanar dúvidas cotidianas."
-              },
-              "desafio": {
-                "publico": "Professores dos Anos Iniciais e Finais do Ensino Fundamental, equipe pedagógica e direção escolar (na P1). Nas P3, P4 e P5 o foco é professores e supervisão escolar.",
-                "contexto": "Escola Básica Municipal de Florianópolis, onde a autora atua como Supervisora Escolar. O contexto é marcado por pouco tempo e espaço para reuniões pedagógicas, resistência de parte dos professores às tecnologias de registro, e limitações de infraestrutura (computadores, projetor, internet).",
-                "pergunta": "Como podemos usar ferramentas digitais para formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos, em uma Escola Municipal da Cidade de Florianópolis/SC?",
-                "solucoes": "P2 apresenta duas ideias: Google Drive (edição simultânea) e Padlet (mural). P3 propõe oficina pedagógica híbrida de 24h para 35 participantes. P4 é um podcast reflexivo de cerca de 5 minutos. P5 é o Gem 'Íris', supervisora virtual que orienta o uso colaborativo do Google Drive e o alinhamento à Matriz Curricular municipal e à BNCC.",
-                "transformacao": "Passar de um planejamento isolado e com poucos momentos coletivos para um espaço digital de participação e escrita colaborativa, aproveitando a hora-atividade de forma assíncrona. Pretende fortalecer a formação continuada em serviço e gerar mudanças nas práticas de sala de aula."
-              },
-              "rubrica": [
-                {
-                  "id": "C1",
-                  "observar": "Se cumpre os 10 minutos, se usa o Padlet para situar as etapas, se equilibra as seis entregas ou gasta o tempo só nas primeiras, e se mostra trechos em vez de ler documentos.",
-                  "sugestao": null,
-                  "evidencias": [
-                    "Padlet com seções P1 a P6 e Finalização, bem organizado"
-                  ],
-                  "justificativa": "Critério avaliado só ao vivo."
-                },
-                {
-                  "id": "C2",
-                  "observar": "Se explica com clareza o contexto formal ou não-formal (a P1 marca não-formal) e o que significa 'hora-atividade em casa'.",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "'Como podemos usar ferramentas digitais para formação docente e trabalho colaborativo...'",
-                    "TIC Educação 2024: 54%, 70%, 92%",
-                    "BNCC e LDB art. 67",
-                    "'transformação cultural e atitudinal'"
-                  ],
-                  "justificativa": "Apresenta pergunta-desafio, público, contexto, justificativa com dados e normas, relação com tecnologias e transformação pretendida (seção 5 da P1)."
-                },
-                {
-                  "id": "C3",
-                  "observar": "Mostrar um trecho do vídeo, explicar por que Drive e Padlet, as escolhas de avatar, voz e imagens e o que aprendeu. Pode subir para 1 se justificar bem.",
-                  "sugestao": 0.5,
-                  "evidencias": [
-                    "Cena 5: 'as soluções poderiam ser o Google Drive e o Padlet'",
-                    "P6: 'capacidade de sintetizar um problema complexo... em uma narrativa audiovisual'",
-                    "Link Canva sem confirmação de vídeo"
-                  ],
-                  "justificativa": "O roteiro cobre as 5 cenas pedidas, mas as duas ideias de solução ficam só nomeadas e o vídeo não foi verificável. As aprendizagens da produção aparecem de forma breve na P6."
-                },
-                {
-                  "id": "C4",
-                  "observar": "Viabilidade em escola com pouco tempo, onde a oficina cabe na rotina, como a avaliação verifica o objetivo 'planejar... 100% digital', e como lida com a resistência.",
-                  "sugestao": 2,
-                  "evidencias": [
-                    "Oficina híbrida de 24h para 35 participantes",
-                    "Tabela de espaços (Meet/Miro, Sala de Aula/Drive/Padlet, escola) com papéis",
-                    "'feedback amigo' em murais digitais",
-                    "Aplicação prática de 4h"
-                  ],
-                  "justificativa": "Proposta coerente com o desafio, articulando público, objetivos, conteúdos, metodologias, tecnologias e avaliação. A dinâmica traz espaços, durações e papéis de participantes e mediadora."
-                },
-                {
-                  "id": "C5",
-                  "observar": "Ouvir um trecho. Perguntar quem narra (voz própria ou gerada), a origem dos 3 exemplos de professores e o retorno recebido no WhatsApp, já que a opinião do público não é legível.",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "'tom acolhedor, dialógico e reflexivo'",
-                    "Roteiro de cerca de 5 min com provocação final",
-                    "'Contribuição do podcast para a solução do desafio'",
-                    "'tenho muito a melhorar, pois foi a primeira criação'"
-                  ],
-                  "justificativa": "Explica estilo e tom para o público, roteiro completo, aprendizagens (dificuldade de gravar e limpar áudio) e contribuição esperada, com limites reconhecidos."
-                },
-                {
-                  "id": "C6",
-                  "observar": "Pedir demonstração ao vivo do Gem com uma situação real. Verificar se os ajustes listados foram feitos e se os arquivos de fonte foram carregados. Os testes próprios contam, mas precisam ser mais do que uma saudação.",
-                  "sugestao": 0.5,
-                  "evidencias": [
-                    "Demanda 2.1 é uma pergunta, não uma tarefa",
-                    "Instruções organizadas em PAPEL, PÚBLICO, TAREFAS, BASE, LIMITES, TOM, FORMATO",
-                    "Teste 1: 'Com certeza, é um prazer te ajudar com isso...'",
-                    "Seção 6: 'Auxiliar os professores sobre como usar o Google drive...'"
-                  ],
-                  "justificativa": "Demanda mal delimitada, mas com público, instruções e fontes bem descritos. Testes e análise são mínimos e a contribuição e os limites são tratados em uma linha."
-                },
-                {
-                  "id": "C7",
-                  "observar": "Se reconhece que não houve aplicação e que os resultados são potenciais. Quais autores influenciaram quais decisões. Dificuldades além de 'pouca experiência' e do notebook queimado.",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "'resultados altamente positivos'",
-                    "'ecossistema sólido e suficiente'",
-                    "Autores citados: Imbernón, Freire, Vygotsky e outros",
-                    "'Se fosse refazer... testar com mais tempo o assistente virtual de IA'",
-                    "Próximos passos: implementar a oficina, institucionalizar Padlet e Drive, divulgar a Íris"
-                  ],
-                  "justificativa": "Articula P1 a P5, descreve aprendizagens, dificuldades, competências e próximos passos concretos. Analisa pouco os limites e superestima resultados. A fundamentação teórica citada não se vê nas demais etapas."
-                },
-                {
-                  "id": "C8",
-                  "observar": "Domínio das escolhas sem ler o texto, capacidade de explicar a relação entre desafio, público, P3 e recursos, e de responder sobre pontos que parecem vir da IA (exemplos do podcast, 'ecossistema', competências extras).",
-                  "sugestao": null,
-                  "evidencias": [
-                    "Textos com forte apoio de IA declarada (ChatGPT, Gemini Notebook) em várias entregas"
-                  ],
-                  "justificativa": "Critério avaliado só ao vivo."
-                }
-              ],
-              "sintese": "O portfólio parte de um problema real vivido pela autora como supervisora escolar e mantém a mesma pergunta-desafio da P1 à P6. A justificativa usa BNCC, LDB e dados do TIC Educação 2024. A P3 é a peça mais consistente, com dinâmica de 24h, papéis definidos e coerência com o desafio. O podcast tem roteiro bem estruturado e tom adequado ao público. A P5 é a mais frágil: as instruções do Gem estão bem escritas, mas há um único teste, que parece ser só de saudação, e a contribuição é descrita em uma linha. O relato (P6) integra as etapas e aponta próximos passos concretos, mas afirma resultados 'altamente positivos' e um ecossistema 'suficiente' sem aplicação ou testes que os sustentem, e cita autores que não aparecem nas demais etapas.",
-              "veredito": {
-                "frase": "Percurso coerente e bem ancorado na realidade da escola, com proposta formativa sólida, mas com teste do agente muito raso e um relato que afirma mais do que as evidências permitem.",
-                "situacao": "adequado"
-              },
               "estudante": {
                 "nome": "Denise Botelho Lage",
                 "titulo_tcc": "Uso de ferramentas digitais para formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos em uma escola municipal de Florianópolis/SC",
-                "orientador_citado": "Prof. Rogério Gonçalves Bittencourt"
+                "orientador_citado": "Rogério Gonçalves Bittencourt"
               },
-              "perguntas": [
+              "desafio": {
+                "pergunta": "Como podemos usar ferramentas digitais para formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos, em uma Escola Municipal da Cidade de Florianópolis/SC?",
+                "publico": "Professores dos Anos Iniciais e Finais do Ensino Fundamental, equipe pedagógica e direção (P1). Da P3 em diante o foco é professores e supervisão escolar.",
+                "contexto": "Escola Básica Municipal de Florianópolis/SC, onde a estudante atua como supervisora escolar. Há pouco tempo e espaço para reuniões, resistência docente às tecnologias de registro, infraestrutura limitada e uso da hora-atividade.",
+                "transformacao": "Criar um espaço digital de participação e escrita colaborativa que supere limites de tempo e espaço, fortaleça a formação continuada em serviço e leve a mudanças nas práticas pedagógicas.",
+                "solucoes": "Google Drive e Padlet (duas ideias na P2). Oficina híbrida de 24h para 35 participantes (P3). Podcast 'Conectando Saberes' (P4). Gem 'Íris', supervisora virtual para uso colaborativo do Google Drive (P5)."
+              },
+              "sintese": "O portfólio trata do planejamento pedagógico coletivo mediado por ferramentas digitais, a partir da experiência real da estudante como supervisora escolar. A pergunta-desafio é mantida idêntica da P1 à P6, e a justificativa da P1 traz BNCC, LDB e dados do TIC Educação 2024. A P3 é o ponto mais forte, com quadro de dinâmica completo (espaços, tempos, papéis) que soma 24h. O podcast tem roteiro cuidadoso, estratégias para a resistência docente e exemplos concretos. O agente da P5 é a peça mais frágil: demanda genérica, um único teste de saudação e ajustes só previstos. O relato (P6) integra bem as etapas, mas afirma 'resultados altamente positivos' e 'ecossistema sólido e suficiente' sem evidência de uso ou retorno do público.",
+              "veredito": {
+                "situacao": "adequado",
+                "frase": "Percurso coerente e ancorado em contexto real, com proposta formativa bem estruturada, mas com agente de IA pouco testado e autoavaliação mais otimista do que as evidências sustentam."
+              },
+              "fio": [
                 {
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "porque": "É a fragilidade essencial do portfólio. O registro mostra um teste de saudação, mas a P6 afirma que o agente está apto a sanar dúvidas cotidianas. Permite ver se ela entende como testar e refinar um agente.",
-                  "pergunta": "Denise, se você fosse testar a Íris amanhã com uma professora real da sua escola, qual situação levaria, que resposta esperaria e que mudança faria no Gem se ela falhasse? O que os testes já feitos mostraram de concreto?",
-                  "prioridade": 1,
-                  "boa_resposta": "Descreve uma situação específica (por exemplo, criar pasta compartilhada com permissões por ano, ou adaptar um plano com a Matriz municipal), o critério de resposta satisfatória, testes de limite (pedir código inventado da BNCC, pergunta fora do escopo) e ajustes concretos nas instruções ou fontes. Reconhece que o teste foi limitado e que o agente ainda não está validado."
+                  "p": "P1",
+                  "entregou": "Documento de 7 páginas com 3 desejos, pergunta-desafio, justificativa com BNCC, LDB art. 67 e TIC Educação 2024 (54%, 70%, 92%), visão de futuro e declaração de uso de IA (ChatGPT).",
+                  "relacao_desafio": "Define com clareza pergunta, público (professores, equipe pedagógica, direção) e contexto. Relaciona tecnologia a documento compartilhado e escrita colaborativa assíncrona na hora-atividade.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P4"
-                  ],
-                  "porque": "A P1 descreve escassez de tempo e resistência. A P3 propõe carga e ferramentas que podem reproduzir o problema que quer resolver. A P6 sugere estender a oficina ao ano letivo, sem detalhar.",
-                  "pergunta": "Como a oficina de 24h da P3 cabe na rotina real da sua escola, com 35 participantes, sem tempo de planejamento coletivo e com professores resistentes? Se só pudesse fazer uma parte, qual faria primeiro?",
-                  "prioridade": 2,
-                  "boa_resposta": "Indica onde a carga entra (hora-atividade, reuniões pedagógicas, módulos curtos), uma versão mínima (documento compartilhado com pauta e planejamento em duplas), a gradação de ferramentas defendida na P4 e como acolhe quem resiste (mentoria entre pares). Reconhece o limite da proposta."
+                  "p": "P2",
+                  "entregou": "Roteiro de 5 cenas (desafio, como descobri, contexto, público, duas ideias: Google Drive e Padlet) com avatar e link do Canva para o vídeo. O vídeo não foi confirmado pela conferência automática.",
+                  "relacao_desafio": "Comunica pergunta, contexto, público e as duas soluções, ligadas à escassez de tempo e espaço. A descoberta aparece de forma breve, sem dados.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P4",
-                    "P5"
-                  ],
-                  "porque": "A resistência é o núcleo do problema na P1, mas só o podcast traz estratégias explícitas. Verifica se o desafio guia todo o conjunto e se há critério de efeito, mesmo sem aplicação.",
-                  "pergunta": "Sua pergunta nasce da resistência dos professores às tecnologias. Em que ponto de cada recurso (vídeo, oficina, podcast, Gem) você enfrenta essa resistência, e como saberia que ela diminuiu?",
-                  "prioridade": 3,
-                  "boa_resposta": "Liga a resistência a recursos específicos (mentoria entre pares, Íris como apoio, podcast como sensibilização) e propõe indicadores simples: participação nos documentos compartilhados, uso espontâneo do Drive, relato dos professores. Admite que ainda não foi aplicado."
+                  "p": "P3",
+                  "entregou": "Oficina híbrida de 24h para 35 participantes, com ABP, sala de aula invertida, resolução de problemas e aprendizagem colaborativa. Quadro de dinâmica em 4 espaços (4h + 8h + 4h + 4h + 4h), papéis de professor e mediador, e avaliação processual.",
+                  "relacao_desafio": "Responde diretamente ao desafio: capacita para planejar de forma colaborativa no Drive, Docs e Padlet. O mediador é a supervisão escolar. Não aborda explicitamente a resistência às tecnologias nem a falta de tempo, que são as barreiras centrais da P1.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P6"
-                  ],
-                  "porque": "A afirmação vai além do que o portfólio mostra: não houve aplicação nem retorno consolidado, e o Gem teve um teste. A coordenação aceita resultados sobre produções e aprendizagens, desde que bem delimitados.",
-                  "pergunta": "No relato você diz que os resultados foram 'altamente positivos' e que o conjunto é 'suficiente' para iniciar a solução. Em que evidências se baseia e que limites reconhece em cada produção?",
-                  "prioridade": 3,
-                  "boa_resposta": "Reformula para 'potencial' ou 'ponto de partida' e aponta limites concretos: vídeo e podcast de primeira produção, Gem pouco testado, oficina não aplicada, retorno do público não sistematizado. Diferencia o que aprendeu do que o público ganhou."
+                  "p": "P4",
+                  "entregou": "Podcast 'Conectando Saberes' (~5 min, Spotify), roteiro completo, contribuição para o desafio, 4 estratégias contra barreiras docentes (mentoria entre pares, formação na hora-atividade, gradação, supervisão mediadora), 3 exemplos de uso e relato de dificuldades. A Etapa 2 (opinião do público) está em branco.",
+                  "relacao_desafio": "Aborda formação docente e colaboração com tom acolhedor, adequado a professores. Reconhece que a tecnologia não basta. Trata as barreiras da P1, o que a P3 faz pouco.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P6"
-                  ],
-                  "porque": "Os autores não aparecem nas P1 a P5 e a P6 não tem referências. Verifica se a pesquisa orientou escolhas ou foi só listada, o que importa para o depósito na Biblioteca.",
-                  "pergunta": "Você cita na P6 autores como Imbernón, Freire e Vygotsky. Como algum deles influenciou uma decisão concreta, por exemplo a proposta de formação em serviço da P3 ou a mediação do podcast?",
-                  "prioridade": 3,
-                  "boa_resposta": "Escolhe um ou dois autores e liga a decisões específicas (formação centrada na escola, aprendizagem entre pares, mediação do supervisor). Reconhece que a lista precisa ser reduzida ou referenciada."
+                  "p": "P5",
+                  "entregou": "Gem 'Íris' (Aprendizado guiado) com instruções estruturadas, 5 fontes descritas e citações ativadas. Registra 1 teste (saudação) e análise com ajustes previstos. As capturas não foram lidas e o texto traz o placeholder 'COLE AQUI'.",
+                  "relacao_desafio": "Apoia o uso colaborativo do Google Drive e a elaboração de planos alinhados à BNCC e à Matriz Municipal. A demanda 2.1 repete a provocação do podcast em vez de delimitar uma tarefa específica. A contribuição e os limites (seção 6) são tratados em uma frase.",
+                  "coerencia": "parcial"
                 },
                 {
-                  "ps": [
-                    "P2",
-                    "P3",
-                    "P4"
-                  ],
-                  "porque": "Cruza P2, P3 e P4. Mostra se há critério pedagógico na escolha de ferramentas, ponto central do desafio.",
-                  "pergunta": "Por que Google Drive e Padlet foram as duas ideias de solução na P2, e por que a P3 acabou com tantas ferramentas? Como evitar que a tecnologia vire 'mais uma tarefa burocrática', como você diz no podcast?",
-                  "prioridade": 3,
-                  "boa_resposta": "Explica critérios (gratuidade, familiaridade, edição simultânea, curadoria visual), cada papel de Drive e Padlet na dinâmica e como simplificaria o conjunto (começar com Docs e Padlet), conectando à gradação da P4."
-                },
-                {
-                  "ps": [
-                    "P4"
-                  ],
-                  "porque": "Os exemplos não têm fonte e parecem hipotéticos, e a seção de opinião do público não tem texto legível. Ajuda a distinguir experiência real, exemplo ilustrativo e produção com apoio de IA.",
-                  "pergunta": "Os três exemplos de professores que já usam essas tecnologias, no podcast, vieram de onde? E que retorno você recebeu ao compartilhar o podcast no WhatsApp?",
-                  "prioridade": 3,
-                  "boa_resposta": "Diz se são casos reais ou ilustrativos e deixa isso claro no material. Relata ao menos uma reação concreta do grupo (positiva ou crítica) e o que mudaria no episódio por causa dela."
-                },
-                {
-                  "ps": [
-                    "P5"
-                  ],
-                  "porque": "Toca o uso crítico e ético da IA, relevante para a especialização. Também ajuda a esclarecer o limite da contribuição, que a P5 não detalha.",
-                  "pergunta": "A Íris se apresenta como 'supervisora escolar virtual'. Qual deve ser a divisão entre ela e a supervisora humana, e que cuidados teria com fontes oficiais e com dados dos professores?",
-                  "prioridade": 3,
-                  "boa_resposta": "Define que a Íris orienta tarefas técnicas e consulta documentos, enquanto vínculo, decisão pedagógica e acompanhamento ficam com a supervisão humana. Menciona verificar as respostas contra a Matriz e a BNCC, evitar dados pessoais e manter as citações ativadas."
-                }
-              ],
-              "contradicoes": [
-                {
-                  "ps": [
-                    "P1",
-                    "P3"
-                  ],
-                  "texto": "A P1 aponta hora-atividade assíncrona e falta de tempo presencial como motor do desafio, mas a P3 propõe 24h com encontros síncronos de 4h por Meet e Miro, sem dizer onde essas horas se encaixam."
-                },
-                {
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "texto": "A P6 afirma 'resultados altamente positivos' e 'ecossistema sólido e suficiente', mas ao mesmo tempo admite que faltou testar mais o Gem e aplicar a oficina. Não houve aplicação nem retorno do público registrado."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P6"
-                  ],
-                  "texto": "A P6 lista 10 autores pesquisados, mas P1 a P5 só referenciam BNCC, LDB e TIC Educação, e a P6 não traz referências."
-                },
-                {
-                  "ps": [
-                    "P1"
-                  ],
-                  "texto": "A P1 classifica o contexto como 'não-formal', mas o local é uma escola municipal, ou seja, educação formal."
-                },
-                {
-                  "ps": [
-                    "P3",
-                    "P4"
-                  ],
-                  "texto": "A P4 defende começar por ferramentas simples (gradação, respeito ao ritmo), mas a P3 já abre com Drive, Docs, Planilhas, Slides, Forms, Meet, Agenda, Sala de Aula, Padlet, Miro e Canva."
-                },
-                {
-                  "ps": [
-                    "P5"
-                  ],
-                  "texto": "Os 'ajustes realizados ou previstos' da P5 incluem refinar tom, formato em tópicos e limites, mas isso já consta nas instruções registradas na seção 3.3."
-                }
-              ],
-              "fragilidades": [
-                {
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "peso": "essencial",
-                  "texto": "Testagem do Gem muito rasa: um único teste, de apresentação e acolhimento. Não há teste de passo a passo no Drive, de plano de aula com a Matriz, de limite ou de fora de escopo. A seção de contribuição ocupa uma linha, sem limites. O texto da P6 diz que o agente está 'apto a sanar dúvidas pedagógicas cotidianas'."
-                },
-                {
-                  "ps": [
-                    "P5"
-                  ],
-                  "peso": "essencial",
-                  "texto": "Demanda do agente mal formulada: o item 2.1 repete a provocação final do podcast como pergunta, e a descrição restringe o Gem ao Google Drive, enquanto as instruções incluem planejamento e formação. Os ajustes listados (tom, tópicos, limites) já constam nas instruções, então não são ajustes novos."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P4"
-                  ],
-                  "peso": "essencial",
-                  "texto": "Viabilidade da proposta: a P1 aponta falta de tempo, de infraestrutura e resistência dos professores, mas a P3 prevê 24h, 35 participantes e cerca de dez ferramentas (Google com oito produtos, Padlet, Miro, Canva, WhatsApp). A P4 defende 'gradação' de ferramentas simples. Não fica claro onde a oficina cabe na rotina nem como trata os resistentes."
-                },
-                {
-                  "ps": [
-                    "P6"
-                  ],
-                  "peso": "essencial",
-                  "texto": "Relato superestima resultados: 'resultados altamente positivos', 'ecossistema sólido e suficiente', sem aplicação, sem retorno do público e com teste único do agente. Pela coordenação, resultados podem se referir a produções e aprendizagens, mas o texto deveria ser mais cauteloso e reconhecer limites."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P6"
-                  ],
-                  "peso": "menor",
-                  "texto": "P6 cita 10 autores (Imbernón, Freire, Vygotsky e outros) sem que apareçam nas P1 a P5 e sem seção de referências. Os documentos usam só BNCC, LDB e TIC Educação. Isso fragiliza a fundamentação e o depósito na Biblioteca."
-                },
-                {
-                  "ps": [
-                    "P4"
-                  ],
-                  "peso": "menor",
-                  "texto": "Podcast: a seção 'Opinião do público-alvo' não tem texto legível e o retorno do WhatsApp não é descrito. Os três exemplos de professores que 'já usam' as tecnologias não têm fonte e parecem hipotéticos."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P2"
-                  ],
-                  "peso": "menor",
-                  "texto": "P2: as duas ideias de solução são apenas nomeadas, sem critério de escolha. P1 classifica o contexto como 'não-formal' e a aplicação como 'em casa na hora atividade', o que destoa da realidade escolar descrita."
-                },
-                {
-                  "ps": [
-                    "P3",
-                    "P6"
-                  ],
-                  "peso": "menor",
-                  "texto": "As metodologias da P3 (ABP, sala invertida, resolução de problemas) são listadas, mas não se mostra onde cada uma aparece nas atividades. As dificuldades na P6 são repetitivas ('pouca experiência') e as competências extras (curadoria de REA, design instrucional) não têm evidência no portfólio."
+                  "p": "P6",
+                  "entregou": "Relato de 6 páginas com título, resumo (168 palavras), 3 palavras-chave, narrativa por P com aprendizado e dificuldade, quadro de competências e ferramentas, próximos passos e declaração de IA (Gemini Notebook).",
+                  "relacao_desafio": "Articula as etapas ao desafio e indica continuidade (implementar a oficina, institucionalizar Padlet e Drive, divulgar a Íris). Cita 10 autores sem referências nem uso no texto. Qualifica os resultados como 'altamente positivos' sem aplicação ou feedback registrado.",
+                  "coerencia": "parcial"
                 }
               ],
               "verificacoes": [
                 {
                   "id": "V1",
                   "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "evidencia": "Pergunta-desafio completa: 'usar ferramentas digitais' (tecnologia), 'formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos' (o quê), 'Escola Municipal da Cidade de Florianópolis/SC' (onde). O público fica implícito na pergunta e explícito no texto.",
-                  "resultado": "sim"
+                  "resultado": "sim",
+                  "evidencia": "V1 (pergunta-desafio mantida): a mesma pergunta aparece em P1, P3, P4, P5 e P6. A P6 afirma o refinamento do público e do contexto, e isso é coerente com o que se vê."
                 },
                 {
                   "id": "V2",
                   "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "evidencia": "Desafio mantido de P1 a P6. A P6 explica que houve refinamento do público (Anos Iniciais e Finais e supervisão) e não troca de desafio.",
-                  "resultado": "sim"
+                  "resultado": "parcial",
+                  "evidencia": "V2 (público consistente): P1 inclui professores, equipe pedagógica e direção. P3, P4 e P5 restringem a professores dos Anos Iniciais e Finais (P3 inclui a supervisão como mediadora). P6 retoma os três grupos. A direção some das propostas."
                 },
                 {
                   "id": "V3",
                   "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "evidencia": "Público: P1 inclui professores, equipe pedagógica e direção. P3 cita professores e supervisão (que também é a mediadora). P4 e P5 citam só professores. Variações leves, nunca explicadas.",
-                  "resultado": "parcial"
+                  "resultado": "nao_verificavel",
+                  "evidencia": "V3 (vídeo da P2 acessível): há link do Canva no post, mas a conferência automática acusa falta de vídeo. Não foi possível ver o vídeo nem confirmar que as 5 cenas foram gravadas como no roteiro."
                 },
                 {
                   "id": "V4",
                   "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "evidencia": "Vídeo da P2: só há link do Canva (https://canva.link/7jaf7xuf9vtwimb). A conferência automática marcou 'falta vídeo'. É preciso abrir o link e confirmar acesso e conteúdo.",
-                  "resultado": "nao_verificavel"
+                  "resultado": "sim",
+                  "evidencia": "V4 (P3 articula elementos): público, objetivo, conteúdos, metodologias, recursos, avaliação, carga horária (4+8+4+4+4 = 24h) e quadro de espaços, atividades, duração e papéis. Falta detalhar instrumentos de avaliação e critérios."
                 },
                 {
                   "id": "V5",
                   "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "evidencia": "P3: objetivo, conteúdos, metodologias, recursos, avaliação e tabela de dinâmica. As durações somam 24h (4+8+4+4+4), com papéis de participante e mediador em cada espaço.",
-                  "resultado": "sim"
+                  "resultado": "parcial",
+                  "evidencia": "V5 (podcast): roteiro e link do Spotify presentes. O áudio não foi ouvido e a duração de ~5 min não foi confirmada. A Etapa 2 (opinião do público) está vazia, embora a estudante diga que compartilhou por WhatsApp."
                 },
                 {
                   "id": "V6",
                   "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "evidencia": "P4: roteiro completo, link do Spotify e relato de produção presentes. O áudio não foi ouvido (duração, qualidade, voz). A seção 'Opinião do público-alvo' não tem texto legível, só imagens não lidas.",
-                  "resultado": "parcial"
+                  "resultado": "parcial",
+                  "evidencia": "V6 (testes do agente): apenas 1 teste, de saudação e identidade, com 'Resultado observado' citando a Matriz e a BNCC. As capturas não foram lidas e o texto mantém 'COLE AQUI'. Não há teste de tarefa real (criar pasta, planejar uma aula). Os ajustes são previstos, não realizados."
                 },
                 {
                   "id": "V7",
                   "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "evidencia": "P5: papel, público, tarefas, limites ('Não invente códigos de habilidades da BNCC'), tom, formato e 5 fontes descritos. A demanda 2.1 é uma pergunta copiada do podcast, e a descrição do Gem restringe o escopo ao Google Drive. Não dá para confirmar que os arquivos foram realmente carregados.",
-                  "resultado": "parcial"
+                  "resultado": "parcial",
+                  "evidencia": "V7 (P6 para a Biblioteca): título completo, resumo de 168 palavras e 3 palavras-chave presentes. Não há abstract nem referências, embora cite 10 autores. A conferência automática leu o título como 'Nome completo: DENISE BOTELHO LAGE', provável erro de leitura do cabeçalho."
                 },
                 {
                   "id": "V8",
                   "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "evidencia": "P5: só o Teste 1, de apresentação e acolhimento. O PDF ainda traz 'COLE AQUI A(S) CAPTURA(S)' (a imagem pode estar no PDF). Nada testa passo a passo no Drive, plano de aula, limites ou fora de escopo. Os ajustes listados (tom, tópicos, limites) já constam nas instruções.",
-                  "resultado": "parcial"
+                  "resultado": "sim",
+                  "evidencia": "V8 (declaração de IA): presente em P1 (ChatGPT), P2 (ChatGPT e Gemini Notebook), P3 (Gemini e ChatGPT), P4 (ChatGPT e Adobe Podcast), P5 (Gemini Notebook) e P6 (Gemini Notebook). Na P6 aparece o termo solto 'indicator', sinal de texto gerado não revisado."
                 },
                 {
                   "id": "V9",
                   "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "evidencia": "P6: título presente, resumo de 168 palavras, 3 palavras-chave (Ferramentas Digitais; Formação Docente; Planejamento Colaborativo). A extração automática pegou 'Nome completo' como título, mas o PDF traz 'TÍTULO:' correto. Sem referências, apesar de citar 10 autores.",
-                  "resultado": "sim"
+                  "resultado": "sim",
+                  "evidencia": "V9 (números e ferramentas coerentes): 24h e 35 participantes iguais em P3 e P6. Google Drive, Padlet, MIRO, Canva, Adobe Podcast, Spotify e Gem Íris aparecem de forma consistente entre as Ps e o quadro de ferramentas da P6."
                 },
                 {
                   "id": "V10",
                   "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "evidencia": "Declaração de IA em P1 a P6 (ChatGPT, Gemini, Gemini Notebook, Adobe Podcast). A P6 declara que o texto foi estruturado e sintetizado com IA e traz resíduo de prompt ('o indicator necessário'), o que indica texto colado sem revisão cuidadosa.",
-                  "resultado": "sim"
+                  "resultado": "parcial",
+                  "evidencia": "V10 (agente alinhado ao desafio e sem exagero na P6): a Íris cobre só o Drive e o planejamento, mas a P6 diz que ela 'sana dúvidas pedagógicas cotidianas'. A P6 afirma 'resultados altamente positivos' e 'ecossistema sólido e suficiente' sem aplicação, feedback ou testes robustos."
                 }
               ],
-              "p6_biblioteca": {
-                "titulo": "Uso de ferramentas digitais para formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos em uma escola municipal de Florianópolis/SC",
-                "resumo_ok": true,
-                "titulo_ok": true,
-                "comentario": "Título, resumo (168 palavras) e três palavras-chave estão presentes e coerentes com o desafio. A conferência automática leu 'Nome completo' como título, então vale confirmar o layout do PDF e o campo cadastrado. Antes do depósito: (1) o resumo diz 'os resultados demonstram a viabilidade', mas não houve aplicação, e seria mais fiel falar em potencial ou indícios; (2) o texto cita 10 autores e não tem seção de referências, e o PDF vai para a Biblioteca; (3) há um resíduo de prompt na declaração de IA ('o indicator necessário'); (4) não há abstract, e convém checar se é exigido.",
-                "palavras_chave_ok": true
-              },
-              "pontos_fortes": [
+              "rubrica": [
                 {
-                  "ps": [
-                    "P1"
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Critério só ao vivo.",
+                  "evidencias": [
+                    "Não avaliável pelo Padlet."
                   ],
-                  "texto": "Desafio enraizado na função da autora, com justificativa que usa vivência, normas (BNCC, LDB art. 67) e dados do TIC Educação 2024. A pergunta contém o quê, para quem, onde e a tecnologia."
+                  "observar": "Se cumpre os 10 minutos, se usa o Padlet para situar as P1 a P6 e se dá peso equilibrado às etapas, sem gastar o tempo todo na P1 e na P3."
                 },
                 {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "A P1 traz pergunta no formato pedido, público, contexto, justificativa com dados e normas, relação com tecnologias e visão da transformação.",
+                  "evidencias": [
+                    "'Como podemos usar ferramentas digitais para formação docente e trabalho colaborativo...'",
+                    "TIC Educação 2024: 54%, 70%, 92%",
+                    "'transformação cultural e atitudinal... superação da resistência'"
+                  ],
+                  "observar": "Se explica com palavras próprias por que escolheu este desafio entre os 3 desejos e o que muda concretamente na escola."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro tem 5 cenas e cobre desafio, descoberta, contexto, público e duas ideias de solução. A P6 registra aprendizado (sintetizar em narrativa audiovisual) e dificuldade (gravação). Isso depende de a estudante mostrar o vídeo, que não foi verificado.",
+                  "evidencias": [
+                    "Cenas: Introdução, Como descobri, Contexto, Público, Duas ideias",
+                    "'Google Drive e Padlet'",
+                    "P6: 'sintetizar um problema complexo... em uma narrativa audiovisual'"
+                  ],
+                  "observar": "Se o vídeo existe e está acessível. Pedir que justifique a escolha de Drive e Padlet como as duas ideias e que mostre um trecho."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "A P3 é coerente com o desafio e articula público, objetivo, conteúdos, metodologias, tecnologias e avaliação. O quadro detalha espaços, atividades, durações e papéis de participantes e mediador, e a carga horária fecha em 24h.",
+                  "evidencias": [
+                    "'Oficina Pedagógica Prática em formato Híbrido'",
+                    "Webconferência, Google Sala de Aula, Padlet, aplicação prática: 4h + 8h + 4h + 4h + 4h",
+                    "'Feedback amigo' em murais digitais"
+                  ],
+                  "observar": "Como a oficina enfrenta a resistência docente e a falta de tempo da P1. Como seriam avaliados os produtos e como a proposta caberia na hora-atividade."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 1,
+                  "justificativa": "Estilo, objetivo comunicativo, roteiro, contribuição para o desafio e aprendizagens da produção estão explicados. A produção foi com Adobe Podcast e Spotify, com dificuldades registradas. O áudio não foi ouvido.",
+                  "evidencias": [
+                    "'tom acolhedor, dialógico e reflexivo'",
+                    "'Qual problema pedagógico queremos resolver e como a tecnologia pode nos ajudar?'",
+                    "'tive dificuldade em gravar apenas 5 minutos. Bem como limpar o áudio.'"
+                  ],
+                  "observar": "Como adequou a linguagem ao público. Como o podcast entraria na formação (P3). Se há retorno dos colegas, já que o campo de opinião está vazio."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 0.5,
+                  "justificativa": "Apresenta agente, público, instruções e fontes, mas a demanda é genérica e há só um teste, de saudação. Os ajustes são previstos, não feitos, e os limites da contribuição ficam em uma frase.",
+                  "evidencias": [
+                    "Demanda 2.1 copia a provocação do podcast",
+                    "Teste 1: saudação e identidade, 'Resultado observado: O agente respondeu acolhedoramente'",
+                    "'O agente pode oferecer orientações técnicas mais diretas e passo a passo'",
+                    "Seção 6: 'Auxiliar os professores sobre como usar o Google drive'"
+                  ],
+                  "observar": "Se mostra um teste com tarefa real, como criar pasta compartilhada ou revisar um plano, e se já ajustou as instruções. Como confere que o agente não inventa habilidades da BNCC."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "O relato articula as etapas, as pesquisas, as aprendizagens e as dificuldades de cada P, as competências em quadro e próximos passos concretos. Reconhece que testaria mais a oficina e a Íris. A autoavaliação é otimista demais ('altamente positivos', 'sólido e suficiente') e as dificuldades repetem 'pouca experiência'.",
+                  "evidencias": [
+                    "'implementar efetivamente a proposta formativa... no início do próximo ano letivo'",
+                    "'dedicaria mais tempo para testar a aplicação presencial síncrona da oficina P3'",
+                    "'ecossistema sólido e suficiente'",
+                    "'meu notebook havia queimado'"
+                  ],
+                  "observar": "Se reconhece os limites reais das produções sem aplicação. Se diz quais evidências sustentam os 'resultados positivos'. Que critério usará para saber se a oficina funcionou."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Critério só ao vivo.",
+                  "evidencias": [
+                    "Não avaliável pelo Padlet."
+                  ],
+                  "observar": "Se justifica as escolhas sem ler os documentos. Se relaciona desafio, público, oficina, podcast e Íris. Se explica com segurança como a Íris foi configurada e testada (dado o texto copiado de IA e a P5 fraca)."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Desafio autêntico, enraizado na prática da supervisora, com justificativa que une BNCC, LDB art. 67 e dados do TIC Educação 2024. A pergunta-desafio se mantém estável em todo o percurso.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A proposta formativa é clara e completa: quadro de dinâmica com espaços, tempos (24h somadas corretamente), papéis de professores e mediador e avaliação processual com feedback entre pares.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "O podcast vai além de listar ferramentas e questiona 'qual problema pedagógico queremos resolver'. Traz estratégias realistas para a resistência docente (mentoria entre pares, formação na hora-atividade, gradação) e exemplos concretos nos Anos Iniciais e Finais.",
+                  "ps": [
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "Transparência no uso de IA em todas as entregas, com ferramentas e finalidades indicadas. A P6 reconhece o uso do Gemini Notebook.",
                   "ps": [
                     "P1",
                     "P2",
                     "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Instruções do Gem bem organizadas (papel, público, tarefas, base de conhecimento, limites, tom e formato). Há limites éticos, como não inventar códigos da BNCC e preservar a autonomia do professor.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "O relato articula as seis etapas, traz quadro de competências e próximos passos concretos (implementar a oficina, institucionalizar Padlet e Drive, divulgar a Íris).",
+                  "ps": [
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "O agente Íris foi pouco testado: um único teste de saudação, sem tarefa real, e ajustes apenas previstos. A demanda é genérica e a contribuição e os limites ficam em uma frase. A P6 o descreve como 'apta a sanar dúvidas pedagógicas cotidianas', o que o teste não sustenta. Parte da dificuldade foi o notebook queimado.",
+                  "ps": [
                     "P5",
                     "P6"
                   ],
-                  "texto": "Coerência do percurso: a mesma pergunta aparece de P1 a P6. Drive e Padlet, propostos na P2, reaparecem na P3, e o Drive na P5. Há refinamento explícito do público ao longo do curso."
+                  "peso": "essencial"
                 },
                 {
+                  "texto": "A P6 afirma 'resultados altamente positivos' e um 'ecossistema sólido e suficiente' sem aplicação, feedback ou evidência de uso (a coordenação aceita isso, mas pede coerência com as evidências). A autocrítica sobre limites das produções é tímida, e as dificuldades são repetitivas ('pouca experiência').",
                   "ps": [
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A proposta formativa não mostra como a oficina enfrenta a resistência docente e a falta de tempo, que a P1 aponta como centrais. Exige 24h com pouca carga horária e o objetivo de 'planos 100% digitais' pouco dialoga com limites de infraestrutura. Os instrumentos e critérios de avaliação não são detalhados.",
+                  "ps": [
+                    "P1",
                     "P3"
                   ],
-                  "texto": "Proposta formativa bem desenhada: 24h somando corretamente, mistura de síncrono, assíncrono e prática na escola, papéis claros e a supervisão como mediadora. A avaliação processual com 'feedback amigo' é adequada ao ensino híbrido."
+                  "peso": "essencial"
                 },
                 {
+                  "texto": "O vídeo da P2 não pôde ser confirmado, a opinião do público no podcast está em branco e as capturas do Gem não foram lidas.",
+                  "ps": [
+                    "P2",
+                    "P4",
+                    "P5"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "A P6 lista 10 autores (Imbernón, Freire, Vygotsky e outros) sem referências nem indicação de como usou cada um. Também não há abstract e restou o termo 'indicator' na declaração de IA.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "O contexto é classificado como 'não-formal' na P1 sem justificativa convincente, já que a ação ocorre na escola. Os exemplos do podcast ('professores que já usam essas tecnologias') parecem genéricos, sem fonte.",
+                  "ps": [
+                    "P1",
+                    "P4"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "A P1 pensa em hora-atividade assíncrona, em casa, para superar a falta de tempo. A P3 prevê 24h com encontros síncronos no Meet e 4h de aplicação em sala, o que pode conflitar com a restrição de tempo que motivou o desafio. A própria P6 admite que seria uma proposta 'ao longo de todo o ano letivo'.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "O público da P1 inclui direção escolar e equipe pedagógica. P3, P4 e P5 centram em professores, com a supervisão apenas como mediadora, e a direção desaparece.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4",
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "A P6 descreve resultados 'segundo a perspectiva do público-alvo', mas a opinião do público do podcast está vazia e não há aplicação da oficina nem testes da Íris com professores.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P6 diz que a Íris esclarece 'dúvidas pedagógicas cotidianas', mas a P5 limita a descrição e a demanda ao uso do Google Drive e ao planejamento. A demanda 2.1 não descreve uma tarefa, e sim a provocação do podcast.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P1 classifica o contexto como educação 'não-formal', mas a ação se dá na escola pública, e a P3 a trata como formação continuada institucional.",
+                  "ps": [
+                    "P1",
+                    "P3"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "A Íris foi testada só com uma saudação. Que tarefa real você pediria a ela, por exemplo montar a estrutura de pastas de um ano ou revisar um plano com a Matriz Municipal, e o que respondeu? O que mudaria nas instruções com base nisso?",
+                  "porque": "É a fragilidade essencial da P5 (um teste, ajustes só previstos) e contrasta com o que a P6 afirma sobre a Íris.",
+                  "boa_resposta": "Descreve um ou mais testes concretos, com pedido, resposta, erros ou acertos (por exemplo, invenção de códigos da BNCC ou falta de passo a passo). Indica o ajuste específico nas instruções ou fontes e reconhece o que a Íris não faz.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "Na P1 você aponta resistência dos professores e pouco tempo como barreiras centrais. Em que parte da oficina de 24h essas barreiras são enfrentadas e como ela caberia na hora-atividade real da escola?",
+                  "porque": "Testa a coerência entre o diagnóstico (P1) e a proposta formativa (P3), a peça de maior peso na rubrica.",
+                  "boa_resposta": "Liga barreiras a momentos da oficina (mentoria entre pares, gradação, ferramentas simples) e justifica a carga horária. Admite o conflito com o tempo dos docentes e propõe adaptação (parcelamento ao longo do ano, microformações).",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P4"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "Na P6 você diz ter alcançado 'resultados altamente positivos'. Que evidências concretas das P1 a P5 sustentam isso, e que limites desses produtos você reconheceria diante da ausência de aplicação?",
+                  "porque": "A autoavaliação é mais otimista do que as evidências mostram. A banca valoriza a consciência dos limites.",
+                  "boa_resposta": "Distingue resultados do portfólio (produtos, aprendizagens, competências) de impacto no público, que ainda não existe. Aponta limites específicos (Íris pouco testada, falta de retorno do público) e o que faria primeiro.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você compartilhou o podcast por WhatsApp, mas o campo de opinião do público ficou em branco. Teve algum retorno? O que ele mudaria no podcast ou na proposta formativa?",
+                  "porque": "Liga a P4 à P3 e à P6. Revela se houve escuta do público, mesmo sem ser exigida.",
+                  "boa_resposta": "Relata reações, mesmo informais, e o que aprendeu com elas. Se não houve retorno, explica como o buscaria e que perguntas faria aos professores.",
                   "ps": [
                     "P4"
                   ],
-                  "texto": "Podcast com intencionalidade pedagógica: tom acolhedor, linguagem do cotidiano escolar, estratégias para barreiras (mentoria entre pares, formação na hora-atividade, gradação) e reconhecimento de que a tecnologia não resolve sozinha."
+                  "prioridade": 3
                 },
                 {
-                  "ps": [
-                    "P5"
-                  ],
-                  "texto": "Instruções do Gem bem estruturadas, com limites explícitos (não inventar códigos da BNCC, não substituir a autonomia do professor, encaminhar à equipe diretiva) e citações ativadas com justificativa."
-                },
-                {
+                  "pergunta": "Você escolheu Google Drive e Padlet como as duas ideias de solução na P2. Por que essas, e não Docs ou Miro? Como a Íris, o podcast e a oficina se articulam em um mesmo uso na escola?",
+                  "porque": "Verifica o domínio da relação entre desafio, ferramentas e recursos, hoje apresentados em separado.",
+                  "boa_resposta": "Justifica as ferramentas pelo contexto (gratuitas, familiares, intuitivas, rede municipal). Descreve uma sequência, por exemplo o podcast sensibiliza, a oficina forma e a Íris apoia a prática, e indica papéis do professor e da supervisão.",
                   "ps": [
                     "P2",
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Na P3, qual produto ou critério mostraria que um professor aprendeu a planejar de forma colaborativa? Como a supervisão avaliaria isso sem virar fiscalização?",
+                  "porque": "A avaliação é descrita de forma ampla (participação, registros, autoavaliação). Interessa saber o que é indício de aprendizagem.",
+                  "boa_resposta": "Define evidências observáveis (plano coautoral no Docs com comentários, uso do Drive organizado, apresentação final) e critérios simples, como uma rubrica ou lista de checagem. Distingue acompanhamento formativo de controle.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "A P6 cita Imbernón, Freire e Vygotsky, entre outros. Como um desses autores influenciou uma escolha concreta no portfólio, por exemplo na oficina ou no podcast?",
+                  "porque": "Os autores aparecem listados sem referências nem uso no texto. A pergunta verifica se o referencial sustentou decisões.",
+                  "boa_resposta": "Escolhe um autor e liga a uma decisão concreta (formação em serviço, aprendizagem entre pares, mediação). Evita listar nomes sem uso.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Que cuidados você teve ao usar IA na produção do roteiro do podcast e do relato, e o que mudou por revisão sua? Como garante que a Íris não substitua a decisão do professor?",
+                  "porque": "A IA está declarada em todas as Ps, mas o relato mostra marcas de texto não revisado ('indicator'). Verifica a autoria e o uso crítico.",
+                  "boa_resposta": "Dá exemplos de trechos que reescreveu ou recusou. Reconhece riscos (invenção de dados, tom genérico) e explica como a Íris respeita a autonomia docente conforme suas instruções.",
+                  "ps": [
                     "P4",
                     "P5",
                     "P6"
                   ],
-                  "texto": "Honestidade sobre dificuldades (gravação, limpeza de áudio, notebook queimado) e declaração de IA em todas as entregas. A P6 traz próximos passos concretos e viáveis para a escola."
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Reconheço o valor de partir de um problema real da escola, vivido por você como supervisora, e de manter a mesma pergunta-desafio do início ao fim. A proposta formativa da P3 é clara e bem organizada, com espaços, tempos e papéis. O podcast é acolhedor e trata a resistência dos professores com respeito.",
+                "ponto_essencial": "O ponto que mais merece atenção é o agente Íris. Ele foi testado de forma muito inicial e o relato lhe atribui mais do que as evidências mostram. Vale também aproximar a autoavaliação do que está documentado.",
+                "pergunta": "Que tarefa real você pediria à Íris, o que ela responderia e que ajuste você faria nas instruções a partir disso?",
+                "texto": "Denise, parabéns pelo percurso. Gostei de ver que seu desafio nasce do seu trabalho como supervisora e que a pergunta se manteve firme da P1 à P6. A proposta formativa da P3 está muito bem organizada, com espaços, tempos e papéis claros, e o podcast trata a resistência dos professores com respeito e com estratégias realistas, como a mentoria entre pares. Um ponto que considero essencial é o agente Íris. Ele foi testado de forma inicial, com uma saudação, e no relato você o descreve como apto a sanar dúvidas pedagógicas do dia a dia. Acho que vale aproximar essa descrição do que está de fato documentado, e dizer com franqueza o que já foi testado e o que ainda falta. Isso não diminui o trabalho, só o torna mais confiável. Minha pergunta é: que tarefa real você pediria à Íris, por exemplo montar as pastas de planejamento de um ano, o que ela responderia e que ajuste você faria nas instruções a partir disso?"
+              },
+              "p6_biblioteca": {
+                "titulo": "Uso de ferramentas digitais para formação docente e trabalho colaborativo na construção de planejamentos pedagógicos coletivos em uma escola municipal de Florianópolis/SC",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "O título está correto e o resumo (168 palavras) e as 3 palavras-chave estão presentes. A conferência automática leu o título como 'Nome completo: DENISE BOTELHO LAGE', então convém confirmar o campo de título no depósito. Faltam abstract e referências, apesar de dez autores citados. O resumo diz que os resultados 'demonstram a viabilidade' das plataformas, o que vai além do que o relato sustenta sem aplicação. Convém reformular como 'indicam o potencial'. A declaração de IA tem o termo solto 'indicator', que vale corrigir."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "A conferência automática não localizou o vídeo da P2. Há apenas um link do Canva, que pode ser de apresentação e não de vídeo, e não se sabe se está público. Convém confirmar o acesso antes da banca.",
+                  "contatar": "orientador"
                 }
               ],
               "nao_verificado": [
-                "Vídeo da P2 (link do Canva): conteúdo, narração, duração e acesso público.",
-                "Áudio do podcast da P4 (Spotify): qualidade, duração real, voz e se há trilha.",
-                "Seção 'Opinião do público-alvo' da P4: as páginas parecem ser imagens não lidas e não há texto legível.",
-                "Captura de tela do Teste 1 da P5: o PDF ainda tem o texto 'COLE AQUI A(S) CAPTURA(S)', e a imagem não foi lida.",
-                "Gem Íris (link): acesso público, se as 5 fontes foram realmente carregadas e o comportamento real.",
-                "Imagens anexadas em todos os posts (P1 a P6), que não foram lidas."
-              ],
-              "alertas_pre_banca": [
-                {
-                  "texto": "A conferência automática não encontrou o vídeo da P2. Só há link do Canva (canva.link/7jaf7xuf9vtwimb). Confirmar se o link abre, se é público e se de fato contém o vídeo narrado, para não haver constrangimento ao vivo. Se estiver privado ou for apenas uma apresentação, consultar o orientador.",
-                  "contatar": "orientador"
-                }
+                "Vídeo da P2: link do Canva não aberto, sem saber se existe vídeo gravado e acessível.",
+                "Áudio do podcast da P4 no Spotify: duração, qualidade e fidelidade ao roteiro.",
+                "Capturas de tela do teste do Gem na P5 e as imagens de todos os posts (P1 a P6).",
+                "Se o link do Gem está acessível e se o agente responde conforme as instruções, e se as 5 fontes foram realmente anexadas.",
+                "Etapa 2 do podcast: se houve opinião do público além do WhatsApp (campo vazio no PDF).",
+                "Metadados do PDF da P6: se o título foi lido corretamente no cabeçalho."
               ]
             },
-            "hashLeitura": "da32b6b81dcea9b9"
+            "em": "2026-12-10T17:13:47.447Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "713d4cc3af5bb337"
           },
           "leitura": {
             "extras": {
