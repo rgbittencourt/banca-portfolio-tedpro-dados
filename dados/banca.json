@@ -11960,469 +11960,514 @@
             "perguntasFeitas": []
           },
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-10T17:04:17.575Z"
+            "desde": "2026-12-10T17:04:17.575Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": {
-            "em": "2026-12-08T20:13:15.469Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
-              "fio": [
-                {
-                  "p": "P1",
-                  "entregou": "PDF de 4 páginas com ideias A e B, pergunta-desafio, justificativa, resultado esperado e declaração de IA (Gemini, ChatGPT, NotebookLM).",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Define pergunta, público (profissionais em L&D), contexto não formal e relação com tecnologias. A justificativa fica em tópicos, sem dados ou referências; a ideia B não foi desenvolvida no modelo."
-                },
-                {
-                  "p": "P2",
-                  "entregou": "Post descreve roteiro em cinco cenas e vídeo com as duas frentes (animações interativas e simulações gamificadas). Roteiro e vídeo não estão acessíveis na conferência automática.",
-                  "coerencia": "parcial",
-                  "relacao_desafio": "Pela descrição, cobre origem do desafio, contexto, público e as duas ideias. A P6 acrescenta formato talking head com ilustrações e trilha, e aprendizados."
-                },
-                {
-                  "p": "P3",
-                  "entregou": "PDF de 5 páginas: minicurso híbrido de 12h para 15 a 20 pessoas, com público, objetivo, conteúdos, metodologias (sala de aula invertida, gamificação, ABP), recursos, avaliação e quadro de dinâmica com espaço, tempo e papéis.",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Articula animações interativas (assíncrono) e branching scenarios (laboratório), alinhados à pergunta. Falta detalhar quais estruturas gramaticais viram animação e como a complexidade orienta o design."
-                },
-                {
-                  "p": "P4",
-                  "entregou": "Podcast 'Conectando as Partes ao Todo: A Gramática Inglesa sem Trauma', 3min45, feito no Audacity e Adobe Podcast. O post diz haver validação com ouvintes, mas não traz link nem áudio.",
-                  "coerencia": "parcial",
-                  "relacao_desafio": "Funciona como sensibilização contra o medo de errar. Não trabalha as animações; o próprio retorno dos ouvintes pediu exemplos práticos comparativos."
-                },
-                {
-                  "p": "P5",
-                  "entregou": "PDF de 6 páginas: comparação de três agentes (Claude/ÉDGAR, ChatGPT/NEXO, Gemini/Mentor Corporativo Sistêmico). Gem com prompt de cerca de 165 palavras, 3 fontes, citações desativadas e ajuste de no máximo duas microintervenções por turno.",
-                  "coerencia": "parcial",
-                  "relacao_desafio": "O Gem apoia a frente de simulações (laboratório da P3), não as animações. A análise dos testes é genérica, e instruções completas e capturas estão em Google Docs externo."
-                },
-                {
-                  "p": "P6",
-                  "entregou": "PDF de 7 páginas com título, resumo (216 palavras), palavras-chave, percurso por etapa (aprendizado, dificuldade, contribuição), quadro de competências, limites, próximos passos e declaração de IA.",
-                  "coerencia": "forte",
-                  "relacao_desafio": "Integra bem as etapas e admite que as animações ainda precisam de desenvolvimento. Exagera ao falar de 'alta aderência' e 'validação empírica'. Não há lista de referências."
-                }
-              ],
-              "fala": {
-                "texto": "Déborah, parabéns pelo percurso. Gostei da coerência entre o desafio, o público de L&D e as etapas: a P3 está muito bem desenhada, com minicurso híbrido de 12h, papéis de aluno e professor claros, e achei interessante a arquitetura do Mentor Corporativo Sistêmico, com prompt enxuto, base separada e citações desativadas para manter a imersão. Também valorizo muito a honestidade da sua P6 ao reconhecer o que ainda falta. Meu ponto principal é este: sua pergunta fala em animações interativas baseadas na Complexidade, e as animações ainda não existem, enquanto os produtos concretos, podcast e agente, são de sensibilização e simulação. Por isso, minha pergunta é: escolha uma estrutura gramatical, por exemplo um tempo verbal, e conte como seria a animação, o que o aluno vê, o que ele manipula e onde aparece a ideia de parte e todo de Morin. Obrigado.",
-                "pergunta": "Escolha uma estrutura gramatical e conte como seria a animação: o que o aluno vê, o que manipula e onde aparece a ideia de parte e todo.",
-                "reconhecimento": "Déborah, parabéns pelo percurso coerente: do desafio sobre o medo de errar em inglês no trabalho até a P3, com um minicurso híbrido de 12h bem desenhado e papéis claros, e um Gem pensado com arquitetura modular.",
-                "ponto_essencial": "A pergunta-desafio fala em animações interativas baseadas na Complexidade, e a P6 reconhece com honestidade que elas ainda não foram desenvolvidas. Os produtos concretos são o podcast e o agente de simulação."
-              },
-              "desafio": {
-                "publico": "Profissionais brasileiros em educação corporativa (T&D/L&D) e adultos em capacitação contínua, com bloqueios linguísticos e medo de errar em inglês.",
-                "contexto": "Educação não formal: treinamentos em empresas ou plataformas online de aprendizagem. Formação híbrida (Moodle do IFSC, videoconferência e simulação digital).",
-                "pergunta": "Como podemos utilizar animações interativas baseadas na Teoria da Complexidade para transformar o ensino da gramática inglesa em uma experiência sistêmica e lúdica para profissionais brasileiros, superando barreiras linguísticas preestabelecidas?",
-                "solucoes": "Duas frentes: (A) animações interativas de estruturas gramaticais e (B) simulações gamificadas por branching scenarios. Proposta formativa: minicurso híbrido de 12h (4h assíncronas, 4h de oficina síncrona, 4h de laboratório de simulação). Apoios: podcast sensibilizador e Gem 'Mentor Corporativo Sistêmico'.",
-                "transformacao": "Passar a gramática de obstáculo e conjunto de regras isoladas para ferramenta visual de comunicação. Profissionais mais confiantes e autônomos, com o erro tratado como etapa recursiva da aprendizagem (Morin: conectar partes e todo)."
-              },
-              "rubrica": [
-                {
-                  "id": "C1",
-                  "observar": "Cumprimento dos 10 minutos, equilíbrio entre as etapas (risco de gastar tempo demais na comparação dos três agentes ou na teoria de Morin) e uso do Padlet com trechos, sem reproduzir vídeo ou áudio inteiros.",
-                  "sugestao": null,
-                  "evidencias": [
-                    "Há seis seções claras no Padlet (P1 a P6), o que ajuda a situar as etapas."
-                  ],
-                  "justificativa": "Critério só ao vivo."
-                },
-                {
-                  "id": "C2",
-                  "observar": "A justificativa do P1 está em tópicos e sem dados. Ver se ela amplia oralmente com experiência de prática e evidências do problema (medo de errar em reuniões).",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "Pergunta com quê, quem, onde e tecnologia",
-                    "'Educação não-formal, pois trata-se de capacitação profissional contínua'",
-                    "'a gramática deixa de ser um obstáculo e passa a ser uma ferramenta visual de comunicação'"
-                  ],
-                  "justificativa": "Pergunta-desafio, público, contexto, motivos da escolha, relação com tecnologias e transformação pretendida estão no P1."
-                },
-                {
-                  "id": "C3",
-                  "observar": "Pedir um trecho ou imagem do vídeo. Ver as escolhas de comunicação (talking head, ilustrações, trilha) e como as duas ideias aparecem.",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "'Roteiro estruturado em cinco cenas'",
-                    "P6: 'Sintetizar um problema complexo... em uma narrativa audiovisual acessível'",
-                    "Principal dificuldade: equilibrar rigor de Morin e linguagem de vídeo curto"
-                  ],
-                  "justificativa": "Pela descrição do post e pelo relato na P6, o roteiro cobre desafio, descoberta, contexto, público e as duas ideias de solução, com aprendizado e dificuldade explicitados. Vídeo e roteiro não foram vistos; confirmar ao vivo."
-                },
-                {
-                  "id": "C4",
-                  "observar": "Conteúdo gramatical específico (quais tempos verbais e conectores), como a complexidade se traduz em atividade concreta, e como a avaliação mede a redução do medo de errar.",
-                  "sugestao": 2,
-                  "evidencias": [
-                    "Minicurso híbrido de 12h: 4h assíncronas no Moodle, 4h de oficina síncrona e 4h de laboratório de simulação",
-                    "Papéis de aluno e professor descritos por espaço",
-                    "Avaliação com autoavaliação inspirada no IB Learner Profile e desempenho nas simulações"
-                  ],
-                  "justificativa": "A P3 articula público, objetivo, conteúdos, metodologias, tecnologias, avaliação e quadro de dinâmica com espaços, tempos e papéis. É coerente com o desafio."
-                },
-                {
-                  "id": "C5",
-                  "observar": "Confirmar o roteiro e o áudio. Perguntar quem ouviu, quantos e que dados o formulário de escuta trouxe, e se a escolha de 3min45 e do conteúdo se deve ao perfil do público.",
-                  "sugestao": 1,
-                  "evidencias": [
-                    "Episódio de 3min45 com linguagem conversacional e acolhedora",
-                    "P6: locução natural sem 'leitura fria' e equalização voz/música",
-                    "Retorno dos ouvintes: incluir exemplos práticos comparativos"
-                  ],
-                  "justificativa": "Estilo conversacional e acolhedor, duração, ferramentas, aprendizagens e contribuição como recurso sensibilizador estão explicados. Roteiro e áudio não foram vistos."
-                },
-                {
-                  "id": "C6",
-                  "observar": "Pedir um exemplo concreto de um teste (pedido, resposta do agente, avaliação) e o ajuste feito. Verificar se o Gem abre e se as capturas estão acessíveis. Subir para 1 se a síntese oral for convincente.",
-                  "sugestao": 0.5,
-                  "evidencias": [
-                    "Prompt do Gem com cerca de 165 palavras e 3 fontes (Guia de Estruturas Corporativas, Princípios do Erro e Complexidade, Rubrica de Avaliação Formativa)",
-                    "Ajuste: no máximo duas intervenções por turno",
-                    "'Os testes e suas capturas estão no drive abaixo'"
-                  ],
-                  "justificativa": "Demanda, público, fontes, ajustes e limites estão presentes. Faltam a síntese concreta dos testes do Gem (cenários, exemplos de turnos) e a evidência: o PDF analisa sobretudo a comparação dos três prompts, e os testes ficam em link externo. A análise 'funcionou de maneira exemplar' é genérica."
-                },
-                {
-                  "id": "C7",
-                  "observar": "Calibrar o tom: 'validação empírica' e 'alta aderência' vão além das evidências. Ver se ela reconhece isso e explica o que foi planejamento e o que foi testado.",
-                  "sugestao": 2,
-                  "evidencias": [
-                    "'as animações interativas... ainda demandam desenvolvimento visual completo'",
-                    "'incorporaria desde a primeira versão do podcast exemplos corporativos comparativos'",
-                    "Quatro próximos passos, incluindo aplicação piloto do minicurso"
-                  ],
-                  "justificativa": "A P6 articula as etapas, traz aprendizado e dificuldade por etapa, quadro de competências com análise, limites (animações não produzidas), o que refaria no podcast e próximos passos claros."
-                },
-                {
-                  "id": "C8",
-                  "observar": "Se explica Morin em palavras próprias e liga a exemplos de gramática. Se justifica por que animações são o eixo e o Gem usa simulação. Se distingue o que está pronto do que é projeto.",
-                  "sugestao": null,
-                  "evidencias": [
-                    "O texto tem vocabulário denso (hologramático, recursivo, dialógico)."
-                  ],
-                  "justificativa": "Critério só ao vivo."
-                }
-              ],
-              "sintese": "Déborah propõe unir o Pensamento Complexo de Morin ao ensino de gramática inglesa para profissionais em contexto corporativo, com foco no medo de errar. O percurso é coerente no texto: desafio (P1), duas ideias de solução (P2), minicurso híbrido de 12h com dinâmica detalhada (P3), podcast de 3min45 (P4), Gem de simulação corporativa (P5) e relato reflexivo com próximos passos (P6). A P3 é a peça mais completa. A P6 reconhece com honestidade que as animações interativas, eixo da pergunta-desafio, ainda não foram desenvolvidas. Pontos a observar: P2 e P4 não têm vídeo, áudio ou roteiro verificáveis no Padlet, a P5 tem link do Gem malformado e testes em documento externo, e a P6 usa linguagem de 'validação empírica' mais forte do que as evidências mostram.",
-              "veredito": {
-                "frase": "Percurso coerente e bem planejado, com a P3 forte e a P6 autocrítica, mas o recurso central (animações interativas) não existe ainda e parte das evidências (vídeo, podcast, testes do Gem) não está verificável no Padlet.",
-                "situacao": "adequado"
-              },
               "estudante": {
                 "nome": "Déborah Duarte Pessoa de Faria",
                 "titulo_tcc": "Utilização de animações interativas baseadas na Teoria da Complexidade para transformar o ensino da gramática inglesa em uma experiência sistêmica e lúdica para profissionais brasileiros, superando barreiras linguísticas preestabelecidas",
                 "orientador_citado": "Prof. Rogério Gonçalves Bittencourt"
               },
-              "perguntas": [
+              "desafio": {
+                "pergunta": "Como podemos utilizar animações interativas baseadas na Teoria da Complexidade para transformar o ensino da gramática inglesa em uma experiência sistêmica e lúdica para profissionais brasileiros, superando barreiras linguísticas preestabelecidas?",
+                "publico": "Profissionais brasileiros em educação corporativa (T&D / L&D) e adultos em capacitação contínua, com bloqueios linguísticos e medo de errar ao se comunicar em inglês.",
+                "contexto": "Educação não-formal: treinamentos em empresas (L&D) ou plataformas de aprendizagem online, com foco em capacitação profissional contínua.",
+                "transformacao": "Passar a gramática de 'obstáculo' feito de regras isoladas para ferramenta visual de comunicação (partes conectadas ao todo, segundo Morin), tratando o erro como parte pedagógica do aprendizado e gerando profissionais mais confiantes e autônomos.",
+                "solucoes": "Duas ideias: (1) animações interativas para visualizar e manipular estruturas gramaticais; (2) simulações digitais gamificadas (branching scenarios) de situações reais de trabalho. A P3 as reúne em um minicurso híbrido de 12h (4h assíncronas no Moodle, 4h de oficina síncrona, 4h de laboratório de simulação), apoiado por podcast de sensibilização (P4) e pelo Gem 'Mentor Corporativo Sistêmico' (P5)."
+              },
+              "sintese": "O portfólio tem um desafio claro e muito consistente entre as seis entregas: a mesma pergunta, o mesmo público corporativo e a mesma lente teórica (Pensamento Complexo de Morin) aparecem em P1, P2, P3, P5 e P6. A P3 é bem estruturada, com dinâmica por espaço, tempo e papéis. O percurso passa por vídeo, minicurso, podcast e agente de IA, e a P6 reconhece honestamente que as animações interativas, centro da pergunta-desafio, ainda não foram prototipadas. As fragilidades estão na operacionalização concreta da teoria em recursos, na evidência dos testes do Gem (que está em documento externo, com link possivelmente quebrado), na ausência do roteiro do podcast e em alegações de resultado maiores do que a evidência disponível. O uso de IA é declarado em todas as entregas, mas é intenso, o que torna relevante ouvir quais decisões foram da própria estudante.",
+              "veredito": {
+                "situacao": "adequado",
+                "frase": "Portfólio coerente e bem organizado em torno de um desafio claro, mas com o recurso central (animações) ainda conceitual, evidências de P4 e P5 frágeis ou fora do Padlet e resultados descritos de forma mais forte do que o material sustenta."
+              },
+              "fio": [
                 {
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P6"
-                  ],
-                  "porque": "Testa se o recurso central existe pelo menos como projeto e se a teoria se traduz em design. É a maior lacuna do portfólio.",
-                  "pergunta": "Sua pergunta-desafio gira em torno de animações interativas, que ainda não foram produzidas. Escolha uma estrutura gramatical (por exemplo, um tempo verbal ou um conector) e descreva como seria a animação: o que o aluno vê, o que ele manipula e onde aparece a ideia de parte e todo.",
-                  "prioridade": 1,
-                  "boa_resposta": "Exemplo concreto e visual (cena corporativa, elementos que se reorganizam com a escolha do aluno, feedback sobre o erro), ligação com a P3, e honestidade de que é protótipo conceitual com próximos passos de produção."
+                  "p": "P1",
+                  "entregou": "Documento 'Descobrindo meu desafio' (duas cópias idênticas do PDF) com duas ideias (A: gramática visual e lúdica; B: reduzir barreira linguística com simulações), pergunta-desafio, público, local, contexto não-formal, motivos e transformação pretendida.",
+                  "relacao_desafio": "Define a pergunta que orienta todo o portfólio, com público corporativo, contexto e relação com tecnologia explícitos. A justificativa é curta, sem dados ou referências, e a Ideia B só reaparece como segunda solução na P2.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P3",
-                    "P5"
-                  ],
-                  "porque": "Verifica se o referencial foi aplicado ao desenho instrucional ou só citado como fundamentação.",
-                  "pergunta": "Que decisão da P3 seria diferente se você não tivesse usado Morin? Como os princípios hologramático, dialógico e recursivo orientaram as atividades?",
-                  "prioridade": 2,
-                  "boa_resposta": "Dois ou três exemplos ligando princípios a escolhas: erro como etapa na simulação, volta do aluno ao cenário (recursão), gramática ligada à situação real de trabalho, em linguagem própria."
+                  "p": "P2",
+                  "entregou": "Roteiro (V2) em cinco cenas: o desafio, como descobri, contexto, público e duas ideias de solução, com fala completa, imagens e observações. Vídeo em .mp4 não lido.",
+                  "relacao_desafio": "Comunica a pergunta, o contexto não-formal, o público e as duas soluções (animações interativas e simulações gamificadas), as mesmas que sustentam P3 e P5. A cena 'Como descobri?' apoia-se em observação genérica do cotidiano pedagógico, sem fato concreto.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P5"
-                  ],
-                  "porque": "A síntese dos testes é genérica no PDF e as capturas ficam em link externo. Também interessa saber se o Gem apoia a gramática ou só a prática.",
-                  "pergunta": "Conte um teste concreto do Mentor Corporativo Sistêmico: o que você pediu, o que o agente respondeu, o que não funcionou e como mudou o prompt ou a base. O que o Gem não faz?",
-                  "prioridade": 3,
-                  "boa_resposta": "Cenário descrito (ex.: reunião ou negociação), exemplo de microintervenção, problema de turnos longos e ajuste feito. Limites: não ensina gramática sistemática, depende de base pequena, não foi testado por usuários externos."
+                  "p": "P3",
+                  "entregou": "Minicurso híbrido de 12h para 15 a 20 participantes: objetivo, conteúdos, Sala de Aula Invertida, Gamificação e ABP, recursos (Moodle, Canva/Hype/Genially, branching scenarios), avaliação formativa com autoavaliação inspirada no IB Learner Profile e quadro de dinâmica (espaço, atividade, duração, papéis do aluno e do professor).",
+                  "relacao_desafio": "Desdobra as duas ideias da P2 em sequência pedagógica: animações no assíncrono, oficina colaborativa e laboratório de simulação. Não nomeia o podcast nem o Gem como parte do percurso, e os critérios de avaliação são pouco definidos. Também não define nível de inglês, nem quais estruturas gramaticais serão trabalhadas.",
+                  "coerencia": "forte"
                 },
                 {
-                  "ps": [
-                    "P4",
-                    "P6"
-                  ],
-                  "porque": "A P4 e a P6 falam em validação, mas o Padlet não traz dados ou áudio. A resposta mostra a calibragem da alegação e a adequação do estilo.",
-                  "pergunta": "Sobre o podcast: quem ouviu, quantas pessoas, o que o formulário perguntou e o que mudou em você a partir das respostas? Como a escolha de 3min45 e do tom serviu a esse público?",
-                  "prioridade": 3,
-                  "boa_resposta": "Perfil e número aproximado dos ouvintes, perguntas do formulário, devolutivas reais e a sugestão de exemplos comparativos. Reconhece que é retorno inicial, não prova de impacto."
+                  "p": "P4",
+                  "entregou": "Podcast 'Conectando as Partes ao Todo: A Gramática Inglesa sem Trauma' (3min45s, Audacity e Adobe Podcast, publicado no Spotify). O roteiro não está legível no Padlet e o áudio não foi lido. O post relata validação com profissionais (empatia, clareza, pedido de exemplos práticos comparativos).",
+                  "relacao_desafio": "Atua como sensibilização emocional contra o medo de errar, adequada ao público. Não fica claro onde entra no minicurso. A validação é descrita de forma qualitativa, sem número de ouvintes ou instrumento visível.",
+                  "coerencia": "parcial"
                 },
                 {
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P5",
-                    "P6"
-                  ],
-                  "porque": "Toca a coerência entre desafio e produtos, e a capacidade de reformular com maturidade.",
-                  "pergunta": "Você tinha duas ideias (animações interativas e simulações gamificadas). Por que o portfólio acabou mais forte na segunda? Se refizesse a pergunta-desafio, ela mudaria?",
-                  "prioridade": 3,
-                  "boa_resposta": "Reconhece o desequilíbrio, explica critérios (viabilidade, tempo, ferramentas) e propõe reformulação ou priorização das animações com um passo concreto."
+                  "p": "P5",
+                  "entregou": "Relatório do Gem 'Mentor Corporativo Sistêmico' (Gemini): demanda (parceiro de simulação corporativa por branching scenarios), público, instruções curtas (~165 palavras), três fontes na base de conhecimento, citações desativadas, comparação com agentes Claude (ÉDGAR) e ChatGPT (NEXO), análise do que funcionou e ajuste previsto (máx. duas intervenções por turno). Testes, capturas e prompts completos ficam em Google Docs externo. O link do Gem está malformado.",
+                  "relacao_desafio": "Apoia a parte de simulação do desafio (medo de errar, autonomia comunicativa) e se encaixa no Laboratório de Simulação da P3. Não envolve as animações nem a gramática de forma explícita, e o prompt prioriza 'fluidez antes da correção gramatical rígida'. A comparação com Claude e ChatGPT mistura agentes de escopos diferentes.",
+                  "coerencia": "parcial"
                 },
                 {
-                  "ps": [
-                    "P3",
-                    "P5"
-                  ],
-                  "porque": "A avaliação da P3 mistura engajamento, autoavaliação e desempenho em simulações, sem indicadores claros.",
-                  "pergunta": "Como você saberia, no minicurso de 12h, que o participante perdeu o medo de errar e também aprendeu a gramática? Que instrumentos usaria?",
-                  "prioridade": 3,
-                  "boa_resposta": "Indicadores observáveis (escolhas nos cenários, uso de estruturas-alvo, escala de autoconfiança antes e depois), rubrica da base do Gem como critério e limites da autoavaliação."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P6"
-                  ],
-                  "porque": "A P3 declara que o Gemini preencheu e estruturou o modelo, e a P6 diz que o texto foi revisado. A banca precisa avaliar a autoria e a verificação da teoria.",
-                  "pergunta": "Como você usou Gemini, ChatGPT e NotebookLM na fundamentação sobre Morin e na P3? O que checou por conta própria e o que a IA deixou raso?",
-                  "prioridade": 3,
-                  "boa_resposta": "Divisão clara de papéis, fontes originais lidas (Sete Saberes, O Método), exemplo de correção feita à saída da IA e leitura crítica dos limites."
-                },
-                {
-                  "ps": [
-                    "P3",
-                    "P6"
-                  ],
-                  "porque": "A P6 cita como dificuldade a carga horária para adultos que trabalham. Verifica viabilidade e o pensamento sobre piloto.",
-                  "pergunta": "Dos 12h do minicurso, o que você cortaria se tivesse só 6h para profissionais com agenda cheia? Como a pilotagem entraria?",
-                  "prioridade": 3,
-                  "boa_resposta": "Prioridades justificadas (laboratório de simulação, trilha assíncrona mais curta), forma de pilotar e critério de ajuste."
-                }
-              ],
-              "contradicoes": [
-                {
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ],
-                  "texto": "A P6 fala em 'validação empírica de protótipos com usuários finais' e testes que 'validaram a capacidade do feedback reflexivo em atenuar o medo de errar', mas a P5 descreve apenas testes feitos pela própria estudante e aponta cenários longos demais."
-                },
-                {
-                  "ps": [
-                    "P4",
-                    "P6"
-                  ],
-                  "texto": "A P4 diz que o episódio foi 'compartilhado com profissionais brasileiros' e a P6 detalha WhatsApp e formulário de escuta, mas nenhum card traz link, áudio, número de ouvintes ou respostas."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P5",
-                    "P6"
-                  ],
-                  "texto": "O desafio fala em 'animações interativas', mas a P5 tem como produto principal simulações por branching scenarios, e a P6 admite que as animações ainda não foram desenvolvidas."
-                },
-                {
-                  "ps": [
-                    "P6"
-                  ],
-                  "texto": "O resumo da P6 diz 'cinco etapas práticas... culminando na sistematização (P6)', enquanto o corpo diz 'seis atividades principais'. Divergência de contagem, menor."
-                }
-              ],
-              "fragilidades": [
-                {
-                  "ps": [
-                    "P3",
-                    "P6"
-                  ],
-                  "peso": "essencial",
-                  "texto": "O recurso central da pergunta-desafio, as animações interativas baseadas na Complexidade, não foi produzido nem apresentado como protótipo ou storyboard. Os produtos concretos (podcast, Gem) tratam de sensibilização e simulação, de modo que a resposta à pergunta fica mais planejada do que realizada."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P5"
-                  ],
-                  "peso": "essencial",
-                  "texto": "A tradução da Teoria da Complexidade em decisões de design é pouco demonstrada. Faltam exemplos concretos de que estrutura gramatical vira animação e como 'parte e todo' ou 'erro recursivo' mudam a atividade. A teoria aparece mais como discurso do que como critério."
-                },
-                {
-                  "ps": [
-                    "P5"
-                  ],
-                  "peso": "essencial",
-                  "texto": "A síntese dos testes do Gem é genérica ('funcionou de maneira exemplar'). Instruções completas e capturas estão em Google Docs externo, e o link do Gem está malformado. A comparação dos três agentes ocupa mais espaço que a avaliação do Mentor com cenários reais, e ÉDGAR e NEXO atendem outra demanda (mentoria da autora)."
-                },
-                {
-                  "ps": [
-                    "P4",
-                    "P6"
-                  ],
-                  "peso": "menor",
-                  "texto": "A P6 e o post da P4 falam em validação com ouvintes e 'alta aderência', mas sem número, perfil ou dados do formulário. Sem aplicação, deveria ser descrito como retorno inicial ou testes próprios."
-                },
-                {
-                  "ps": [
-                    "P2",
-                    "P4"
-                  ],
-                  "peso": "menor",
-                  "texto": "Roteiro e vídeo (P2) e roteiro e áudio (P4) não aparecem verificáveis no Padlet, o que impede avaliar as escolhas de comunicação."
-                },
-                {
-                  "ps": [
-                    "P1",
-                    "P6"
-                  ],
-                  "peso": "menor",
-                  "texto": "A justificativa do P1 é em tópicos, sem dados ou referências, e a ideia B não foi desenvolvida no modelo. A P6 cita obras de Morin sem lista de referências."
-                },
-                {
-                  "ps": [
-                    "P3"
-                  ],
-                  "peso": "menor",
-                  "texto": "A avaliação da P3 prevê autoavaliação e desempenho nas simulações, mas não explicita como medir progresso gramatical nem a redução do medo de errar."
+                  "p": "P6",
+                  "entregou": "PDF de 7 páginas com título, resumo (216 palavras), palavras-chave, percurso, aprendizado, dificuldade e contribuição por etapa, quadro de competências C1 a C4 por P, ferramentas, análise crítica, próximos passos e declaração de IA.",
+                  "relacao_desafio": "Costura as etapas em um 'ecossistema', admite que as animações ainda não foram desenvolvidas e propõe prototipagem, novos episódios, ampliação de cenários e piloto. Afirma 'validação empírica' e 'alta aderência' com base em evidência limitada (retorno informal de ouvintes e testes próprios do Gem). Não traz referências.",
+                  "coerencia": "forte"
                 }
               ],
               "verificacoes": [
                 {
                   "id": "V1",
                   "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "evidencia": "A pergunta-desafio é idêntica em P1, P3, P5 e P6, sem troca ou reformulação.",
-                  "resultado": "sim"
+                  "resultado": "sim",
+                  "evidencia": "Pergunta-desafio idêntica em P1, P2 (cena 1), P3, P5 e P6, e título da P6 coerente com ela. Conferência automática detectou a mesma pergunta."
                 },
                 {
                   "id": "V2",
                   "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "evidencia": "O público (profissionais brasileiros em educação corporativa/L&D e adultos em capacitação contínua) é o mesmo em P1, P3, P5 e P6.",
-                  "resultado": "sim"
+                  "resultado": "sim",
+                  "evidencia": "Público (profissionais brasileiros em educação corporativa) e contexto (não-formal, L&D ou plataformas online) iguais em P1, P2, P3, P5 e P6. A prática da autora (escola bilíngue, abordagem PYP) é distinta do contexto corporativo, mas não gera divergência formal."
                 },
                 {
                   "id": "V3",
                   "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "evidencia": "P2: nenhum roteiro ou vídeo foi lido (documentos_lidos 0, alerta automático). Só a descrição no post e o relato na P6 estão disponíveis.",
-                  "resultado": "nao_verificavel"
+                  "resultado": "parcial",
+                  "evidencia": "As seis Ps estão presentes. Faltam roteiro legível na P4 (alerta automático), e vídeo (P2) e podcast (P4) não foram lidos. Há duas cópias idênticas do PDF na P1."
                 },
                 {
                   "id": "V4",
                   "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "evidencia": "P4: sem link ou áudio, e o post termina em 'Anexos/Links para inserir no card:' vazio. A P6 menciona Spotify, mas sem link.",
-                  "resultado": "nao_verificavel"
+                  "resultado": "sim",
+                  "evidencia": "PDF da P6 traz título completo igual ao da P1, resumo de 216 palavras e três palavras-chave (Teoria da Complexidade; Ensino de Língua Inglesa; Tecnologias Educacionais). Não há abstract em inglês nem lista de referências."
                 },
                 {
                   "id": "V5",
                   "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "evidencia": "P5: link do Gem presente, mas malformado (duas URLs coladas com colchetes) e sem ID de Gem. Instruções completas e testes estão em Google Docs externo, de acesso não confirmado.",
-                  "resultado": "parcial"
+                  "resultado": "parcial",
+                  "evidencia": "Declaração de IA em P1 (Gemini, ChatGPT, NotebookLM), P2 (Gemini), P3 (Gemini), P5 e P6. Na P4 não há declaração visível no post, embora o texto mencione Adobe Podcast, que usa IA para tratamento de ruído, e o roteiro não esteja disponível."
                 },
                 {
                   "id": "V6",
                   "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "evidencia": "P6 tem título, resumo de 216 palavras e três palavras-chave (Teoria da Complexidade; Ensino de Língua Inglesa; Tecnologias Educacionais). Não há abstract nem referências.",
-                  "resultado": "sim"
+                  "resultado": "sim",
+                  "evidencia": "As duas ideias da cena 5 da P2 (animações interativas e simulações gamificadas) viram os módulos assíncrono e de Laboratório de Simulação na P3 e orientam P5 e P6."
                 },
                 {
                   "id": "V7",
                   "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "evidencia": "Declarações de uso de IA em P1, P3, P5 e P6, com ferramentas e finalidades (Gemini, ChatGPT, NotebookLM). P2 e P4 não são verificáveis.",
-                  "resultado": "sim"
+                  "resultado": "sim",
+                  "evidencia": "P3 articula público, objetivo, conteúdos, metodologias, recursos, avaliação e traz quadro com espaços, atividades, 4h por momento, papéis do aluno e do professor."
                 },
                 {
                   "id": "V8",
                   "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "evidencia": "A P3 traz o quadro de dinâmica completo: espaços (Moodle, videoconferência, plataforma de simulação), 4h cada, papéis de aluno e professor.",
-                  "resultado": "sim"
+                  "resultado": "parcial",
+                  "evidencia": "A P6 fala em 'ecossistema' integrado, mas a P3 não prevê onde entra o podcast e não nomeia o Gem. A P3 descreve plataforma gamificada em que escolhas 'alteram visualmente' o desfecho, enquanto o Gem é um chat conversacional."
                 },
                 {
                   "id": "V9",
                   "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "evidencia": "As animações interativas, eixo da pergunta, não foram produzidas. A P6 diz 'prototipadas conceitualmente' e 'ainda demandam desenvolvimento visual completo'. O produto concreto mais próximo é o Gem de simulação.",
-                  "resultado": "parcial"
+                  "resultado": "parcial",
+                  "evidencia": "A P5 resume pontos fortes e limites e descreve o ajuste, mas as capturas, os testes e os prompts completos estão em Google Docs externo (não lido). O link do Gem aparece com formatação quebrada ('...sistemico](https://...') e parece um apelido, não um link de compartilhamento."
                 },
                 {
                   "id": "V10",
                   "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "evidencia": "A P6 fala em 'validação empírica' e 'alta aderência'. Há só o relato de ouvintes do podcast (sem formulário ou número visíveis) e testes do próprio Gem. Pela coordenação, os testes da estudante contam, mas o texto deveria ser mais cauteloso.",
-                  "resultado": "parcial"
+                  "resultado": "parcial",
+                  "evidencia": "A P6 afirma 'validação empírica', 'alta aderência' e que o feedback do Gem atenua o medo de errar. Os registros mostram apenas retorno qualitativo informal de ouvintes (sem número ou instrumento visível) e testes feitos pela própria autora. A coordenação não exige comprovação de impacto, mas o texto é mais afirmativo que a evidência."
                 }
               ],
-              "p6_biblioteca": {
-                "titulo": "Utilização de animações interativas baseadas na Teoria da Complexidade para transformar o ensino da gramática inglesa em uma experiência sistêmica e lúdica para profissionais brasileiros, superando barreiras linguísticas preestabelecidas",
-                "resumo_ok": true,
-                "titulo_ok": true,
-                "comentario": "O título do PDF é claro, mas longo e repete a pergunta; vale considerar um título mais curto. O resumo (216 palavras) está completo, mas afirma que 'os resultados evidenciaram' redução da ansiedade e engajamento, o que deve ser reescrito como resultados das produções, aprendizagens e testes próprios. Falta abstract, caso seja exigido. As três palavras-chave são pertinentes, e vale considerar incluir 'Inteligência Artificial' e 'Educação Corporativa'. Faltam referências para Morin (Sete Saberes, O Método). O título do post no Padlet difere do título do PDF (o que é normal), mas o depósito deve usar o do PDF.",
-                "palavras_chave_ok": true
-              },
-              "pontos_fortes": [
+              "rubrica": [
                 {
-                  "ps": [
-                    "P3"
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Critério só avaliável ao vivo.",
+                  "evidencias": [
+                    "Padlet com seções P1 a P6 e 'Gemini LM' bem identificadas, o que facilita a sequência."
                   ],
-                  "texto": "A P3 é rigorosa e utilizável: minicurso de 12h com público, objetivos, avaliação e quadro de dinâmica com espaços, tempos e papéis de aluno e professor."
+                  "observar": "Se cumpre os 10 minutos, se percorre P1 a P6 de modo equilibrado (risco de gastar tempo em P3 e P5 e correr em P4 e P6) e se usa o Padlet para situar cada etapa, com trechos ou imagens e sem reproduzir mídia inteira."
                 },
                 {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "Pergunta-desafio completa, público, local, contexto não-formal, relação com tecnologia, motivos e transformação pretendida estão explícitos em P1 e retomados na P2 e na P6. A justificativa é breve e sem dados, mas atende ao que a rubrica pede.",
+                  "evidencias": [
+                    "'Profissionais brasileiros em contexto de educação corporativa (T&D / L&D)'",
+                    "'a gramática deixa de ser um obstáculo e passa a ser uma ferramenta visual de comunicação'",
+                    "'Escolhi esse desafio porque observei, em minha prática pedagógica cotidiana...' (P6)"
+                  ],
+                  "observar": "Se consegue dar um exemplo concreto da 'dor' observada (quem, em que situação, que nível de inglês) e se explica o que 'Teoria da Complexidade' significa na prática, já que o trabalho usa o Pensamento Complexo de Morin."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro cobre desafio, descoberta, contexto, público e duas ideias, e a P6 registra aprendizado e dificuldade da produção. O vídeo não foi lido, então a nota depende da explicação ao vivo.",
+                  "evidencias": [
+                    "Roteiro em cinco cenas: 'O desafio', 'Como descobri?', 'Contexto', 'Público', 'Duas ideias'",
+                    "P6: 'Principal dificuldade: Equilibrar o rigor conceitual da Teoria da Complexidade ... com uma linguagem direta e fluida'"
+                  ],
+                  "observar": "Se mostra um trecho do vídeo, se o vídeo segue o roteiro e que escolhas (ritmo, imagens, talking head) ela justifica. Não precisa reproduzir o vídeo inteiro."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "A P3 articula público, objetivos, conteúdos, metodologias, tecnologias e avaliação, e sintetiza a dinâmica com espaços, tempos e papéis de aluno e professor, em coerência com o desafio. Há lacunas (nível de inglês, critérios de avaliação, lugar do podcast e do Gem), mas não anulam a proposta.",
+                  "evidencias": [
+                    "'12 horas totais (4 horas de atividades assíncronas autoguiadas e 8 horas de encontros síncronos/oficinas práticas)'",
+                    "Quadro com 'Papel do aluno' e 'Papel do professor' para Moodle, oficina síncrona e laboratório de simulação",
+                    "Avaliação: 'autoavaliação baseada no IB Learner Profile'"
+                  ],
+                  "observar": "Se explica como a Complexidade aparece nas atividades, como avaliaria a superação do medo de errar, quem produz as animações e onde entram podcast e Gem."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 0.5,
+                  "justificativa": "O post e a P6 informam estilo (conversacional, acolhedor, lo-fi), duração, ferramentas, público, aprendizado e contribuição esperada. Porém o roteiro não está legível no Padlet e o áudio não foi lido, o que limita a verificação do planejamento por roteiro. Pode chegar a 1 se explicar o roteiro e a adequação ao público ao vivo.",
+                  "evidencias": [
+                    "'Episódio de 3min45s produzido no Audacity e Adobe Podcast com linguagem conversacional e acolhedora'",
+                    "Alerta automático: 'P4: falta roteiro legível.'",
+                    "P6: 'Principal dificuldade: Manter uma locução natural ... dentro do teto estrito de 5 minutos'"
+                  ],
+                  "observar": "Se mostra ou explica o roteiro, por que escolheu falar de Complexidade em 3min45s para profissionais, quantos ouvintes responderam, o que disseram, e como o podcast entra na proposta formativa."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 0.5,
+                  "justificativa": "Demanda, público, instruções resumidas e fontes estão claros, e há síntese do que funcionou, do que melhorar e do ajuste previsto. Falta evidência concreta de teste no próprio relatório (está em documento externo), e a seção de contribuição quase não descreve limites. O link do Gem precisa ser confirmado. Com um exemplo concreto narrado ao vivo, pode chegar a 1.",
+                  "evidencias": [
+                    "'O agente deverá atuar como um parceiro de simulação corporativa... por meio de branching scenarios interativos'",
+                    "Três fontes: Guia de Estruturas Corporativas, Princípios do Erro e Complexidade (Morin), Rubrica de Avaliação Formativa",
+                    "'As ramificações de cenário tornaram-se excessivamente longas'; ajuste: 'no máximo duas intervenções por turno'",
+                    "Testes e capturas em Google Docs externo, não verificados"
+                  ],
+                  "observar": "Peça um teste concreto: o que ela escreveu, o que o Gem respondeu, o que falhou. Confirmar se o ajuste das duas intervenções foi feito e retestado, se o Gem trata a gramática explicitamente e quais são os limites (nível do usuário, alucinação, ausência de correção sistemática)."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "A P6 articula as etapas (aprendizado, dificuldade e contribuição por P), pesquisas e ferramentas, quadro de competências, limites (animações ainda não desenvolvidas) e próximos passos concretos. A reflexão tem tom promocional em alguns trechos e poderia ser mais crítica, mas é consistente.",
+                  "evidencias": [
+                    "'As animações interativas ... ainda demandam desenvolvimento visual completo e programação web interativa'",
+                    "'Caso refizesse... incorporaria desde a primeira versão do podcast exemplos corporativos comparativos'",
+                    "Próximos passos: prototipar animações, novos episódios, ampliar cenários do Gem, piloto do minicurso"
+                  ],
+                  "observar": "Se reconhece que 'validação empírica' e 'nenhuma competência não desenvolvida' são afirmações fortes, e que dificuldades reais (tempo, uso de IA, falta de aplicação) ela destaca ao vivo."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Critério só avaliável ao vivo.",
+                  "evidencias": [
+                    "Texto polido e conceitualmente denso (ecossistema, recursividade, hologramático), parcialmente apoiado em IA declarada."
+                  ],
+                  "observar": "Se explica com palavras próprias, e com exemplos, como a Complexidade orienta as escolhas de design, se relaciona desafio, público, proposta formativa, podcast e Gem sem apoio de jargão, e se sabe dizer o que decidiu sozinha e o que foi sugerido pela IA."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Desafio claro e consistente: a mesma pergunta, o mesmo público corporativo e a mesma lente (Morin) atravessam P1, P2, P3, P5 e P6, o que dá unidade ao percurso.",
                   "ps": [
                     "P1",
+                    "P2",
+                    "P3",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P3 é uma proposta formativa completa e viável no formato: 12h híbridas, três espaços, tempos, papéis de aluno e professor, metodologias nomeadas e autoavaliação inspirada no IB Learner Profile, um diferencial que vem da trajetória da autora (PYP).",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Escolha acolhedora e bem alinhada ao problema: tratar o erro como oportunidade (podcast sem trauma, Gem que prioriza fluidez, feedback em microintervenções e citações desativadas para não quebrar a imersão).",
+                  "ps": [
+                    "P4",
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Na P5, a comparação de três agentes (Claude, ChatGPT, Gemini) mostra reflexão sobre engenharia de prompt: prompt curto de comportamento separado de base de conhecimento, com pontos fortes e limitações apontados de cada abordagem.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "A P6 é organizada e reflexiva: por entrega registra aprendizado, dificuldade e contribuição, traz quadro de competências e ferramentas, admite que as animações ainda não existem e propõe próximos passos concretos. Resumo, título e palavras-chave estão presentes.",
+                  "ps": [
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Transparência no uso de IA declarada nas entregas com ferramentas, finalidade e processo de revisão.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P5",
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "As animações interativas, núcleo da pergunta-desafio, não existem como recurso: aparecem na P3 e na P6 como proposta e 'prototipagem conceitual', sem imagem, esboço ou exemplo de estrutura gramatical animada. O portfólio entrega o entorno (vídeo, curso, podcast, agente) mais do que a resposta central.",
+                  "ps": [
+                    "P2",
+                    "P3",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A operacionalização da teoria é frágil: 'Teoria da Complexidade' e 'Pensamento Complexo' de Morin são tratados como equivalentes, e não se mostra como hologramático, dialógico e recursivo viram decisões de design, de conteúdo ou de feedback (que estrutura gramatical, em que nível, com que animação).",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A evidência do Gem está fora do Padlet (Google Docs externo com testes, capturas e prompts), o link aparece malformado e parece não ser um link público de compartilhamento. No próprio relatório não há um exemplo de diálogo, e a seção 'contribuição' não aponta limites.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Podcast sem roteiro legível e sem evidência visível da 'validação': não há número de ouvintes, perguntas do formulário ou trechos das respostas. Na P6, isso se transforma em 'validação empírica' e 'alta aderência'.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Integração entre as Ps é mais declarada que desenhada: a P3 não indica onde entram o podcast e o Gem. Além disso, a P3 descreve plataforma gamificada em que as escolhas 'alteram visualmente' o desfecho, enquanto o Gem é um chat de texto.",
+                  "ps": [
                     "P3",
                     "P4",
                     "P5",
                     "P6"
                   ],
-                  "texto": "O desafio é consistente em todas as etapas, com um fio teórico claro (Morin, parte e todo, erro recursivo) que se manifesta no podcast, no Gem e na proposta."
+                  "peso": "essencial"
                 },
                 {
+                  "texto": "Há tensão entre o desafio e o agente: o objetivo é transformar o ensino da gramática, mas o prompt prioriza 'fluidez e eficácia antes da correção gramatical rígida' e o Gem não é conectado às estruturas gramaticais da P3 (tempos verbais e conectores). O nível de inglês do público não é definido em nenhuma P.",
                   "ps": [
+                    "P3",
                     "P5"
                   ],
-                  "texto": "A P5 mostra pensamento de arquitetura de agente: prompt enxuto separado da base de conhecimento, citações desativadas para preservar a imersão, microintervenções reflexivas e reconhecimento da mudança de escopo do Gem do Gemini."
+                  "peso": "essencial"
                 },
                 {
+                  "texto": "A justificativa do desafio (P1, seção 4) é breve e sem dados ou referências, apesar de o formulário pedi-los. A conexão entre a prática da autora (escola bilíngue, PYP, design) e o público corporativo adulto não é explicada.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "A P3 tem avaliação pouco operacional (engajamento, feedback, autoavaliação sem critérios) e escolhe o Moodle do IFSC como AVA de um curso para profissionais de empresas, sem explicar como isso seria viabilizado. Quem produz as animações e como também não é dito.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "A P6 declara 'nenhuma competência não desenvolvida' e 'impacto altamente positivo' da IA, com pouca autocrítica sobre limites da produção e sobre o peso do uso de IA nas entregas.",
                   "ps": [
                     "P6"
                   ],
-                  "texto": "A P6 é bem estruturada: aprendizado, dificuldade e contribuição por etapa, quadro de competências com análise honesta do ponto de partida e próximos passos concretos."
+                  "peso": "menor"
                 },
                 {
+                  "texto": "Detalhes formais: duas cópias idênticas do PDF na P1, campos em branco do modelo mantidos no PDF, P6 sem lista de referências apesar de citar obras de Morin e sem abstract.",
                   "ps": [
+                    "P1",
                     "P6"
                   ],
-                  "texto": "Reconhece o limite principal: as animações interativas ainda não foram prototipadas e o que refaria no podcast."
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "A P6 apresenta um 'ecossistema' integrado de vídeo, plano, podcast e IA, mas a P3 não prevê o uso do podcast e não nomeia o Gem, que só aparece na P5 como 'Laboratório de Simulação'.",
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
                 },
                 {
+                  "texto": "A P3 descreve plataforma gamificada com branching scenarios em que as escolhas 'alteram visualmente' o desfecho, enquanto a P5 entrega um chat conversacional de texto no Gemini.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Na P5, as instruções registradas não contêm a regra de 'no máximo duas intervenções por turno', mas a seção de ajustes a descreve e a P6 a trata como feita ('ajustando o prompt'). Não está claro se há versão testada diferente da registrada.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A comparação da P5 trata Claude (ÉDGAR) e ChatGPT (NEXO) como agentes equivalentes ao Gem, mas a própria P5 admite que o Gemini 'mudou o escopo' (foco no aluno, não na autora do portfólio). A P6 apresenta como testes comparativos de agentes conversacionais.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P6 e o resumo falam em resultados que 'evidenciaram' redução da ansiedade e do medo de errar, enquanto P4 e P5 só registram retorno qualitativo informal e testes da própria autora, sem aplicação ou medição.",
+                  "ps": [
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P4 diz que ouvintes elogiaram a explicação da Teoria da Complexidade e pediram exemplos práticos comparativos. Isso sugere que o podcast foi mais conceitual que prático, e a P3 não incorpora esse pedido.",
+                  "ps": [
+                    "P3",
+                    "P4"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "Escolha uma estrutura gramatical que você trabalharia no minicurso, por exemplo o present perfect ou um conector. Como seria a animação interativa dela e que decisão de design nela vem do hologramático, do dialógico ou do recursivo de Morin? O que ela faria de diferente de uma boa animação convencional?",
+                  "porque": "As animações são o núcleo da pergunta-desafio e ainda não existem, e a teoria aparece mais como discurso que como decisão de design. Isso toca a fragilidade essencial do trabalho.",
+                  "boa_resposta": "Descreve um exemplo concreto (o que o aluno vê, manipula e recebe de retorno), liga pelo menos um princípio de Morin a uma escolha visual ou interativa específica (parte e todo, erro como retroalimentação), e distingue isso de uma animação tradicional. Pode admitir o que ainda não sabe projetar.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "Conte um teste concreto que você fez com o Gem: o que escreveu, como ele respondeu, o que não funcionou e o que mudou depois. O ajuste das duas intervenções por turno foi feito e retestado? Como o Gem trata a correção gramatical, já que o desafio fala em transformar o ensino da gramática?",
+                  "porque": "A P5 tem resumo de testes, mas a evidência está em documento externo e o prompt prioriza fluidez sobre correção. É preciso ver se o agente realmente apoia o desafio.",
+                  "boa_resposta": "Narra um diálogo real, aponta uma falha específica (resposta longa, erro não tratado, resposta inventada), explica o ajuste e o novo teste, e define como o Gem trabalha a gramática (por exemplo, retomando o erro em microintervenções) e quais são seus limites.",
+                  "ps": [
+                    "P5",
+                    "P3"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "Em que momento do minicurso de 12h entram o podcast e o Gem, e como as animações, as simulações da P3 e o chat do Gem se complementam? As escolhas do aluno 'alteram visualmente' o desfecho na plataforma, mas o Gem é um chat de texto: como resolveria isso?",
+                  "porque": "A P6 fala de ecossistema integrado, mas a P3 não prevê o podcast e não nomeia o Gem, e há divergência entre o que a P3 descreve e o que a P5 entrega.",
+                  "boa_resposta": "Situa o podcast (por exemplo, na abertura assíncrona), usa o Gem como ensaio prévio ou complemento do Laboratório, reconhece a diferença entre chat e plataforma visual, e indica ajustes realistas na P3 ou nas expectativas.",
+                  "ps": [
+                    "P3",
+                    "P4",
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Como foi a validação do podcast? Quantas pessoas ouviram e responderam, quais perguntas havia no formulário, o que disseram de mais útil? Por que decidiu explicar a Teoria da Complexidade em 3min45s para profissionais, e como o pedido de exemplos práticos entraria no roteiro?",
+                  "porque": "O roteiro não está legível e a 'validação' sustenta afirmações fortes da P6 sem números ou instrumento visíveis. Também é importante entender a adequação do conteúdo ao público.",
+                  "boa_resposta": "Informa números e perfil de quem respondeu, cita falas concretas, reconhece o caráter informal da escuta, explica a escolha de estilo e conteúdo a partir do público e mostra como o roteiro seria revisado com exemplos comparativos.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Qual é o nível de inglês do público que você imagina e de onde vem essa 'dor' que você observou? Que experiência sua com educação corporativa ou com adultos sustenta o desafio, já que sua trajetória aparece mais ligada a escola bilíngue, PYP e design?",
+                  "porque": "Nenhuma P define o nível do público e a justificativa da P1 é breve e sem dados. O desenho de animações, cenários e do Gem depende disso.",
+                  "boa_resposta": "Descreve um perfil concreto (por exemplo, intermediário com bloqueio de fala em reuniões), cita casos ou experiências reais, conecta sua formação ao público corporativo e admite o que precisaria investigar melhor.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Como você saberia, no piloto do minicurso, que o medo de errar diminuiu e que a gramática foi compreendida de forma sistêmica? Que critérios e evidências usaria além do engajamento e da autoavaliação do IB Learner Profile?",
+                  "porque": "A avaliação da P3 é pouco operacional e a P6 afirma redução de ansiedade sem medição. A pergunta ajuda a transformar a intenção em plano verificável, sem exigir aplicação agora.",
+                  "boa_resposta": "Propõe indicadores concretos (rubrica de desempenho nas simulações, escala de ansiedade antes e depois, análise das rotas escolhidas), e conecta a avaliação aos objetivos e aos recursos já produzidos.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você usou IA em todas as etapas, inclusive para estruturar a P3 e redigir a P6. Cite uma decisão pedagógica importante que foi sua e uma sugestão da IA que você recusou ou modificou, e por quê.",
+                  "porque": "O uso é declarado, mas intenso, e os textos são muito polidos. Ajuda a ouvir a autoria e o senso crítico da estudante sobre as próprias produções.",
+                  "boa_resposta": "Dá exemplos específicos (por exemplo, IB Learner Profile, escolha das duas ideias, regra do prompt), mostra critério para validar o que a IA propôs e reconhece pontos em que ela precisou corrigir ou simplificar.",
                   "ps": [
                     "P1",
                     "P3",
                     "P5",
                     "P6"
                   ],
-                  "texto": "Transparência no uso de IA bem declarada, com ferramentas e finalidades (Gemini, ChatGPT, NotebookLM, Claude)."
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Se você tivesse apenas duas semanas para provar a ideia central, o que prototiparia primeiro: uma animação, um cenário do Gem ou um trecho do minicurso? Que parte do desafio ainda ficaria sem resposta?",
+                  "porque": "Ajuda a avaliar priorização, honestidade sobre o que falta e a visão de continuidade da P6, que lista próximos passos sem ordem.",
+                  "boa_resposta": "Escolhe um protótipo mínimo, justifica pela relação com a pergunta-desafio, descreve como o testaria com alguém do público e reconhece o que ficaria em aberto.",
+                  "ps": [
+                    "P6",
+                    "P3"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Reconhecimento da coerência do desafio ao longo de todas as entregas, da proposta de autoavaliação com o IB Learner Profile na P3 e do cuidado em acolher o erro no podcast e no Gem. Também reconheço a honestidade da P6 ao admitir que as animações ainda não existem.",
+                "ponto_essencial": "As animações interativas, centro da pergunta-desafio, ainda são conceituais, e falta mostrar como os princípios de Morin viram decisões concretas de design.",
+                "pergunta": "Pense numa estrutura gramatical que você trabalharia: como seria a animação interativa dela e qual escolha de design viria de Morin?",
+                "texto": "Déborah, parabéns pela apresentação e pelo portfólio. O que mais me chamou atenção foi a coerência: a mesma pergunta, o mesmo público de profissionais e a mesma lente de Morin aparecem do desafio ao relato final. Gostei muito da proposta formativa da P3, com momentos assíncronos, oficina e laboratório, papéis bem definidos e a autoavaliação inspirada no IB Learner Profile, que traz algo da sua trajetória para o curso. Também achei sensível a ideia de tratar o erro como oportunidade, tanto no podcast quanto no Mentor Corporativo Sistêmico. E valorizo a honestidade da sua P6 ao dizer que as animações ainda não foram desenvolvidas. Esse é o ponto que eu gostaria de ver avançar, porque as animações são o coração da sua pergunta-desafio. Hoje a teoria de Morin aparece mais como fundamentação do que como decisão concreta de design. Para fechar, uma pergunta: pense em uma estrutura gramatical que você trabalharia no minicurso, por exemplo o present perfect. Como seria a animação interativa dela e que escolha de design nela viria de Morin, de modo que ela fosse diferente de uma boa animação convencional? Obrigado pela apresentação."
+              },
+              "p6_biblioteca": {
+                "titulo": "Utilização de animações interativas baseadas na Teoria da Complexidade para transformar o ensino da gramática inglesa em uma experiência sistêmica e lúdica para profissionais brasileiros, superando barreiras linguísticas preestabelecidas",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "Título, resumo (216 palavras) e três palavras-chave estão presentes e coerentes com o trabalho. Antes do depósito, vale considerar: (1) o título é muito longo, mas é igual ao da P1, então manter ou encurtar é decisão com o orientador; (2) o resumo diz que os resultados 'evidenciaram' redução da ansiedade e engajamento, o que supera as evidências existentes, e convém suavizar para 'indicaram' ou referir-se às produções; (3) a palavra-chave 'Teoria da Complexidade' poderia ser acompanhada de 'Pensamento Complexo' e de 'Educação Corporativa' ou 'Animações Interativas', que recuperam melhor o trabalho nas buscas; (4) não há lista de referências, embora o texto cite obras de Morin; (5) confirmar com a coordenação se abstract em inglês é exigido; (6) corrigir o 'realizamos' em 1.2 para primeira "
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "P4: o roteiro do podcast não está legível ou anexado no Padlet (alerta automático) e o áudio não foi lido, o que impede conferir o planejamento por roteiro e qualquer declaração de IA da etapa. Confirmar se o roteiro foi entregue e se o podcast está acessível publicamente.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "P5: o link do Gem está com formatação quebrada e parece um apelido, não um link de compartilhamento. Os prompts completos, os testes e as capturas estão em um Google Docs externo, cujo acesso não foi verificado. Pedir confirmação de que o Gem e o documento estão acessíveis a avaliadores.",
+                  "contatar": "orientador"
                 }
               ],
               "nao_verificado": [
-                "P2: roteiro em cinco cenas e vídeo de apresentação (talking head com ilustrações e trilha), não lidos nem vistos.",
-                "P4: roteiro e áudio do podcast (3min45) no Spotify, e o formulário de escuta com as respostas dos ouvintes.",
-                "P5: funcionamento e acesso do Gem 'Mentor Corporativo Sistêmico' (link malformado) e conteúdo real da base de conhecimento (3 documentos).",
-                "P5: Google Doc externo com instruções dos três agentes, capturas dos testes e prompts de ÉDGAR (Claude) e NEXO (ChatGPT).",
-                "Evidências da validação com ouvintes citada em P4 e P6 (número, perfil e respostas)."
-              ],
-              "alertas_pre_banca": [
-                {
-                  "texto": "P2 sem roteiro legível nem vídeo (link ou arquivo) na conferência automática. Confirmar se há anexos no Padlet que o sistema não leu ou se faltam, e se serão mostrados na apresentação.",
-                  "contatar": "orientador"
-                },
-                {
-                  "texto": "P4 sem podcast (link ou áudio) e sem roteiro; o post termina em 'Anexos/Links para inserir no card:' vazio, embora a P6 cite o Spotify. Verificar se foi esquecido ou se há link a ser acrescentado.",
-                  "contatar": "orientador"
-                },
-                {
-                  "texto": "P5: o link do Gem está malformado (duas URLs coladas com colchetes, sem ID de Gem) e instruções completas e testes estão em Google Docs externo. Confirmar com a estudante se o Gem abre, se o compartilhamento está liberado e se os documentos são acessíveis à banca.",
-                  "contatar": "orientador"
-                }
+                "Vídeo da P2 (video1485711006.mp4), não lido: conferir se segue o roteiro, duração, qualidade e como apresenta as duas ideias de solução.",
+                "Podcast da P4 (episódio de 3min45s no Spotify) e seu roteiro, não lidos nem anexados: ouvir um trecho e conferir estilo e conteúdo.",
+                "Gem 'Mentor Corporativo Sistêmico': testar se o link funciona e se as instruções e as fontes correspondem ao relatório.",
+                "Google Docs externo com prompts dos três agentes (Claude, ChatGPT, Gemini), testes e capturas da P5.",
+                "Formulário de escuta e respostas dos ouvintes do podcast (número de participantes, perguntas e comentários).",
+                "Qualquer protótipo ou esboço das animações interativas, que não aparece em nenhuma P."
               ]
             },
-            "hashLeitura": "5c976a10053f93a3"
+            "em": "2026-12-10T17:05:11.955Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "c438269038071f5b"
           },
           "leitura": {
             "extras": {
