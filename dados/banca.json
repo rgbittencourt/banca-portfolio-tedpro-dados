@@ -7387,7 +7387,492 @@
             "desde": "2026-12-10T18:29:50.531Z",
             "etapa": "analisando o portfólio"
           },
-          "analise": null,
+          "analise": {
+            "conteudo": {
+              "estudante": {
+                "nome": "Emanoel Obolari Protasio",
+                "titulo_tcc": "Uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar",
+                "orientador_citado": "Prof. Marcela Corrêa"
+              },
+              "desafio": {
+                "pergunta": "Como podemos promover o uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar, considerando os desafios relacionados ao uso de tecnologias educacionais digitais?",
+                "publico": "Estudantes camponeses do Bacharelado em Administração em Sistemas Agroindustriais da UFSCar, vinculados ao PRONERA.",
+                "contexto": "Educação formal, ensino superior, UFSCar Campus Lagoa do Sino. A turma é heterogênea em idade, trajetória escolar e acesso a tecnologias. O autor é colega dos estudantes e também agricultor familiar e professor de Sociologia.",
+                "transformacao": "Mais autonomia, segurança e postura crítica no uso de IA e de ferramentas digitais nas atividades acadêmicas, com redução das desigualdades digitais no grupo e preservação da autoria dos estudantes.",
+                "solucoes": "Duas ideias no vídeo (P2): materiais educativos digitais simples sobre uso pedagógico da IA e oficinas formativas. Desdobramentos: minicurso híbrido de 12 h (P3), podcast 'Vozes do Campo e da Universidade' (P4) e Gem 'Che, IA da Educação do Campo' (P5)."
+              },
+              "sintese": "O portfólio parte de uma vivência real do autor, estudante camponês do PRONERA, e mantém a mesma pergunta-desafio e o mesmo público da P1 à P6. O percurso é coerente: vídeo, minicurso, podcast e agente tratam do uso crítico da IA entre estudantes do campo. A P3 tem dinâmica bem detalhada, com espaços, tempos e papéis. A P5 traz um Gem com instruções extensas e cuidados com autoria e verificação. A P6 é reflexiva, reconhece limites (conectividade, flashcards e quizzes que falharam nos testes) e propõe próximos passos concretos. As fragilidades estão na falta de diagnóstico além da observação pessoal, no podcast cujo público não é bem definido, em pequenas inconsistências entre P3, P5 e P6 e na organização do relato e dos metadados da P6.",
+              "veredito": {
+                "situacao": "adequado",
+                "frase": "Percurso coerente, sensível ao contexto e honesto quanto aos limites, mas com evidências de qualidade e de efeito do uso crítico ainda frágeis e alguns detalhes de consistência e de formato na P6 a esclarecer."
+              },
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento com três desejos, o desafio escolhido, justificativa (vivência no PRONERA, desigualdade digital rural, riscos da IA) e resultado esperado. Declara uso do ChatGPT.",
+                  "relacao_desafio": "Define pergunta, público, contexto e relação com tecnologia. A escolha é justificada pela experiência pessoal, sem dados ou diagnóstico. 'Acessível' não é explicado (acesso ou acessibilidade).",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro em 5 cenas (desafio, como descobri, contexto, público, duas ideias), vídeo feito no Canva e post sobre aprendizagens (ChatGPT, Canva).",
+                  "relacao_desafio": "Cobre as informações pedidas e apresenta as duas ideias de solução (materiais digitais e oficinas), que se conectam ao minicurso da P3. O vídeo não foi visto.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Minicurso híbrido 'Inteligência Artificial e Inclusão Digital na Educação do Campo', 12 h (2+3+2+3+2), 20 a 30 estudantes, com ABP, oficinas e estudos de caso. Tem tabela de espaços, atividades, duração e papéis, além de avaliação processual.",
+                  "relacao_desafio": "Responde diretamente ao desafio, com conteúdos de IA, ética e prompts. O caráter híbrido é modesto (2 h no Classroom, Meet listado mas sem atividade própria). Docs e Planilhas, citados no post, não aparecem nas atividades.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Episódio de cerca de 5 min no Spotify ('Vozes do Campo e da Universidade'), conversa com uma discente do PRONERA. Roteiro em 4 blocos, com Adobe Podcast e Spotify. O áudio não foi ouvido.",
+                  "relacao_desafio": "Aproxima o tema da voz dos estudantes e aborda acesso, autonomia e uso crítico da IA, mas o foco é o PRONERA. O roteiro explica o PRONERA 'para quem nunca ouviu falar', enquanto o público-alvo é o próprio estudante do PRONERA. Restam marcas de 'Sugestão de fala' nas falas da convidada e a seção de experiência está em tempo futuro ('deverá').",
+                  "coerencia": "parcial"
+                },
+                {
+                  "p": "P5",
+                  "entregou": "Gem 'Che, IA da Educação do Campo' com demanda, público, instruções longas (identidade, tom, fontes, anti-invenção, verificação, não fazer o trabalho pelo estudante), base com P1, plano do curso e documentos do PRONERA. PDF de 30 p. e Google Docs com as instruções.",
+                  "relacao_desafio": "Atende bem a demanda de uso crítico e autoria. A P6 informa que os testes mostraram falhas na geração de flashcards e quizzes, funções que não fazem parte da demanda declarada. O registro dos testes não pôde ser lido por inteiro.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato com título, resumo (184 palavras), 3 palavras-chave, trajetória, referências citadas (dois artigos), análise de cada P com aprendizado e dificuldade, quadro de competências TEDPRO, resultados, limites, próximos passos e declaração de IA.",
+                  "relacao_desafio": "Articula as etapas ao desafio, reconhece que os recursos não resolvem sozinhos o problema estrutural e indica continuidade (material offline, aprimorar o Gem, apresentar o minicurso à coordenação, divulgar o podcast). Tem trechos desorganizados (conclusão no meio do texto, fala em 'opinião do público-alvo' sem coleta) e um resumo que afirma 'resultados' sem aplicação.",
+                  "coerencia": "forte"
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "resultado": "sim",
+                  "evidencia": "Pergunta-desafio idêntica em P1, P2, P3, P4, P5 e P6. O autor afirma na P6 que não a alterou."
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "resultado": "sim",
+                  "evidencia": "Público consistente: estudantes camponeses de Administração em Sistemas Agroindustriais da UFSCar/PRONERA. Na P1 aparece como 'estudantes da turma' e depois se detalha o vínculo com o PRONERA (Campus Lagoa do Sino)."
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "resultado": "parcial",
+                  "evidencia": "Todas as seis Ps estão presentes e legíveis, mas vídeo da P2, áudio da P4, imagens e o Gem ao vivo não foram vistos ou ouvidos."
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "resultado": "sim",
+                  "evidencia": "Carga horária da P3 fecha: 2 + 3 + 2 + 3 + 2 = 12 h, igual à anunciada no título e na P6."
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "resultado": "parcial",
+                  "evidencia": "P3 articula público, objetivos, conteúdos, metodologias, recursos, avaliação e papéis. Mas o híbrido é pequeno, o Meet não aparece na dinâmica e Docs e Planilhas (citados no post da P3 e na P6) não têm atividade."
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "resultado": "parcial",
+                  "evidencia": "Podcast ligado ao desafio e com roteiro, estilo e contribuição explicados. Mas o conteúdo é majoritariamente sobre o PRONERA (público já o conhece), a IA ocupa pouco espaço e a parte da experiência da produção ficou em tempo futuro ('deverá ser complementado')."
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "resultado": "parcial",
+                  "evidencia": "Gem com link, instruções, fontes e limites claros (não inventar, não fazer o trabalho). Testes e ajustes: a P6 relata falha em flashcards e quizzes e a intenção de corrigir, mas o registro dos testes não está acessível no trecho lido do PDF de 30 p."
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "resultado": "parcial",
+                  "evidencia": "P6 tem título, resumo de 184 palavras e 3 palavras-chave (Educação do Campo; Inteligência Artificial; Inclusão Digital). A conferência automática leu como título 'Número de matrícula: 20261400289'. O anexo no Padlet é .docx, e só o PDF vai à Biblioteca. Não há abstract."
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "resultado": "parcial",
+                  "evidencia": "Declaração de uso de IA (ChatGPT; Gemini Notebook na P6) presente em P1, P2, P3, P4 e P6. Na P5, a declaração não aparece no trecho lido (PDF truncado)."
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "resultado": "parcial",
+                  "evidencia": "Divergências menores: P6 cita sala de aula invertida na P3 e esta não a lista. Gem chamado 'Che, Ia da educação do Campo' e instrução 'Che, o IA Campo & Universidade'. Na P6, flashcards e quizzes aparecem como função do agente, mas não na demanda da P5. P6 diz que o podcast 'foi planejado' e também 'produzi'."
+                }
+              ],
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Só ao vivo.",
+                  "evidencias": [
+                    "São seis produções e uma pergunta-desafio única, o que facilita uma sequência lógica no Padlet."
+                  ],
+                  "observar": "Se cumpre 10 minutos, se percorre P1 a P6 de forma equilibrada (sem gastar tempo demais em P5 ou P6) e se usa o Padlet para situar as etapas, mostrando trechos e imagens em vez de reproduzir vídeo ou áudio."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "A P1 traz pergunta-desafio, público, contexto, justificativa pessoal e social, relação com tecnologia e transformação pretendida, com três desejos comparados antes da escolha.",
+                  "evidencias": [
+                    "Pergunta iniciada por 'Como podemos' com o quê, para quem e onde",
+                    "'Escolhi esse desafio a partir da minha vivência como estudante... PRONERA'",
+                    "'maior autonomia no uso de tecnologias digitais, especialmente ferramentas de Inteligência Artificial'"
+                  ],
+                  "observar": "Se explica o sentido de 'acessível' (acesso ou acessibilidade) e se há algo além da observação pessoal para sustentar a dificuldade da turma."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro tem cenas para desafio, descoberta, contexto, público e duas ideias de solução, com indicações de imagem, tom e texto na tela. O post descreve ferramentas (ChatGPT, Canva) e aprendizagens, e a P6 aponta a dificuldade de edição no Canva.",
+                  "evidencias": [
+                    "Cenas 1 a 5 do roteiro",
+                    "'Recursos e Aprendizado: ... Canva, para elaborar os slides ... gravação e edição'",
+                    "P6: 'A principal dificuldade foi editar ... utilizando o Canva'"
+                  ],
+                  "observar": "O vídeo não foi visto. Verificar se segue o roteiro e se o estudante explica escolhas (por que essas imagens, por que essas duas ideias) além de listar ferramentas."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "Proposta coerente com o desafio, com público, objetivos, conteúdos, metodologias, recursos e avaliação processual. A tabela de dinâmica traz espaços, atividades, durações (somando 12 h) e papéis de estudantes e professor.",
+                  "evidencias": [
+                    "Minicurso híbrido 'Inteligência Artificial e Inclusão Digital na Educação do Campo', 12 h, 20 a 30 estudantes",
+                    "Tabela: sala presencial 2 h, laboratório 3 h, Classroom 2 h, laboratório 3 h, socialização 2 h",
+                    "Avaliação: prompts, slide educativo com IA transparente, autoavaliação"
+                  ],
+                  "observar": "Se justifica o formato híbrido (só 2 h virtuais, Meet sem atividade) e se explica onde entram Docs e Planilhas. Ver se a avaliação tem critérios para 'uso crítico', e como a proposta se adapta a quem tem conectividade limitada."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 1,
+                  "justificativa": "Há proposta clara (conversa com discente do PRONERA), estilo justificado (acolhedor, sem jargão), roteiro cronometrado em blocos, contribuição esperada (sensibilização) e aprendizagens (roteiro, gravação, edição, divulgação). Pontos de atenção: adequação ao público e uso mais tímido da IA no conteúdo.",
+                  "evidencias": [
+                    "'Podcast educativo e informativo, com linguagem clara, acessível e próxima do público'",
+                    "Roteiro em blocos: abertura, PRONERA, experiência, tecnologias e IA, autonomia, encerramento",
+                    "Post: 'habilidades de elaboração de roteiro, gravação, edição e divulgação... Adobe Podcast e Spotify'"
+                  ],
+                  "observar": "Ouvir um trecho. Perguntar a quem o episódio se dirige (colegas que já conhecem o PRONERA ou público externo), quanto da fala da convidada é espontâneo (o roteiro traz 'Sugestão de fala') e como ele foi pensado para preparar o minicurso."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 1,
+                  "justificativa": "A demanda, o público, as instruções e as fontes estão bem descritos, com limites explícitos (não inventar, não substituir o estudante, verificar). A P6 resume o resultado dos testes (dificuldade com flashcards e quizzes) e a melhoria prevista. A parte dos testes no PDF não foi lida integralmente.",
+                  "evidencias": [
+                    "Instruções: 'A IA deve ampliar a capacidade de aprender, e não substituir a capacidade de pensar'",
+                    "Fontes: documento do desafio, documento do curso, documento do PRONERA",
+                    "P6: 'limitação na geração de flashcards e quizzes... necessidade de aperfeiçoar a configuração'"
+                  ],
+                  "observar": "Pedir uma demonstração curta ou um relato dos testes: o que perguntou, como o Gem respondeu a 'faça meu trabalho', se citou fontes, se manteve o tom. Perguntar por que flashcards e quizzes entraram se a demanda é uso crítico. Se o registro dos testes for fraco, considerar 0,5."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "Reflexão consistente: articula as etapas, pesquisa (dois artigos), escolhas de recursos, dificuldades por P, competências TEDPRO com quadro, limites (conectividade, equipamentos, recursos isolados não resolvem) e próximos passos concretos (materiais offline, aprimorar o Gem, apresentar o minicurso à coordenação, divulgar o podcast). Ressalvas: organização do texto e resumo com tom de resultado comprovado.",
+                  "evidencias": [
+                    "'esses recursos, isoladamente, não são suficientes para solucionar integralmente o desafio'",
+                    "Três ações de continuidade detalhadas",
+                    "Quadro de competências e ferramentas por P"
+                  ],
+                  "observar": "Se o estudante consegue sintetizar o percurso em fala curta. Se reconhece que 'resultados positivos' se refere às produções e aprendizagens, não ao efeito sobre o público. Atenção à frase sobre 'opinião do público-alvo', que não houve coleta."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Só ao vivo.",
+                  "evidencias": [
+                    "Percurso coerente e bem fundamentado por escrito, o que favorece o domínio, mas várias partes (vídeo, áudio, testes do Gem) dependem da explicação oral."
+                  ],
+                  "observar": "Clareza ao justificar escolhas (por que podcast sobre o PRONERA, por que o nome Che, por que 12 h), domínio de conceitos (uso crítico, letramento digital) e capacidade de relacionar desafio, público, proposta formativa e recursos sem recorrer à leitura."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Desafio enraizado na vivência real do autor (agricultor familiar, filho de assentados, estudante PRONERA e professor), com postura que evita culpabilizar o estudante do campo e relaciona dificuldades digitais a desigualdades estruturais.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Coerência do percurso: mesma pergunta e mesmo público em todas as Ps, com recursos que se complementam (sensibilização no podcast, formação no minicurso, apoio contínuo no agente).",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Planejamento do minicurso bem estruturado: objetivos verificáveis, conteúdos (prompts, ética, autoria), carga horária que fecha em 12 h, tabela de espaços, durações e papéis, e avaliação formativa com produto e autoavaliação.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Gem com instruções maduras do ponto de vista pedagógico: não fazer o trabalho pelo estudante, caminho perguntar, compreender, analisar, verificar, relacionar, produzir, regra de não inventar fontes e dizer quando não achou a informação, evitar estereótipos sobre camponeses.",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Relato honesto sobre limites e continuidade: admite falha do Gem em flashcards e quizzes, reconhece a barreira de conectividade e propõe material offline, aplicação do minicurso e divulgação do podcast.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Transparência no uso de IA declarada em quase todas as Ps, com descrição do papel de cada ferramenta e de validação humana.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Podcast pensado para dar voz a uma estudante do PRONERA, com formato de conversa acolhedor, publicado no Spotify e com título de série.",
+                  "ps": [
+                    "P4"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "Falta evidência, mesmo que simples, de que as dificuldades digitais e o interesse por IA existem como descritos: o diagnóstico se baseia na observação do autor. Também não há indicador do que seria 'uso crítico' observável nem forma de verificar se o minicurso ou o Gem o promovem.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O podcast se concentra em explicar o PRONERA, informação que o público-alvo já domina, e a IA aparece de modo geral. A seção de experiência está escrita no futuro ('deverá ser complementado') e as falas da convidada mantêm 'Sugestão de fala', o que levanta dúvida sobre o quanto é voz dela.",
+                  "ps": [
+                    "P4"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O Gem tem tensão entre demanda e testes: a demanda é uso crítico e autoria, mas os testes relatados incidem sobre flashcards e quizzes. O registro dos testes e dos resultados relativos ao uso crítico (por exemplo, resposta a pedido de trabalho pronto) não é visível na síntese.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "O desenho híbrido da P3 é frágil: só 2 de 12 h são virtuais, o Meet é listado sem atividade, e a acessibilidade ao público com pouca conectividade e contas em várias ferramentas de IA (ChatGPT, Copilot, Gemini) não é tratada, embora o próprio autor aponte esse limite na P6.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Ambiguidade de 'acessível' na pergunta-desafio (acesso, linguagem simples ou acessibilidade para pessoas com deficiência), sem definição.",
+                  "ps": [
+                    "P1"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "P6 com organização irregular: conclusão no meio do texto seguida de mais parágrafos, trecho do modelo sobre 'opinião do público-alvo' sem coleta, resumo que diz que 'os resultados demonstram a relevância das metodologias ativas' sem aplicação e que conta a P6 como recurso.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "A escolha do nome Che (Guevara) é explicada nas instruções, mas pode gerar debate sobre neutralidade ideológica em contexto institucional. O nome também varia entre 'Che, IA da Educação do Campo' e 'IA Campo & Universidade'.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Dois artigos citados na P6 (Medeiros et al., 2023; Silva et al., 2025) não puderam ser conferidos nem a lista de referências foi vista no texto extraído, embora a conferência automática indique que há referências.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "A P6 diz que a P3 usa sala de aula invertida, mas o plano da P3 lista ABP, aprendizagem colaborativa, oficinas e estudos de caso, sem sala invertida.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Post da P3 e P6 dizem que o minicurso cobre Google Docs e Planilhas, mas a tabela de atividades trata de IA, prompts e ética, sem momento para ferramentas básicas. O desejo A da P1 (pacote Office) havia sido deixado de lado.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A demanda da P5 é uso crítico de IA e autoria, mas a P6 descreve flashcards e quizzes como funções do agente e centra nelas os testes.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Nome do agente: 'Che, Ia da educação do Campo' (P5, campo de nome) versus 'Che, o IA Campo & Universidade' (instruções).",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "O podcast é descrito como 'produzi/publicado' (post, P6), mas a seção de experiência da P4 e a P6 usam 'foi planejado' e 'deverá ser complementado'. O relato ficou sem atualização pós-gravação.",
+                  "ps": [
+                    "P4",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "A P6 menciona 'a opinião do público-alvo' e 'resultados positivos', embora não tenha havido aplicação ou coleta com o público (o que é permitido, mas a redação sugere o contrário).",
+                  "ps": [
+                    "P6"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "Que comportamento observável de um estudante, depois de passar pelo minicurso e usar o Che, mostraria que ele passou a usar a IA de forma crítica e não só a obter respostas prontas?",
+                  "porque": "É a fragilidade essencial: a transformação pretendida é 'uso crítico', mas nenhum produto define como reconhecê-lo ou avaliá-lo.",
+                  "boa_resposta": "Indica critérios concretos (checa fonte, compara respostas, reformula prompt, declara uso de IA, reconhece erro da ferramenta) e liga-os à avaliação do minicurso (prompts, slide com IA transparente, autoavaliação) e às respostas do Che. Pode sugerir rubrica ou checklist.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "Como você testou o Che especificamente na demanda de uso crítico? Pode relatar um teste, por exemplo um pedido de 'faça meu trabalho' ou uma informação sem fonte, o que ele respondeu e que ajuste isso gerou?",
+                  "porque": "A P6 menciona testes sobre flashcards e quizzes, que não são o centro da demanda. É preciso saber se o essencial (mediação, não substituição da autoria) foi testado.",
+                  "boa_resposta": "Descreve prompts testados, respostas obtidas, acertos (recusa a fazer o trabalho, orientação para verificar) e falhas, com ajustes nas instruções. Reconhece limites (alucinação, dependência da base de conhecimento) e explica por que flashcards e quizzes entraram.",
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "O podcast apresenta o PRONERA a um público que já o conhece. Para quem ele foi pensado e em que ponto da formação ele entra, antes do minicurso ou do Che? Quanto da fala da convidada foi dela?",
+                  "porque": "Testa a adequação do podcast ao público declarado e a autenticidade da 'voz do campo', já que o roteiro traz 'Sugestão de fala' e a IA ocupa pouco espaço.",
+                  "boa_resposta": "Define o público (por exemplo, sensibilização de novos estudantes, docentes e coordenação) ou admite que o foco foi a contextualização e que uma versão 2 aprofundaria IA. Explica como a convidada adaptou o roteiro e o que a edição mudou.",
+                  "ps": [
+                    "P4",
+                    "P1"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Você escreveu 'acessível' na pergunta-desafio. O que quis dizer, e como isso aparece no desenho do minicurso e do Gem considerando que você mesmo aponta limites de internet e equipamentos nos territórios?",
+                  "porque": "Cruza P1, P3, P5 e P6. O minicurso é em laboratório, mas várias ferramentas exigem conta e conexão fora dele.",
+                  "boa_resposta": "Distingue acesso, linguagem simples e acessibilidade. Cita medidas (laboratório, materiais impressos ou offline, uso de celular, versões gratuitas, tempo de prática guiada) e reconhece o que ficou de fora.",
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Como você sabe quais dificuldades digitais a turma de fato tem, ou quais ferramentas de IA já usa? Que passo faria antes de aplicar o minicurso?",
+                  "porque": "O desafio se apoia em observação pessoal. Um diagnóstico simples ajustaria carga horária, conteúdos e o nível do Gem.",
+                  "boa_resposta": "Propõe um levantamento rápido (questionário, conversa, atividade diagnóstica no encontro inicial, que a P3 já prevê como 'levantamento de conhecimentos prévios') e diz como o resultado mudaria o plano. Reconhece o risco de generalizar a partir da própria experiência.",
+                  "ps": [
+                    "P1",
+                    "P3"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Por que o minicurso é híbrido, se só 2 de 12 horas são em ambiente virtual e o Meet não aparece na dinâmica? Onde entram Docs e Planilhas, citados na P3 e na P6?",
+                  "porque": "A P3 é central (2 pontos) e as lacunas entre texto, post e relato afetam a coerência.",
+                  "boa_resposta": "Justifica o híbrido (estudo orientado, fórum, continuidade remota por causa da distância e do calendário do PRONERA), indica o uso do Meet e admite ajustes, como incluir uma oficina curta de Docs e Planilhas ou retirar a menção.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Que riscos você vê em chamar o agente de Che e como o agente lida com um estudante que queira discutir política a partir desse nome? O que muda se o público for outro?",
+                  "porque": "Testa a reflexão crítica do autor sobre uma escolha identitária e o limite ético do agente, tema da instrução (não defender posicionamentos).",
+                  "boa_resposta": "Explica a escolha simbólica (questionar e investigar), reconhece o risco de leitura ideológica em contexto institucional, aponta a instrução de neutralidade e sugere teste ou alternativa de nome para outros contextos.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Como você verificou os dois artigos citados na P6 e as informações que a IA ajudou a rascunhar no relato? O que não confiaria sem checar?",
+                  "porque": "A P6 declara uso de IA (Gemini Notebook e ChatGPT) e cita referências. O próprio Gem prega verificação, e a coerência entre discurso e prática é valiosa.",
+                  "boa_resposta": "Descreve a checagem (acesso ao artigo, autores, ano, leitura do trecho citado), exemplifica uma correção feita ao rascunho e relaciona essa prática com o que quer ensinar aos estudantes.",
+                  "ps": [
+                    "P6"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Reconhecer a trajetória do Emanoel (agricultor familiar, estudante do PRONERA e professor) que transformou a vivência em um desafio coerente e sensível, a qualidade do plano do minicurso e a honestidade do relato sobre os limites do Che e da conectividade.",
+                "ponto_essencial": "A transformação central é o uso crítico da IA, mas os recursos ainda não dizem como reconhecer esse uso. Isso vale para o minicurso, para os testes do Che e para o podcast, que fala mais do PRONERA do que da IA.",
+                "pergunta": "Que comportamento observável de um estudante mostraria, depois do minicurso e do uso do Che, que ele passou a usar a IA de forma crítica?",
+                "texto": "Emanoel, parabéns pelo trabalho. Seu portfólio parte de uma vivência real, a de agricultor familiar, estudante do PRONERA e professor, e mantém a mesma pergunta e o mesmo público da primeira à última entrega. Gostei muito do plano do minicurso, com espaços, tempos e papéis bem definidos, e da honestidade do seu relato ao reconhecer que o Che falhou em flashcards e quizzes e que a conectividade nos territórios é uma barreira que as produções sozinhas não resolvem. O ponto que eu destacaria é este: o coração do seu desafio é o uso crítico da IA, e ele ainda não aparece como algo que se possa observar. O minicurso, o Che e o podcast apontam para isso, mas o podcast fala mais do PRONERA do que da IA, e os testes relatados do Che tratam mais de flashcards do que de criticidade. Minha pergunta é: que comportamento observável de um estudante, depois do minicurso e do uso do Che, mostraria que ele passou a usar a IA de forma crítica? Obrigado e parabéns pela jornada."
+              },
+              "p6_biblioteca": {
+                "titulo": "Uso crítico e acessível de ferramentas de Inteligência Artificial entre estudantes camponeses do curso de Administração em Sistemas Agroindustriais da UFSCar",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "O documento traz título, resumo de 184 palavras e três palavras-chave (Educação do Campo; Inteligência Artificial; Inclusão Digital), e os três são adequados. Antes do depósito: (1) a conferência automática leu 'Número de matrícula: 20261400289' como título, então confirmar o cabeçalho e os metadados do PDF final; (2) o anexo no Padlet é .docx, e só o PDF vai à Biblioteca; (3) não há abstract, conferir se a Biblioteca exige; (4) o resumo diz que 'os resultados demonstram a relevância das metodologias ativas', o que pode ser suavizado já que não houve aplicação, e conta a P6 como recurso; (5) conferir a lista de referências, pois dois artigos são citados no corpo do texto."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "A P6 está no Padlet como .docx e a conferência automática identificou 'Número de matrícula: 20261400289' como título. Confirmar com o orientador se existe o PDF final da P6 para a Biblioteca e se o título e os metadados saem corretos.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "O relato cita dois artigos (Medeiros, Alves e Silva, 2023; Silva, Paula e Silva, 2025), mas o texto extraído não mostra lista de referências, embora a conferência automática marque 'referências: true'. Pedir ao orientador que confirme se as referências estão no PDF e se os artigos foram verificados, dado o uso declarado de IA na redação do relato.",
+                  "contatar": "orientador"
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (Canva): conteúdo, duração e aderência ao roteiro.",
+                "Áudio do podcast no Spotify: duração real, qualidade, trechos da convidada e se há falas espontâneas ou lidas do roteiro ('Sugestão de fala').",
+                "Gem 'Che' ao vivo (link): comportamento real frente a pedidos de trabalho pronto e à geração de flashcards e quizzes.",
+                "Páginas finais do PDF da P5 (30 p.): registro dos testes, resultados, ajustes e declaração de IA, que não apareceram no trecho lido.",
+                "Imagens não lidas: Turma_ADM_Pronera.jpeg (P1), Minicurso.jpeg (P3), captura de tela (P4), image.png (P5), captura de tela (P6).",
+                "Google Docs com as instruções do Che: apenas parcialmente visível no texto extraído.",
+                "Existência e conteúdo dos dois artigos citados na P6 e presença da lista de referências.",
+                "Formato e metadados do PDF da P6 para a Biblioteca."
+              ]
+            },
+            "em": "2026-12-10T18:34:23.338Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "64fadebf15af9405"
+          },
           "leitura": {
             "extras": {
               "sobre": "Quem Sou Eu? · Sou Emanoel Obolari Protasio, agricultor familiar, pesquisador e professor de Sociologia na Rede Estadual de Minas Gerais. Sou formado em Ciências Sociais, especialista em Filosofia e Sociologia e pós-graduando em três áreas: Tecnologias Aplicadas à Educação Profissional e Tecnológica (IFSC), Educação Especial e Inclusiva (IFSULDEMINAS) e Educação em Humanidades (IFES).\n Sou filho de assentados, e minha trajetória de vida está vinculada à vivência no Assentamento Padre Jésus, em Espera Feliz/MG, à pesquisa acadêmica e à atuação na gestão de cooperativas e em políticas públicas para o fortalecimento do campo.",
@@ -7857,8 +8342,8 @@
           "ordem": 3,
           "aoVivo": null,
           "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-10T18:33:13.032Z"
+            "desde": "2026-12-10T18:33:13.032Z",
+            "etapa": "analisando o portfólio"
           },
           "analise": null,
           "leitura": {
