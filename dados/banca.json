@@ -8368,6 +8368,7 @@
           },
           "ordem": 3,
           "aoVivo": {
+            "em": "2026-12-10T23:22:56.387Z",
             "notas": {
               "C1": 1,
               "C2": 1,
@@ -8379,9 +8380,8 @@
               "C8": 1
             },
             "anotacoes": "",
-            "perguntasFeitas": [],
             "concluida": true,
-            "em": "2026-12-10T23:22:56.387Z"
+            "perguntasFeitas": []
           },
           "status": null,
           "analise": {
