@@ -16401,219 +16401,197 @@
           "nome": "",
           "bloco": 2,
           "fatos": {
-            "identificacao": {
-              "nome": "Susane Cardoso Amante",
-              "nomeDe": "P6",
-              "matricula": "20261400884",
-              "orientador": "Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "titulo": "Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas mais lúdicas e participativas para crianças de 4 a 5 anos na Educação Infantil",
-              "tituloDe": "P6",
-              "tituloPadlet": "Criação de Portfólios Educacionais com Padllet"
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "p6": {
+              "resumo": true,
+              "titulo": "P6 - Relato de Experiência · P6 - Relato de experiência",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": true,
+              "palavrasChave": [
+                "Educação Infantil",
+                "Recursos Digitais",
+                "Prática Pedagógica"
+              ],
+              "palavrasResumo": 151
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Documento do desafio legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "WhatsApp_Image_2026_12_09_at_10_49_33.jpeg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-09T13:51:01.554Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 7656,
-                "itens": [
-                  {
-                    "item": "Documento do desafio legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-12-09T13:51:01.554Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": false,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": false,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "WhatsApp_Image_2026_12_09_at_10_50_35.jpeg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-09T13:51:36.718Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 5056,
-                "itens": [
-                  {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Vídeo (link ou arquivo)",
-                    "ok": false
-                  }
-                ],
-                "completo": false,
                 "ultimaData": "2026-12-09T13:51:36.718Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "WhatsApp_Image_2026_12_09_at_10_52_57.jpeg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-09T13:53:42.660Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 6452,
-                "itens": [
-                  {
-                    "item": "Plano de formação legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-12-09T13:53:42.660Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
-                "presente": true,
-                "posts": 2,
-                "lidos": 1,
-                "naoLidos": [
+                "itens": [
                   {
-                    "nome": "WhatsApp_Image_2026_12_09_at_10_53_35.jpeg",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-09T13:54:14.224Z"
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Podcast (link ou áudio)"
                   }
                 ],
+                "lidos": 1,
                 "links": [
                   {
                     "url": "https://open.spotify.com/episode/66z0vIBncGpwx9JBjA6rci?si=4MHCRwMrQLyZTEu4UGOMDQ&nd=1&dlsi=2e80d00c9dfd4793",
                     "tipo": "podcast"
                   }
                 ],
-                "caracteres": 7567,
-                "itens": [
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
                   {
-                    "item": "Roteiro legível",
-                    "ok": true
-                  },
-                  {
-                    "item": "Podcast (link ou áudio)",
-                    "ok": true
+                    "lido": false,
+                    "nome": "WhatsApp_Image_2026_12_09_at_10_53_35.jpeg",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-09T13:54:14.224Z"
                   }
                 ],
-                "completo": true,
+                "presente": true,
+                "caracteres": 7567,
                 "ultimaData": "2026-12-09T13:54:14.224Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
-                "presente": true,
-                "posts": 3,
-                "lidos": 2,
-                "naoLidos": [
+                "itens": [
                   {
-                    "nome": "WhatsApp_Image_2026_12_09_at_10_55_29.jpeg",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-09T13:55:50.970Z"
+                    "ok": true,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
                   }
                 ],
+                "lidos": 2,
                 "links": [
                   {
                     "url": "https://gemini.google.com/gem/1SrRvADAXb9OZgj8jBl74tyk_NJ2_dItc?usp=sharing",
                     "tipo": "agente (Gem)"
                   }
                 ],
-                "caracteres": 20367,
-                "itens": [
+                "posts": 3,
+                "completo": true,
+                "naoLidos": [
                   {
-                    "item": "Link do agente (Gem)",
-                    "ok": true
-                  },
-                  {
-                    "item": "Documento do agente legível",
-                    "ok": true
+                    "lido": false,
+                    "nome": "WhatsApp_Image_2026_12_09_at_10_55_29.jpeg",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-09T13:55:50.970Z"
                   }
                 ],
-                "completo": true,
+                "presente": true,
+                "caracteres": 20367,
                 "ultimaData": "2026-12-09T13:55:50.970Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
-                "presente": true,
-                "posts": 2,
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "PDF do relato legível"
+                  }
+                ],
                 "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
                 "naoLidos": [
                   {
+                    "lido": false,
                     "nome": "WhatsApp_Image_2026_12_09_at_10_55_54.jpeg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-09T13:56:12.936Z"
                   }
                 ],
-                "links": [],
+                "presente": true,
                 "caracteres": 16812,
-                "itens": [
-                  {
-                    "item": "PDF do relato legível",
-                    "ok": true
-                  }
-                ],
-                "completo": true,
                 "ultimaData": "2026-12-09T13:56:12.936Z"
               }
             ],
-            "completas": 5,
-            "presentes": 6,
-            "pergunta": "Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas mais lúdicas e participativas para crianças de 4 a 5 anos na Educação Infantil?",
-            "coerenciaLexical": {
-              "P2": 57,
-              "P3": 54,
-              "P4": 65,
-              "P5": 70,
-              "P6": 72
-            },
-            "p6": {
-              "temTexto": true,
-              "titulo": "P6 - Relato de Experiência · P6 - Relato de experiência",
-              "resumo": true,
-              "palavrasResumo": 151,
-              "palavrasChave": [
-                "Educação Infantil",
-                "Recursos Digitais",
-                "Prática Pedagógica"
-              ],
-              "abstract": false,
-              "referencias": true
-            },
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "temSobreMim": true,
-            "temFinalizacao": false,
             "alertas": [
               {
                 "nivel": "medio",
@@ -16624,154 +16602,168 @@
                 "texto": "O título do Padlet (\"Criação de Portfólios Educacionais com Padllet\") é diferente do título da P6 (\"Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas \")."
               }
             ],
-            "versaoIdent": 3
+            "pergunta": "Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas mais lúdicas e participativas para crianças de 4 a 5 anos na Educação Infantil?",
+            "completas": 5,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Susane Cardoso Amante",
+              "nomeDe": "P6",
+              "titulo": "Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas mais lúdicas e participativas para crianças de 4 a 5 anos na Educação Infantil",
+              "tituloDe": "P6",
+              "matricula": "20261400884",
+              "orientador": "Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Criação de Portfólios Educacionais com Padllet"
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 57,
+              "P3": 54,
+              "P4": 65,
+              "P5": 70,
+              "P6": 72
+            }
           },
           "ordem": 7,
           "aoVivo": null,
           "status": {
-            "desde": "2026-12-14T13:47:38.634Z",
-            "etapa": "lendo o Padlet e os documentos"
+            "etapa": "analisando o portfólio",
+            "desde": "2026-12-14T13:48:13.739Z"
           },
           "analise": null,
           "leitura": {
-            "titulo": "Criação de Portfólios Educacionais com Padllet",
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional e Tecnológica (TEDPRO - IFSC) - 2026",
+            "extras": {
+              "sobre": "Sobre Mim · Meu nome é Susane Cardoso Amante, sou formada em Administração e Pedagogia, com especializações nas áreas educacional e empresarial. Resido em Imbituba, Santa Catarina. Sou uma pessoa curiosa, que valoriza o aprendizado contínuo, gosta de compartilhar conhecimentos e acredita no poder da educação para transformar pessoas e realidades. Tenho interesse em aprender, ensinar e explorar novas possibilidades de crescimento pessoal e profissional.",
+              "semLugar": "",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-14T13:48:08.731Z",
+            "origem": "padlet-publico",
             "secoes": [
               {
-                "titulo": "Seção 1",
                 "p": "",
-                "extra": ""
+                "extra": "",
+                "titulo": "Seção 1"
               },
               {
-                "titulo": "P1",
                 "p": "P1",
-                "extra": ""
+                "extra": "",
+                "titulo": "P1"
               },
               {
-                "titulo": "P2",
                 "p": "P2",
-                "extra": ""
+                "extra": "",
+                "titulo": "P2"
               },
               {
-                "titulo": "P3",
                 "p": "P3",
-                "extra": ""
+                "extra": "",
+                "titulo": "P3"
               },
               {
-                "titulo": "P4",
                 "p": "P4",
-                "extra": ""
+                "extra": "",
+                "titulo": "P4"
               },
               {
-                "titulo": "P5",
                 "p": "P5",
-                "extra": ""
+                "extra": "",
+                "titulo": "P5"
               },
               {
-                "titulo": "P6",
                 "p": "P6",
-                "extra": ""
+                "extra": "",
+                "titulo": "P6"
               },
               {
-                "titulo": "Final",
                 "p": "",
-                "extra": ""
+                "extra": "",
+                "titulo": "Final"
               }
             ],
-            "totalPosts": 15,
+            "titulo": "Criação de Portfólios Educacionais com Padllet",
             "conteudo": {
               "P1": {
+                "datas": [
+                  "2026-12-09T13:45:44.067Z",
+                  "2026-12-09T13:51:01.554Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "WhatsApp_Image_2026_12_09_at_10_49_33.jpeg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-09T13:51:01.554Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P1___Meu_desafio___Susane_Cardoso_Amante.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 4,
                     "caracteres": 7256,
                     "publicadoEm": "2026-12-09T13:45:44.067Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-09T13:45:44.067Z",
-                  "2026-12-09T13:51:01.554Z"
-                ],
                 "caracteres": 7656
               },
               "P2": {
+                "datas": [
+                  "2026-12-09T13:44:38.932Z",
+                  "2026-12-09T13:51:36.718Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "WhatsApp_Image_2026_12_09_at_10_50_35.jpeg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-09T13:51:36.718Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P2___Roteiro_do_video_do_desafio_Susane_Cardoso_Amante.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 3,
                     "caracteres": 4832,
                     "publicadoEm": "2026-12-09T13:44:38.932Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-09T13:44:38.932Z",
-                  "2026-12-09T13:51:36.718Z"
-                ],
                 "caracteres": 5056
               },
               "P3": {
+                "datas": [
+                  "2026-12-09T13:44:51.157Z",
+                  "2026-12-09T13:53:42.660Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "WhatsApp_Image_2026_12_09_at_10_52_57.jpeg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-09T13:53:42.660Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P3___Modelo_da_proposta_formativa_para_o_seu_desafio.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 4,
                     "caracteres": 5938,
                     "publicadoEm": "2026-12-09T13:44:51.157Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-09T13:44:51.157Z",
-                  "2026-12-09T13:53:42.660Z"
-                ],
                 "caracteres": 6452
               },
               "P4": {
-                "posts": 2,
-                "fontes": [
-                  {
-                    "nome": "WhatsApp_Image_2026_12_09_at_10_53_35.jpeg",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-09T13:54:14.224Z"
-                  },
-                  {
-                    "nome": "P4_TEMPLATE_PODCAST_TEDPRO___Susane_Cardoso_Amante.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 5,
-                    "caracteres": 6888,
-                    "publicadoEm": "2026-12-09T13:45:12.978Z"
-                  }
+                "datas": [
+                  "2026-12-09T13:45:12.978Z",
+                  "2026-12-09T13:54:14.224Z"
                 ],
                 "links": [
                   {
@@ -16779,37 +16771,30 @@
                     "tipo": "podcast"
                   }
                 ],
-                "datas": [
-                  "2026-12-09T13:45:12.978Z",
-                  "2026-12-09T13:54:14.224Z"
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "WhatsApp_Image_2026_12_09_at_10_53_35.jpeg",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-09T13:54:14.224Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P4_TEMPLATE_PODCAST_TEDPRO___Susane_Cardoso_Amante.pdf",
+                    "tipo": "PDF",
+                    "paginas": 5,
+                    "caracteres": 6888,
+                    "publicadoEm": "2026-12-09T13:45:12.978Z"
+                  }
                 ],
                 "caracteres": 7567
               },
               "P5": {
-                "posts": 3,
-                "fontes": [
-                  {
-                    "nome": "WhatsApp_Image_2026_12_09_at_10_55_29.jpeg",
-                    "tipo": "imagem",
-                    "lido": false,
-                    "publicadoEm": "2026-12-09T13:55:50.970Z"
-                  },
-                  {
-                    "nome": "P5___Intera__o_com_Agente_de_IA___Susane_Cardoso_Amante.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 7,
-                    "caracteres": 11664,
-                    "publicadoEm": "2026-12-09T13:46:09.333Z"
-                  },
-                  {
-                    "nome": "Instru__es____P5___Intera__o_com_Agente_de_IA___Susane_Cardoso_Amante.pdf",
-                    "tipo": "PDF",
-                    "lido": true,
-                    "paginas": 7,
-                    "caracteres": 8235,
-                    "publicadoEm": "2026-12-09T00:06:33.557Z"
-                  }
+                "datas": [
+                  "2026-12-09T00:06:33.557Z",
+                  "2026-12-09T13:46:09.333Z",
+                  "2026-12-09T13:55:50.970Z"
                 ],
                 "links": [
                   {
@@ -16817,53 +16802,68 @@
                     "tipo": "agente (Gem)"
                   }
                 ],
-                "datas": [
-                  "2026-12-09T00:06:33.557Z",
-                  "2026-12-09T13:46:09.333Z",
-                  "2026-12-09T13:55:50.970Z"
+                "posts": 3,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "WhatsApp_Image_2026_12_09_at_10_55_29.jpeg",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-09T13:55:50.970Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P5___Intera__o_com_Agente_de_IA___Susane_Cardoso_Amante.pdf",
+                    "tipo": "PDF",
+                    "paginas": 7,
+                    "caracteres": 11664,
+                    "publicadoEm": "2026-12-09T13:46:09.333Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "Instru__es____P5___Intera__o_com_Agente_de_IA___Susane_Cardoso_Amante.pdf",
+                    "tipo": "PDF",
+                    "paginas": 7,
+                    "caracteres": 8235,
+                    "publicadoEm": "2026-12-09T00:06:33.557Z"
+                  }
                 ],
                 "caracteres": 20367
               },
               "P6": {
+                "datas": [
+                  "2026-12-09T13:47:21.166Z",
+                  "2026-12-09T13:56:12.936Z"
+                ],
+                "links": [],
                 "posts": 2,
                 "fontes": [
                   {
+                    "lido": false,
                     "nome": "WhatsApp_Image_2026_12_09_at_10_55_54.jpeg",
                     "tipo": "imagem",
-                    "lido": false,
                     "publicadoEm": "2026-12-09T13:56:12.936Z"
                   },
                   {
+                    "lido": true,
                     "nome": "P6___Relato_de_experi_ncia_Tedpro___Susane_Cardoso_Amante.pdf",
                     "tipo": "PDF",
-                    "lido": true,
                     "paginas": 6,
                     "caracteres": 16671,
                     "publicadoEm": "2026-12-09T13:47:21.166Z"
                   }
                 ],
-                "links": [],
-                "datas": [
-                  "2026-12-09T13:47:21.166Z",
-                  "2026-12-09T13:56:12.936Z"
-                ],
                 "caracteres": 16812
               }
             },
-            "extras": {
-              "sobre": "Sobre Mim · Meu nome é Susane Cardoso Amante, sou formada em Administração e Pedagogia, com especializações nas áreas educacional e empresarial. Resido em Imbituba, Santa Catarina. Sou uma pessoa curiosa, que valoriza o aprendizado contínuo, gosta de compartilhar conhecimentos e acredita no poder da educação para transformar pessoas e realidades. Tenho interesse em aprender, ensinar e explorar novas possibilidades de crescimento pessoal e profissional.",
-              "finalizacao": "",
-              "semLugar": ""
-            },
-            "lidoEm": "2026-12-14T13:48:08.731Z",
-            "origem": "padlet-publico"
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional e Tecnológica (TEDPRO - IFSC) - 2026",
+            "totalPosts": 15
           },
           "criadoEm": "2026-12-14T13:47:31.339Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "erroLeitura": ""
+          "erroLeitura": "",
+          "nomeDigitado": false
         }
       ]
     }
