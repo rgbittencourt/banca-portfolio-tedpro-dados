@@ -12796,7 +12796,494 @@
             "desde": "2026-12-14T13:48:05.931Z",
             "etapa": "analisando o portfólio"
           },
-          "analise": null,
+          "analise": {
+            "conteudo": {
+              "estudante": {
+                "nome": "Luiz Fernando de Oliveira Nascimento",
+                "titulo_tcc": "Como podemos utilizar tecnologias educacionais digitais para apoiar professores de Análise e Desenvolvimento de Sistemas, em Fortaleza–CE, a engajar os estudantes?",
+                "orientador_citado": "Marcela Kruger Corrêa"
+              },
+              "desafio": {
+                "pergunta": "Como podemos utilizar tecnologias educacionais digitais para apoiar professores de Análise e Desenvolvimento de Sistemas, em Fortaleza, a engajar os estudantes?",
+                "publico": "Professores de cursos superiores de Análise e Desenvolvimento de Sistemas (ADS) de Fortaleza, CE.",
+                "contexto": "Educação formal em instituições de ensino superior, escolas técnicas e faculdades de Fortaleza. Problemas apontados: aulas expositivas, ritmos de aprendizagem heterogêneos, dispersão por celulares e computadores, dificuldade de acompanhar cada estudante.",
+                "transformacao": "Passar de aulas expositivas e dispersas para aulas ativas, colaborativas e engajadoras, com docentes preparados e apoiados para usar tecnologias com intenção pedagógica. Espera-se mais engajamento, retenção da aprendizagem e permanência dos estudantes.",
+                "solucoes": "Oficina híbrida de 8h para 20 professores (Moodle, Kahoot!, GitHub e Claude), podcast de 2 minutos com quatro sugestões práticas e o agente Gem 'Copiloto Pedagógico' para apoiar o planejamento docente. Os quatro eixos são gamificação, programação colaborativa, AVA e IA generativa."
+              },
+              "sintese": "O portfólio trata de apoiar professores de ADS de Fortaleza a engajar estudantes com tecnologias digitais usadas com intenção pedagógica. As seis entregas estão presentes e giram em torno da mesma pergunta, dos mesmos quatro eixos e do mesmo público. A P3 é bem detalhada (espaços, tempos, papéis, avaliação) e a P5 documenta configuração, fontes, três testes, limites e ajustes. A P6 relata com honestidade o redirecionamento do desafio (de jovens de 15 a 24 anos para professores de ADS) e reconhece que nada foi aplicado nem avaliado com o público. As fragilidades estão na base de evidências sobre as dores dos professores, nas declarações de uso de IA inconsistentes em P1, P2 e P3 e em pontos a conferir ao vivo (vídeo, podcast, link do Gem).",
+              "veredito": {
+                "situacao": "solido",
+                "frase": "Percurso completo, coerente e honesto quanto aos limites, com pontos de transparência (declarações de IA) e de evidência (voz dos professores) a esclarecer na banca."
+              },
+              "fio": [
+                {
+                  "p": "P1",
+                  "entregou": "Documento com três desejos, aprofundamento de dois deles, pergunta-desafio sobre professores de ADS em Fortaleza, justificativa e o que pretende alcançar.",
+                  "relacao_desafio": "Define o desafio, o público (professores de ADS), o contexto (educação formal) e a relação com tecnologias (gamificação, simuladores, plataformas). A justificativa é genérica ('percebo que muitos professores enfrentam...') e a declaração de IA está marcada 'Sim' sem descrição.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P2",
+                  "entregou": "Roteiro de 6 cenas (voz, imagens, observações) com slides, e vídeo (não verificado).",
+                  "relacao_desafio": "Apresenta pergunta, dificuldades, contexto, público e as ideias de solução (gamificação e programação colaborativa, além de AVA e IA). A narração parte da posição de 'estudante de ADS', e não da perspectiva docente.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P3",
+                  "entregou": "Oficina híbrida de 8h ('Tecnologias educacionais digitais gerando engajamento e motivação') para 20 professores: 1h30 no AVA + 2h30 Kahoot! + 2h GitHub + 2h Claude, com papéis e avaliação.",
+                  "relacao_desafio": "Traduz o desafio em formação docente com produto final (plano de atividade), revisão por pares e questionário. O modelo de ensino híbrido não é nomeado e a parte virtual é pequena (1h30).",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P4",
+                  "entregou": "Roteiro e podcast de 2 minutos (Spotify) com quatro sugestões práticas, produzido no Adobe Podcast, com relato de dificuldades (eco, ruído, tempo).",
+                  "relacao_desafio": "Dirige-se aos professores de ADS de Fortaleza em tom de bate-papo e retoma as dores e os quatro eixos. É conscientização rápida, sem exemplos concretos de disciplina. O título do post ('EAD sem distâncias') não combina com o conteúdo.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P5",
+                  "entregou": "Gem 'Copiloto Pedagógico' com instruções completas, 4 fontes autorais na base de conhecimento, 3 testes (2 de uso, 1 de escopo), análise, ajustes e limites.",
+                  "relacao_desafio": "Apoia o planejamento docente continuado após a oficina, com alinhamento objetivo-ferramenta, mediação, avaliação formativa e dica anti-dispersão. Os ajustes citados estão 'realizados e planejados' mas não aparecem nas instruções copiadas. A oficina da P3 usa Claude e não apresenta o Gem.",
+                  "coerencia": "forte"
+                },
+                {
+                  "p": "P6",
+                  "entregou": "Relato de 7 páginas com resumo (219 palavras), palavras-chave, referências, mudança do desafio, aprendizagens e dificuldades por etapa, quadro de competências, limites e próximos passos.",
+                  "relacao_desafio": "Integra P1 a P5, explica o redirecionamento a partir da orientação e afirma que não há evidência de efeito sobre o engajamento. O quadro de competências é pouco diferenciado (quase tudo marcado em todas as etapas).",
+                  "coerencia": "forte"
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "resultado": "parcial",
+                  "evidencia": "Pergunta-desafio constante entre as Ps: a mesma redação aparece em P1 a P6. Porém a P6 diz que o desafio original na P1 era 'Como engajar jovens de 15 a 24 anos...', e a P1 do Padlet já traz a versão sobre professores (última publicação em 09/12, depois das demais)."
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "resultado": "sim",
+                  "evidencia": "Público e contexto consistentes: professores de ADS de Fortaleza em P1, P2, P3, P4, P5 e P6. A origem em 'jovens de 15 a 24 anos' é explicada na P6."
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "resultado": "sim",
+                  "evidencia": "O desafio inclui tecnologia e transformação pretendida: gamificação, programação colaborativa, AVA e IA generativa para engajar estudantes e reduzir aulas expositivas e dispersão."
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "resultado": "sim",
+                  "evidencia": "Carga horária da P3 confere: 1h30 + 2h30 + 2h + 2h = 8h, com 20 participantes e papéis de aluno e professor por espaço."
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "resultado": "parcial",
+                  "evidencia": "Há link do Spotify no Padlet e no PDF da P4 e roteiro de 2 min. O áudio não foi ouvido e o título do post ('Podcast: EAD sem distâncias.') não corresponde ao tema do roteiro."
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "resultado": "parcial",
+                  "evidencia": "A conferência automática não encontrou link funcional do Gem no Padlet. O link (gemini.google.com/gem/10WX_W9OU...?usp=sharing) aparece apenas dentro do PDF da P5 e o acesso não foi testado."
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "resultado": "parcial",
+                  "evidencia": "Três testes descritos (Banco de Dados/SQL em laboratório, turma heterogênea em Lógica de Programação, teste de escopo) com objetivos e resultados esperados. As capturas de tela não foram lidas."
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "resultado": "sim",
+                  "evidencia": "P6 com título, resumo de 219 palavras, três palavras-chave e referências (Fardo 2013; Indriasari et al. 2020; Miao e Holmes 2023). O resumo tem deslizes de redação."
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "resultado": "parcial",
+                  "evidencia": "P4, P5 e P6 têm declarações claras. A P1 marca 'Sim' sem descrever. A P2 marca 'Não' mas descreve uso do Claude. A P3 marca 'Sim' e 'Não' e reproduz o texto da P2 (slides e roteiro de vídeo)."
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "resultado": "nao_verificavel",
+                  "evidencia": "Vídeo da P2 (.mp4) e imagens das P3, P4 e P5 não puderam ser lidos. A leitura apoia-se nos PDFs."
+                }
+              ],
+              "rubrica": [
+                {
+                  "id": "C1",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "Há seis entregas com sequência clara no Padlet (Sobre mim, P1 a P6, Agradecimentos)."
+                  ],
+                  "observar": "Se cumpre os 10 minutos, se percorre P1 a P6 de forma equilibrada (sem gastar o tempo na P1 e P3 e correr na P5 e P6) e se usa o Padlet e trechos das produções para situar as etapas."
+                },
+                {
+                  "id": "C2",
+                  "sugestao": 1,
+                  "justificativa": "A P1 traz pergunta-desafio com o quê, para quem, onde e tecnologia, justificativa, contexto formal e o que pretende alcançar. A justificativa é genérica, mas atende à rubrica.",
+                  "evidencias": [
+                    "'Como podemos utilizar tecnologias educacionais digitais para auxiliar professores de cursos superiores de Análise e Desenvolvimento de Sistemas, em Fortaleza–CE, a promover o engajamento dos estudantes?'",
+                    "'ajudando a combater a evasão e a motivar a nova geração de profissionais tech em Fortaleza'"
+                  ],
+                  "observar": "Se explica o redirecionamento (de jovens de 15 a 24 anos para professores) e de onde vêm as dores atribuídas aos docentes. O campo 'educação formal, pois:' ficou sem justificativa na P1."
+                },
+                {
+                  "id": "C3",
+                  "sugestao": 1,
+                  "justificativa": "O roteiro de 6 cenas cobre apresentação, dificuldades, contexto, público, duas ideias de solução (gamificação e programação colaborativa) e fechamento, com escolhas de voz e imagem. A P6 registra aprendizagem e dificuldade da produção. O vídeo não foi visto.",
+                  "evidencias": [
+                    "'2 imagens na tela, uma de cada ideia de solução: plataformas gamificação e programação colaborativa (cards do slide 6)'",
+                    "P6: 'transpor o desafio pedagógico para uma linguagem visual e narrativa direta'"
+                  ],
+                  "observar": "Conferir o vídeo (arquivo se chama 'recriado') e se ele corresponde ao roteiro. Perguntar por que a narração fala como 'estudante de ADS' se o público são professores."
+                },
+                {
+                  "id": "C4",
+                  "sugestao": 2,
+                  "justificativa": "Proposta coerente com o desafio, com público, objetivo, conteúdos, estratégias, recursos, avaliação formativa (diagnóstico, fórum, plano final, revisão por pares, questionário) e quadro de espaços, tempos e papéis. Há pontos a discutir, como o modelo híbrido não nomeado e a viabilidade de GitHub em 2h, mas não rebaixam a nota.",
+                  "evidencias": [
+                    "'8 horas (1h30 no AVA + 2h30 + 2h + 2h em encontros presenciais)'",
+                    "'Produto final: plano de atividade que integre ao menos uma das tecnologias trabalhadas'"
+                  ],
+                  "observar": "Como a dispersão por celulares e computadores é tratada nas atividades. Como o Gem da P5 entra na oficina, já que a atividade de IA usa Claude. Se o formato híbrido tem desenho próprio (o post fala em 'videoaulas assíncronas', o PDF não)."
+                },
+                {
+                  "id": "C5",
+                  "sugestao": 1,
+                  "justificativa": "A P4 explica o estilo (informal, de colega para colega), o roteiro com tempos, as escolhas de trilha e efeito sonoro, a produção no Adobe Podcast, dificuldades (eco, ruído, 2 minutos) e a contribuição esperada. O áudio não foi ouvido.",
+                  "evidencias": [
+                    "'[0:55 - 1:42] QUATRO SUGESTÕES PRÁTICAS PARA O DIA A DIA'",
+                    "'a principal dificuldade foi conseguir um áudio limpo com o equipamento que eu tinha'"
+                  ],
+                  "observar": "Ouvir um trecho. Verificar se o episódio do Spotify é o certo, já que o post se chama 'EAD sem distâncias'. Perguntar como um monólogo de 2 minutos chega aos professores e o que ele muda na prática."
+                },
+                {
+                  "id": "C6",
+                  "sugestao": 1,
+                  "justificativa": "A P5 explica a demanda (planejar atividades ativas com intenção pedagógica), público, instruções completas, quatro fontes, três testes com análise, ajustes e limites (só três testes, texto longo, plataformas com cadastro). Testes do próprio estudante contam.",
+                  "evidencias": [
+                    "'Nos Testes 1 e 2, as respostas começaram pelo alinhamento pedagógico, com objetivo de aprendizagem explícito'",
+                    "'como foram realizados apenas três testes, não há garantia sobre o comportamento do agente em todas as situações'"
+                  ],
+                  "observar": "Abrir o Gem e confirmar o acesso. Ver as capturas. Perguntar quais dos três ajustes já foram incorporados (as instruções do item 3.3 não os mostram) e como as fontes autorais foram validadas."
+                },
+                {
+                  "id": "C7",
+                  "sugestao": 2,
+                  "justificativa": "A P6 articula as etapas P1 a P5, explica o redirecionamento do desafio, lista pesquisas e autores, aprendizagem e dificuldade por entrega, competências, ferramentas, limites (nada aplicado, sem opinião do público) e próximos passos (oficina, acompanhamento do Gem, avaliação de impacto). O quadro de competências é pouco discriminado.",
+                  "evidencias": [
+                    "'esses recursos ainda não foram aplicados e avaliados com professores de ADS'",
+                    "'Se fosse realizar o projeto novamente ou expandi-lo, incluiria um repositório de planos de aula pré-configurados e tutoriais curtos em vídeo'"
+                  ],
+                  "observar": "Se ele consegue justificar com exemplos concretos as competências marcadas (quase todas em todas as Ps) e se traz mais da reflexão pessoal do que do texto produzido com apoio de IA."
+                },
+                {
+                  "id": "C8",
+                  "sugestao": null,
+                  "justificativa": "Critério avaliado só ao vivo.",
+                  "evidencias": [
+                    "O portfólio é coerente, mas a produção foi bastante apoiada por IA (Claude, Gemini, Gemini Notebook), o que torna importante ouvir as decisões dele."
+                  ],
+                  "observar": "Se justifica as escolhas com as próprias palavras, se relaciona desafio, público, oficina, podcast e Gem sem ler os documentos e se distingue o que foi decisão dele do que foi sugerido pela IA."
+                }
+              ],
+              "pontos_fortes": [
+                {
+                  "texto": "Coerência do percurso: a mesma pergunta, o mesmo público e os mesmos quatro eixos (gamificação, programação colaborativa, AVA, IA generativa) aparecem em P1 a P6, e a lógica é compreensível (oficina para capacitar, podcast para sensibilizar, Gem para acompanhar).",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Proposta formativa bem detalhada: carga horária que fecha em 8h, quadro por espaço com atividade, duração, papel do aluno e do professor, produto final e avaliação formativa com revisão por pares.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "Agente bem documentado: instruções com papel, pilares, tom, fluxo de atendimento e restrições, fontes com função declarada, teste de limite de escopo e reconhecimento explícito dos limites (só três testes, textos longos, plataformas com cadastro).",
+                  "ps": [
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "Honestidade intelectual no relato: explica o redirecionamento do desafio após a orientação, diz que os recursos não foram aplicados e que não há evidência de efeito sobre o engajamento, e propõe próximos passos concretos.",
+                  "ps": [
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Reflexão sobre a produção do podcast com dificuldades reais (eco, ruído, limite de 2 minutos) e as soluções adotadas.",
+                  "ps": [
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "Declarações de uso de IA detalhadas em P4, P5 e P6, com ferramentas, finalidades e validação.",
+                  "ps": [
+                    "P4",
+                    "P5",
+                    "P6"
+                  ]
+                }
+              ],
+              "fragilidades": [
+                {
+                  "texto": "As dores dos professores (aulas expositivas, ritmos diferentes, dispersão) são descritas a partir da observação do próprio autor ('Como estudante...'). Não há voz de docentes, dados nem fontes nas P1 a P4, e as leituras só aparecem na P6. Fica frágil a justificativa de que a oficina e o Gem respondem a uma necessidade docente real.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P6"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Declarações de IA inconsistentes: P1 marca 'Sim' sem descrever, P2 marca 'Não' mas descreve uso do Claude, P3 marca 'Sim' e 'Não' e repete o texto da P2 (que não descreve o uso na proposta formativa).",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "A oficina (P3) usa Claude na atividade de IA e não apresenta o Gem Copiloto, que a P5 diz ser o apoio contínuo 'pós-oficina'. A ligação entre a formação e o agente fica solta, assim como o acesso dos professores ao Gem.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "peso": "essencial"
+                },
+                {
+                  "texto": "Os ajustes da P5 aparecem como 'realizados e planejados', mas as instruções copiadas no item 3.3 não contêm a verificação de duração e infraestrutura, a alternativa de baixa barreira nem a regra de concisão. Fica pouco claro o que já foi feito e retestado.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Base de conhecimento composta por sínteses autorais (inclusive de 'artigos revisados por pares' e catálogo de referências), sem indicação de como foram verificadas. Risco de o agente citar referências imprecisas. Os arquivos não são visíveis.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "A P3 diz 'ensino híbrido', mas não nomeia o modelo e a parte virtual é curta (1h30 de leitura, diagnóstico e fórum). O post fala em 'videoaulas assíncronas', que não existem no PDF. GitHub com revisão por pares em tempo real em 2h pode ser apertado para docentes sem familiaridade.",
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Podcast de 2 minutos em monólogo, com quatro sugestões genéricas e sem exemplo de disciplina. O post tem título 'EAD sem distâncias', incompatível com o tema.",
+                  "ps": [
+                    "P4"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Quadro de competências da P6 quase todo marcado em todas as etapas, sem diferenciar. O resumo tem deslizes (falta fechar aspas, 'decide' em vez de 'decidi', pergunta sem 'podemos').",
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor"
+                },
+                {
+                  "texto": "Detalhes de identidade: P2 e P6 apresentam o autor como estudante de ADS, mas o 'Sobre mim' cita Engenharia de Software e Técnico em Desenvolvimento de Sistemas. O agradecimento usa o feminino ('profundamente grata').",
+                  "ps": [
+                    "P2",
+                    "P6"
+                  ],
+                  "peso": "menor"
+                }
+              ],
+              "contradicoes": [
+                {
+                  "texto": "A P6 diz que o desafio da P1 era 'Como engajar jovens de 15 a 24 anos nos cursos de TI', mas a P1 do Padlet já apresenta o desafio sobre professores, com data posterior às demais Ps. A P6 explica o redirecionamento, mas é preciso entender o que foi refeito.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ]
+                },
+                {
+                  "texto": "Declarações de IA incoerentes: P2 marca 'Não' e descreve uso do Claude; P3 marca 'Sim' e 'Não' e reutiliza o texto da P2; P1 marca 'Sim' sem descrição.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "O post da P3 fala em 'Videoaulas assíncronas e encontro presenciais', mas o PDF prevê AVA com texto-base, diagnóstico e fórum, sem videoaulas.",
+                  "ps": [
+                    "P3"
+                  ]
+                },
+                {
+                  "texto": "O post da P4 se chama 'Podcast: EAD sem distâncias.', enquanto o conteúdo trata de engajamento de estudantes de ADS, sem EAD.",
+                  "ps": [
+                    "P4"
+                  ]
+                },
+                {
+                  "texto": "A P5 afirma que o Gem dá apoio contínuo após a oficina, mas a P3 não prevê a apresentação do Gem e usa Claude. A P5 também fala em ajustes 'realizados' que não constam das instruções copiadas.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ]
+                },
+                {
+                  "texto": "O autor se descreve como estudante de ADS nas P2 e P6, mas o 'Sobre mim' cita outros cursos (Engenharia de Software, Técnico em Desenvolvimento de Sistemas).",
+                  "ps": [
+                    "P2",
+                    "P6"
+                  ]
+                }
+              ],
+              "perguntas": [
+                {
+                  "pergunta": "As dores que você atribui aos professores de ADS (aulas expositivas, ritmos diferentes, dispersão por celulares) vêm de onde? Se você ouvisse cinco professores antes de oferecer a oficina, o que perguntaria e o que no plano ou no Gem poderia mudar?",
+                  "porque": "O desafio é sobre apoiar professores, mas o diagnóstico parece vir da observação do próprio autor, sem dados ou voz docente. É a fragilidade essencial da justificativa.",
+                  "boa_resposta": "Admite a origem do diagnóstico (experiência e leituras), cita fontes ou observações, propõe um diagnóstico com docentes (questionário no AVA da P3, entrevistas) e dá exemplo de ajuste na oficina ou no Gem a partir das respostas.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 1
+                },
+                {
+                  "pergunta": "A P5 diz que o Gem acompanha o professor depois da oficina, mas a oficina da P3 usa o Claude e não apresenta o Copiloto. Como um professor chegaria ao Gem e o que mudaria na P3 para integrar os dois?",
+                  "porque": "Testa a articulação entre as peças centrais do portfólio (oficina e agente) e a viabilidade do 'suporte contínuo'.",
+                  "boa_resposta": "Reconhece a lacuna, propõe incluir o Gem na atividade de IA (ou comparar Gem e Claude), explica o acesso (link compartilhado, conta Google) e o que o Gem faz melhor por ter instruções e fontes específicas.",
+                  "ps": [
+                    "P3",
+                    "P5"
+                  ],
+                  "prioridade": 2
+                },
+                {
+                  "pergunta": "Na P6 você conta que o desafio original era engajar jovens de 15 a 24 anos e passou a ser apoiar professores. O que dessa primeira versão sobreviveu nas produções e o que você precisou refazer?",
+                  "porque": "A P1 do Padlet já está na versão nova (publicada por último) e P2 a P5 partem dela. Convém entender o pivô e a autoria da decisão.",
+                  "boa_resposta": "Descreve a orientação recebida, o raciocínio da mudança, o que foi reescrito (P1, P2, resumo) e uma aprendizagem concreta sobre delimitar o desafio.",
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Em P1, P2 e P3 as declarações de uso de IA têm marcações contraditórias ou descrições repetidas. Como você usou IA em cada etapa e o que decidiu sozinho, por exemplo na escolha de Kahoot!, GitHub e dos quatro eixos?",
+                  "porque": "Há uso intenso de Claude, Gemini e Gemini Notebook, e as declarações de P1 a P3 estão inconsistentes. A banca precisa entender autoria e senso crítico.",
+                  "boa_resposta": "Descreve de forma específica o uso por entrega, corrige as declarações, mostra decisões pessoais e exemplos de sugestões da IA que revisou ou rejeitou.",
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Dos três ajustes citados na P5 (verificar duração e infraestrutura, oferecer alternativa de baixa barreira, regra de concisão), quais já estão nas instruções e como você testou o efeito?",
+                  "porque": "A P5 diz 'realizados e planejados' e as instruções copiadas não os contêm. Mostra se houve ciclo de teste e refinamento.",
+                  "boa_resposta": "Diz com clareza o que está implementado e o que é previsto, mostra a mudança no prompt e descreve um reteste. Se nada foi implementado, assume e indica como o fará.",
+                  "ps": [
+                    "P5"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Sua oficina propõe GitHub com revisão por pares em tempo real em 2 horas para professores. Que nível de familiaridade você presume e o que faria para quem nunca usou Git? Como a oficina trata a dispersão por celulares e computadores, que é uma das dores centrais?",
+                  "porque": "Toca a viabilidade da P3 e a ligação entre as dores do desafio e as atividades. A própria P6 cita a dificuldade de dimensionar as práticas na carga horária.",
+                  "boa_resposta": "Explicita premissas sobre o público, prevê nivelamento (tutorial curto, duplas), e mostra em qual atividade o celular ou computador vira instrumento ativo. Reconhece o modelo híbrido adotado.",
+                  "ps": [
+                    "P3",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Por que um podcast de 2 minutos com quatro sugestões e como ele se encaixa na oficina e no Gem? Que exemplo concreto de disciplina de ADS você incluiria numa nova versão e por que o post se chama 'EAD sem distâncias'?",
+                  "porque": "A P4 é a peça mais superficial e o título do post parece errado. Permite avaliar a adequação ao público e o planejamento por roteiro.",
+                  "boa_resposta": "Justifica o formato curto (sensibilização, consumo rápido), indica a função na jornada (antes da oficina, convite), traz exemplo de disciplina e explica o título do post ou corrige.",
+                  "ps": [
+                    "P4",
+                    "P3"
+                  ],
+                  "prioridade": 3
+                },
+                {
+                  "pergunta": "Quando oferecer a oficina e acompanhar o Gem, que indicadores usaria para saber se as tecnologias melhoraram o engajamento dos estudantes e o que faria se os resultados fossem fracos?",
+                  "porque": "A P6 diz que ainda não há evidência de impacto e prevê avaliação. Pergunta sobre os próximos passos, sem cobrar aplicação.",
+                  "boa_resposta": "Cita indicadores (participação, entregas, frequência, percepção dos estudantes, uso do Gem pelos docentes), instrumentos já previstos (questionário, revisão por pares) e como ajustaria as produções.",
+                  "ps": [
+                    "P3",
+                    "P5",
+                    "P6"
+                  ],
+                  "prioridade": 3
+                }
+              ],
+              "fala": {
+                "reconhecimento": "Reconheço a coerência do percurso, a oficina bem detalhada da P3, os testes e limites do Gem na P5 e a honestidade da P6 sobre a mudança do desafio e sobre nada ter sido aplicado.",
+                "ponto_essencial": "O desafio é sobre professores, mas as dores parecem vir da observação do autor e não da voz dos docentes, o que enfraquece a justificativa da oficina e do Gem.",
+                "pergunta": "Que evidências ou perguntas você levaria a professores de ADS antes de oferecer a oficina e o que no plano e no Gem poderia mudar com as respostas deles?",
+                "texto": "Luiz, parabéns pelo trabalho. O que mais me chamou a atenção foi a coerência do seu percurso. A pergunta sobre apoiar professores de ADS em Fortaleza atravessa a oficina de 8 horas, o podcast, o Copiloto Pedagógico e o relato. Gostei muito do quadro da oficina na P3, com espaços, tempos e papéis bem detalhados, e dos testes do Gem, incluindo o teste de limite de escopo. Na P6, valorizo a honestidade de explicar a mudança do desafio a partir da orientação e de reconhecer que nada foi aplicado ainda. Um ponto essencial: o desafio é sobre professores, mas o diagnóstico das dores parece vir da sua observação como estudante e profissional de TI, e não da voz dos docentes. Isso enfraquece a justificativa da oficina e do Gem. Minha pergunta: que evidências você buscaria, ou que perguntas faria a professores de ADS antes de oferecer a oficina, e o que no plano e no Copiloto poderia mudar a partir das respostas deles?"
+              },
+              "p6_biblioteca": {
+                "titulo": "Como podemos utilizar tecnologias educacionais digitais para apoiar professores de Análise e Desenvolvimento de Sistemas, em Fortaleza–CE, a engajar os estudantes?",
+                "titulo_ok": true,
+                "resumo_ok": true,
+                "palavras_chave_ok": true,
+                "comentario": "O título está definido e coerente com o desafio. Antes do depósito, revisar o resumo: a pergunta citada não fecha as aspas e perde o 'podemos'; 'decide alterar' deve ser 'decidi alterar'; vale deixar mais claro que os recursos não foram aplicados. As três palavras-chave são válidas, mas genéricas. Considerar incluir 'Gamificação', 'Formação docente' ou 'Inteligência artificial generativa'. Conferir também o trecho da P6 'pesquisei e busquei informações sobre os seguintes assuntos:', que parece ficar sem lista."
+              },
+              "alertas_pre_banca": [
+                {
+                  "texto": "Declarações de uso de IA inconsistentes: P1 marca 'Sim' sem descrever, P2 marca 'Não' mas descreve uso do Claude, P3 marca 'Sim' e 'Não' e reproduz o texto da P2. Vale pedir correção ou esclarecer com o orientador antes da banca para evitar constrangimento ao vivo.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "O link do Gem não foi reconhecido na conferência automática e aparece só dentro do PDF da P5. Confirmar com o orientador se o compartilhamento está público e se o link funciona, pois a avaliação do agente depende disso.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "A P6 diz que o desafio original (P1) era sobre jovens de 15 a 24 anos, mas a P1 do Padlet já traz o desafio sobre professores e foi a última atualizada (09/12). Confirmar com o orientador se a P1 foi refeita após o redirecionamento e se isso é aceito, para não ser surpreendido ao vivo.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "O post do podcast se chama 'Podcast: EAD sem distâncias.', título que não corresponde ao conteúdo do roteiro. Confirmar que o episódio do Spotify é o correto.",
+                  "contatar": "orientador"
+                }
+              ],
+              "nao_verificado": [
+                "Vídeo da P2 (arquivo .mp4 'ADS_recriado'): não lido, conferir se segue o roteiro e se cumpre os cinco elementos.",
+                "Áudio do podcast no Spotify (P4): não ouvido, conferir tom, duração, qualidade e se o episódio é o correto.",
+                "Imagens (image.png) dos posts P3, P4 e P5, incluindo as capturas de tela dos três testes do Gem.",
+                "Funcionamento e acesso ao Gem 'Copiloto Pedagógico' pelo link público.",
+                "Arquivos da base de conhecimento do Gem (Base_Conhecimento_TEDPRO_ADS.pdf, Guia_Referencias_Recursos_GEM.pdf, Fundamentacao_Cientifica_Metodologias_ADS.pdf, Repositorio_Artigos_Referencia_TEDPRO.pdf) e a confiabilidade das referências.",
+                "Slides usados no vídeo da P2 (não estão no Padlet)."
+              ]
+            },
+            "em": "2026-12-14T13:53:04.535Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
+            "hashLeitura": "8ff7429588f956f1"
+          },
           "leitura": {
             "extras": {
               "sobre": "Prazer, me chamo Luiz Oliveira, tenho 38 anos, sou natural de Fortaleza - CE, sou um entusiasta de tecnologia — atualmente estou cursando a pós-graduação TEDPRO no IFSC, além de Engenharia de Software (UNIFANOR) e o Técnico em Desenvolvimento de Sistemas (IFSULDEMINAS), dando continuidade a uma jornada que já reúne formações em Administração (UECE) e Processos Gerenciais (UNIP), MBAs em Gestão de Projetos de TI (UNIASSELVI) e Inteligência Artificial e Automação de Negócios (UNIFATECIE), residência em Ciência de Dados (UECE/Instituto Atlântico) e formação Full Stack (Digital College). No dia a dia, atuo como Scrum Master, PMO e gestor/coordenador de projetos tocando iniciativas de BI, engenharia de dados, automação de processos, implantação de sistemas e estruturação de PMO em diferentes áreas, fazendo com que tecnologia, dados e negócios caminhem juntos.",
