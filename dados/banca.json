@@ -13415,6 +13415,425 @@
           "nomeDigitado": false
         },
         {
+          "id": "06d7a945f2",
+          "url": "https://padlet.com/luizo10/tecnologias-educacionais-digitais-para-o-engajamento-de-estu-s025x4aesbx95m5zki4x",
+          "nome": "",
+          "bloco": 1,
+          "fatos": {
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "p6": {
+              "resumo": true,
+              "titulo": "Relato de experiência · Relato de experiência finalizado sobre o meu desafio, integrar pedagogia e tecnologias digitais como estratégias para promover o engajamento, a interação e a participação ativa dos estudantes no p",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": true,
+              "palavrasChave": [
+                "Engajamento",
+                "Tecnologias educacionais",
+                "Análise e Desenvolvimento de Sistemas"
+              ],
+              "palavrasResumo": 219
+            },
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Documento do desafio legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 6402,
+                "ultimaData": "2026-12-09T00:03:42.918Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "P2___Engajamento_Tecnologias_Educacionais_ADS_recriado.mp4",
+                    "tipo": "vídeo",
+                    "publicadoEm": "2026-12-08T00:35:49.665Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 5625,
+                "ultimaData": "2026-12-08T00:35:49.665Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "image.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-08T00:35:20.790Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 9366,
+                "ultimaData": "2026-12-08T00:35:28.512Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Podcast (link ou áudio)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [
+                  {
+                    "url": "https://open.spotify.com/episode/1nlUR4cKnR4KcVWUYim5My?si=uoWmjvpGTGSmfM8FpRKl-w&nd=1&dlsi=fd4187a423a34f34",
+                    "tipo": "podcast"
+                  }
+                ],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "image.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T23:22:18.526Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 9704,
+                "ultimaData": "2026-12-08T00:35:11.694Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "itens": [
+                  {
+                    "ok": false,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": false,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "image.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T23:47:43.154Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 21855,
+                "ultimaData": "2026-12-07T23:47:43.154Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "PDF do relato legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 17746,
+                "ultimaData": "2026-12-08T00:35:04.425Z"
+              }
+            ],
+            "alertas": [
+              {
+                "nivel": "medio",
+                "texto": "P5: falta link do agente (gem)."
+              }
+            ],
+            "pergunta": "Como podemos utilizar tecnologias educacionais digitais para apoiar professores de Análise e Desenvolvimento de Sistemas, em Fortaleza, a engajar os estudantes?",
+            "completas": 5,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Luiz Fernando de Oliveira Nascimento",
+              "nomeDe": "P6",
+              "titulo": "Como podemos utilizar tecnologias educacionais digitais para apoiar professores de Análise e Desenvolvimento de Sistemas, em Fortaleza–CE, a engajar os estudantes?",
+              "tituloDe": "P6",
+              "matricula": "1001423371",
+              "orientador": "Marcela Kruger Corrêa",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Tecnologias educacionais digitais para o engajamento de estudantes de análise e desenvolvimento de sistemas"
+            },
+            "temFinalizacao": true,
+            "coerenciaLexical": {
+              "P2": 52,
+              "P3": 51,
+              "P4": 58,
+              "P5": 68,
+              "P6": 52
+            }
+          },
+          "ordem": 3,
+          "aoVivo": null,
+          "status": {
+            "desde": "2026-12-14T13:48:05.931Z",
+            "etapa": "analisando o portfólio"
+          },
+          "analise": null,
+          "leitura": {
+            "extras": {
+              "sobre": "Prazer, me chamo Luiz Oliveira, tenho 38 anos, sou natural de Fortaleza - CE, sou um entusiasta de tecnologia — atualmente estou cursando a pós-graduação TEDPRO no IFSC, além de Engenharia de Software (UNIFANOR) e o Técnico em Desenvolvimento de Sistemas (IFSULDEMINAS), dando continuidade a uma jornada que já reúne formações em Administração (UECE) e Processos Gerenciais (UNIP), MBAs em Gestão de Projetos de TI (UNIASSELVI) e Inteligência Artificial e Automação de Negócios (UNIFATECIE), residência em Ciência de Dados (UECE/Instituto Atlântico) e formação Full Stack (Digital College). No dia a dia, atuo como Scrum Master, PMO e gestor/coordenador de projetos tocando iniciativas de BI, engenharia de dados, automação de processos, implantação de sistemas e estruturação de PMO em diferentes áreas, fazendo com que tecnologia, dados e negócios caminhem juntos.",
+              "semLugar": "",
+              "finalizacao": "Agradecimentos · Meu sincero agradecimento aos professores da pós-graduação TEDPRO 2026 por proporcionarem uma formação tão enriquecedora. Expresso também minha especial gratidão, com carinho e admiração, à minha orientadora, Prof.ª Marcela Kruger Corrêa. Sua dedicação, atenção e comprometimento foram fundamentais para a realização e o desenvolvimento deste projeto. Sou profundamente grata pela oportunidade de fazer parte desta turma e por todos os aprendizados compartilhados ao longo dessa jornada."
+            },
+            "lidoEm": "2026-12-14T13:48:01.833Z",
+            "origem": "padlet-publico",
+            "secoes": [
+              {
+                "p": "",
+                "extra": "sobre",
+                "titulo": "Sobre mim"
+              },
+              {
+                "p": "P1",
+                "extra": "",
+                "titulo": "P1"
+              },
+              {
+                "p": "P2",
+                "extra": "",
+                "titulo": "P2"
+              },
+              {
+                "p": "P3",
+                "extra": "",
+                "titulo": "P3"
+              },
+              {
+                "p": "P4",
+                "extra": "",
+                "titulo": "P4"
+              },
+              {
+                "p": "P5",
+                "extra": "",
+                "titulo": "P5"
+              },
+              {
+                "p": "P6",
+                "extra": "",
+                "titulo": "P6"
+              },
+              {
+                "p": "",
+                "extra": "finalizacao",
+                "titulo": "Agradecimentos"
+              }
+            ],
+            "titulo": "Tecnologias educacionais digitais para o engajamento de estudantes de análise e desenvolvimento de sistemas.",
+            "conteudo": {
+              "P1": {
+                "datas": [
+                  "2026-12-09T00:03:42.918Z"
+                ],
+                "links": [],
+                "posts": 1,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P1___Luiz_Fernando_de_Oliveira_Nascimento.pdf",
+                    "tipo": "PDF",
+                    "paginas": 3,
+                    "caracteres": 6139,
+                    "publicadoEm": "2026-12-09T00:03:42.918Z"
+                  }
+                ],
+                "caracteres": 6402
+              },
+              "P2": {
+                "datas": [
+                  "2026-12-08T00:35:40.390Z",
+                  "2026-12-08T00:35:49.665Z"
+                ],
+                "links": [],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P2___Roteiro_do_video_do_desafio_Luiz_Fernando.pdf",
+                    "tipo": "PDF",
+                    "paginas": 3,
+                    "caracteres": 5365,
+                    "publicadoEm": "2026-12-08T00:35:40.390Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "P2___Engajamento_Tecnologias_Educacionais_ADS_recriado.mp4",
+                    "tipo": "vídeo",
+                    "publicadoEm": "2026-12-08T00:35:49.665Z"
+                  }
+                ],
+                "caracteres": 5625
+              },
+              "P3": {
+                "datas": [
+                  "2026-12-08T00:35:20.790Z",
+                  "2026-12-08T00:35:28.512Z"
+                ],
+                "links": [],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P3_proposta_formativa_Luiz_Fernando_v3.pdf",
+                    "tipo": "PDF",
+                    "paginas": 5,
+                    "caracteres": 8935,
+                    "publicadoEm": "2026-12-08T00:35:28.512Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "image.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-08T00:35:20.790Z"
+                  }
+                ],
+                "caracteres": 9366
+              },
+              "P4": {
+                "datas": [
+                  "2026-12-07T23:22:18.526Z",
+                  "2026-12-08T00:35:11.694Z"
+                ],
+                "links": [
+                  {
+                    "url": "https://open.spotify.com/episode/1nlUR4cKnR4KcVWUYim5My?si=uoWmjvpGTGSmfM8FpRKl-w&nd=1&dlsi=fd4187a423a34f34",
+                    "tipo": "podcast"
+                  }
+                ],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P4_podcast_Luiz_Fernando.pdf",
+                    "tipo": "PDF",
+                    "paginas": 6,
+                    "caracteres": 9332,
+                    "publicadoEm": "2026-12-08T00:35:11.694Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "image.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T23:22:18.526Z"
+                  }
+                ],
+                "caracteres": 9704
+              },
+              "P5": {
+                "datas": [
+                  "2026-12-07T23:36:52.828Z",
+                  "2026-12-07T23:47:43.154Z"
+                ],
+                "links": [],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P5_Intera__es_com_agente_de_IA_Luiz_Fernando.pdf",
+                    "tipo": "PDF",
+                    "paginas": 12,
+                    "caracteres": 21358,
+                    "publicadoEm": "2026-12-07T23:36:52.828Z"
+                  },
+                  {
+                    "lido": false,
+                    "nome": "image.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-12-07T23:47:43.154Z"
+                  }
+                ],
+                "caracteres": 21855
+              },
+              "P6": {
+                "datas": [
+                  "2026-12-08T00:35:04.425Z"
+                ],
+                "links": [],
+                "posts": 1,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P6_Relato_Experiencia_Tedpro_Luiz_Fernando.pdf",
+                    "tipo": "PDF",
+                    "paginas": 7,
+                    "caracteres": 17431,
+                    "publicadoEm": "2026-12-08T00:35:04.425Z"
+                  }
+                ],
+                "caracteres": 17746
+              }
+            },
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "totalPosts": 12
+          },
+          "criadoEm": "2026-12-14T13:47:31.339Z",
+          "erroProc": "",
+          "tituloTcc": "",
+          "orientador": "",
+          "erroLeitura": "",
+          "nomeDigitado": false
+        },
+        {
           "id": "9ea5e7f039",
           "url": "https://padlet.com/karinamsb29/capacitacao-digital-para-manicures-profissionais-sobre-a-imp-19tv636l9h2mq860",
           "nome": "",
@@ -13617,7 +14036,7 @@
               "P6": 65
             }
           },
-          "ordem": 3,
+          "ordem": 4,
           "aoVivo": null,
           "status": null,
           "analise": {
@@ -14292,425 +14711,6 @@
             "totalPosts": 12
           },
           "criadoEm": "2026-12-09T00:02:57.646Z",
-          "erroProc": "",
-          "tituloTcc": "",
-          "orientador": "",
-          "erroLeitura": "",
-          "nomeDigitado": false
-        },
-        {
-          "id": "06d7a945f2",
-          "url": "https://padlet.com/luizo10/tecnologias-educacionais-digitais-para-o-engajamento-de-estu-s025x4aesbx95m5zki4x",
-          "nome": "",
-          "bloco": 1,
-          "fatos": {
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "p6": {
-              "resumo": true,
-              "titulo": "Relato de experiência · Relato de experiência finalizado sobre o meu desafio, integrar pedagogia e tecnologias digitais como estratégias para promover o engajamento, a interação e a participação ativa dos estudantes no p",
-              "abstract": false,
-              "temTexto": true,
-              "referencias": true,
-              "palavrasChave": [
-                "Engajamento",
-                "Tecnologias educacionais",
-                "Análise e Desenvolvimento de Sistemas"
-              ],
-              "palavrasResumo": 219
-            },
-            "ps": [
-              {
-                "p": "P1",
-                "nome": "Descobrindo meu desafio",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Documento do desafio legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
-                "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 6402,
-                "ultimaData": "2026-12-09T00:03:42.918Z"
-              },
-              {
-                "p": "P2",
-                "nome": "Roteiro e vídeo",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Vídeo (link ou arquivo)"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
-                  {
-                    "lido": false,
-                    "nome": "P2___Engajamento_Tecnologias_Educacionais_ADS_recriado.mp4",
-                    "tipo": "vídeo",
-                    "publicadoEm": "2026-12-08T00:35:49.665Z"
-                  }
-                ],
-                "presente": true,
-                "caracteres": 5625,
-                "ultimaData": "2026-12-08T00:35:49.665Z"
-              },
-              {
-                "p": "P3",
-                "nome": "Proposta formativa",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Plano de formação legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
-                  {
-                    "lido": false,
-                    "nome": "image.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-12-08T00:35:20.790Z"
-                  }
-                ],
-                "presente": true,
-                "caracteres": 9366,
-                "ultimaData": "2026-12-08T00:35:28.512Z"
-              },
-              {
-                "p": "P4",
-                "nome": "Podcast",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Podcast (link ou áudio)"
-                  }
-                ],
-                "lidos": 1,
-                "links": [
-                  {
-                    "url": "https://open.spotify.com/episode/1nlUR4cKnR4KcVWUYim5My?si=uoWmjvpGTGSmfM8FpRKl-w&nd=1&dlsi=fd4187a423a34f34",
-                    "tipo": "podcast"
-                  }
-                ],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
-                  {
-                    "lido": false,
-                    "nome": "image.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-12-07T23:22:18.526Z"
-                  }
-                ],
-                "presente": true,
-                "caracteres": 9704,
-                "ultimaData": "2026-12-08T00:35:11.694Z"
-              },
-              {
-                "p": "P5",
-                "nome": "Agente de IA",
-                "itens": [
-                  {
-                    "ok": false,
-                    "item": "Link do agente (Gem)"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Documento do agente legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 2,
-                "completo": false,
-                "naoLidos": [
-                  {
-                    "lido": false,
-                    "nome": "image.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-12-07T23:47:43.154Z"
-                  }
-                ],
-                "presente": true,
-                "caracteres": 21855,
-                "ultimaData": "2026-12-07T23:47:43.154Z"
-              },
-              {
-                "p": "P6",
-                "nome": "Relato de experiência",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "PDF do relato legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
-                "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 17746,
-                "ultimaData": "2026-12-08T00:35:04.425Z"
-              }
-            ],
-            "alertas": [
-              {
-                "nivel": "medio",
-                "texto": "P5: falta link do agente (gem)."
-              }
-            ],
-            "pergunta": "Como podemos utilizar tecnologias educacionais digitais para apoiar professores de Análise e Desenvolvimento de Sistemas, em Fortaleza, a engajar os estudantes?",
-            "completas": 5,
-            "presentes": 6,
-            "temSobreMim": true,
-            "versaoIdent": 3,
-            "identificacao": {
-              "nome": "Luiz Fernando de Oliveira Nascimento",
-              "nomeDe": "P6",
-              "titulo": "Como podemos utilizar tecnologias educacionais digitais para apoiar professores de Análise e Desenvolvimento de Sistemas, em Fortaleza–CE, a engajar os estudantes?",
-              "tituloDe": "P6",
-              "matricula": "1001423371",
-              "orientador": "Marcela Kruger Corrêa",
-              "orientadorDe": "P6",
-              "tituloPadlet": "Tecnologias educacionais digitais para o engajamento de estudantes de análise e desenvolvimento de sistemas"
-            },
-            "temFinalizacao": true,
-            "coerenciaLexical": {
-              "P2": 52,
-              "P3": 51,
-              "P4": 58,
-              "P5": 68,
-              "P6": 52
-            }
-          },
-          "ordem": 4,
-          "aoVivo": null,
-          "status": {
-            "desde": "2026-12-14T13:48:05.931Z",
-            "etapa": "analisando o portfólio"
-          },
-          "analise": null,
-          "leitura": {
-            "extras": {
-              "sobre": "Prazer, me chamo Luiz Oliveira, tenho 38 anos, sou natural de Fortaleza - CE, sou um entusiasta de tecnologia — atualmente estou cursando a pós-graduação TEDPRO no IFSC, além de Engenharia de Software (UNIFANOR) e o Técnico em Desenvolvimento de Sistemas (IFSULDEMINAS), dando continuidade a uma jornada que já reúne formações em Administração (UECE) e Processos Gerenciais (UNIP), MBAs em Gestão de Projetos de TI (UNIASSELVI) e Inteligência Artificial e Automação de Negócios (UNIFATECIE), residência em Ciência de Dados (UECE/Instituto Atlântico) e formação Full Stack (Digital College). No dia a dia, atuo como Scrum Master, PMO e gestor/coordenador de projetos tocando iniciativas de BI, engenharia de dados, automação de processos, implantação de sistemas e estruturação de PMO em diferentes áreas, fazendo com que tecnologia, dados e negócios caminhem juntos.",
-              "semLugar": "",
-              "finalizacao": "Agradecimentos · Meu sincero agradecimento aos professores da pós-graduação TEDPRO 2026 por proporcionarem uma formação tão enriquecedora. Expresso também minha especial gratidão, com carinho e admiração, à minha orientadora, Prof.ª Marcela Kruger Corrêa. Sua dedicação, atenção e comprometimento foram fundamentais para a realização e o desenvolvimento deste projeto. Sou profundamente grata pela oportunidade de fazer parte desta turma e por todos os aprendizados compartilhados ao longo dessa jornada."
-            },
-            "lidoEm": "2026-12-14T13:48:01.833Z",
-            "origem": "padlet-publico",
-            "secoes": [
-              {
-                "p": "",
-                "extra": "sobre",
-                "titulo": "Sobre mim"
-              },
-              {
-                "p": "P1",
-                "extra": "",
-                "titulo": "P1"
-              },
-              {
-                "p": "P2",
-                "extra": "",
-                "titulo": "P2"
-              },
-              {
-                "p": "P3",
-                "extra": "",
-                "titulo": "P3"
-              },
-              {
-                "p": "P4",
-                "extra": "",
-                "titulo": "P4"
-              },
-              {
-                "p": "P5",
-                "extra": "",
-                "titulo": "P5"
-              },
-              {
-                "p": "P6",
-                "extra": "",
-                "titulo": "P6"
-              },
-              {
-                "p": "",
-                "extra": "finalizacao",
-                "titulo": "Agradecimentos"
-              }
-            ],
-            "titulo": "Tecnologias educacionais digitais para o engajamento de estudantes de análise e desenvolvimento de sistemas.",
-            "conteudo": {
-              "P1": {
-                "datas": [
-                  "2026-12-09T00:03:42.918Z"
-                ],
-                "links": [],
-                "posts": 1,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P1___Luiz_Fernando_de_Oliveira_Nascimento.pdf",
-                    "tipo": "PDF",
-                    "paginas": 3,
-                    "caracteres": 6139,
-                    "publicadoEm": "2026-12-09T00:03:42.918Z"
-                  }
-                ],
-                "caracteres": 6402
-              },
-              "P2": {
-                "datas": [
-                  "2026-12-08T00:35:40.390Z",
-                  "2026-12-08T00:35:49.665Z"
-                ],
-                "links": [],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P2___Roteiro_do_video_do_desafio_Luiz_Fernando.pdf",
-                    "tipo": "PDF",
-                    "paginas": 3,
-                    "caracteres": 5365,
-                    "publicadoEm": "2026-12-08T00:35:40.390Z"
-                  },
-                  {
-                    "lido": false,
-                    "nome": "P2___Engajamento_Tecnologias_Educacionais_ADS_recriado.mp4",
-                    "tipo": "vídeo",
-                    "publicadoEm": "2026-12-08T00:35:49.665Z"
-                  }
-                ],
-                "caracteres": 5625
-              },
-              "P3": {
-                "datas": [
-                  "2026-12-08T00:35:20.790Z",
-                  "2026-12-08T00:35:28.512Z"
-                ],
-                "links": [],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P3_proposta_formativa_Luiz_Fernando_v3.pdf",
-                    "tipo": "PDF",
-                    "paginas": 5,
-                    "caracteres": 8935,
-                    "publicadoEm": "2026-12-08T00:35:28.512Z"
-                  },
-                  {
-                    "lido": false,
-                    "nome": "image.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-12-08T00:35:20.790Z"
-                  }
-                ],
-                "caracteres": 9366
-              },
-              "P4": {
-                "datas": [
-                  "2026-12-07T23:22:18.526Z",
-                  "2026-12-08T00:35:11.694Z"
-                ],
-                "links": [
-                  {
-                    "url": "https://open.spotify.com/episode/1nlUR4cKnR4KcVWUYim5My?si=uoWmjvpGTGSmfM8FpRKl-w&nd=1&dlsi=fd4187a423a34f34",
-                    "tipo": "podcast"
-                  }
-                ],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P4_podcast_Luiz_Fernando.pdf",
-                    "tipo": "PDF",
-                    "paginas": 6,
-                    "caracteres": 9332,
-                    "publicadoEm": "2026-12-08T00:35:11.694Z"
-                  },
-                  {
-                    "lido": false,
-                    "nome": "image.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-12-07T23:22:18.526Z"
-                  }
-                ],
-                "caracteres": 9704
-              },
-              "P5": {
-                "datas": [
-                  "2026-12-07T23:36:52.828Z",
-                  "2026-12-07T23:47:43.154Z"
-                ],
-                "links": [],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P5_Intera__es_com_agente_de_IA_Luiz_Fernando.pdf",
-                    "tipo": "PDF",
-                    "paginas": 12,
-                    "caracteres": 21358,
-                    "publicadoEm": "2026-12-07T23:36:52.828Z"
-                  },
-                  {
-                    "lido": false,
-                    "nome": "image.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-12-07T23:47:43.154Z"
-                  }
-                ],
-                "caracteres": 21855
-              },
-              "P6": {
-                "datas": [
-                  "2026-12-08T00:35:04.425Z"
-                ],
-                "links": [],
-                "posts": 1,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P6_Relato_Experiencia_Tedpro_Luiz_Fernando.pdf",
-                    "tipo": "PDF",
-                    "paginas": 7,
-                    "caracteres": 17431,
-                    "publicadoEm": "2026-12-08T00:35:04.425Z"
-                  }
-                ],
-                "caracteres": 17746
-              }
-            },
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
-            "totalPosts": 12
-          },
-          "criadoEm": "2026-12-14T13:47:31.339Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
