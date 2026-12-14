@@ -9258,6 +9258,7 @@
           "ordem": 4,
           "aoVivo": {
             "notas": {
+              "C1": 1,
               "C2": 1,
               "C3": 1,
               "C4": 2,
@@ -9268,8 +9269,8 @@
             },
             "anotacoes": "",
             "perguntasFeitas": [],
-            "concluida": false,
-            "em": "2026-12-14T13:44:11.932Z"
+            "concluida": true,
+            "em": "2026-12-14T13:44:17.436Z"
           },
           "status": null,
           "analise": {
