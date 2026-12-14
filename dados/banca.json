@@ -11042,7 +11042,7 @@
           "ordem": 6,
           "aoVivo": {
             "notas": {
-              "C2": 1,
+              "C2": 0.5,
               "C3": 0.5,
               "C4": 1,
               "C5": 0.5,
@@ -11052,7 +11052,7 @@
             "anotacoes": "",
             "perguntasFeitas": [],
             "concluida": false,
-            "em": "2026-12-14T13:45:20.638Z"
+            "em": "2026-12-14T13:45:23.236Z"
           },
           "status": null,
           "analise": {
