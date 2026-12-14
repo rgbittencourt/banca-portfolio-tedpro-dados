@@ -15984,17 +15984,17 @@
           "fatos": null,
           "ordem": 6,
           "aoVivo": null,
+          "status": {
+            "etapa": "lendo o Padlet e os documentos",
+            "desde": "2026-12-14T13:47:36.342Z"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-14T13:47:31.339Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-14T13:47:35.333Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         },
         {
           "id": "76c8db1614",
@@ -16004,17 +16004,17 @@
           "fatos": null,
           "ordem": 7,
           "aoVivo": null,
+          "status": {
+            "desde": "2026-12-14T13:47:35.333Z",
+            "etapa": "na fila"
+          },
           "analise": null,
           "leitura": null,
           "criadoEm": "2026-12-14T13:47:31.339Z",
+          "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
-          "nomeDigitado": false,
-          "status": {
-            "etapa": "na fila",
-            "desde": "2026-12-14T13:47:35.333Z"
-          },
-          "erroProc": ""
+          "nomeDigitado": false
         }
       ]
     }
