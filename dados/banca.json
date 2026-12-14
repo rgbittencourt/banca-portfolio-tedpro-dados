@@ -16628,469 +16628,458 @@
           },
           "ordem": 7,
           "aoVivo": null,
-          "status": {
-            "desde": "2026-12-14T13:48:13.739Z",
-            "etapa": "analisando o portfólio"
-          },
+          "status": null,
           "analise": {
+            "em": "2026-12-14T13:52:20.608Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
-              "estudante": {
-                "nome": "Susane Cardoso Amante",
-                "titulo_tcc": "Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas mais lúdicas e participativas para crianças de 4 a 5 anos na Educação Infantil",
-                "orientador_citado": "Rogério Gonçalves Bittencourt"
-              },
-              "desafio": {
-                "pergunta": "Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas mais lúdicas e participativas para crianças de 4 a 5 anos na Educação Infantil?",
-                "publico": "Crianças de 4 a 5 anos (beneficiárias finais). Professores e auxiliares da Educação Infantil são o público das propostas formativa, podcast e agente. Na P6 o público aparece como 'alunos, professores e comunidade escolar'.",
-                "contexto": "Educação formal, CMEI José Antônio dos Reis (na P2, 'C.M.E.I Sargento José Antônio dos Reis'), Imbituba-SC, atividades dirigidas do planejamento pedagógico.",
-                "transformacao": "Passar de tecnologia como mera exibição para experiências em que as crianças sejam protagonistas. Pretende observar mais participação nas rodas de conversa, iniciativa, faz de conta inspirado em histórias, imagens e sons, e propostas semanais que integrem tecnologias às brincadeiras, com registro das produções.",
-                "solucoes": "P1 apresenta duas propostas: A, atividades mais significativas para as crianças, e B, planejamento diversificado para professores. A escolhida mistura as duas. As soluções produzidas são: oficina pedagógica para 20 professores e auxiliares (4 encontros de 1h), podcast TecnoInfância e agente Gem 'Ludi' para gerar roteiros de atividades lúdicas com recursos digitais."
-              },
-              "sintese": "O portfólio trata do uso intencional de recursos digitais para tornar as atividades dirigidas da Educação Infantil mais lúdicas e participativas. O percurso é coerente em tema e tom: a ideia de que a tecnologia 'soma' ao brincar e não o substitui aparece em P1, P2, P4, P5 e P6. A definição do desafio na P1 é clara e bem justificada. A proposta formativa preenche todos os campos do modelo, mas é toda presencial e pouco detalhada. O podcast tem autoavaliação honesta. O agente Ludi tem fragilidades sérias: instruções com restos de outro chatbot e testes pouco conclusivos. O relato (P6) articula as etapas, mas afirma resultados de 'aplicação' que não ocorreram e descreve a P3 de modo diferente do que ela é.",
-              "veredito": {
-                "situacao": "adequado",
-                "frase": "Percurso coerente e bem situado no desafio, com pontos a esclarecer na banca: vídeo não localizado, P3 sem componente híbrido, Ludi com instruções herdadas de outro contexto e testes pouco evidentes, e P6 com resultados superestimados."
-              },
               "fio": [
                 {
                   "p": "P1",
                   "entregou": "Documento de 4 páginas com dois desejos, duas propostas (A: crianças; B: professores), pergunta-desafio, justificativa pessoal e resultados esperados observáveis (participação, interesse, envolvimento, integração das tecnologias, práticas semanais).",
-                  "relacao_desafio": "Define com clareza público, local, educação formal e relação com tecnologias. Os resultados esperados são concretos e centrados nas crianças.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Define com clareza público, local, educação formal e relação com tecnologias. Os resultados esperados são concretos e centrados nas crianças."
                 },
                 {
                   "p": "P2",
                   "entregou": "Roteiro de 5 cenas (desafio, como descobri, contexto, público, duas ideias) com slides e narradora em bolinha. O vídeo não foi localizado pela conferência automática (sem link ou arquivo).",
-                  "relacao_desafio": "Comunica pergunta, descoberta, contexto e público. A cena 'Duas ideias' mistura estratégias (jogos, vídeos, histórias, músicas) e não apresenta duas soluções distintas. Mantém trechos do modelo (dicas e aviso 'IMPORTANTE').",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Comunica pergunta, descoberta, contexto e público. A cena 'Duas ideias' mistura estratégias (jogos, vídeos, histórias, músicas) e não apresenta duas soluções distintas. Mantém trechos do modelo (dicas e aviso 'IMPORTANTE')."
                 },
                 {
                   "p": "P3",
                   "entregou": "Oficina pedagógica para 20 professores e auxiliares, 4 h em 4 encontros de 1h: roda inicial, vivência em grupos de 5, planejamento de atividade dirigida, socialização e autoavaliação. Tabela de espaços, duração e papéis preenchida.",
-                  "relacao_desafio": "Liga-se ao desafio de forma indireta, formando quem planeja as atividades com as crianças. Todos os encontros são em 'Sala de aula', sem etapa online ou híbrida. Avaliação genérica (participação, roteiro, socialização, autoavaliação) e conteúdos listados sem distribuição por encontro.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Liga-se ao desafio de forma indireta, formando quem planeja as atividades com as crianças. Todos os encontros são em 'Sala de aula', sem etapa online ou híbrida. Avaliação genérica (participação, roteiro, socialização, autoavaliação) e conteúdos listados sem distribuição por encontro."
                 },
                 {
                   "p": "P4",
                   "entregou": "Episódio 'TecnoInfância' no Spotify (link presente, não ouvido) e roteiro curto com estilo informal. Declara a contribuição, a experiência de produção, dificuldades e que as expectativas foram 'atendidas parcialmente'.",
-                  "relacao_desafio": "Dirigido a educadores, reforça a tese de que a tecnologia deve somar ao brincar. Falta de exemplos práticos reconhecida pela própria autora. A pergunta do episódio é reformulada ('deixar nossas atividades super atrativas').",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Dirigido a educadores, reforça a tese de que a tecnologia deve somar ao brincar. Falta de exemplos práticos reconhecida pela própria autora. A pergunta do episódio é reformulada ('deixar nossas atividades super atrativas')."
                 },
                 {
                   "p": "P5",
                   "entregou": "Gem 'Ludi' com link, descrição, instruções (PDF e link de Google Docs), três fontes, citações ativadas, um teste com captura (imagem não lida) e análise dos testes.",
-                  "relacao_desafio": "A demanda (roteiros de atividades lúdicas com recursos digitais) é coerente com o desafio. As instruções, porém, contêm trechos de outro agente ('entender o curso', 'edital', 'empregabilidade', exemplo falado por 'Oscar') e regras que se contradizem (2 a 4 frases e sem listas, versus roteiro em tópicos). Na seção 6 o desafio é reescrito de outro modo. Os testes não mostram um roteiro gerado.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "A demanda (roteiros de atividades lúdicas com recursos digitais) é coerente com o desafio. As instruções, porém, contêm trechos de outro agente ('entender o curso', 'edital', 'empregabilidade', exemplo falado por 'Oscar') e regras que se contradizem (2 a 4 frases e sem listas, versus roteiro em tópicos). Na seção 6 o desafio é reescrito de outro modo. Os testes não mostram um roteiro gerado."
                 },
                 {
                   "p": "P6",
                   "entregou": "PDF de 6 páginas com título, resumo (151 palavras), 3 palavras-chave, relato por P com dificuldades, quadro de competências e ferramentas, resultados, próximos passos, considerações, referências (DCNEI, BNCC) e declaração de IA.",
-                  "relacao_desafio": "Retoma o desafio e articula as etapas. Afirma 'aplicação e experimentação' eficientes, mas a aplicação é só planejada para o próximo ano letivo. Descreve a P3 como atividades com tablets e jogos para crianças, quando ela é formação de adultos. Define o público como 'alunos, professores e comunidade escolar'.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Retoma o desafio e articula as etapas. Afirma 'aplicação e experimentação' eficientes, mas a aplicação é só planejada para o próximo ano letivo. Descreve a P3 como atividades com tablets e jogos para crianças, quando ela é formação de adultos. Define o público como 'alunos, professores e comunidade escolar'."
                 }
               ],
-              "verificacoes": [
-                {
-                  "id": "V1",
-                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "resultado": "parcial",
-                  "evidencia": "Pergunta-desafio da P1 mantida em P2, P3, P4, P5 (seção 1) e P6. Há reformulações no roteiro do podcast e na seção 6 da P5 ('Como podemos utilizar recursos digitais para tornar as atividades da Educação Infantil mais atrativas e significativas?')."
-                },
-                {
-                  "id": "V2",
-                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "resultado": "parcial",
-                  "evidencia": "Público claro na P1. As Ps seguintes dirigem-se a professores (P3, P4, P5), sem explicar que as crianças são beneficiárias indiretas, e a P6 amplia para 'alunos, professores e comunidade escolar'."
-                },
-                {
-                  "id": "V3",
-                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "resultado": "nao_verificavel",
-                  "evidencia": "P2: roteiro legível, mas não há link nem arquivo do vídeo, apesar de a P6 dizer 'preparei uma apresentação em vídeo'. Pode estar na imagem não lida."
-                },
-                {
-                  "id": "V4",
-                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "resultado": "parcial",
-                  "evidencia": "P3 articula público, objetivo, conteúdos, metodologias, recursos, avaliação e dinâmica com papéis. Os 4 encontros são presenciais ('Sala de aula'), sem componente híbrido, e a avaliação não tem critérios."
-                },
-                {
-                  "id": "V5",
-                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "resultado": "parcial",
-                  "evidencia": "P4: link do Spotify presente e roteiro legível. O áudio não foi ouvido e não se sabe a duração nem se corresponde ao roteiro. O roteiro é curto e o próprio relato admite poucos exemplos práticos."
-                },
-                {
-                  "id": "V6",
-                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "resultado": "parcial",
-                  "evidencia": "P5: link do Gem e PDF das instruções presentes. As instruções contêm resíduos de outro contexto ('entender o curso', 'edital', 'índices de empregabilidade', 'Oscar') e a lista de fontes difere da do relato (2 fontes nas instruções, 3 no relato, incluindo 'Proposta Pedagógica')."
-                },
-                {
-                  "id": "V7",
-                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "resultado": "parcial",
-                  "evidencia": "P5: apenas um teste, com captura em imagem não lida. O texto só descreve que a saudação funcionou e que houve 'limitação operacional' que interrompeu a resposta pedagógica. Os ajustes citados (respostas teóricas extensas) não condizem com o teste descrito. Ajustes apenas previstos."
-                },
-                {
-                  "id": "V8",
-                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "resultado": "sim",
-                  "evidencia": "P6 tem título, resumo de 151 palavras, palavras-chave (Educação Infantil; Recursos Digitais; Prática Pedagógica) e referências. O título não traz o '?' da pergunta. Não há abstract, e o título do Padlet difere ('Criação de Portfólios Educacionais com Padllet')."
-                },
-                {
-                  "id": "V9",
-                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "resultado": "sim",
-                  "evidencia": "Declaração de IA em todas as Ps e na P6 (ChatGPT e Gemini), com descrição de uso e validação. A da P1 e a do podcast são breves."
-                },
-                {
-                  "id": "V10",
-                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "resultado": "parcial",
-                  "evidencia": "P6 traz dificuldades por P, competências, ferramentas e próximos passos concretos (aplicar a oficina, divulgar podcast e Ludi). Os resultados superestimam: 'A aplicação e a experimentação [...] mostrando-se eficientes' e 'recursos [...] supram a demanda', sem aplicação realizada. Limites das produções pouco analisados."
-                }
-              ],
+              "fala": {
+                "texto": "Susane, parabéns pelo percurso. Seu desafio nasceu de uma situação real da sua turma e você manteve, do começo ao fim, a ideia de que a tecnologia deve somar ao brincar e não substituí-lo. A oficina em quatro momentos, o podcast TecnoInfância e a criação do Ludi mostram um portfólio coerente e uma boa evolução com ferramentas que, em boa parte, eram novas para você. Gostei também da honestidade ao dizer que o podcast atendeu parcialmente suas expectativas. O ponto que considero essencial é separar o que já foi feito do que ainda é hipótese. No relato você fala em resultados da aplicação, mas a oficina e o uso do Ludi com as colegas ainda estão no plano. Isso é perfeitamente aceitável, porque o curso valoriza o planejamento e as produções, mas vale deixar isso claro. Chamo atenção também para os testes do Ludi, que ainda não mostram um roteiro de atividade completo. Minha pergunta é: que teste você faria com o Ludi para que ele gere um roteiro para crianças de 4 a 5 anos, e o que esperaria ver na resposta para dizer que ele está pronto para ser usado pelas suas colegas?",
+                "pergunta": "Que teste você faria com o Ludi para que ele gere um roteiro para crianças de 4 a 5 anos, e o que você esperaria ver na resposta para dizer que ele está pronto para ser usado pelas suas colegas?",
+                "reconhecimento": "Susane, parabéns pelo percurso: seu desafio nasceu de uma situação real da sua turma e você manteve, do começo ao fim, a ideia de que a tecnologia deve somar ao brincar e não substituí-lo. A oficina organizada em quatro momentos, o podcast TecnoInfância e a criação do Ludi mostram um portfólio coerente e uma boa evolução com as ferramentas, algumas novas para você.",
+                "ponto_essencial": "O ponto que me parece essencial é separar o que já foi feito do que ainda é hipótese. Seu relato fala em resultados da aplicação, mas a oficina e o uso do Ludi com colegas ainda estão no plano. Isso é perfeitamente aceitável, porque o curso avalia o planejamento e as produções, mas vale deixar claro. Chamo atenção também para os testes do Ludi, que ainda não mostram um roteiro de atividade completo."
+              },
+              "desafio": {
+                "publico": "Crianças de 4 a 5 anos (beneficiárias finais). Professores e auxiliares da Educação Infantil são o público das propostas formativa, podcast e agente. Na P6 o público aparece como 'alunos, professores e comunidade escolar'.",
+                "contexto": "Educação formal, CMEI José Antônio dos Reis (na P2, 'C.M.E.I Sargento José Antônio dos Reis'), Imbituba-SC, atividades dirigidas do planejamento pedagógico.",
+                "pergunta": "Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas mais lúdicas e participativas para crianças de 4 a 5 anos na Educação Infantil?",
+                "solucoes": "P1 apresenta duas propostas: A, atividades mais significativas para as crianças, e B, planejamento diversificado para professores. A escolhida mistura as duas. As soluções produzidas são: oficina pedagógica para 20 professores e auxiliares (4 encontros de 1h), podcast TecnoInfância e agente Gem 'Ludi' para gerar roteiros de atividades lúdicas com recursos digitais.",
+                "transformacao": "Passar de tecnologia como mera exibição para experiências em que as crianças sejam protagonistas. Pretende observar mais participação nas rodas de conversa, iniciativa, faz de conta inspirado em histórias, imagens e sons, e propostas semanais que integrem tecnologias às brincadeiras, com registro das produções."
+              },
               "rubrica": [
                 {
                   "id": "C1",
+                  "observar": "Se cumpre os 10 minutos, se percorre as seis etapas de forma equilibrada (sem esgotar o tempo em P1 e P2) e se usa o Padlet e trechos das produções para situar o público.",
                   "sugestao": null,
-                  "justificativa": "Critério só ao vivo.",
                   "evidencias": [
                     "Padlet com seções Seção 1, P1 a P6 e Final, o que facilita a navegação"
                   ],
-                  "observar": "Se cumpre os 10 minutos, se percorre as seis etapas de forma equilibrada (sem esgotar o tempo em P1 e P2) e se usa o Padlet e trechos das produções para situar o público."
+                  "justificativa": "Critério só ao vivo."
                 },
                 {
                   "id": "C2",
+                  "observar": "Como explica a escolha entre as propostas A e B e por que a solução final se dirige a professores, se o desafio fala em crianças.",
                   "sugestao": 1,
-                  "justificativa": "A P1 traz pergunta-desafio, público, local, contexto formal, justificativa ligada à experiência, relação com tecnologias e transformação pretendida com indicadores observáveis.",
                   "evidencias": [
                     "'CMEI José Antônio dos Reis, em Imbituba-SC'",
                     "'desejo que a tecnologia deixe de ser apenas um recurso de exibição'",
                     "Propostas A (crianças) e B (professores) com 'Por que vale a pena'"
                   ],
-                  "observar": "Como explica a escolha entre as propostas A e B e por que a solução final se dirige a professores, se o desafio fala em crianças."
+                  "justificativa": "A P1 traz pergunta-desafio, público, local, contexto formal, justificativa ligada à experiência, relação com tecnologias e transformação pretendida com indicadores observáveis."
                 },
                 {
                   "id": "C3",
+                  "observar": "Se mostra o vídeo ou trechos, quais são as 'duas ideias de solução' e o que aprendeu sobre comunicar o desafio. Pode chegar a 1 com boa explicação.",
                   "sugestao": 0.5,
-                  "justificativa": "O roteiro cobre desafio, descoberta, contexto e público com cenas e slides, mas a cena das 'duas ideias' é vaga e o vídeo não foi localizado. Há pouca reflexão sobre escolhas de produção (a P6 só cita dificuldade técnica).",
                   "evidencias": [
                     "Cena 5: 'Intencionalidade pedagógica na integração de jogos digitais, vídeos, histórias e músicas'",
                     "Alerta automático: P2 sem vídeo (link ou arquivo)",
                     "P6: 'principal dificuldade [...] compreender o processo de produção do vídeo'"
                   ],
-                  "observar": "Se mostra o vídeo ou trechos, quais são as 'duas ideias de solução' e o que aprendeu sobre comunicar o desafio. Pode chegar a 1 com boa explicação."
+                  "justificativa": "O roteiro cobre desafio, descoberta, contexto e público com cenas e slides, mas a cena das 'duas ideias' é vaga e o vídeo não foi localizado. Há pouca reflexão sobre escolhas de produção (a P6 só cita dificuldade técnica)."
                 },
                 {
                   "id": "C4",
+                  "observar": "Como a oficina é 'baseada em ensino híbrido' e que parte seria online ou assíncrona. Como a oficina chega às crianças e como avaliaria se os professores aprenderam. Com boa justificativa, pode chegar a 2.",
                   "sugestao": 1,
-                  "justificativa": "Todos os campos do modelo estão preenchidos e há tabela de espaços, tempos e papéis, mas a proposta é só presencial, sem etapa híbrida, com atividades descritas em uma linha, avaliação sem critérios e conteúdos sem distribuição por encontro. Ligação com o desafio é indireta (a ação ocorre com adultos).",
                   "evidencias": [
                     "'4 horas (divididas em 4 encontros de 1 hora cada)'",
                     "Os quatro espaços indicados são 'Sala de aula'",
                     "Avaliação: 'Participação, elaboração de roteiro de atividade dirigida, socialização e autoavaliação'"
                   ],
-                  "observar": "Como a oficina é 'baseada em ensino híbrido' e que parte seria online ou assíncrona. Como a oficina chega às crianças e como avaliaria se os professores aprenderam. Com boa justificativa, pode chegar a 2."
+                  "justificativa": "Todos os campos do modelo estão preenchidos e há tabela de espaços, tempos e papéis, mas a proposta é só presencial, sem etapa híbrida, com atividades descritas em uma linha, avaliação sem critérios e conteúdos sem distribuição por encontro. Ligação com o desafio é indireta (a ação ocorre com adultos)."
                 },
                 {
                   "id": "C5",
+                  "observar": "Se o episódio tem duração adequada e dá exemplos práticos, e se o formato de monólogo com público misto (educadores, coordenadores, estudantes de Pedagogia) é o mais adequado.",
                   "sugestao": 1,
-                  "justificativa": "O template explica o estilo (informal, 'conversa entre colegas'), o público, o roteiro, a contribuição esperada e as aprendizagens e dificuldades da produção, com autocrítica. O áudio não foi ouvido.",
                   "evidencias": [
                     "'Informal, acolhedor, simpático e dinâmico'",
                     "'minhas expectativas foram atendidas parcialmente'",
                     "'testar uma pequena adaptação tecnológica nesta semana'"
                   ],
-                  "observar": "Se o episódio tem duração adequada e dá exemplos práticos, e se o formato de monólogo com público misto (educadores, coordenadores, estudantes de Pedagogia) é o mais adequado."
+                  "justificativa": "O template explica o estilo (informal, 'conversa entre colegas'), o público, o roteiro, a contribuição esperada e as aprendizagens e dificuldades da produção, com autocrítica. O áudio não foi ouvido."
                 },
                 {
                   "id": "C6",
+                  "observar": "Mostrar um teste real em que o Ludi gera um roteiro completo (objetivo, recurso digital, passo a passo). Perguntar se as instruções do Gem eram as do PDF e como resolveria as contradições. Pode subir a 1 se explicar bem.",
                   "sugestao": 0.5,
-                  "justificativa": "Demanda, público, descrição, instruções, fontes e limites estão explicados, mas só há um teste e o texto só informa o resultado da saudação e uma interrupção. Os ajustes são previstos, não feitos. As instruções contêm resíduos de outro agente e regras contraditórias.",
                   "evidencias": [
                     "'Nenhuma' ferramenta padrão; três fontes",
                     "'a saudação inicial e a apresentação da Ludi funcionaram perfeitamente'",
                     "'limitação operacional, o que interrompeu a geração da resposta pedagógica'",
                     "Instruções: 'ajudar a pessoa a entender o curso', 'canal oficial indicado no edital', 'Oscar:'"
                   ],
-                  "observar": "Mostrar um teste real em que o Ludi gera um roteiro completo (objetivo, recurso digital, passo a passo). Perguntar se as instruções do Gem eram as do PDF e como resolveria as contradições. Pode subir a 1 se explicar bem."
+                  "justificativa": "Demanda, público, descrição, instruções, fontes e limites estão explicados, mas só há um teste e o texto só informa o resultado da saudação e uma interrupção. Os ajustes são previstos, não feitos. As instruções contêm resíduos de outro agente e regras contraditórias."
                 },
                 {
                   "id": "C7",
+                  "observar": "Se reconhece que os resultados são potenciais e dos produtos e aprendizagens, sem impacto comprovado, e se aponta limites (podcast raso, Ludi pouco testado, P3 sem híbrido). Isso pode elevar a nota.",
                   "sugestao": 1,
-                  "justificativa": "A P6 articula as Ps, traz dificuldades, aprendizagens, quadro de competências, ferramentas e próximos passos concretos. Fica abaixo de 2 porque superestima resultados (sem aplicação), descreve a P3 com crianças e tablets em vez de formação de professores, analisa pouco os limites e a pesquisa se resume a DCNEI e BNCC.",
                   "evidencias": [
                     "'A aplicação e a experimentação das ferramentas digitalizaram e dinamizaram as propostas pedagógicas'",
                     "'planejo [...] aplicar efetivamente as atividades da oficina pedagógica [...] no início do próximo ano letivo'",
                     "P3 descrita com 'tablets, jogos educativos, desenhos digitais e contação de histórias'"
                   ],
-                  "observar": "Se reconhece que os resultados são potenciais e dos produtos e aprendizagens, sem impacto comprovado, e se aponta limites (podcast raso, Ludi pouco testado, P3 sem híbrido). Isso pode elevar a nota."
+                  "justificativa": "A P6 articula as Ps, traz dificuldades, aprendizagens, quadro de competências, ferramentas e próximos passos concretos. Fica abaixo de 2 porque superestima resultados (sem aplicação), descreve a P3 com crianças e tablets em vez de formação de professores, analisa pouco os limites e a pesquisa se resume a DCNEI e BNCC."
                 },
                 {
                   "id": "C8",
+                  "observar": "Se explica com autonomia, sem leitura, a relação entre desafio, público, oficina, podcast e Ludi, e se domina o funcionamento do Gem e a justificativa das escolhas, apesar do uso declarado de IA.",
                   "sugestao": null,
-                  "justificativa": "Critério só ao vivo.",
                   "evidencias": [
                     "Usa em P4 a expressão 'minhas expectativas foram atendidas parcialmente', sinal de autocrítica"
                   ],
-                  "observar": "Se explica com autonomia, sem leitura, a relação entre desafio, público, oficina, podcast e Ludi, e se domina o funcionamento do Gem e a justificativa das escolhas, apesar do uso declarado de IA."
+                  "justificativa": "Critério só ao vivo."
                 }
               ],
-              "pontos_fortes": [
+              "sintese": "O portfólio trata do uso intencional de recursos digitais para tornar as atividades dirigidas da Educação Infantil mais lúdicas e participativas. O percurso é coerente em tema e tom: a ideia de que a tecnologia 'soma' ao brincar e não o substitui aparece em P1, P2, P4, P5 e P6. A definição do desafio na P1 é clara e bem justificada. A proposta formativa preenche todos os campos do modelo, mas é toda presencial e pouco detalhada. O podcast tem autoavaliação honesta. O agente Ludi tem fragilidades sérias: instruções com restos de outro chatbot e testes pouco conclusivos. O relato (P6) articula as etapas, mas afirma resultados de 'aplicação' que não ocorreram e descreve a P3 de modo diferente do que ela é.",
+              "veredito": {
+                "frase": "Percurso coerente e bem situado no desafio, com pontos a esclarecer na banca: vídeo não localizado, P3 sem componente híbrido, Ludi com instruções herdadas de outro contexto e testes pouco evidentes, e P6 com resultados superestimados.",
+                "situacao": "adequado"
+              },
+              "estudante": {
+                "nome": "Susane Cardoso Amante",
+                "titulo_tcc": "Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas mais lúdicas e participativas para crianças de 4 a 5 anos na Educação Infantil",
+                "orientador_citado": "Rogério Gonçalves Bittencourt"
+              },
+              "perguntas": [
                 {
-                  "texto": "Desafio bem delimitado e justificado a partir da prática, com resultados esperados observáveis (rodas de conversa, perguntas, faz de conta, propostas semanais com registros).",
-                  "ps": [
-                    "P1"
-                  ]
-                },
-                {
-                  "texto": "Tese pedagógica consistente e repetida em todo o percurso: tecnologia como ponte, não substituta do brincar, com mediação do adulto.",
                   "ps": [
                     "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "porque": "Faz a ponte entre desafio, público e proposta formativa (C4, C8) e ajuda a esclarecer a mudança de público da P1 para a P3 e a P6.",
+                  "pergunta": "Sua oficina da P3 é para professores, mas o desafio fala de crianças de 4 a 5 anos. Como você imagina que o que acontece nos quatro encontros chega às crianças, e o que você observaria, de fato, para saber se as atividades ficaram mais lúdicas e participativas?",
+                  "prioridade": 1,
+                  "boa_resposta": "Explica a cadeia: oficina, professor planeja a atividade dirigida, aplica com a turma. Liga aos indicadores da P1 (rodas de conversa, perguntas, faz de conta) e distingue o que foi planejado do que ainda precisa ser aplicado."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "porque": "É a lacuna mais clara em relação ao que a coordenação define para a P3. Permite que ela demonstre domínio do conceito e evolução.",
+                  "pergunta": "A P3 deveria ser uma proposta com ensino híbrido, mas os quatro encontros são presenciais. Que parte da oficina poderia ser online ou assíncrona, e o que ganharia com isso?",
+                  "prioridade": 2,
+                  "boa_resposta": "Reconhece o limite, propõe momentos assíncronos (leitura, teste do Ludi, ouvir o podcast em um AVA ou Drive) e presenciais (vivência e planejamento), com tempo, papel de cada um e avaliação."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "porque": "O texto só descreve a saudação e uma interrupção. É preciso verificar se o agente cumpre a demanda declarada (C6).",
+                  "pergunta": "Mostre um teste em que o Ludi gerou um roteiro de atividade. Que pedido você fez, o que a resposta trouxe e o que você ajustaria no agente depois disso?",
+                  "prioridade": 3,
+                  "boa_resposta": "Apresenta pedido concreto (ex.: faixa etária, recurso disponível, duração), identifica se a resposta tinha objetivo, materiais, passo a passo e estratégia lúdica, aponta o que não funcionou e a instrução que mudaria."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "porque": "Indica base reaproveitada de outro agente e regras contraditórias (respostas curtas e sem listas versus tópicos), podendo comprometer a utilidade para a demanda declarada.",
+                  "pergunta": "Nas instruções do Ludi há trechos sobre 'entender o curso', 'edital' e um exemplo com 'Oscar'. De onde vieram essas instruções e que impacto teriam no uso real por uma professora?",
+                  "prioridade": 3,
+                  "boa_resposta": "Admite que adaptou um modelo de outro contexto, identifica as contradições, explica como as reescreveria (remover edital e curso, definir formato de roteiro) e como retestaria."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "porque": "A coordenação aceita resultados sobre produções e aprendizagens, mas a P6 sugere eficácia sem aplicação com crianças ou professores. Quer-se ver rigor sobre alcance e limites (C7).",
+                  "pergunta": "Na P6 você escreve que a aplicação e a experimentação mostraram-se eficientes. O que exatamente foi aplicado ou experimentado e o que, nas produções, ainda é hipótese?",
+                  "prioridade": 3,
+                  "boa_resposta": "Distingue resultados reais (produtos, aprendizagens, competências, testes do Gem) de potenciais (efeito nas crianças e professores), indica limites de cada recurso e o plano de validação no próximo ano."
+                },
+                {
+                  "ps": [
                     "P2",
+                    "P1"
+                  ],
+                  "porque": "O vídeo não foi localizado e a cena 5 do roteiro não separa duas ideias claras (C3).",
+                  "pergunta": "No vídeo da P2, quais eram as duas ideias de solução e como o roteiro foi pensado para comunicá-las? Onde está o vídeo?",
+                  "prioridade": 3,
+                  "boa_resposta": "Nomeia duas ideias (ex.: oficina para professores e agente/podcast, ou propostas A e B da P1), mostra trechos do vídeo ou imagens, explica a escolha de imagens e narração e o que aprendeu ao gravar."
+                },
+                {
+                  "ps": [
                     "P4",
                     "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Proposta formativa completa nos campos do modelo, com dinâmica em quatro momentos, papéis de participantes e professor, produto final (roteiro de atividade dirigida) e autoavaliação.",
-                  "ps": [
-                    "P3"
-                  ]
-                },
-                {
-                  "texto": "Podcast publicado no Spotify, com autocrítica honesta (expectativas 'atendidas parcialmente') e consciência da resistência dos educadores (tempo, medo de errar, excesso de telas).",
-                  "ps": [
-                    "P4"
-                  ]
-                },
-                {
-                  "texto": "Ludi tem demanda clara, persona acolhedora, limites explícitos (não substitui mediação) e cuidado com o excesso de telas. A análise reconhece que o agente teorizava demais e que a retomada das diretrizes era imprecisa.",
-                  "ps": [
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "Relato com próximos passos concretos e viáveis (aplicar a oficina, usar Padlet e Drive como repositório, divulgar podcast e Ludi), transparência no uso de IA e reconhecimento de novas ferramentas (Padlet, Gemini, Gem).",
-                  "ps": [
-                    "P6"
-                  ]
-                }
-              ],
-              "fragilidades": [
-                {
-                  "texto": "Vídeo da P2 não localizado e cena das 'duas ideias' vaga: não aparecem duas soluções distintas, e o roteiro mantém trechos do modelo (dicas, aviso 'IMPORTANTE').",
-                  "ps": [
-                    "P2"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "A proposta formativa é toda presencial, sem componente híbrido, apesar de a coordenação definir a P3 como plano de formação baseado em ensino híbrido. Avaliação sem critérios, conteúdos sem distribuição pelos encontros e metodologias (ex.: problemas, estudo de caso) não aparecem na dinâmica.",
-                  "ps": [
                     "P3"
                   ],
-                  "peso": "essencial"
+                  "porque": "Aproveita a autocrítica e conecta P4, P3 e P5, avaliando se ela vê os produtos como um sistema.",
+                  "pergunta": "Você avaliou o podcast como 'atendido parcialmente'. Se refizesse o episódio, que exemplo prático de atividade com crianças de 4 a 5 anos incluiria e como o Ludi ou a oficina poderiam ajudar a produzi-lo?",
+                  "prioridade": 3,
+                  "boa_resposta": "Descreve uma atividade concreta (ex.: história sonorizada com roda de conversa e faz de conta), liga com a mediação docente, cita o Ludi como apoio ao planejamento e a oficina como espaço de troca."
                 },
                 {
-                  "texto": "Instruções do Gem com resíduos de outro agente (curso, edital, empregabilidade, 'Oscar') e orientações contraditórias (respostas curtas e sem listas versus roteiro em tópicos). Isso pode comprometer a qualidade do agente na prática.",
                   "ps": [
-                    "P5"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Testes do Ludi pouco conclusivos: um teste, com resultado narrado só para a saudação e uma interrupção por limite de uso. Não há evidência textual de que o agente gera roteiro de atividade. As melhorias são previstas, não realizadas, e a descrição das falhas não casa com o teste relatado.",
-                  "ps": [
-                    "P5"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "A P6 declara resultados eficientes de 'aplicação e experimentação' e que os recursos 'suprem a demanda', embora a aplicação seja futura. Descreve ainda a P3 como atividade com crianças e tablets, e o resumo repete o excesso ('resultados evidenciam').",
-                  "ps": [
-                    "P6",
-                    "P3"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "Podcast curto, com poucos exemplos práticos de atividade e pouco aprofundamento (reconhecido pela autora). Monólogo para um público amplo e heterogêneo.",
-                  "ps": [
-                    "P4"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Pesquisa de base pouco explorada: apenas DCNEI e BNCC nas referências, embora cite 'textos acadêmicos trabalhados na disciplina' sem referenciá-los.",
-                  "ps": [
-                    "P6",
-                    "P5"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "Detalhes de forma: título da P6 sem '?'; título do Padlet diferente; seção 'Final' sem conteúdo informado; nome da escola difere entre P1 e P2; quadro de competências da P6 confuso; parágrafo repetido sobre as seis atividades.",
-                  "ps": [
-                    "P6",
                     "P1",
-                    "P2"
+                    "P3",
+                    "P5",
+                    "P6"
                   ],
-                  "peso": "menor"
+                  "porque": "A IA está declarada em todas as Ps. É útil saber se o conteúdo reflete autoria, contexto e juízo pedagógico (C8).",
+                  "pergunta": "Você usou ChatGPT e Gemini em várias etapas. Em que decisão do portfólio você discordou da IA ou a alterou por conhecer a sua turma?",
+                  "prioridade": 3,
+                  "boa_resposta": "Dá um exemplo específico (ex.: restringir o tempo de tela, mudar um recurso, simplificar linguagem) e explica o critério pedagógico, mostrando que é autora das escolhas."
                 }
               ],
               "contradicoes": [
                 {
-                  "texto": "Público: a P1 foca crianças de 4 a 5 anos e professores (proposta B). A P3, P4 e P5 se dirigem a adultos. A P6 define como público-alvo 'os alunos, os professores e a comunidade escolar', sem esclarecer quem é o público de cada produto.",
                   "ps": [
                     "P1",
                     "P3",
                     "P6"
-                  ]
+                  ],
+                  "texto": "Público: a P1 foca crianças de 4 a 5 anos e professores (proposta B). A P3, P4 e P5 se dirigem a adultos. A P6 define como público-alvo 'os alunos, os professores e a comunidade escolar', sem esclarecer quem é o público de cada produto."
                 },
                 {
-                  "texto": "A P6 descreve a oficina da P3 com 'tablets, jogos educativos, desenhos digitais e contação de histórias' e participação das crianças, mas a P3 é formação para 20 professores e auxiliares.",
                   "ps": [
                     "P3",
                     "P6"
-                  ]
+                  ],
+                  "texto": "A P6 descreve a oficina da P3 com 'tablets, jogos educativos, desenhos digitais e contação de histórias' e participação das crianças, mas a P3 é formação para 20 professores e auxiliares."
                 },
                 {
-                  "texto": "A P6 afirma que 'a aplicação e a experimentação [...] mostraram-se eficientes', mas nos próximos passos prevê aplicar a oficina no próximo ano letivo. A P5 só testou o agente de forma inicial.",
                   "ps": [
                     "P6",
                     "P3",
                     "P5"
-                  ]
+                  ],
+                  "texto": "A P6 afirma que 'a aplicação e a experimentação [...] mostraram-se eficientes', mas nos próximos passos prevê aplicar a oficina no próximo ano letivo. A P5 só testou o agente de forma inicial."
                 },
                 {
-                  "texto": "Na P5, a seção 6 reescreve o desafio ('utilizar recursos digitais para tornar as atividades [...] mais atrativas e significativas'), versão que a P6 descreve como a ideia inicial. O podcast também reformula a pergunta.",
                   "ps": [
                     "P5",
                     "P4",
                     "P6",
                     "P1"
-                  ]
+                  ],
+                  "texto": "Na P5, a seção 6 reescreve o desafio ('utilizar recursos digitais para tornar as atividades [...] mais atrativas e significativas'), versão que a P6 descreve como a ideia inicial. O podcast também reformula a pergunta."
                 },
                 {
-                  "texto": "Na P5, o teste descrito fala só da saudação e da interrupção, mas a análise afirma que o assistente deu 'explicações teóricas extensas' e retomou mal as diretrizes. As instruções mandam respostas curtas e sem listas, mas pedem tópicos (Objetivo, Recursos, Passo a Passo).",
                   "ps": [
                     "P5"
-                  ]
+                  ],
+                  "texto": "Na P5, o teste descrito fala só da saudação e da interrupção, mas a análise afirma que o assistente deu 'explicações teóricas extensas' e retomou mal as diretrizes. As instruções mandam respostas curtas e sem listas, mas pedem tópicos (Objetivo, Recursos, Passo a Passo)."
                 },
                 {
-                  "texto": "Fontes do Gem: o relato da P5 lista 3 (DCNEI, artigos, Proposta Pedagógica) e as instruções listam 2 (DCNEI e artigos), com origens descritas de forma diferente.",
                   "ps": [
                     "P5"
-                  ]
+                  ],
+                  "texto": "Fontes do Gem: o relato da P5 lista 3 (DCNEI, artigos, Proposta Pedagógica) e as instruções listam 2 (DCNEI e artigos), com origens descritas de forma diferente."
                 }
               ],
-              "perguntas": [
+              "fragilidades": [
                 {
-                  "pergunta": "Sua oficina da P3 é para professores, mas o desafio fala de crianças de 4 a 5 anos. Como você imagina que o que acontece nos quatro encontros chega às crianças, e o que você observaria, de fato, para saber se as atividades ficaram mais lúdicas e participativas?",
-                  "porque": "Faz a ponte entre desafio, público e proposta formativa (C4, C8) e ajuda a esclarecer a mudança de público da P1 para a P3 e a P6.",
-                  "boa_resposta": "Explica a cadeia: oficina, professor planeja a atividade dirigida, aplica com a turma. Liga aos indicadores da P1 (rodas de conversa, perguntas, faz de conta) e distingue o que foi planejado do que ainda precisa ser aplicado.",
                   "ps": [
-                    "P1",
-                    "P3",
-                    "P6"
+                    "P2"
                   ],
-                  "prioridade": 1
+                  "peso": "essencial",
+                  "texto": "Vídeo da P2 não localizado e cena das 'duas ideias' vaga: não aparecem duas soluções distintas, e o roteiro mantém trechos do modelo (dicas, aviso 'IMPORTANTE')."
                 },
                 {
-                  "pergunta": "A P3 deveria ser uma proposta com ensino híbrido, mas os quatro encontros são presenciais. Que parte da oficina poderia ser online ou assíncrona, e o que ganharia com isso?",
-                  "porque": "É a lacuna mais clara em relação ao que a coordenação define para a P3. Permite que ela demonstre domínio do conceito e evolução.",
-                  "boa_resposta": "Reconhece o limite, propõe momentos assíncronos (leitura, teste do Ludi, ouvir o podcast em um AVA ou Drive) e presenciais (vivência e planejamento), com tempo, papel de cada um e avaliação.",
                   "ps": [
                     "P3"
                   ],
-                  "prioridade": 2
+                  "peso": "essencial",
+                  "texto": "A proposta formativa é toda presencial, sem componente híbrido, apesar de a coordenação definir a P3 como plano de formação baseado em ensino híbrido. Avaliação sem critérios, conteúdos sem distribuição pelos encontros e metodologias (ex.: problemas, estudo de caso) não aparecem na dinâmica."
                 },
                 {
-                  "pergunta": "Mostre um teste em que o Ludi gerou um roteiro de atividade. Que pedido você fez, o que a resposta trouxe e o que você ajustaria no agente depois disso?",
-                  "porque": "O texto só descreve a saudação e uma interrupção. É preciso verificar se o agente cumpre a demanda declarada (C6).",
-                  "boa_resposta": "Apresenta pedido concreto (ex.: faixa etária, recurso disponível, duração), identifica se a resposta tinha objetivo, materiais, passo a passo e estratégia lúdica, aponta o que não funcionou e a instrução que mudaria.",
                   "ps": [
                     "P5"
                   ],
-                  "prioridade": 3
+                  "peso": "essencial",
+                  "texto": "Instruções do Gem com resíduos de outro agente (curso, edital, empregabilidade, 'Oscar') e orientações contraditórias (respostas curtas e sem listas versus roteiro em tópicos). Isso pode comprometer a qualidade do agente na prática."
                 },
                 {
-                  "pergunta": "Nas instruções do Ludi há trechos sobre 'entender o curso', 'edital' e um exemplo com 'Oscar'. De onde vieram essas instruções e que impacto teriam no uso real por uma professora?",
-                  "porque": "Indica base reaproveitada de outro agente e regras contraditórias (respostas curtas e sem listas versus tópicos), podendo comprometer a utilidade para a demanda declarada.",
-                  "boa_resposta": "Admite que adaptou um modelo de outro contexto, identifica as contradições, explica como as reescreveria (remover edital e curso, definir formato de roteiro) e como retestaria.",
                   "ps": [
                     "P5"
                   ],
-                  "prioridade": 3
+                  "peso": "essencial",
+                  "texto": "Testes do Ludi pouco conclusivos: um teste, com resultado narrado só para a saudação e uma interrupção por limite de uso. Não há evidência textual de que o agente gera roteiro de atividade. As melhorias são previstas, não realizadas, e a descrição das falhas não casa com o teste relatado."
                 },
                 {
-                  "pergunta": "Na P6 você escreve que a aplicação e a experimentação mostraram-se eficientes. O que exatamente foi aplicado ou experimentado e o que, nas produções, ainda é hipótese?",
-                  "porque": "A coordenação aceita resultados sobre produções e aprendizagens, mas a P6 sugere eficácia sem aplicação com crianças ou professores. Quer-se ver rigor sobre alcance e limites (C7).",
-                  "boa_resposta": "Distingue resultados reais (produtos, aprendizagens, competências, testes do Gem) de potenciais (efeito nas crianças e professores), indica limites de cada recurso e o plano de validação no próximo ano.",
                   "ps": [
-                    "P6"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "No vídeo da P2, quais eram as duas ideias de solução e como o roteiro foi pensado para comunicá-las? Onde está o vídeo?",
-                  "porque": "O vídeo não foi localizado e a cena 5 do roteiro não separa duas ideias claras (C3).",
-                  "boa_resposta": "Nomeia duas ideias (ex.: oficina para professores e agente/podcast, ou propostas A e B da P1), mostra trechos do vídeo ou imagens, explica a escolha de imagens e narração e o que aprendeu ao gravar.",
-                  "ps": [
-                    "P2",
-                    "P1"
-                  ],
-                  "prioridade": 3
-                },
-                {
-                  "pergunta": "Você avaliou o podcast como 'atendido parcialmente'. Se refizesse o episódio, que exemplo prático de atividade com crianças de 4 a 5 anos incluiria e como o Ludi ou a oficina poderiam ajudar a produzi-lo?",
-                  "porque": "Aproveita a autocrítica e conecta P4, P3 e P5, avaliando se ela vê os produtos como um sistema.",
-                  "boa_resposta": "Descreve uma atividade concreta (ex.: história sonorizada com roda de conversa e faz de conta), liga com a mediação docente, cita o Ludi como apoio ao planejamento e a oficina como espaço de troca.",
-                  "ps": [
-                    "P4",
-                    "P5",
+                    "P6",
                     "P3"
                   ],
-                  "prioridade": 3
+                  "peso": "essencial",
+                  "texto": "A P6 declara resultados eficientes de 'aplicação e experimentação' e que os recursos 'suprem a demanda', embora a aplicação seja futura. Descreve ainda a P3 como atividade com crianças e tablets, e o resumo repete o excesso ('resultados evidenciam')."
                 },
                 {
-                  "pergunta": "Você usou ChatGPT e Gemini em várias etapas. Em que decisão do portfólio você discordou da IA ou a alterou por conhecer a sua turma?",
-                  "porque": "A IA está declarada em todas as Ps. É útil saber se o conteúdo reflete autoria, contexto e juízo pedagógico (C8).",
-                  "boa_resposta": "Dá um exemplo específico (ex.: restringir o tempo de tela, mudar um recurso, simplificar linguagem) e explica o critério pedagógico, mostrando que é autora das escolhas.",
                   "ps": [
-                    "P1",
-                    "P3",
-                    "P5",
-                    "P6"
+                    "P4"
                   ],
-                  "prioridade": 3
+                  "peso": "menor",
+                  "texto": "Podcast curto, com poucos exemplos práticos de atividade e pouco aprofundamento (reconhecido pela autora). Monólogo para um público amplo e heterogêneo."
+                },
+                {
+                  "ps": [
+                    "P6",
+                    "P5"
+                  ],
+                  "peso": "menor",
+                  "texto": "Pesquisa de base pouco explorada: apenas DCNEI e BNCC nas referências, embora cite 'textos acadêmicos trabalhados na disciplina' sem referenciá-los."
+                },
+                {
+                  "ps": [
+                    "P6",
+                    "P1",
+                    "P2"
+                  ],
+                  "peso": "menor",
+                  "texto": "Detalhes de forma: título da P6 sem '?'; título do Padlet diferente; seção 'Final' sem conteúdo informado; nome da escola difere entre P1 e P2; quadro de competências da P6 confuso; parágrafo repetido sobre as seis atividades."
                 }
               ],
-              "fala": {
-                "reconhecimento": "Susane, parabéns pelo percurso: seu desafio nasceu de uma situação real da sua turma e você manteve, do começo ao fim, a ideia de que a tecnologia deve somar ao brincar e não substituí-lo. A oficina organizada em quatro momentos, o podcast TecnoInfância e a criação do Ludi mostram um portfólio coerente e uma boa evolução com as ferramentas, algumas novas para você.",
-                "ponto_essencial": "O ponto que me parece essencial é separar o que já foi feito do que ainda é hipótese. Seu relato fala em resultados da aplicação, mas a oficina e o uso do Ludi com colegas ainda estão no plano. Isso é perfeitamente aceitável, porque o curso avalia o planejamento e as produções, mas vale deixar claro. Chamo atenção também para os testes do Ludi, que ainda não mostram um roteiro de atividade completo.",
-                "pergunta": "Que teste você faria com o Ludi para que ele gere um roteiro para crianças de 4 a 5 anos, e o que você esperaria ver na resposta para dizer que ele está pronto para ser usado pelas suas colegas?",
-                "texto": "Susane, parabéns pelo percurso. Seu desafio nasceu de uma situação real da sua turma e você manteve, do começo ao fim, a ideia de que a tecnologia deve somar ao brincar e não substituí-lo. A oficina em quatro momentos, o podcast TecnoInfância e a criação do Ludi mostram um portfólio coerente e uma boa evolução com ferramentas que, em boa parte, eram novas para você. Gostei também da honestidade ao dizer que o podcast atendeu parcialmente suas expectativas. O ponto que considero essencial é separar o que já foi feito do que ainda é hipótese. No relato você fala em resultados da aplicação, mas a oficina e o uso do Ludi com as colegas ainda estão no plano. Isso é perfeitamente aceitável, porque o curso valoriza o planejamento e as produções, mas vale deixar isso claro. Chamo atenção também para os testes do Ludi, que ainda não mostram um roteiro de atividade completo. Minha pergunta é: que teste você faria com o Ludi para que ele gere um roteiro para crianças de 4 a 5 anos, e o que esperaria ver na resposta para dizer que ele está pronto para ser usado pelas suas colegas?"
-              },
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "evidencia": "Pergunta-desafio da P1 mantida em P2, P3, P4, P5 (seção 1) e P6. Há reformulações no roteiro do podcast e na seção 6 da P5 ('Como podemos utilizar recursos digitais para tornar as atividades da Educação Infantil mais atrativas e significativas?').",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "evidencia": "Público claro na P1. As Ps seguintes dirigem-se a professores (P3, P4, P5), sem explicar que as crianças são beneficiárias indiretas, e a P6 amplia para 'alunos, professores e comunidade escolar'.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "evidencia": "P2: roteiro legível, mas não há link nem arquivo do vídeo, apesar de a P6 dizer 'preparei uma apresentação em vídeo'. Pode estar na imagem não lida.",
+                  "resultado": "nao_verificavel"
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "evidencia": "P3 articula público, objetivo, conteúdos, metodologias, recursos, avaliação e dinâmica com papéis. Os 4 encontros são presenciais ('Sala de aula'), sem componente híbrido, e a avaliação não tem critérios.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "evidencia": "P4: link do Spotify presente e roteiro legível. O áudio não foi ouvido e não se sabe a duração nem se corresponde ao roteiro. O roteiro é curto e o próprio relato admite poucos exemplos práticos.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "evidencia": "P5: link do Gem e PDF das instruções presentes. As instruções contêm resíduos de outro contexto ('entender o curso', 'edital', 'índices de empregabilidade', 'Oscar') e a lista de fontes difere da do relato (2 fontes nas instruções, 3 no relato, incluindo 'Proposta Pedagógica').",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "evidencia": "P5: apenas um teste, com captura em imagem não lida. O texto só descreve que a saudação funcionou e que houve 'limitação operacional' que interrompeu a resposta pedagógica. Os ajustes citados (respostas teóricas extensas) não condizem com o teste descrito. Ajustes apenas previstos.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "evidencia": "P6 tem título, resumo de 151 palavras, palavras-chave (Educação Infantil; Recursos Digitais; Prática Pedagógica) e referências. O título não traz o '?' da pergunta. Não há abstract, e o título do Padlet difere ('Criação de Portfólios Educacionais com Padllet').",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "evidencia": "Declaração de IA em todas as Ps e na P6 (ChatGPT e Gemini), com descrição de uso e validação. A da P1 e a do podcast são breves.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "evidencia": "P6 traz dificuldades por P, competências, ferramentas e próximos passos concretos (aplicar a oficina, divulgar podcast e Ludi). Os resultados superestimam: 'A aplicação e a experimentação [...] mostrando-se eficientes' e 'recursos [...] supram a demanda', sem aplicação realizada. Limites das produções pouco analisados.",
+                  "resultado": "parcial"
+                }
+              ],
               "p6_biblioteca": {
                 "titulo": "Como podemos inovar as práticas pedagógicas para tornar as atividades dirigidas mais lúdicas e participativas para crianças de 4 a 5 anos na Educação Infantil",
-                "titulo_ok": true,
                 "resumo_ok": true,
-                "palavras_chave_ok": true,
-                "comentario": "Título, resumo (151 palavras) e três palavras-chave estão presentes e coerentes com o trabalho. Ajustes sugeridos antes do depósito: incluir o '?' no título, como na P1; revisar no resumo as frases 'os principais resultados evidenciam' e 'a tecnologia [...] qualifica a prática docente', que sugerem efeitos comprovados sem aplicação; considerar palavras-chave que descrevam as produções (ex.: ensino híbrido, podcast, inteligência artificial); confirmar com a coordenação se é exigido abstract. O título do Padlet ('Padllet') difere do título do trabalho, mas só o PDF da P6 vai para a Biblioteca."
+                "titulo_ok": true,
+                "comentario": "Título, resumo (151 palavras) e três palavras-chave estão presentes e coerentes com o trabalho. Ajustes sugeridos antes do depósito: incluir o '?' no título, como na P1; revisar no resumo as frases 'os principais resultados evidenciam' e 'a tecnologia [...] qualifica a prática docente', que sugerem efeitos comprovados sem aplicação; considerar palavras-chave que descrevam as produções (ex.: ensino híbrido, podcast, inteligência artificial); confirmar com a coordenação se é exigido abstract. O título do Padlet ('Padllet') difere do título do trabalho, mas só o PDF da P6 vai para a Biblioteca.",
+                "palavras_chave_ok": true
               },
-              "alertas_pre_banca": [
+              "pontos_fortes": [
                 {
-                  "texto": "P2: o vídeo não foi localizado (sem link ou arquivo), embora a P6 diga que foi produzido. Confirmar se está na imagem anexa ou em outro local, para que a banca possa avaliar a entrega.",
-                  "contatar": "orientador"
+                  "ps": [
+                    "P1"
+                  ],
+                  "texto": "Desafio bem delimitado e justificado a partir da prática, com resultados esperados observáveis (rodas de conversa, perguntas, faz de conta, propostas semanais com registros)."
                 },
                 {
-                  "texto": "P5: as instruções do Gem trazem trechos de outro agente (curso, edital, empregabilidade, exemplo com 'Oscar') e regras contraditórias. Vale saber se o orientador tem conhecimento e se o Gem publicado tem a mesma versão das instruções do PDF.",
-                  "contatar": "orientador"
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P4",
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Tese pedagógica consistente e repetida em todo o percurso: tecnologia como ponte, não substituta do brincar, com mediação do adulto."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "texto": "Proposta formativa completa nos campos do modelo, com dinâmica em quatro momentos, papéis de participantes e professor, produto final (roteiro de atividade dirigida) e autoavaliação."
+                },
+                {
+                  "ps": [
+                    "P4"
+                  ],
+                  "texto": "Podcast publicado no Spotify, com autocrítica honesta (expectativas 'atendidas parcialmente') e consciência da resistência dos educadores (tempo, medo de errar, excesso de telas)."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "texto": "Ludi tem demanda clara, persona acolhedora, limites explícitos (não substitui mediação) e cuidado com o excesso de telas. A análise reconhece que o agente teorizava demais e que a retomada das diretrizes era imprecisa."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "texto": "Relato com próximos passos concretos e viáveis (aplicar a oficina, usar Padlet e Drive como repositório, divulgar podcast e Ludi), transparência no uso de IA e reconhecimento de novas ferramentas (Padlet, Gemini, Gem)."
                 }
               ],
               "nao_verificado": [
@@ -17100,10 +17089,18 @@
                 "Gem Ludi publicado (versão real das instruções, fontes carregadas e comportamento em teste) e Google Docs das instruções",
                 "Seção 'Final' do Padlet e se há conteúdo ou apenas a P6",
                 "Referências acadêmicas citadas nos textos da disciplina, não listadas na P6"
+              ],
+              "alertas_pre_banca": [
+                {
+                  "texto": "P2: o vídeo não foi localizado (sem link ou arquivo), embora a P6 diga que foi produzido. Confirmar se está na imagem anexa ou em outro local, para que a banca possa avaliar a entrega.",
+                  "contatar": "orientador"
+                },
+                {
+                  "texto": "P5: as instruções do Gem trazem trechos de outro agente (curso, edital, empregabilidade, exemplo com 'Oscar') e regras contraditórias. Vale saber se o orientador tem conhecimento e se o Gem publicado tem a mesma versão das instruções do PDF.",
+                  "contatar": "orientador"
+                }
               ]
             },
-            "em": "2026-12-14T13:52:20.608Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "hashLeitura": "2636ecee66426bab"
           },
           "leitura": {
