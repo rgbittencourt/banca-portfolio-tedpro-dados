@@ -9257,6 +9257,7 @@
           },
           "ordem": 4,
           "aoVivo": {
+            "em": "2026-12-14T13:44:24.435Z",
             "notas": {
               "C1": 1,
               "C2": 1,
@@ -9268,9 +9269,8 @@
               "C8": 1
             },
             "anotacoes": "",
-            "perguntasFeitas": [],
             "concluida": true,
-            "em": "2026-12-14T13:44:24.435Z"
+            "perguntasFeitas": []
           },
           "status": null,
           "analise": {
@@ -10120,18 +10120,19 @@
           },
           "ordem": 5,
           "aoVivo": {
-            "em": "2026-12-10T18:58:30.633Z",
             "notas": {
               "C2": 1,
               "C3": 1,
               "C4": 2,
               "C5": 1,
               "C6": 1,
-              "C7": 2
+              "C7": 2,
+              "C8": 1
             },
             "anotacoes": "",
+            "perguntasFeitas": [],
             "concluida": false,
-            "perguntasFeitas": []
+            "em": "2026-12-14T13:44:52.837Z"
           },
           "status": null,
           "analise": {
