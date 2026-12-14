@@ -11041,6 +11041,7 @@
           },
           "ordem": 6,
           "aoVivo": {
+            "em": "2026-12-14T13:45:39.736Z",
             "notas": {
               "C1": 1,
               "C2": 0.5,
@@ -11052,9 +11053,8 @@
               "C8": 0
             },
             "anotacoes": "",
-            "perguntasFeitas": [],
             "concluida": true,
-            "em": "2026-12-14T13:45:39.736Z"
+            "perguntasFeitas": []
           },
           "status": null,
           "analise": {
@@ -14302,7 +14302,7 @@
           "id": "201d4927d2",
           "url": "https://padlet.com/sodeleve/descobrir-meu-desafio-9d78j3chiv0g3121",
           "nome": "",
-          "bloco": 2,
+          "bloco": 1,
           "fatos": {
             "ia": {
               "mencionaIA": true,
@@ -15975,6 +15975,36 @@
           "orientador": "",
           "erroLeitura": "",
           "nomeDigitado": false
+        },
+        {
+          "id": "06d7a945f2",
+          "nome": "",
+          "nomeDigitado": false,
+          "url": "https://padlet.com/luizo10/tecnologias-educacionais-digitais-para-o-engajamento-de-estu-s025x4aesbx95m5zki4x",
+          "orientador": "",
+          "tituloTcc": "",
+          "ordem": 6,
+          "bloco": 2,
+          "leitura": null,
+          "fatos": null,
+          "analise": null,
+          "aoVivo": null,
+          "criadoEm": "2026-12-14T13:47:31.339Z"
+        },
+        {
+          "id": "76c8db1614",
+          "nome": "",
+          "nomeDigitado": false,
+          "url": "https://padlet.com/susaneamante/criacao-de-portfolios-educacionais-com-padllet-s025ld1pssgskx7iazmg",
+          "orientador": "",
+          "tituloTcc": "",
+          "ordem": 7,
+          "bloco": 2,
+          "leitura": null,
+          "fatos": null,
+          "analise": null,
+          "aoVivo": null,
+          "criadoEm": "2026-12-14T13:47:31.339Z"
         }
       ]
     }
