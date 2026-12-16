@@ -201,7 +201,20 @@
             }
           },
           "ordem": 1,
-          "aoVivo": null,
+          "aoVivo": {
+            "notas": {
+              "C2": 1,
+              "C3": 0.5,
+              "C4": 2,
+              "C5": 0.5,
+              "C6": 0.5,
+              "C7": 1
+            },
+            "anotacoes": "",
+            "perguntasFeitas": [],
+            "concluida": false,
+            "em": "2026-12-16T21:06:51.191Z"
+          },
           "status": null,
           "analise": {
             "em": "2026-12-16T21:02:08.057Z",
