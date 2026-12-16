@@ -3732,7 +3732,20 @@
             }
           },
           "ordem": 5,
-          "aoVivo": null,
+          "aoVivo": {
+            "notas": {
+              "C2": 1,
+              "C3": 0.5,
+              "C4": 2,
+              "C5": 0.5,
+              "C6": 0.5,
+              "C7": 2
+            },
+            "anotacoes": "",
+            "perguntasFeitas": [],
+            "concluida": false,
+            "em": "2026-12-16T20:53:48.684Z"
+          },
           "status": null,
           "analise": {
             "em": "2026-12-09T00:27:26.366Z",
