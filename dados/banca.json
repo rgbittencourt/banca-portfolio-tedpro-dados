@@ -5532,13 +5532,13 @@
               "C3": 0.5,
               "C4": 2,
               "C5": 0.5,
-              "C6": 0.5,
+              "C6": 1,
               "C7": 1
             },
             "anotacoes": "",
             "perguntasFeitas": [],
             "concluida": false,
-            "em": "2026-12-16T20:55:12.481Z"
+            "em": "2026-12-16T20:55:14.384Z"
           },
           "status": null,
           "analise": {
