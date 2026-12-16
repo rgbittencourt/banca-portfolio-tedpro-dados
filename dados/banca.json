@@ -6242,18 +6242,23 @@
         },
         {
           "id": "05115fc7be",
-          "nome": "",
-          "nomeDigitado": false,
           "url": "https://padlet.com/igorandradenutri/tecnologias-educacionais-digitais-para-o-engajamento-nas-ati-8aia13y3vmrk73uq",
-          "orientador": "",
-          "tituloTcc": "",
-          "ordem": 8,
+          "nome": "",
           "bloco": 2,
-          "leitura": null,
           "fatos": null,
-          "analise": null,
+          "ordem": 8,
           "aoVivo": null,
-          "criadoEm": "2026-12-16T20:49:03.980Z"
+          "analise": null,
+          "leitura": null,
+          "criadoEm": "2026-12-16T20:49:03.980Z",
+          "tituloTcc": "",
+          "orientador": "",
+          "nomeDigitado": false,
+          "status": {
+            "etapa": "na fila",
+            "desde": "2026-12-16T20:49:07.883Z"
+          },
+          "erroProc": ""
         }
       ]
     },
