@@ -2867,441 +2867,434 @@
           },
           "ordem": 4,
           "aoVivo": null,
-          "status": {
-            "desde": "2026-12-16T20:49:24.690Z",
-            "etapa": "analisando o portfólio"
-          },
+          "status": null,
           "analise": {
+            "em": "2026-12-16T20:53:33.681Z",
+            "modelo": "Anthropic · claude-sonnet-5-5",
             "conteudo": {
-              "estudante": {
-                "nome": "Igor Andrade da Silva",
-                "titulo_tcc": "Tecnologias educacionais digitais para o engajamento nas atividades de Educação Alimentar e Nutricional dos anos finais do ensino fundamental em uma escola municipal de Laguna/SC",
-                "orientador_citado": "Douglas Paulesky Juliani"
-              },
-              "desafio": {
-                "pergunta": "Como podemos utilizar tecnologias educacionais digitais para aumentar o envolvimento nas atividades de Educação Alimentar e Nutricional dos alunos dos anos finais do ensino fundamental de uma escola municipal em Laguna, Santa Catarina?",
-                "publico": "Alunos do 6º ao 9º ano do ensino fundamental da rede municipal de Laguna/SC. Professores e equipe escolar aparecem como mediadores e beneficiários indiretos.",
-                "contexto": "Educação formal, em escola municipal de Laguna/SC. O autor é nutricionista da alimentação escolar e observa baixo interesse dos adolescentes em atividades de EAN apenas expositivas.",
-                "transformacao": "Passar de ações de EAN expositivas para ações dinâmicas, participativas e significativas, com mais interesse, participação e protagonismo dos alunos, e hábitos alimentares mais saudáveis.",
-                "solucoes": "P2 apresenta duas ideias: (1) jogos digitais e quizzes interativos; (2) vídeos curtos e conteúdos digitais produzidos pelos alunos. A P3 reúne as duas numa oficina de 6 horas (Kahoot/Quizizz, Canva, produção de vídeos e campanhas). Completam o conjunto o podcast Nutrivas e o Gem EAN - Nutrivas, que apoia professores e o nutricionista no planejamento."
-              },
-              "sintese": "O portfólio parte de um problema real, vivido pelo autor como nutricionista da alimentação escolar, e mantém a mesma pergunta-desafio de P1 a P6. A cadeia desafio, duas ideias de solução, oficina, podcast e agente é reconhecível. A P3 traz uma dinâmica com espaços, tempos e papéis, e a P6 é honesta ao reconhecer que a experimentação preliminar não atingiu o público-alvo e que os resultados ficaram abaixo do esperado. Os pontos mais fracos são a ausência de indicadores para o engajamento, a oficina quase toda presencial (sem componente híbrido evidente), o teste único do agente e o crescimento de escopo, de uma escola para 21 unidades. Há também inconsistências nas declarações de IA e a P6 não tem referências. A qualidade geral é boa e coerente, com autocrítica madura.",
-              "veredito": {
-                "situacao": "adequado",
-                "frase": "Percurso coerente e honesto, com boa P6; a fragilidade essencial é não definir como o engajamento será observado e a oficina não ser claramente híbrida."
-              },
               "fio": [
                 {
                   "p": "P1",
                   "entregou": "Documento com três desejos (A, B, C, muito parecidos), escolha do desafio, justificativa profissional e objetivo. A pergunta foi refinada após feedback do professor, que acrescentou tecnologias, escola e Laguna/SC.",
-                  "relacao_desafio": "Define a pergunta, o público (anos finais), o contexto (educação formal, escola municipal) e a relação com tecnologias (vídeos, jogos, aplicativos). A justificativa se apoia na observação do autor, sem dados.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Define a pergunta, o público (anos finais), o contexto (educação formal, escola municipal) e a relação com tecnologias (vídeos, jogos, aplicativos). A justificativa se apoia na observação do autor, sem dados."
                 },
                 {
                   "p": "P2",
                   "entregou": "Roteiro em 5 cenas (desafio, descoberta, contexto, público, duas ideias) e vídeo no YouTube. O post descreve o aprendizado (síntese, objetividade) e a dificuldade (tempo de fala x imagens).",
-                  "relacao_desafio": "Comunica o desafio e as duas ideias de solução (quiz/jogos e vídeos feitos pelos alunos), que reaparecem na P3. O vídeo não pôde ser visto.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Comunica o desafio e as duas ideias de solução (quiz/jogos e vídeos feitos pelos alunos), que reaparecem na P3. O vídeo não pôde ser visto."
                 },
                 {
                   "p": "P3",
                   "entregou": "Oficina de 6 h (três encontros de 2 h, 25 a 35 alunos), com objetivo, conteúdos, seis metodologias, recursos (Canva, Kahoot/Quizizz, YouTube), avaliação contínua e tabela de dinâmica com cinco atividades (1+1+1+2+1 h), espaços e papéis.",
-                  "relacao_desafio": "Operacionaliza as duas ideias da P2 para o público-alvo. Fragilidades: pouco componente online ou híbrido; Sala de Aula Invertida e ABP citadas, mas ausentes da tabela; avaliação centrada em aprendizagem e não em engajamento.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Operacionaliza as duas ideias da P2 para o público-alvo. Fragilidades: pouco componente online ou híbrido; Sala de Aula Invertida e ABP citadas, mas ausentes da tabela; avaliação centrada em aprendizagem e não em engajamento."
                 },
                 {
                   "p": "P4",
                   "entregou": "Podcast Nutrivas (Spotify), com roteiro de 5 min em 3 blocos, falado pelo próprio autor, produzido no Adobe Podcast. Cita Guia Alimentar, PNAE, quizzes e Canva.",
-                  "relacao_desafio": "Funciona como disparador motivacional da oficina, com linguagem voltada a adolescentes (jogos, feed). É quase um convite à oficina e traz pouco conteúdo nutricional em si. A declaração de IA está vazia.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Funciona como disparador motivacional da oficina, com linguagem voltada a adolescentes (jogos, feed). É quase um convite à oficina e traz pouco conteúdo nutricional em si. A declaração de IA está vazia."
                 },
                 {
                   "p": "P5",
                   "entregou": "Gem EAN - Nutrivas (link público), com descrição, instruções, 3 fontes (Guia Alimentar, P3, PNAE; a linha 4 está vazia), um teste sobre rótulos de ultraprocessados e análise de instabilidade e lentidão.",
-                  "relacao_desafio": "Apoia o planejamento de quizzes e roteiros por professores e pelo nutricionista, ou seja, atende o professor mais do que o aluno. Reconhece o limite da validação humana. Há apenas um teste, e a análise trata mais do problema técnico que da qualidade pedagógica e nutricional.",
-                  "coerencia": "parcial"
+                  "coerencia": "parcial",
+                  "relacao_desafio": "Apoia o planejamento de quizzes e roteiros por professores e pelo nutricionista, ou seja, atende o professor mais do que o aluno. Reconhece o limite da validação humana. Há apenas um teste, e a análise trata mais do problema técnico que da qualidade pedagógica e nutricional."
                 },
                 {
                   "p": "P6",
                   "entregou": "Relato de 11 páginas com título, resumo (221 palavras), 3 palavras-chave e narrativa por P. Traz quadro de competências, dificuldades, resultados preliminares, próximos passos (capacitação docente, piloto, Feira Municipal) e declaração detalhada de IA.",
-                  "relacao_desafio": "Integra bem as etapas e assume que a experimentação não alcançou o público-alvo (professores foram para o público infantil) e que houve imediatismo ao tentar atuar em 21 unidades. Faltam detalhes da experimentação e referências.",
-                  "coerencia": "forte"
+                  "coerencia": "forte",
+                  "relacao_desafio": "Integra bem as etapas e assume que a experimentação não alcançou o público-alvo (professores foram para o público infantil) e que houve imediatismo ao tentar atuar em 21 unidades. Faltam detalhes da experimentação e referências."
                 }
               ],
-              "verificacoes": [
-                {
-                  "id": "V1",
-                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
-                  "resultado": "sim",
-                  "evidencia": "Pergunta-desafio mantida igual em P1 (versão refinada), P2, P3, P4, P5 e P6."
-                },
-                {
-                  "id": "V2",
-                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
-                  "resultado": "parcial",
-                  "evidencia": "Público (6º ao 9º ano) é consistente em P1 a P4 e P6. Na P5 o usuário direto do Gem é o professor/nutricionista, mas a descrição fala em 'docentes e estudantes'."
-                },
-                {
-                  "id": "V3",
-                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
-                  "resultado": "parcial",
-                  "evidencia": "O desafio e a P3 falam de 'uma escola municipal', e a P6 cita tentativa com 21 unidades escolares e uma Feira Municipal. O escopo cresceu sem ser explicado."
-                },
-                {
-                  "id": "V4",
-                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
-                  "resultado": "sim",
-                  "evidencia": "As duas ideias da P2 (quizzes/jogos e vídeos feitos pelos alunos) aparecem na P3 (Kahoot/Quizizz e Canva, vídeos, cartazes e campanhas) e no podcast."
-                },
-                {
-                  "id": "V5",
-                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
-                  "resultado": "sim",
-                  "evidencia": "A P3 articula público, objetivo, conteúdos, metodologias, recursos e avaliação. A tabela soma 6 h (1+1+1+2+1), mas não mapeia os 'três encontros de 2 h'."
-                },
-                {
-                  "id": "V6",
-                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
-                  "resultado": "parcial",
-                  "evidencia": "A orientação pede plano baseado em ensino híbrido. A P3 lista Sala de Aula Invertida, mas a dinâmica é presencial (sala e laboratório), sem etapa online ou assíncrona."
-                },
-                {
-                  "id": "V7",
-                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
-                  "resultado": "sim",
-                  "evidencia": "O podcast é coerente com a P3 e o público: linguagem de adolescentes e menção às oficinas. Duração real do áudio e adequação ao limite de 5 min não puderam ser verificadas."
-                },
-                {
-                  "id": "V8",
-                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
-                  "resultado": "parcial",
-                  "evidencia": "O link do Gem existe e há capturas de tela do Teste 1, mas as imagens e o Gem não foram lidos. Apenas um teste é descrito, com foco na falha técnica inicial."
-                },
-                {
-                  "id": "V9",
-                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
-                  "resultado": "parcial",
-                  "evidencia": "A P6 tem título correto, resumo (221 palavras) e 3 palavras-chave pertinentes. Não tem abstract nem referências, apesar de citar Guia Alimentar, PNAE, metodologias ativas e gamificação. A checagem automática capturou 'Nome completo' como título, o que sugere conferir o cabeçalho."
-                },
-                {
-                  "id": "V10",
-                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
-                  "resultado": "parcial",
-                  "evidencia": "Todas as Ps declaram IA. A P4 marca 'Sim' sem descrever. A P2 declara Gemini, enquanto a P6 diz que a P2 usou Copilot e ChatGPT. A P6 tem declaração bem detalhada."
-                }
-              ],
+              "fala": {
+                "texto": "Igor, parabéns pelo percurso. Gostei de ver que seu desafio nasce da sua prática como nutricionista da alimentação escolar e que a pergunta se mantém firme do começo ao fim. As duas ideias do vídeo, quizzes e vídeos feitos pelos alunos, voltam de forma clara na oficina de seis horas, e a tabela com espaços, tempos e papéis ajudou muito a entender a dinâmica. Também valorizo a sua P6, que reconhece com maturidade o imediatismo, as dificuldades com as 21 unidades e os limites do agente de IA, e aponta próximos passos realistas, como a capacitação dos educadores e o piloto. Um ponto que me parece essencial: o desafio fala em aumentar o envolvimento dos alunos, mas a avaliação da oficina está mais voltada para a aprendizagem, com quizzes e questionários. Ainda não ficou claro como você perceberia a mudança no engajamento, nem onde entra o componente híbrido que as metodologias listadas sugerem. Então fica a minha pergunta: na aplicação piloto, o que você observaria para dizer que o engajamento dos estudantes de fato aumentou?",
+                "pergunta": "Na aplicação piloto, o que você observaria para dizer que o engajamento dos alunos aumentou?",
+                "reconhecimento": "Reconheço a coerência de ter partido do trabalho real como nutricionista da alimentação escolar e a honestidade da P6 ao assumir o imediatismo e os resultados abaixo do esperado.",
+                "ponto_essencial": "O desafio fala em aumentar o envolvimento, mas a avaliação da oficina mede aprendizagem. Faltam indicadores de engajamento e uma etapa híbrida que dê sentido às metodologias listadas."
+              },
+              "desafio": {
+                "publico": "Alunos do 6º ao 9º ano do ensino fundamental da rede municipal de Laguna/SC. Professores e equipe escolar aparecem como mediadores e beneficiários indiretos.",
+                "contexto": "Educação formal, em escola municipal de Laguna/SC. O autor é nutricionista da alimentação escolar e observa baixo interesse dos adolescentes em atividades de EAN apenas expositivas.",
+                "pergunta": "Como podemos utilizar tecnologias educacionais digitais para aumentar o envolvimento nas atividades de Educação Alimentar e Nutricional dos alunos dos anos finais do ensino fundamental de uma escola municipal em Laguna, Santa Catarina?",
+                "solucoes": "P2 apresenta duas ideias: (1) jogos digitais e quizzes interativos; (2) vídeos curtos e conteúdos digitais produzidos pelos alunos. A P3 reúne as duas numa oficina de 6 horas (Kahoot/Quizizz, Canva, produção de vídeos e campanhas). Completam o conjunto o podcast Nutrivas e o Gem EAN - Nutrivas, que apoia professores e o nutricionista no planejamento.",
+                "transformacao": "Passar de ações de EAN expositivas para ações dinâmicas, participativas e significativas, com mais interesse, participação e protagonismo dos alunos, e hábitos alimentares mais saudáveis."
+              },
               "rubrica": [
                 {
                   "id": "C1",
+                  "observar": "Se cumpre os 10 minutos e se equilibra as seis entregas, sem gastar o tempo em P1 e P2. Se usa o Padlet para situar as etapas e mostra trechos (roteiro, tabela da P3, captura do Gem) sem reproduzir vídeo ou áudio inteiro.",
                   "sugestao": null,
-                  "justificativa": "Critério avaliado só ao vivo.",
                   "evidencias": [
                     "Há 6 Ps mais a seção 'Resultado e continuidade' para cobrir em 10 minutos."
                   ],
-                  "observar": "Se cumpre os 10 minutos e se equilibra as seis entregas, sem gastar o tempo em P1 e P2. Se usa o Padlet para situar as etapas e mostra trechos (roteiro, tabela da P3, captura do Gem) sem reproduzir vídeo ou áudio inteiro."
+                  "justificativa": "Critério avaliado só ao vivo."
                 },
                 {
                   "id": "C2",
+                  "observar": "Se consegue explicar o que entende por 'envolvimento' e como o percebe hoje na escola.",
                   "sugestao": 1,
-                  "justificativa": "Há pergunta-desafio, público, contexto, justificativa profissional e relação com tecnologias digitais. A transformação pretendida é clara. A justificativa se apoia em observação, sem dados.",
                   "evidencias": [
                     "Pergunta com 'Como podemos utilizar tecnologias educacionais digitais...'",
                     "'Sou nutricionista atuando na alimentação escolar... menor interesse nessas atividades'",
                     "'Pretendo aumentar o interesse e a participação dos alunos dos anos finais'"
                   ],
-                  "observar": "Se consegue explicar o que entende por 'envolvimento' e como o percebe hoje na escola."
+                  "justificativa": "Há pergunta-desafio, público, contexto, justificativa profissional e relação com tecnologias digitais. A transformação pretendida é clara. A justificativa se apoia em observação, sem dados."
                 },
                 {
                   "id": "C3",
+                  "observar": "Se explica escolhas concretas (imagens, ordem, o que cortou) e se o vídeo corresponde ao roteiro e ao tempo previsto.",
                   "sugestao": 1,
-                  "justificativa": "O roteiro cobre desafio, descoberta, contexto, público e duas ideias, e o post registra aprendizagem e dificuldade. O vídeo não foi visto.",
                   "evidencias": [
                     "Cenas 1 a 5: O desafio, Como descobri?, Contexto, Público, Duas ideias",
                     "'O principal aprendizado... síntese e objetividade'; 'dificuldade... tempo de fala e escolha de imagens'"
                   ],
-                  "observar": "Se explica escolhas concretas (imagens, ordem, o que cortou) e se o vídeo corresponde ao roteiro e ao tempo previsto."
+                  "justificativa": "O roteiro cobre desafio, descoberta, contexto, público e duas ideias, e o post registra aprendizagem e dificuldade. O vídeo não foi visto."
                 },
                 {
                   "id": "C4",
+                  "observar": "Se o aluno demonstra a lógica das três etapas (diagnóstico, jogo, produção), onde está o híbrido ou a sala invertida e como mede o engajamento. Se não mostrar, pode cair para 1.",
                   "sugestao": 2,
-                  "justificativa": "Proposta coerente com o desafio, articulando público, objetivo, conteúdos, metodologias, tecnologias e avaliação, com tabela de espaços, tempos e papéis de alunos e professor. Ressalvas: pouca marca híbrida, seis metodologias em lista, objetivo pouco mensurável e avaliação voltada à aprendizagem, não ao engajamento.",
                   "evidencias": [
                     "'Oficina... 6 horas, distribuídas em três encontros de 2 horas'",
                     "Tabela: sala, laboratório, 1 h/1 h/1 h/2 h/1 h, papéis do aluno e do professor",
                     "Avaliação: quizzes, produção de vídeos, autoavaliação, questionário diagnóstico inicial e final"
                   ],
-                  "observar": "Se o aluno demonstra a lógica das três etapas (diagnóstico, jogo, produção), onde está o híbrido ou a sala invertida e como mede o engajamento. Se não mostrar, pode cair para 1."
+                  "justificativa": "Proposta coerente com o desafio, articulando público, objetivo, conteúdos, metodologias, tecnologias e avaliação, com tabela de espaços, tempos e papéis de alunos e professor. Ressalvas: pouca marca híbrida, seis metodologias em lista, objetivo pouco mensurável e avaliação voltada à aprendizagem, não ao engajamento."
                 },
                 {
                   "id": "C5",
+                  "observar": "Se o episódio dialoga mesmo com adolescentes ou soa como convite à oficina, e quanto dura de fato. Se explica como o podcast entra no início da P3.",
                   "sugestao": 1,
-                  "justificativa": "Estilo e conteúdo adequados ao público, roteiro por blocos com tempos, relato de produção com aprendizagem e dificuldades, e contribuição esperada explícita. O áudio não foi ouvido.",
                   "evidencias": [
                     "'Podcast narrativo de conscientização e mentoria... 3 blocos... máximo 5 minutos'",
                     "'ritmo ágil... metáforas... jogos, redes sociais e mídias'",
                     "Dificuldade: ritmo da locução e edição; solução: ensaios de cronometragem"
                   ],
-                  "observar": "Se o episódio dialoga mesmo com adolescentes ou soa como convite à oficina, e quanto dura de fato. Se explica como o podcast entra no início da P3."
+                  "justificativa": "Estilo e conteúdo adequados ao público, roteiro por blocos com tempos, relato de produção com aprendizagem e dificuldades, e contribuição esperada explícita. O áudio não foi ouvido."
                 },
                 {
                   "id": "C6",
+                  "observar": "Se mostra uma resposta real do Gem (pergunta, gabarito, conformidade com o Guia), quantos testes fez, como checou a precisão nutricional e que ajuste faria nas instruções.",
                   "sugestao": 1,
-                  "justificativa": "Demanda, público, instruções, fontes, ajustes e limites estão claros. A testagem é a parte mais curta: um teste, com análise concentrada na instabilidade técnica. Pode cair para 0,5 se não ampliar a síntese dos testes ao vivo.",
                   "evidencias": [
                     "'Mentor Digital'... quizzes... rótulos de ultraprocessados",
                     "Instruções: Papel, Tarefas, Público, Limites, Tom",
                     "Fontes: Guia Alimentar, P3, PNAE (linha 4 vazia)",
                     "'necessidade de mediação humana para validar'"
                   ],
-                  "observar": "Se mostra uma resposta real do Gem (pergunta, gabarito, conformidade com o Guia), quantos testes fez, como checou a precisão nutricional e que ajuste faria nas instruções."
+                  "justificativa": "Demanda, público, instruções, fontes, ajustes e limites estão claros. A testagem é a parte mais curta: um teste, com análise concentrada na instabilidade técnica. Pode cair para 0,5 se não ampliar a síntese dos testes ao vivo."
                 },
                 {
                   "id": "C7",
+                  "observar": "Se detalha o que a experimentação preliminar foi, o que se aprendeu e como a aprendizagem altera a P3. Se sustenta os resultados sem comprovação de impacto, o que a coordenação não exige.",
                   "sugestao": 2,
-                  "justificativa": "Reflexão consistente, que articula as etapas, as pesquisas e escolhas, as dificuldades, as competências (com autoavaliação crítica de C4) e os limites. A seção final assume o fracasso relativo da experimentação e indica próximos passos concretos.",
                   "evidencias": [
                     "'minha postura imediatista e a intenção de trabalhar simultaneamente com as 21 unidades escolares'",
                     "'a tecnologia passou a ser compreendida... como recurso de mediação pedagógica'",
                     "'C4... ainda necessita de aprofundamento'",
                     "Próximos passos: capacitação, piloto, Feira Municipal"
                   ],
-                  "observar": "Se detalha o que a experimentação preliminar foi, o que se aprendeu e como a aprendizagem altera a P3. Se sustenta os resultados sem comprovação de impacto, o que a coordenação não exige."
+                  "justificativa": "Reflexão consistente, que articula as etapas, as pesquisas e escolhas, as dificuldades, as competências (com autoavaliação crítica de C4) e os limites. A seção final assume o fracasso relativo da experimentação e indica próximos passos concretos."
                 },
                 {
                   "id": "C8",
+                  "observar": "Se justifica escolhas (por que podcast, por que Gem para professores, por que oficina de 6 h) e liga os recursos ao desafio sem ler os textos. Se responde com segurança sobre a experimentação preliminar.",
                   "sugestao": null,
-                  "justificativa": "Critério avaliado só ao vivo.",
                   "evidencias": [
                     "Há risco de inconsistências entre público e escopo (uma escola x 21 unidades) e entre professores e alunos como usuários do agente."
                   ],
-                  "observar": "Se justifica escolhas (por que podcast, por que Gem para professores, por que oficina de 6 h) e liga os recursos ao desafio sem ler os textos. Se responde com segurança sobre a experimentação preliminar."
+                  "justificativa": "Critério avaliado só ao vivo."
                 }
               ],
-              "pontos_fortes": [
-                {
-                  "texto": "Desafio ancorado na prática profissional real, com pergunta refinada e mantida até o fim.",
-                  "ps": [
-                    "P1",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Duas ideias de solução da P2 reaparecem na P3 como oficina, com tabela de espaços, tempos e papéis.",
-                  "ps": [
-                    "P2",
-                    "P3"
-                  ]
-                },
-                {
-                  "texto": "P6 honesta e autocrítica: assume imediatismo, resultados abaixo do esperado, limites de C4 e propõe próximos passos concretos (capacitação, piloto, Feira Municipal).",
-                  "ps": [
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Uso crítico da IA: reconhece limites do Gem (precisão, tempo de resposta, validação humana) e tem declaração de IA detalhada na P6.",
-                  "ps": [
-                    "P5",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "Podcast com roteiro por blocos e tempos, linguagem pensada para adolescentes e relato de dificuldades e soluções (ensaios de cronometragem).",
-                  "ps": [
-                    "P4"
-                  ]
-                }
-              ],
-              "fragilidades": [
-                {
-                  "texto": "O 'engajamento' não é definido nem tem indicadores. A avaliação da P3 mede aprendizagem (quizzes, questionários) e não a mudança de participação, que é o centro do desafio.",
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P6"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "A proposta não é claramente híbrida. A dinâmica é toda presencial; Sala de Aula Invertida e ABP são citadas, mas não aparecem na tabela. As seis metodologias listadas parecem dispersas.",
-                  "ps": [
-                    "P3"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "A experimentação preliminar descrita na P6 e no Padlet é pouco detalhada (o que foi feito, com quem, devolutivas). O escopo cresce de uma escola para 21 unidades sem explicação, e a pesquisa de base não tem referências na P6.",
-                  "ps": [
-                    "P1",
-                    "P6"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "O Gem tem poucos testes (um) e a análise trata mais de falha técnica que da qualidade pedagógica e nutricional das respostas. O usuário principal é o professor, mas a descrição fala em estudantes. A fonte 4 está vazia e a afirmação 'evitando alucinações' é otimista.",
-                  "ps": [
-                    "P5"
-                  ],
-                  "peso": "essencial"
-                },
-                {
-                  "texto": "O podcast é, em grande parte, convite à oficina e pouco conteúdo. A avaliação 'atendeu totalmente às expectativas' não tem critério. O nome Nutrivas é igual ao do Gem, o que pode gerar confusão.",
-                  "ps": [
-                    "P4",
-                    "P5"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "A declaração de IA da P4 está sem descrição. A P2 declara Gemini, enquanto a P6 atribui a P2 a Copilot e ChatGPT. Os desejos A, B e C da P1 são muito semelhantes.",
-                  "ps": [
-                    "P1",
-                    "P2",
-                    "P4",
-                    "P6"
-                  ],
-                  "peso": "menor"
-                },
-                {
-                  "texto": "A P6 não tem referências e a checagem automática não leu o título no cabeçalho esperado; vale conferir o cabeçalho antes do depósito.",
-                  "ps": [
-                    "P6"
-                  ],
-                  "peso": "menor"
-                }
-              ],
-              "contradicoes": [
-                {
-                  "texto": "O desafio e a P3 falam de 'uma escola municipal', mas a P6 relata tentativa com 21 unidades escolares e propõe Feira Municipal.",
-                  "ps": [
-                    "P1",
-                    "P3",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "A P5 define o Gem para professores e nutricionista, mas a descrição o apresenta como assistente para 'docentes e estudantes'. O público do desafio são os estudantes.",
-                  "ps": [
-                    "P5"
-                  ]
-                },
-                {
-                  "texto": "A P2 declara uso do Gemini no roteiro. A P6 afirma que, na P2, usou Copilot e ChatGPT (e P1 e P3 listam Copilot e Gemini).",
-                  "ps": [
-                    "P2",
-                    "P6"
-                  ]
-                },
-                {
-                  "texto": "A P3 e o post descrevem análise de rótulos como atividade, mas a tabela de dinâmica não traz atividade explícita de rótulos (apenas 'situações do cotidiano').",
-                  "ps": [
-                    "P3"
-                  ]
-                },
-                {
-                  "texto": "A P3 fala em 'três encontros de 2 horas', mas a tabela tem cinco atividades de 1 h, 1 h, 1 h, 2 h e 1 h, que não fecham em três blocos de 2 h.",
-                  "ps": [
-                    "P3"
-                  ]
-                }
-              ],
+              "sintese": "O portfólio parte de um problema real, vivido pelo autor como nutricionista da alimentação escolar, e mantém a mesma pergunta-desafio de P1 a P6. A cadeia desafio, duas ideias de solução, oficina, podcast e agente é reconhecível. A P3 traz uma dinâmica com espaços, tempos e papéis, e a P6 é honesta ao reconhecer que a experimentação preliminar não atingiu o público-alvo e que os resultados ficaram abaixo do esperado. Os pontos mais fracos são a ausência de indicadores para o engajamento, a oficina quase toda presencial (sem componente híbrido evidente), o teste único do agente e o crescimento de escopo, de uma escola para 21 unidades. Há também inconsistências nas declarações de IA e a P6 não tem referências. A qualidade geral é boa e coerente, com autocrítica madura.",
+              "veredito": {
+                "frase": "Percurso coerente e honesto, com boa P6; a fragilidade essencial é não definir como o engajamento será observado e a oficina não ser claramente híbrida.",
+                "situacao": "adequado"
+              },
+              "estudante": {
+                "nome": "Igor Andrade da Silva",
+                "titulo_tcc": "Tecnologias educacionais digitais para o engajamento nas atividades de Educação Alimentar e Nutricional dos anos finais do ensino fundamental em uma escola municipal de Laguna/SC",
+                "orientador_citado": "Douglas Paulesky Juliani"
+              },
               "perguntas": [
                 {
-                  "pergunta": "Como você vai saber, na aplicação piloto, que o engajamento dos alunos aumentou? Que sinais observaria e em que momentos da oficina?",
-                  "porque": "O desafio gira em torno de 'envolvimento', mas a P3 avalia aprendizagem (quizzes, questionários). Sem indicadores, a coerência com o desafio fica incompleta.",
-                  "boa_resposta": "Define engajamento (participação, permanência, produção, autonomia), propõe indicadores simples (frequência de intervenções, entrega dos produtos, autoavaliação, observação docente) e compara com atividades expositivas anteriores.",
                   "ps": [
                     "P1",
                     "P3"
                   ],
-                  "prioridade": 1
+                  "porque": "O desafio gira em torno de 'envolvimento', mas a P3 avalia aprendizagem (quizzes, questionários). Sem indicadores, a coerência com o desafio fica incompleta.",
+                  "pergunta": "Como você vai saber, na aplicação piloto, que o engajamento dos alunos aumentou? Que sinais observaria e em que momentos da oficina?",
+                  "prioridade": 1,
+                  "boa_resposta": "Define engajamento (participação, permanência, produção, autonomia), propõe indicadores simples (frequência de intervenções, entrega dos produtos, autoavaliação, observação docente) e compara com atividades expositivas anteriores."
                 },
                 {
-                  "pergunta": "A P6 diz que a experimentação preliminar não correspondeu às expectativas. O que foi aplicado, com quem, e o que mudaria na P3 e nos demais recursos a partir disso?",
-                  "porque": "É a evidência mais concreta do percurso, mas está pouco descrita. A resposta mostra como a reflexão alimenta o planejamento.",
-                  "boa_resposta": "Descreve a atividade e o público alcançado, as devolutivas dos educadores e ajustes específicos (menos unidades, formação docente antes, tempo da oficina, temas), ligados aos recursos produzidos.",
                   "ps": [
                     "P6",
                     "P3"
                   ],
-                  "prioridade": 2
+                  "porque": "É a evidência mais concreta do percurso, mas está pouco descrita. A resposta mostra como a reflexão alimenta o planejamento.",
+                  "pergunta": "A P6 diz que a experimentação preliminar não correspondeu às expectativas. O que foi aplicado, com quem, e o que mudaria na P3 e nos demais recursos a partir disso?",
+                  "prioridade": 2,
+                  "boa_resposta": "Descreve a atividade e o público alcançado, as devolutivas dos educadores e ajustes específicos (menos unidades, formação docente antes, tempo da oficina, temas), ligados aos recursos produzidos."
                 },
                 {
-                  "pergunta": "Como a P3 se relaciona com o ensino híbrido? Que parte pode ocorrer fora da sala, de forma online ou assíncrona, e onde entram a Sala de Aula Invertida e o podcast?",
-                  "porque": "A coordenação define a P3 como plano baseado em ensino híbrido, mas a tabela é toda presencial e lista seis metodologias sem mostrar onde atuam.",
-                  "boa_resposta": "Indica atividades antes ou depois dos encontros (podcast e vídeo como pré-aula, produção em casa, feedback online), explica a escolha das metodologias principais e admite ajustes realistas.",
                   "ps": [
                     "P3",
                     "P4"
                   ],
-                  "prioridade": 3
+                  "porque": "A coordenação define a P3 como plano baseado em ensino híbrido, mas a tabela é toda presencial e lista seis metodologias sem mostrar onde atuam.",
+                  "pergunta": "Como a P3 se relaciona com o ensino híbrido? Que parte pode ocorrer fora da sala, de forma online ou assíncrona, e onde entram a Sala de Aula Invertida e o podcast?",
+                  "prioridade": 3,
+                  "boa_resposta": "Indica atividades antes ou depois dos encontros (podcast e vídeo como pré-aula, produção em casa, feedback online), explica a escolha das metodologias principais e admite ajustes realistas."
                 },
                 {
-                  "pergunta": "Quantos testes você fez com o Gem e como conferiu que as perguntas e gabaritos seguiam o Guia Alimentar? Que instrução você mudaria primeiro?",
-                  "porque": "O relato descreve um teste e a falha técnica, mas pouco da qualidade nutricional e pedagógica, que é o risco central de um agente em saúde.",
-                  "boa_resposta": "Cita casos testados (rótulos, campanhas, analogias), erros ou imprecisões encontrados, como validou (Guia, PNAE) e um ajuste de instrução concreto, como limitar o tempo de resposta ou exigir fonte.",
                   "ps": [
                     "P5"
                   ],
-                  "prioridade": 3
+                  "porque": "O relato descreve um teste e a falha técnica, mas pouco da qualidade nutricional e pedagógica, que é o risco central de um agente em saúde.",
+                  "pergunta": "Quantos testes você fez com o Gem e como conferiu que as perguntas e gabaritos seguiam o Guia Alimentar? Que instrução você mudaria primeiro?",
+                  "prioridade": 3,
+                  "boa_resposta": "Cita casos testados (rótulos, campanhas, analogias), erros ou imprecisões encontrados, como validou (Guia, PNAE) e um ajuste de instrução concreto, como limitar o tempo de resposta ou exigir fonte."
                 },
                 {
-                  "pergunta": "O Gem atende professores e o nutricionista, e a P6 aponta que faltou formação docente. Como o agente e o podcast entram numa estratégia de formação dos educadores antes de chegar aos alunos?",
-                  "porque": "A principal lição da P6 (capacitar os educadores) conecta-se ao público real do Gem, mas isso não está desenvolvido nas produções.",
-                  "boa_resposta": "Descreve um uso do Gem em encontro com professores, o que eles precisariam aprender e como o piloto com anos finais seria preparado, mantendo foco no desafio.",
                   "ps": [
                     "P5",
                     "P6"
                   ],
-                  "prioridade": 3
+                  "porque": "A principal lição da P6 (capacitar os educadores) conecta-se ao público real do Gem, mas isso não está desenvolvido nas produções.",
+                  "pergunta": "O Gem atende professores e o nutricionista, e a P6 aponta que faltou formação docente. Como o agente e o podcast entram numa estratégia de formação dos educadores antes de chegar aos alunos?",
+                  "prioridade": 3,
+                  "boa_resposta": "Descreve um uso do Gem em encontro com professores, o que eles precisariam aprender e como o piloto com anos finais seria preparado, mantendo foco no desafio."
                 },
                 {
-                  "pergunta": "O podcast Nutrivas fala do uso de tecnologia nas oficinas. Em que momento da P3 ele seria ouvido, o que os alunos fariam depois e como você testaria se ele funciona com adolescentes?",
-                  "porque": "O podcast é, em boa parte, promocional. É preciso ver o uso pedagógico real e a adequação ao público.",
-                  "boa_resposta": "Situa o episódio na abertura (primeira hora), propõe uma pergunta disparadora ou debate pós-escuta e indica como coletaria reação dos alunos (enquete, quiz inicial).",
                   "ps": [
                     "P4",
                     "P3"
                   ],
-                  "prioridade": 3
+                  "porque": "O podcast é, em boa parte, promocional. É preciso ver o uso pedagógico real e a adequação ao público.",
+                  "pergunta": "O podcast Nutrivas fala do uso de tecnologia nas oficinas. Em que momento da P3 ele seria ouvido, o que os alunos fariam depois e como você testaria se ele funciona com adolescentes?",
+                  "prioridade": 3,
+                  "boa_resposta": "Situa o episódio na abertura (primeira hora), propõe uma pergunta disparadora ou debate pós-escuta e indica como coletaria reação dos alunos (enquete, quiz inicial)."
                 },
                 {
-                  "pergunta": "O desafio fala de uma escola em Laguna, e a P6 cita 21 unidades. Qual é o escopo realista do TCC e do piloto, e como a Feira Municipal se liga ao desafio?",
-                  "porque": "Há crescimento de escopo entre P1 e P6. Convém ver se o aluno prioriza e delimita.",
-                  "boa_resposta": "Diz que o piloto será em uma ou poucas escolas, explica critérios de escolha e apresenta a Feira como etapa posterior que usa os produtos dos alunos.",
                   "ps": [
                     "P1",
                     "P6"
                   ],
-                  "prioridade": 3
+                  "porque": "Há crescimento de escopo entre P1 e P6. Convém ver se o aluno prioriza e delimita.",
+                  "pergunta": "O desafio fala de uma escola em Laguna, e a P6 cita 21 unidades. Qual é o escopo realista do TCC e do piloto, e como a Feira Municipal se liga ao desafio?",
+                  "prioridade": 3,
+                  "boa_resposta": "Diz que o piloto será em uma ou poucas escolas, explica critérios de escolha e apresenta a Feira como etapa posterior que usa os produtos dos alunos."
                 },
                 {
-                  "pergunta": "Das competências do quadro (C1 a C4), em qual você sente maior avanço, que produção mostra isso e qual limite reconhecido você enfrentaria primeiro?",
-                  "porque": "Convida a integrar o percurso e a autoavaliação, que são pontos fortes da P6, e verifica a autonomia.",
-                  "boa_resposta": "Escolhe uma competência com exemplo concreto (por exemplo, as instruções do Gem ou a estrutura da oficina) e liga o limite assumido (como C4) a um próximo passo viável.",
                   "ps": [
                     "P6"
                   ],
-                  "prioridade": 3
+                  "porque": "Convida a integrar o percurso e a autoavaliação, que são pontos fortes da P6, e verifica a autonomia.",
+                  "pergunta": "Das competências do quadro (C1 a C4), em qual você sente maior avanço, que produção mostra isso e qual limite reconhecido você enfrentaria primeiro?",
+                  "prioridade": 3,
+                  "boa_resposta": "Escolhe uma competência com exemplo concreto (por exemplo, as instruções do Gem ou a estrutura da oficina) e liga o limite assumido (como C4) a um próximo passo viável."
                 }
               ],
-              "fala": {
-                "reconhecimento": "Reconheço a coerência de ter partido do trabalho real como nutricionista da alimentação escolar e a honestidade da P6 ao assumir o imediatismo e os resultados abaixo do esperado.",
-                "ponto_essencial": "O desafio fala em aumentar o envolvimento, mas a avaliação da oficina mede aprendizagem. Faltam indicadores de engajamento e uma etapa híbrida que dê sentido às metodologias listadas.",
-                "pergunta": "Na aplicação piloto, o que você observaria para dizer que o engajamento dos alunos aumentou?",
-                "texto": "Igor, parabéns pelo percurso. Gostei de ver que seu desafio nasce da sua prática como nutricionista da alimentação escolar e que a pergunta se mantém firme do começo ao fim. As duas ideias do vídeo, quizzes e vídeos feitos pelos alunos, voltam de forma clara na oficina de seis horas, e a tabela com espaços, tempos e papéis ajudou muito a entender a dinâmica. Também valorizo a sua P6, que reconhece com maturidade o imediatismo, as dificuldades com as 21 unidades e os limites do agente de IA, e aponta próximos passos realistas, como a capacitação dos educadores e o piloto. Um ponto que me parece essencial: o desafio fala em aumentar o envolvimento dos alunos, mas a avaliação da oficina está mais voltada para a aprendizagem, com quizzes e questionários. Ainda não ficou claro como você perceberia a mudança no engajamento, nem onde entra o componente híbrido que as metodologias listadas sugerem. Então fica a minha pergunta: na aplicação piloto, o que você observaria para dizer que o engajamento dos estudantes de fato aumentou?"
-              },
+              "contradicoes": [
+                {
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "texto": "O desafio e a P3 falam de 'uma escola municipal', mas a P6 relata tentativa com 21 unidades escolares e propõe Feira Municipal."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "texto": "A P5 define o Gem para professores e nutricionista, mas a descrição o apresenta como assistente para 'docentes e estudantes'. O público do desafio são os estudantes."
+                },
+                {
+                  "ps": [
+                    "P2",
+                    "P6"
+                  ],
+                  "texto": "A P2 declara uso do Gemini no roteiro. A P6 afirma que, na P2, usou Copilot e ChatGPT (e P1 e P3 listam Copilot e Gemini)."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "texto": "A P3 e o post descrevem análise de rótulos como atividade, mas a tabela de dinâmica não traz atividade explícita de rótulos (apenas 'situações do cotidiano')."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "texto": "A P3 fala em 'três encontros de 2 horas', mas a tabela tem cinco atividades de 1 h, 1 h, 1 h, 2 h e 1 h, que não fecham em três blocos de 2 h."
+                }
+              ],
+              "fragilidades": [
+                {
+                  "ps": [
+                    "P1",
+                    "P3",
+                    "P6"
+                  ],
+                  "peso": "essencial",
+                  "texto": "O 'engajamento' não é definido nem tem indicadores. A avaliação da P3 mede aprendizagem (quizzes, questionários) e não a mudança de participação, que é o centro do desafio."
+                },
+                {
+                  "ps": [
+                    "P3"
+                  ],
+                  "peso": "essencial",
+                  "texto": "A proposta não é claramente híbrida. A dinâmica é toda presencial; Sala de Aula Invertida e ABP são citadas, mas não aparecem na tabela. As seis metodologias listadas parecem dispersas."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "peso": "essencial",
+                  "texto": "A experimentação preliminar descrita na P6 e no Padlet é pouco detalhada (o que foi feito, com quem, devolutivas). O escopo cresce de uma escola para 21 unidades sem explicação, e a pesquisa de base não tem referências na P6."
+                },
+                {
+                  "ps": [
+                    "P5"
+                  ],
+                  "peso": "essencial",
+                  "texto": "O Gem tem poucos testes (um) e a análise trata mais de falha técnica que da qualidade pedagógica e nutricional das respostas. O usuário principal é o professor, mas a descrição fala em estudantes. A fonte 4 está vazia e a afirmação 'evitando alucinações' é otimista."
+                },
+                {
+                  "ps": [
+                    "P4",
+                    "P5"
+                  ],
+                  "peso": "menor",
+                  "texto": "O podcast é, em grande parte, convite à oficina e pouco conteúdo. A avaliação 'atendeu totalmente às expectativas' não tem critério. O nome Nutrivas é igual ao do Gem, o que pode gerar confusão."
+                },
+                {
+                  "ps": [
+                    "P1",
+                    "P2",
+                    "P4",
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "A declaração de IA da P4 está sem descrição. A P2 declara Gemini, enquanto a P6 atribui a P2 a Copilot e ChatGPT. Os desejos A, B e C da P1 são muito semelhantes."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "peso": "menor",
+                  "texto": "A P6 não tem referências e a checagem automática não leu o título no cabeçalho esperado; vale conferir o cabeçalho antes do depósito."
+                }
+              ],
+              "verificacoes": [
+                {
+                  "id": "V1",
+                  "texto": "O desafio se mantém de P1 a P6 (mesma pergunta e mesmo foco, ou mudança explicada).",
+                  "evidencia": "Pergunta-desafio mantida igual em P1 (versão refinada), P2, P3, P4, P5 e P6.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V2",
+                  "texto": "O público-alvo é o mesmo em todas as Ps e está bem caracterizado.",
+                  "evidencia": "Público (6º ao 9º ano) é consistente em P1 a P4 e P6. Na P5 o usuário direto do Gem é o professor/nutricionista, mas a descrição fala em 'docentes e estudantes'.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V3",
+                  "texto": "A P2 comunica o desafio, a descoberta, o contexto, o público e as duas ideias de solução.",
+                  "evidencia": "O desafio e a P3 falam de 'uma escola municipal', e a P6 cita tentativa com 21 unidades escolares e uma Feira Municipal. O escopo cresceu sem ser explicado.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V4",
+                  "texto": "A proposta formativa (P3) responde ao desafio e é de fato híbrida (espaços, tempos, papéis de estudantes e professor).",
+                  "evidencia": "As duas ideias da P2 (quizzes/jogos e vídeos feitos pelos alunos) aparecem na P3 (Kahoot/Quizizz e Canva, vídeos, cartazes e campanhas) e no podcast.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V5",
+                  "texto": "O podcast (P4) tem estilo e conteúdo adequados ao público e se liga ao desafio.",
+                  "evidencia": "A P3 articula público, objetivo, conteúdos, metodologias, recursos e avaliação. A tabela soma 6 h (1+1+1+2+1), mas não mapeia os 'três encontros de 2 h'.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V6",
+                  "texto": "O agente (P5) atende a uma demanda específica do desafio, com instruções, fontes, testes e limites explicados.",
+                  "evidencia": "A orientação pede plano baseado em ensino híbrido. A P3 lista Sala de Aula Invertida, mas a dinâmica é presencial (sala e laboratório), sem etapa online ou assíncrona.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V7",
+                  "texto": "O relato (P6) integra as etapas e é fiel ao que está publicado no Padlet.",
+                  "evidencia": "O podcast é coerente com a P3 e o público: linguagem de adolescentes e menção às oficinas. Duração real do áudio e adequação ao limite de 5 min não puderam ser verificadas.",
+                  "resultado": "sim"
+                },
+                {
+                  "id": "V8",
+                  "texto": "A P6 está pronta para a Biblioteca: título que expressa o trabalho, resumo completo e palavras-chave adequadas.",
+                  "evidencia": "O link do Gem existe e há capturas de tela do Teste 1, mas as imagens e o Gem não foram lidos. Apenas um teste é descrito, com foco na falha técnica inicial.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V9",
+                  "texto": "As escolhas são fundamentadas (pesquisa, referências, dados do contexto).",
+                  "evidencia": "A P6 tem título correto, resumo (221 palavras) e 3 palavras-chave pertinentes. Não tem abstract nem referências, apesar de citar Guia Alimentar, PNAE, metodologias ativas e gamificação. A checagem automática capturou 'Nome completo' como título, o que sugere conferir o cabeçalho.",
+                  "resultado": "parcial"
+                },
+                {
+                  "id": "V10",
+                  "texto": "O uso de IA na produção dos materiais está declarado com transparência.",
+                  "evidencia": "Todas as Ps declaram IA. A P4 marca 'Sim' sem descrever. A P2 declara Gemini, enquanto a P6 diz que a P2 usou Copilot e ChatGPT. A P6 tem declaração bem detalhada.",
+                  "resultado": "parcial"
+                }
+              ],
               "p6_biblioteca": {
                 "titulo": "Tecnologias educacionais digitais para o engajamento nas atividades de Educação Alimentar e Nutricional dos anos finais do ensino fundamental em uma escola municipal de Laguna/SC",
-                "titulo_ok": true,
                 "resumo_ok": true,
-                "palavras_chave_ok": true,
-                "comentario": "Título, resumo (221 palavras, com contexto, objetivo, percurso, produtos e resultados) e três palavras-chave estão adequados. Antes do depósito, conferir: (1) o cabeçalho, porque a checagem automática leu 'Nome completo' como título; (2) a inclusão de referências para Guia Alimentar, PNAE e metodologias ativas, citados no texto; (3) se o modelo da Biblioteca pede abstract e keywords em inglês."
+                "titulo_ok": true,
+                "comentario": "Título, resumo (221 palavras, com contexto, objetivo, percurso, produtos e resultados) e três palavras-chave estão adequados. Antes do depósito, conferir: (1) o cabeçalho, porque a checagem automática leu 'Nome completo' como título; (2) a inclusão de referências para Guia Alimentar, PNAE e metodologias ativas, citados no texto; (3) se o modelo da Biblioteca pede abstract e keywords em inglês.",
+                "palavras_chave_ok": true
               },
-              "alertas_pre_banca": [
+              "pontos_fortes": [
                 {
-                  "texto": "Na P4, a declaração de transparência no uso de IA está marcada 'Sim', mas sem descrição. Na P2 consta Gemini, enquanto a P6 diz que a P2 usou Copilot e ChatGPT. Convém alinhar e completar as declarações antes da banca.",
-                  "contatar": "orientador"
+                  "ps": [
+                    "P1",
+                    "P6"
+                  ],
+                  "texto": "Desafio ancorado na prática profissional real, com pergunta refinada e mantida até o fim."
+                },
+                {
+                  "ps": [
+                    "P2",
+                    "P3"
+                  ],
+                  "texto": "Duas ideias de solução da P2 reaparecem na P3 como oficina, com tabela de espaços, tempos e papéis."
+                },
+                {
+                  "ps": [
+                    "P6"
+                  ],
+                  "texto": "P6 honesta e autocrítica: assume imediatismo, resultados abaixo do esperado, limites de C4 e propõe próximos passos concretos (capacitação, piloto, Feira Municipal)."
+                },
+                {
+                  "ps": [
+                    "P5",
+                    "P6"
+                  ],
+                  "texto": "Uso crítico da IA: reconhece limites do Gem (precisão, tempo de resposta, validação humana) e tem declaração de IA detalhada na P6."
+                },
+                {
+                  "ps": [
+                    "P4"
+                  ],
+                  "texto": "Podcast com roteiro por blocos e tempos, linguagem pensada para adolescentes e relato de dificuldades e soluções (ensaios de cronometragem)."
                 }
               ],
               "nao_verificado": [
@@ -3311,10 +3304,14 @@
                 "Capturas de tela do Teste 1 do Gem na P5 e imagem anexa da P1: não foram lidas.",
                 "Detalhes da experimentação preliminar com educadores citada na P6 e no Padlet: não há evidência registrada nas Ps.",
                 "Cabeçalho da P6 (título lido pela checagem automática como 'Nome completo')."
+              ],
+              "alertas_pre_banca": [
+                {
+                  "texto": "Na P4, a declaração de transparência no uso de IA está marcada 'Sim', mas sem descrição. Na P2 consta Gemini, enquanto a P6 diz que a P2 usou Copilot e ChatGPT. Convém alinhar e completar as declarações antes da banca.",
+                  "contatar": "orientador"
+                }
               ]
             },
-            "em": "2026-12-16T20:53:33.681Z",
-            "modelo": "Anthropic · claude-sonnet-5-5",
             "hashLeitura": "e1e4d9be99d9ab9e"
           },
           "leitura": {
