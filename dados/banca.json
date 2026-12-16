@@ -5327,6 +5327,410 @@
           "nomeDigitado": false
         },
         {
+          "id": "05115fc7be",
+          "url": "https://padlet.com/igorandradenutri/tecnologias-educacionais-digitais-para-o-engajamento-nas-ati-8aia13y3vmrk73uq",
+          "nome": "",
+          "bloco": 2,
+          "fatos": {
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "p6": {
+              "resumo": true,
+              "titulo": "Nome completo: IGOR ANDRADE DA SILVA",
+              "abstract": false,
+              "temTexto": true,
+              "referencias": false,
+              "palavrasChave": [
+                "Educação Alimentar e Nutricional",
+                "Tecnologias educacionais digitais",
+                "Engajamento estudantil"
+              ],
+              "palavrasResumo": 221
+            },
+            "ps": [
+              {
+                "p": "P1",
+                "nome": "Descobrindo meu desafio",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Documento do desafio legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "basket_18173870.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-26T15:11:45.269Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 8999,
+                "ultimaData": "2026-11-26T15:12:34.868Z"
+              },
+              {
+                "p": "P2",
+                "nome": "Roteiro e vídeo",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Vídeo (link ou arquivo)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "eYJLwqH-HPw",
+                    "tipo": "vídeo",
+                    "publicadoEm": "2026-11-26T15:21:28.513Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 5840,
+                "ultimaData": "2026-11-26T17:46:03.705Z"
+              },
+              {
+                "p": "P3",
+                "nome": "Proposta formativa",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Plano de formação legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 5752,
+                "ultimaData": "2026-11-26T17:56:57.799Z"
+              },
+              {
+                "p": "P4",
+                "nome": "Podcast",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Roteiro legível"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Podcast (link ou áudio)"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "5IVBvsZcO42b1CdHzmL56L",
+                    "tipo": "podcast",
+                    "publicadoEm": "2026-11-26T17:38:46.045Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 8605,
+                "ultimaData": "2026-11-26T17:44:45.995Z"
+              },
+              {
+                "p": "P5",
+                "nome": "Agente de IA",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "Link do agente (Gem)"
+                  },
+                  {
+                    "ok": true,
+                    "item": "Documento do agente legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 2,
+                "completo": true,
+                "naoLidos": [
+                  {
+                    "lido": false,
+                    "nome": "1g0Pf9hj9WUe6GBV8w8L4f2EPPmfV62vT",
+                    "tipo": "agente (Gem)",
+                    "publicadoEm": "2026-11-26T17:39:38.822Z"
+                  }
+                ],
+                "presente": true,
+                "caracteres": 11877,
+                "ultimaData": "2026-11-26T17:44:03.679Z"
+              },
+              {
+                "p": "P6",
+                "nome": "Relato de experiência",
+                "itens": [
+                  {
+                    "ok": true,
+                    "item": "PDF do relato legível"
+                  }
+                ],
+                "lidos": 1,
+                "links": [],
+                "posts": 1,
+                "completo": true,
+                "naoLidos": [],
+                "presente": true,
+                "caracteres": 32096,
+                "ultimaData": "2026-12-15T16:50:05.708Z"
+              }
+            ],
+            "alertas": [],
+            "pergunta": "Como podemos utilizar tecnologias educacionais digitais para aumentar o envolvimento nas atividades de Educação Alimentar e Nutricional dos alunos dos anos finais do ensino fundamental de uma escola municipal em Laguna, Santa Catarina?",
+            "completas": 6,
+            "presentes": 6,
+            "temSobreMim": true,
+            "versaoIdent": 3,
+            "identificacao": {
+              "nome": "Igor Andrade da Silva",
+              "nomeDe": "P6",
+              "titulo": "Tecnologias educacionais digitais para o engajamento nas atividades de Educação Alimentar e Nutricional dos anos finais do ensino fundamental em uma escola municipal de Laguna/SC",
+              "tituloDe": "P6",
+              "matricula": "20261400095",
+              "orientador": "Douglas Paulesky Juliani",
+              "orientadorDe": "P6",
+              "tituloPadlet": "Tecnologias educacionais digitais para o engajamento nas atividades de Educação Alimentar e Nutricional dos anos finais do ensino fundamental em uma escola municipal de Laguna/SC"
+            },
+            "temFinalizacao": false,
+            "coerenciaLexical": {
+              "P2": 60,
+              "P3": 60,
+              "P4": 63,
+              "P5": 66,
+              "P6": 75
+            }
+          },
+          "ordem": 7,
+          "aoVivo": null,
+          "status": {
+            "desde": "2026-12-16T20:49:24.690Z",
+            "etapa": "analisando o portfólio"
+          },
+          "analise": null,
+          "leitura": {
+            "extras": {
+              "sobre": "Igor Andrade da Silva · Profissional formado em Nutrição, com pós-graduação em Gestão e Engenharia da Qualidade e licenciatura em Inglês, natural de Laguna. Atuo como nutricionista administrativo na área de alimentação escolar na rede municipal, com experiência em rotinas administrativas, planejamento, organização e gestão de processos.",
+              "semLugar": "A experimentação preliminar das atividades de Educação Alimentar e Nutricional (EAN), realizada em parceria com os educadores da rede municipal de Laguna/SC, possibilitou identificar desafios, limitações e oportunidades de aprimoramento da proposta. Embora os resultados iniciais não tenham correspondido às expectativas, a experiência evidenciou a necessidade de capacitação dos educadores, planejamento colaborativo e implementação gradual dos recursos educacionais digitais. Como perspectiva de continuidade, propõe-se a aplicação da oficina com os estudantes dos anos finais do ensino fundamental e a integração das unidades escolares por meio de uma Feira Municipal de Alimentação e Nutrição, valorizando o protagonismo estudantil e o compartilhamento das experiências desenvolvidas.",
+              "finalizacao": ""
+            },
+            "lidoEm": "2026-12-16T20:49:23.084Z",
+            "origem": "padlet-publico",
+            "secoes": [
+              {
+                "p": "",
+                "extra": "sobre",
+                "titulo": "Sobre mim"
+              },
+              {
+                "p": "P1",
+                "extra": "",
+                "titulo": "P1"
+              },
+              {
+                "p": "P2",
+                "extra": "",
+                "titulo": "P2"
+              },
+              {
+                "p": "P3",
+                "extra": "",
+                "titulo": "P3"
+              },
+              {
+                "p": "P4",
+                "extra": "",
+                "titulo": "P4"
+              },
+              {
+                "p": "P5",
+                "extra": "",
+                "titulo": "P5"
+              },
+              {
+                "p": "P6",
+                "extra": "",
+                "titulo": "P6"
+              },
+              {
+                "p": "",
+                "extra": "",
+                "titulo": "Resultado e continuidade"
+              }
+            ],
+            "titulo": "Tecnologias educacionais digitais para o\nengajamento nas atividades de Educação Alimentar e Nutricional dos\nanos finais do ensino fundamental em uma escola municipal de\nLaguna/SC",
+            "conteudo": {
+              "P1": {
+                "datas": [
+                  "2026-11-26T15:11:45.269Z",
+                  "2026-11-26T15:12:34.868Z"
+                ],
+                "links": [],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "basket_18173870.png",
+                    "tipo": "imagem",
+                    "publicadoEm": "2026-11-26T15:11:45.269Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P1___Meu_desafio__Igor_Andrade_da_Silva____Google_Docs.pdf",
+                    "tipo": "PDF",
+                    "paginas": 4,
+                    "caracteres": 8043,
+                    "publicadoEm": "2026-11-26T15:12:34.868Z"
+                  }
+                ],
+                "caracteres": 8999
+              },
+              "P2": {
+                "datas": [
+                  "2026-11-26T15:21:28.513Z",
+                  "2026-11-26T17:46:03.705Z"
+                ],
+                "links": [],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "eYJLwqH-HPw",
+                    "tipo": "vídeo",
+                    "publicadoEm": "2026-11-26T15:21:28.513Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P2___Roteiro_do_video_do_desafio__Igor_Andrade_da_Silva____Google_Docs.pdf",
+                    "tipo": "PDF",
+                    "paginas": 3,
+                    "caracteres": 5167,
+                    "publicadoEm": "2026-11-26T17:46:03.705Z"
+                  }
+                ],
+                "caracteres": 5840
+              },
+              "P3": {
+                "datas": [
+                  "2026-11-26T17:56:57.799Z"
+                ],
+                "links": [],
+                "posts": 1,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P3___Modelo_da_proposta_formativa_para_o_seu_desafio___Google_Docs.pdf",
+                    "tipo": "PDF",
+                    "paginas": 4,
+                    "caracteres": 5111,
+                    "publicadoEm": "2026-11-26T17:56:57.799Z"
+                  }
+                ],
+                "caracteres": 5752
+              },
+              "P4": {
+                "datas": [
+                  "2026-11-26T17:38:46.045Z",
+                  "2026-11-26T17:44:45.995Z"
+                ],
+                "links": [],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "5IVBvsZcO42b1CdHzmL56L",
+                    "tipo": "podcast",
+                    "publicadoEm": "2026-11-26T17:38:46.045Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P4___TEMPLATE_PODCAST_TEDPRO__Igor_Andrade_da_Silva__docx___Google_Docs.pdf",
+                    "tipo": "PDF",
+                    "paginas": 6,
+                    "caracteres": 7947,
+                    "publicadoEm": "2026-11-26T17:44:45.995Z"
+                  }
+                ],
+                "caracteres": 8605
+              },
+              "P5": {
+                "datas": [
+                  "2026-11-26T17:39:38.822Z",
+                  "2026-11-26T17:44:03.679Z"
+                ],
+                "links": [],
+                "posts": 2,
+                "fontes": [
+                  {
+                    "lido": false,
+                    "nome": "1g0Pf9hj9WUe6GBV8w8L4f2EPPmfV62vT",
+                    "tipo": "agente (Gem)",
+                    "publicadoEm": "2026-11-26T17:39:38.822Z"
+                  },
+                  {
+                    "lido": true,
+                    "nome": "P5___Intera__o_com_Agente_de_IA__IGOR_ANDRADE____Google_Docs.pdf",
+                    "tipo": "PDF",
+                    "paginas": 7,
+                    "caracteres": 10941,
+                    "publicadoEm": "2026-11-26T17:44:03.679Z"
+                  }
+                ],
+                "caracteres": 11877
+              },
+              "P6": {
+                "datas": [
+                  "2026-12-15T16:50:05.708Z"
+                ],
+                "links": [],
+                "posts": 1,
+                "fontes": [
+                  {
+                    "lido": true,
+                    "nome": "P6___Modelo_relato_de_experie_ncia_Tedpro___Igor_Andrade_da_Silva___Google_Docs.pdf",
+                    "tipo": "PDF",
+                    "paginas": 11,
+                    "caracteres": 31481,
+                    "publicadoEm": "2026-12-15T16:50:05.708Z"
+                  }
+                ],
+                "caracteres": 32096
+              }
+            },
+            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
+            "totalPosts": 12
+          },
+          "criadoEm": "2026-12-16T20:49:03.980Z",
+          "erroProc": "",
+          "tituloTcc": "",
+          "orientador": "",
+          "erroLeitura": "",
+          "nomeDigitado": false
+        },
+        {
           "id": "27331b808f",
           "url": "https://padlet.com/brunopraxis/tecnologias-aplicadas-a-educacao-profissional-8baaa9e0kldklgfo",
           "nome": "",
@@ -5564,7 +5968,7 @@
               "P6": 91
             }
           },
-          "ordem": 7,
+          "ordem": 8,
           "aoVivo": null,
           "status": null,
           "analise": {
@@ -6234,410 +6638,6 @@
             "totalPosts": 13
           },
           "criadoEm": "2026-12-09T00:17:48.577Z",
-          "erroProc": "",
-          "tituloTcc": "",
-          "orientador": "",
-          "erroLeitura": "",
-          "nomeDigitado": false
-        },
-        {
-          "id": "05115fc7be",
-          "url": "https://padlet.com/igorandradenutri/tecnologias-educacionais-digitais-para-o-engajamento-nas-ati-8aia13y3vmrk73uq",
-          "nome": "",
-          "bloco": 2,
-          "fatos": {
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "p6": {
-              "resumo": true,
-              "titulo": "Nome completo: IGOR ANDRADE DA SILVA",
-              "abstract": false,
-              "temTexto": true,
-              "referencias": false,
-              "palavrasChave": [
-                "Educação Alimentar e Nutricional",
-                "Tecnologias educacionais digitais",
-                "Engajamento estudantil"
-              ],
-              "palavrasResumo": 221
-            },
-            "ps": [
-              {
-                "p": "P1",
-                "nome": "Descobrindo meu desafio",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Documento do desafio legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
-                  {
-                    "lido": false,
-                    "nome": "basket_18173870.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-26T15:11:45.269Z"
-                  }
-                ],
-                "presente": true,
-                "caracteres": 8999,
-                "ultimaData": "2026-11-26T15:12:34.868Z"
-              },
-              {
-                "p": "P2",
-                "nome": "Roteiro e vídeo",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Vídeo (link ou arquivo)"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
-                  {
-                    "lido": false,
-                    "nome": "eYJLwqH-HPw",
-                    "tipo": "vídeo",
-                    "publicadoEm": "2026-11-26T15:21:28.513Z"
-                  }
-                ],
-                "presente": true,
-                "caracteres": 5840,
-                "ultimaData": "2026-11-26T17:46:03.705Z"
-              },
-              {
-                "p": "P3",
-                "nome": "Proposta formativa",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Plano de formação legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
-                "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 5752,
-                "ultimaData": "2026-11-26T17:56:57.799Z"
-              },
-              {
-                "p": "P4",
-                "nome": "Podcast",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Podcast (link ou áudio)"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
-                  {
-                    "lido": false,
-                    "nome": "5IVBvsZcO42b1CdHzmL56L",
-                    "tipo": "podcast",
-                    "publicadoEm": "2026-11-26T17:38:46.045Z"
-                  }
-                ],
-                "presente": true,
-                "caracteres": 8605,
-                "ultimaData": "2026-11-26T17:44:45.995Z"
-              },
-              {
-                "p": "P5",
-                "nome": "Agente de IA",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Link do agente (Gem)"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Documento do agente legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 2,
-                "completo": true,
-                "naoLidos": [
-                  {
-                    "lido": false,
-                    "nome": "1g0Pf9hj9WUe6GBV8w8L4f2EPPmfV62vT",
-                    "tipo": "agente (Gem)",
-                    "publicadoEm": "2026-11-26T17:39:38.822Z"
-                  }
-                ],
-                "presente": true,
-                "caracteres": 11877,
-                "ultimaData": "2026-11-26T17:44:03.679Z"
-              },
-              {
-                "p": "P6",
-                "nome": "Relato de experiência",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "PDF do relato legível"
-                  }
-                ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
-                "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 32096,
-                "ultimaData": "2026-12-15T16:50:05.708Z"
-              }
-            ],
-            "alertas": [],
-            "pergunta": "Como podemos utilizar tecnologias educacionais digitais para aumentar o envolvimento nas atividades de Educação Alimentar e Nutricional dos alunos dos anos finais do ensino fundamental de uma escola municipal em Laguna, Santa Catarina?",
-            "completas": 6,
-            "presentes": 6,
-            "temSobreMim": true,
-            "versaoIdent": 3,
-            "identificacao": {
-              "nome": "Igor Andrade da Silva",
-              "nomeDe": "P6",
-              "titulo": "Tecnologias educacionais digitais para o engajamento nas atividades de Educação Alimentar e Nutricional dos anos finais do ensino fundamental em uma escola municipal de Laguna/SC",
-              "tituloDe": "P6",
-              "matricula": "20261400095",
-              "orientador": "Douglas Paulesky Juliani",
-              "orientadorDe": "P6",
-              "tituloPadlet": "Tecnologias educacionais digitais para o engajamento nas atividades de Educação Alimentar e Nutricional dos anos finais do ensino fundamental em uma escola municipal de Laguna/SC"
-            },
-            "temFinalizacao": false,
-            "coerenciaLexical": {
-              "P2": 60,
-              "P3": 60,
-              "P4": 63,
-              "P5": 66,
-              "P6": 75
-            }
-          },
-          "ordem": 8,
-          "aoVivo": null,
-          "status": {
-            "etapa": "analisando o portfólio",
-            "desde": "2026-12-16T20:49:24.690Z"
-          },
-          "analise": null,
-          "leitura": {
-            "extras": {
-              "sobre": "Igor Andrade da Silva · Profissional formado em Nutrição, com pós-graduação em Gestão e Engenharia da Qualidade e licenciatura em Inglês, natural de Laguna. Atuo como nutricionista administrativo na área de alimentação escolar na rede municipal, com experiência em rotinas administrativas, planejamento, organização e gestão de processos.",
-              "semLugar": "A experimentação preliminar das atividades de Educação Alimentar e Nutricional (EAN), realizada em parceria com os educadores da rede municipal de Laguna/SC, possibilitou identificar desafios, limitações e oportunidades de aprimoramento da proposta. Embora os resultados iniciais não tenham correspondido às expectativas, a experiência evidenciou a necessidade de capacitação dos educadores, planejamento colaborativo e implementação gradual dos recursos educacionais digitais. Como perspectiva de continuidade, propõe-se a aplicação da oficina com os estudantes dos anos finais do ensino fundamental e a integração das unidades escolares por meio de uma Feira Municipal de Alimentação e Nutrição, valorizando o protagonismo estudantil e o compartilhamento das experiências desenvolvidas.",
-              "finalizacao": ""
-            },
-            "lidoEm": "2026-12-16T20:49:23.084Z",
-            "origem": "padlet-publico",
-            "secoes": [
-              {
-                "p": "",
-                "extra": "sobre",
-                "titulo": "Sobre mim"
-              },
-              {
-                "p": "P1",
-                "extra": "",
-                "titulo": "P1"
-              },
-              {
-                "p": "P2",
-                "extra": "",
-                "titulo": "P2"
-              },
-              {
-                "p": "P3",
-                "extra": "",
-                "titulo": "P3"
-              },
-              {
-                "p": "P4",
-                "extra": "",
-                "titulo": "P4"
-              },
-              {
-                "p": "P5",
-                "extra": "",
-                "titulo": "P5"
-              },
-              {
-                "p": "P6",
-                "extra": "",
-                "titulo": "P6"
-              },
-              {
-                "p": "",
-                "extra": "",
-                "titulo": "Resultado e continuidade"
-              }
-            ],
-            "titulo": "Tecnologias educacionais digitais para o\nengajamento nas atividades de Educação Alimentar e Nutricional dos\nanos finais do ensino fundamental em uma escola municipal de\nLaguna/SC",
-            "conteudo": {
-              "P1": {
-                "datas": [
-                  "2026-11-26T15:11:45.269Z",
-                  "2026-11-26T15:12:34.868Z"
-                ],
-                "links": [],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": false,
-                    "nome": "basket_18173870.png",
-                    "tipo": "imagem",
-                    "publicadoEm": "2026-11-26T15:11:45.269Z"
-                  },
-                  {
-                    "lido": true,
-                    "nome": "P1___Meu_desafio__Igor_Andrade_da_Silva____Google_Docs.pdf",
-                    "tipo": "PDF",
-                    "paginas": 4,
-                    "caracteres": 8043,
-                    "publicadoEm": "2026-11-26T15:12:34.868Z"
-                  }
-                ],
-                "caracteres": 8999
-              },
-              "P2": {
-                "datas": [
-                  "2026-11-26T15:21:28.513Z",
-                  "2026-11-26T17:46:03.705Z"
-                ],
-                "links": [],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": false,
-                    "nome": "eYJLwqH-HPw",
-                    "tipo": "vídeo",
-                    "publicadoEm": "2026-11-26T15:21:28.513Z"
-                  },
-                  {
-                    "lido": true,
-                    "nome": "P2___Roteiro_do_video_do_desafio__Igor_Andrade_da_Silva____Google_Docs.pdf",
-                    "tipo": "PDF",
-                    "paginas": 3,
-                    "caracteres": 5167,
-                    "publicadoEm": "2026-11-26T17:46:03.705Z"
-                  }
-                ],
-                "caracteres": 5840
-              },
-              "P3": {
-                "datas": [
-                  "2026-11-26T17:56:57.799Z"
-                ],
-                "links": [],
-                "posts": 1,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P3___Modelo_da_proposta_formativa_para_o_seu_desafio___Google_Docs.pdf",
-                    "tipo": "PDF",
-                    "paginas": 4,
-                    "caracteres": 5111,
-                    "publicadoEm": "2026-11-26T17:56:57.799Z"
-                  }
-                ],
-                "caracteres": 5752
-              },
-              "P4": {
-                "datas": [
-                  "2026-11-26T17:38:46.045Z",
-                  "2026-11-26T17:44:45.995Z"
-                ],
-                "links": [],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": false,
-                    "nome": "5IVBvsZcO42b1CdHzmL56L",
-                    "tipo": "podcast",
-                    "publicadoEm": "2026-11-26T17:38:46.045Z"
-                  },
-                  {
-                    "lido": true,
-                    "nome": "P4___TEMPLATE_PODCAST_TEDPRO__Igor_Andrade_da_Silva__docx___Google_Docs.pdf",
-                    "tipo": "PDF",
-                    "paginas": 6,
-                    "caracteres": 7947,
-                    "publicadoEm": "2026-11-26T17:44:45.995Z"
-                  }
-                ],
-                "caracteres": 8605
-              },
-              "P5": {
-                "datas": [
-                  "2026-11-26T17:39:38.822Z",
-                  "2026-11-26T17:44:03.679Z"
-                ],
-                "links": [],
-                "posts": 2,
-                "fontes": [
-                  {
-                    "lido": false,
-                    "nome": "1g0Pf9hj9WUe6GBV8w8L4f2EPPmfV62vT",
-                    "tipo": "agente (Gem)",
-                    "publicadoEm": "2026-11-26T17:39:38.822Z"
-                  },
-                  {
-                    "lido": true,
-                    "nome": "P5___Intera__o_com_Agente_de_IA__IGOR_ANDRADE____Google_Docs.pdf",
-                    "tipo": "PDF",
-                    "paginas": 7,
-                    "caracteres": 10941,
-                    "publicadoEm": "2026-11-26T17:44:03.679Z"
-                  }
-                ],
-                "caracteres": 11877
-              },
-              "P6": {
-                "datas": [
-                  "2026-12-15T16:50:05.708Z"
-                ],
-                "links": [],
-                "posts": 1,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P6___Modelo_relato_de_experie_ncia_Tedpro___Igor_Andrade_da_Silva___Google_Docs.pdf",
-                    "tipo": "PDF",
-                    "paginas": 11,
-                    "caracteres": 31481,
-                    "publicadoEm": "2026-12-15T16:50:05.708Z"
-                  }
-                ],
-                "caracteres": 32096
-              }
-            },
-            "descricao": "TCC do curso de Especialização em Tecnologias para Educação Profissional - 2026",
-            "totalPosts": 12
-          },
-          "criadoEm": "2026-12-16T20:49:03.980Z",
           "erroProc": "",
           "tituloTcc": "",
           "orientador": "",
