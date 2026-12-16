@@ -12,167 +12,182 @@
           "nome": "",
           "bloco": 1,
           "fatos": {
-            "ia": {
-              "mencionaIA": true,
-              "declaraUsoNoTexto": true
-            },
-            "p6": {
-              "resumo": true,
-              "titulo": "Nome completo: LUANA RODRIGUES DE OLIVEIRA",
-              "abstract": false,
-              "temTexto": true,
-              "referencias": false,
-              "palavrasChave": [
-                "Inovação pedagógica",
-                "Metodologias ativas",
-                "Tecnologias educacionais"
-              ],
-              "palavrasResumo": 189
+            "identificacao": {
+              "nome": "Luana Rodrigues de Oliveira",
+              "nomeDe": "P6",
+              "matricula": "20261400269",
+              "orientador": "Rogério Gonçalves Bittencourt",
+              "orientadorDe": "P6",
+              "titulo": "Aprimorar a qualidade do ensino em sala de aula na Escola Jesus Menino por meio da inovação das práticas pedagógicas, utilizando novas tecnologias, metodologias ativas e recursos diversificados de aprendizagem para tornar o ambiente escolar mais acolhedor, dinâmico e estimulante, despertando o interesse dos alunos e promovendo uma aprendizagem mais significativa",
+              "tituloDe": "P6",
+              "tituloPadlet": "Meu padlet brilhante"
             },
             "ps": [
               {
                 "p": "P1",
                 "nome": "Descobrindo meu desafio",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 5288,
                 "itens": [
                   {
-                    "ok": true,
-                    "item": "Documento do desafio legível"
+                    "item": "Documento do desafio legível",
+                    "ok": true
                   }
                 ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
                 "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 5307,
-                "ultimaData": "2026-11-25T00:05:16.031Z"
+                "ultimaData": "2026-12-16T18:08:04.689Z"
               },
               {
                 "p": "P2",
                 "nome": "Roteiro e vídeo",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": false,
-                    "item": "Vídeo (link ou arquivo)"
-                  }
-                ],
+                "presente": true,
+                "posts": 1,
                 "lidos": 1,
+                "naoLidos": [],
                 "links": [
                   {
-                    "url": "https://drive.google.com/file/d/139CMSVV92EcHBacHKktsaB9UCtQqWdhx/view?usp=drivesdk",
-                    "tipo": "Google Drive"
+                    "url": "https://canva.link/1j4ylrxmswjgfqv",
+                    "tipo": "Canva"
                   }
                 ],
-                "posts": 1,
-                "completo": false,
-                "naoLidos": [
+                "caracteres": 4360,
+                "itens": [
                   {
-                    "erro": "fetch failed",
-                    "lido": false,
-                    "nome": "https://drive.google.com/file/d/139CMSVV92EcHBacHKktsaB9UCtQqWdhx/view?usp=drivesdk",
-                    "tipo": "Google Drive"
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Vídeo (link ou arquivo)",
+                    "ok": false
                   }
                 ],
-                "presente": true,
-                "caracteres": 3189,
-                "ultimaData": "2026-11-25T00:08:39.686Z"
+                "completo": false,
+                "ultimaData": "2026-12-12T22:04:51.972Z"
               },
               {
                 "p": "P3",
                 "nome": "Proposta formativa",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 3883,
                 "itens": [
                   {
-                    "ok": true,
-                    "item": "Plano de formação legível"
+                    "item": "Plano de formação legível",
+                    "ok": true
                   }
                 ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
                 "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 3379,
-                "ultimaData": "2026-11-25T00:09:46.812Z"
+                "ultimaData": "2026-12-12T01:11:47.492Z"
               },
               {
                 "p": "P4",
                 "nome": "Podcast",
-                "itens": [
-                  {
-                    "ok": true,
-                    "item": "Roteiro legível"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Podcast (link ou áudio)"
-                  }
-                ],
+                "presente": true,
+                "posts": 1,
                 "lidos": 1,
+                "naoLidos": [],
                 "links": [
                   {
                     "url": "https://open.spotify.com/episode/2mCjraLcdEzbKn0WxzTEmP?si=PuoTYXIqSeCz5Fnp6joxUA",
                     "tipo": "podcast"
                   }
                 ],
-                "posts": 1,
+                "caracteres": 6949,
+                "itens": [
+                  {
+                    "item": "Roteiro legível",
+                    "ok": true
+                  },
+                  {
+                    "item": "Podcast (link ou áudio)",
+                    "ok": true
+                  }
+                ],
                 "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 6323,
-                "ultimaData": "2026-11-25T00:15:42.121Z"
+                "ultimaData": "2026-12-12T01:27:46.153Z"
               },
               {
                 "p": "P5",
                 "nome": "Agente de IA",
-                "itens": [
-                  {
-                    "ok": false,
-                    "item": "Link do agente (Gem)"
-                  },
-                  {
-                    "ok": true,
-                    "item": "Documento do agente legível"
-                  }
-                ],
+                "presente": true,
+                "posts": 1,
                 "lidos": 1,
+                "naoLidos": [],
                 "links": [
                   {
                     "url": "https://share.gemini.google/fbqveXt3NL5E",
                     "tipo": "link"
                   }
                 ],
-                "posts": 1,
+                "caracteres": 11102,
+                "itens": [
+                  {
+                    "item": "Link do agente (Gem)",
+                    "ok": false
+                  },
+                  {
+                    "item": "Documento do agente legível",
+                    "ok": true
+                  }
+                ],
                 "completo": false,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 10795,
-                "ultimaData": "2026-11-25T00:20:26.705Z"
+                "ultimaData": "2026-12-16T14:06:59.110Z"
               },
               {
                 "p": "P6",
                 "nome": "Relato de experiência",
+                "presente": true,
+                "posts": 1,
+                "lidos": 1,
+                "naoLidos": [],
+                "links": [],
+                "caracteres": 13230,
                 "itens": [
                   {
-                    "ok": true,
-                    "item": "PDF do relato legível"
+                    "item": "PDF do relato legível",
+                    "ok": true
                   }
                 ],
-                "lidos": 1,
-                "links": [],
-                "posts": 1,
                 "completo": true,
-                "naoLidos": [],
-                "presente": true,
-                "caracteres": 14961,
-                "ultimaData": "2026-11-25T00:22:01.563Z"
+                "ultimaData": "2026-12-12T23:52:29.804Z"
               }
             ],
+            "completas": 4,
+            "presentes": 6,
+            "pergunta": "Como podemos utilizar recursos digitais específicos, como gamificação ou vídeos interativos nas aulas da escola jesus menino, para tornar os 50 minutos em sala de aula mais atraente e prazerosa para os alunos?",
+            "coerenciaLexical": {
+              "P2": 52,
+              "P3": 30,
+              "P4": 46,
+              "P5": 58,
+              "P6": 60
+            },
+            "p6": {
+              "temTexto": true,
+              "titulo": "Nome completo: LUANA RODRIGUES DE OLIVEIRA",
+              "resumo": true,
+              "palavrasResumo": 189,
+              "palavrasChave": [
+                "Inovação pedagógica",
+                "Metodologias ativas",
+                "Tecnologias educacionais"
+              ],
+              "abstract": false,
+              "referencias": false
+            },
+            "ia": {
+              "mencionaIA": true,
+              "declaraUsoNoTexto": true
+            },
+            "temSobreMim": true,
+            "temFinalizacao": false,
             "alertas": [
               {
                 "nivel": "medio",
@@ -183,35 +198,13 @@
                 "texto": "P5: falta link do agente (gem)."
               }
             ],
-            "pergunta": "Como podemos...\" e incluir elementos que ajudem a entender o escopo do desafio. Por exemplo: “Como podemos aprimorar o processo de ambientação (o quê) de estudantes da Pós TEDPRO do IFSC (para quem) no Ambiente Virtual de Aprendizagem (contexto/local) utilizando recursos digitais (relação com tecnologia)?",
-            "completas": 4,
-            "presentes": 6,
-            "temSobreMim": true,
-            "versaoIdent": 3,
-            "identificacao": {
-              "nome": "Luana Rodrigues de Oliveira",
-              "nomeDe": "P6",
-              "titulo": "Aprimorar a qualidade do ensino em sala de aula na Escola Jesus Menino por meio da inovação das práticas pedagógicas, utilizando novas tecnologias, metodologias ativas e recursos diversificados de aprendizagem para tornar o ambiente escolar mais acolhedor, dinâmico e estimulante, despertando o interesse dos alunos e promovendo uma aprendizagem mais significativa",
-              "tituloDe": "P6",
-              "matricula": "20261400269",
-              "orientador": "Rogério Gonçalves Bittencourt",
-              "orientadorDe": "P6",
-              "tituloPadlet": "Meu padlet brilhante"
-            },
-            "temFinalizacao": false,
-            "coerenciaLexical": {
-              "P2": 49,
-              "P3": 25,
-              "P4": 43,
-              "P5": 57,
-              "P6": 59
-            }
+            "versaoIdent": 3
           },
           "ordem": 1,
           "aoVivo": null,
           "status": {
-            "etapa": "lendo o Padlet e os documentos",
-            "desde": "2026-12-16T20:57:48.991Z"
+            "desde": "2026-12-16T20:57:48.991Z",
+            "etapa": "lendo o Padlet e os documentos"
           },
           "analise": {
             "em": "2026-12-09T00:22:24.731Z",
@@ -697,120 +690,117 @@
             "hashLeitura": "94621e4d4c8da6d0"
           },
           "leitura": {
-            "extras": {
-              "sobre": "Me chamo LUANA, sou formada em licenciatura em História estou fazendo pós em HISTÓRIA DO BRASIL, SUPERVISÃO E COORDENAÇÃO pela LÍBANO e agora iniciei mais um desafio na IFSC.",
-              "semLugar": "",
-              "finalizacao": ""
-            },
-            "lidoEm": "2026-12-09T00:18:13.434Z",
-            "origem": "padlet-publico",
+            "titulo": "Meu padlet brilhante",
+            "descricao": "Criado com o Padlet",
             "secoes": [
               {
+                "titulo": "SOBRE MIM",
                 "p": "",
-                "extra": "sobre",
-                "titulo": "SOBRE MIM"
+                "extra": "sobre"
               },
               {
+                "titulo": "P1",
                 "p": "P1",
-                "extra": "",
-                "titulo": "P1"
+                "extra": ""
               },
               {
+                "titulo": "P2",
                 "p": "P2",
-                "extra": "",
-                "titulo": "P2"
+                "extra": ""
               },
               {
+                "titulo": "P3",
                 "p": "P3",
-                "extra": "",
-                "titulo": "P3"
+                "extra": ""
               },
               {
+                "titulo": "P4",
                 "p": "P4",
-                "extra": "",
-                "titulo": "P4"
+                "extra": ""
               },
               {
+                "titulo": "P5",
                 "p": "P5",
-                "extra": "",
-                "titulo": "P5"
+                "extra": ""
               },
               {
+                "titulo": "P6",
                 "p": "P6",
-                "extra": "",
-                "titulo": "P6"
+                "extra": ""
               }
             ],
-            "titulo": "Meu padlet brilhante",
+            "totalPosts": 7,
             "conteudo": {
               "P1": {
-                "datas": [
-                  "2026-11-25T00:05:16.031Z"
-                ],
-                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
-                    "lido": true,
-                    "nome": "P1__meu_desafio___Luana_.pdf",
+                    "nome": "P1__meu_desafio___Luana___1_.pdf",
                     "tipo": "PDF",
+                    "lido": true,
                     "paginas": 3,
-                    "caracteres": 4942,
-                    "publicadoEm": "2026-11-25T00:05:16.031Z"
+                    "caracteres": 4992,
+                    "publicadoEm": "2026-12-16T18:08:04.689Z"
                   }
                 ],
-                "caracteres": 5307
+                "links": [],
+                "datas": [
+                  "2026-12-16T18:08:04.689Z"
+                ],
+                "caracteres": 5288
               },
               "P2": {
-                "datas": [
-                  "2026-11-25T00:08:39.686Z"
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P220_20Roteiro20do20video20do20desafio20_seu20nome__pdf.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 3,
+                    "caracteres": 4207,
+                    "publicadoEm": "2026-12-12T22:04:51.972Z"
+                  }
                 ],
                 "links": [
                   {
-                    "url": "https://drive.google.com/file/d/139CMSVV92EcHBacHKktsaB9UCtQqWdhx/view?usp=drivesdk",
-                    "tipo": "Google Drive"
+                    "url": "https://canva.link/1j4ylrxmswjgfqv",
+                    "tipo": "Canva"
                   }
                 ],
-                "posts": 1,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P2_20__20Roteiro_20do_20video_20do_20desafio_20_seu_20nome__pdf.pdf",
-                    "tipo": "PDF",
-                    "paginas": 2,
-                    "caracteres": 2930,
-                    "publicadoEm": "2026-11-25T00:08:39.686Z"
-                  },
-                  {
-                    "erro": "fetch failed",
-                    "lido": false,
-                    "nome": "https://drive.google.com/file/d/139CMSVV92EcHBacHKktsaB9UCtQqWdhx/view?usp=drivesdk",
-                    "tipo": "Google Drive"
-                  }
+                "datas": [
+                  "2026-12-12T22:04:51.972Z"
                 ],
-                "caracteres": 3189
+                "caracteres": 4360
               },
               "P3": {
-                "datas": [
-                  "2026-11-25T00:09:46.812Z"
-                ],
-                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
-                    "lido": true,
-                    "nome": "P3_PORTIFOLIO__1_.pdf",
+                    "nome": "P3_PORTIFOLIO__1___1_.pdf",
                     "tipo": "PDF",
-                    "paginas": 3,
-                    "caracteres": 3351,
-                    "publicadoEm": "2026-11-25T00:09:46.812Z"
+                    "lido": true,
+                    "paginas": 4,
+                    "caracteres": 3851,
+                    "publicadoEm": "2026-12-12T01:11:47.492Z"
                   }
                 ],
-                "caracteres": 3379
+                "links": [],
+                "datas": [
+                  "2026-12-12T01:11:47.492Z"
+                ],
+                "caracteres": 3883
               },
               "P4": {
-                "datas": [
-                  "2026-11-25T00:15:42.121Z"
+                "posts": 1,
+                "fontes": [
+                  {
+                    "nome": "P4_TEMPLATE_PODCAST_TEDPRO__como_prender_a_aten__o_do_aluno_em_sala_de_aula_Luana_Rodrigues__1_.pdf",
+                    "tipo": "PDF",
+                    "lido": true,
+                    "paginas": 6,
+                    "caracteres": 6662,
+                    "publicadoEm": "2026-12-12T01:27:46.153Z"
+                  }
                 ],
                 "links": [
                   {
@@ -818,22 +808,22 @@
                     "tipo": "podcast"
                   }
                 ],
+                "datas": [
+                  "2026-12-12T01:27:46.153Z"
+                ],
+                "caracteres": 6949
+              },
+              "P5": {
                 "posts": 1,
                 "fontes": [
                   {
-                    "lido": true,
-                    "nome": "P4_TEMPLATE_PODCAST_TEDPRO__como_prender_a_aten__o_do_aluno_em_sala_de_aula_Luana_Rodrigues.pdf",
+                    "nome": "P5___Intera__o_com_Agente_de_IA__2_.pdf",
                     "tipo": "PDF",
-                    "paginas": 5,
-                    "caracteres": 6040,
-                    "publicadoEm": "2026-11-25T00:15:42.121Z"
+                    "lido": true,
+                    "paginas": 9,
+                    "caracteres": 10957,
+                    "publicadoEm": "2026-12-16T14:06:59.110Z"
                   }
-                ],
-                "caracteres": 6323
-              },
-              "P5": {
-                "datas": [
-                  "2026-11-25T00:20:26.705Z"
                 ],
                 "links": [
                   {
@@ -841,40 +831,37 @@
                     "tipo": "link"
                   }
                 ],
-                "posts": 1,
-                "fontes": [
-                  {
-                    "lido": true,
-                    "nome": "P5___Intera__o_com_Agente_de_IA__1_.pdf",
-                    "tipo": "PDF",
-                    "paginas": 8,
-                    "caracteres": 10650,
-                    "publicadoEm": "2026-11-25T00:20:26.705Z"
-                  }
+                "datas": [
+                  "2026-12-16T14:06:59.110Z"
                 ],
-                "caracteres": 10795
+                "caracteres": 11102
               },
               "P6": {
-                "datas": [
-                  "2026-11-25T00:22:01.563Z"
-                ],
-                "links": [],
                 "posts": 1,
                 "fontes": [
                   {
-                    "lido": true,
-                    "nome": "P6___relato_de_experi_ncia_de_Luana_Tedpro.pdf",
+                    "nome": "P6___relato_de_experi_ncia_de_Luana_Tedpro__2_.pdf",
                     "tipo": "PDF",
-                    "paginas": 7,
-                    "caracteres": 14908,
-                    "publicadoEm": "2026-11-25T00:22:01.563Z"
+                    "lido": true,
+                    "paginas": 6,
+                    "caracteres": 13173,
+                    "publicadoEm": "2026-12-12T23:52:29.804Z"
                   }
                 ],
-                "caracteres": 14961
+                "links": [],
+                "datas": [
+                  "2026-12-12T23:52:29.804Z"
+                ],
+                "caracteres": 13230
               }
             },
-            "descricao": "Criado com o Padlet",
-            "totalPosts": 7
+            "extras": {
+              "sobre": "Me chamo LUANA, sou formada em licenciatura em HISTÓRIA tenho pós em SUPERVISÃO E COORDENAÇÃO pela LÍBANO, agora estou finalizando mais um desafio na IFSC de tecnologias da educação e trabalho atualmente na escola JESUS MENINO.",
+              "finalizacao": "",
+              "semLugar": ""
+            },
+            "lidoEm": "2026-12-16T20:58:03.484Z",
+            "origem": "padlet-publico"
           },
           "criadoEm": "2026-12-09T00:17:48.577Z",
           "erroProc": "",
